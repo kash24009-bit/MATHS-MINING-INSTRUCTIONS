@@ -1,22 +1,21 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-04T06:24:03Z · batch B00.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-04T06:24:06Z · batch B00.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B00-20261204-0624-304r.json](vault/MAT-VAULT-B00-20261204-0624-304r.json) · 304 rows in all
+- Newest vault: [MAT-VAULT-B00-20261204-0624-503r.json](vault/MAT-VAULT-B00-20261204-0624-503r.json) · 503 rows in all
 - Checks: 16/16 pass
 
-Status - batch 0 · 0 question rows saved · years closed: none yet
+Status - batch 0 · 60 question rows saved · years closed: none yet
 
 Done
 - Nothing mined yet.
 
 Next (my work, in order)
 - Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
-- B0 S3 SQP2627-041 ledger with its BLUEPRINTS row
 - B0 S5 SQP2627-041 scheme
 - B0 YC year check of the sample paper's rows (Y§11, year 2027)
 - B0 S6 classify the sample paper's rows: the project's first codes (MAT-10 and its note)
-- 43 received file(s) waiting to be mined.
+- 42 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -24,6 +23,7 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
+| SQP2627-041 |  | SQP | 60 | 60 | 0 | 15 | 119 | 0 |
 
 ## Reports
 - none yet
