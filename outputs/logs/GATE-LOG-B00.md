@@ -47,3 +47,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: open line added
 - pack: MAT-VAULT-B00-20261204-0609-303r.json
+
+## 2026-12-04T06:24:03Z | S2A-SQP2627 | OTHER | GATE PASS
+- part files: CONSTANTS 1
+- merged 1 row(s) into l1/CONSTANTS.csv · now 1
+- validate after merge: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: MAT-VAULT-B00-20261204-0624-304r.json
