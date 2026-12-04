@@ -1,0 +1,28 @@
+instance_id,field,part_value,check_value,detail,resolved
+SQP2627-041-Q01-extra,missing-part,,"MISSING: Q1 'For Visually Impaired' alternative (range of pi/2 + sec^-1(x/2), MCQ), p2 top; no mark of its own printed",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q02-extra,missing-part,,"MISSING: Q2 MCQ (domain of sec^-1(2x)), p2",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q03-extra,missing-part,,"MISSING: Q3 MCQ (value of cot^-1(2cos(1/2 sin^-1(sqrt(3)/2)))), p2",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q04-extra,missing-part,,"MISSING: Q4 MCQ (symmetric matrix A, sqrt(6a + 2b + 3c)), p2",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q05-extra,missing-part,,"MISSING: Q5 MCQ (|adj(PQ)|, |Q| = 3), p2",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q07-extra,missing-part,,"MISSING: Q7 MCQ (derivative of cos^-1(2x^2 - 1) w.r.t. cos^-1(x)), p2",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q08-extra,missing-part,,"MISSING: Q8 MCQ (piecewise f(x) differentiable at x = 1, triplet (a, b, c)), p2",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q10-extra,missing-part,,"MISSING: Q10 MCQ (derivative of y = x^4 greater than the function), p3",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q11-extra,missing-part,,"MISSING: Q11 MCQ (degree and order of a differential equation), p3",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q12-extra,missing-part,,"MISSING: Q12 MCQ (int 1/(1 + e^(2x)) dx, value of P), p3",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q14-extra,missing-part,,"MISSING: Q14 MCQ (angle of i^ + j^ + sqrt(2) k^ with the z-axis), p3",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q15-extra,missing-part,,"MISSING: Q15 MCQ (vector perpendicular to i^ + j^ and i^ - j^), p3",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q16-extra,missing-part,,"MISSING: Q16 MCQ (rain probability 1/5 on three consecutive days), p3",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q17-extra,missing-part,,"MISSING: Q17 MCQ (die thrown twice, at least one 4 given sum a multiple of 5), p3",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q18-extra,missing-part,,"MISSING: Q18 MCQ (independent events, P(A) = 1/6, P(B) = k), p3",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q19-extra,missing-part,,"MISSING: Q19 A-R (int_-1^1 |x - 2| dx = 4; even-function property), p4",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q21-extra,missing-part,,"MISSING: Q21(A) (int 1/(x sqrt(x^6 - 1)) dx) and Q21(B) (int (cos x - sin x)/sqrt(sin(2x)) dx), OR pair, p4; one marks cell 2 for both",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q22-extra,missing-part,,"MISSING: Q22 (y = sin(x + y), dy/dx = 0, prove y = +-1), p4",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q23-extra,missing-part,,"MISSING: Q23(A) (line through (2,6,5), (3,p,7) parallel to line through (-4,3,4), (-1,0,q); q/p) and Q23(B) (rectangle ABCD, vec(AC) = vec(u), vec(BD) = vec(v)), OR pair, p4; one marks cell 2",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q25-extra,missing-part,,"MISSING: Q25 'For Visually Impaired' alternative (Z = 3x + 4y maximum at (p, q) and (2p, q/2); relation between p and q), p5, under the Q25 figure; no mark of its own printed",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q26-extra,missing-part,,"MISSING: Q26 (P = [[2, 0, 0], [0, 1, 2]], Q = [[1, 0], [0, 2], [1, 0]]; PQ, QP, inverse), p5",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q28-extra,missing-part,,"MISSING: Q28(A) (x = sin^3 t, y = cos^3 t, d2y/dx2 at (1/(2sqrt(2)), 1/(2sqrt(2)))), p5; shares the marks cell 3 with Q28(B)",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q29-extra,missing-part,,"MISSING: Q29(A) (x dy + (y - x^2 e^x) dx = 0, y(1) = 0) and Q29(B) ((x^2 + y^2) dy = xy dx, y(0) = 1), OR pair, p5; one marks cell 3",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q37-extra,missing-part,,"MISSING: Q37 case study (Yamuna WQI, W(x) = 35 + 1.6x - 0.02x^2, photo) with parts (i) [1], (ii) [1], (iii)(a) and (iii)(b) OR pair [2 shared], all on p8; total 4 from p1 instruction 7",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q38-extra,missing-part,,"MISSING: Q38-i (matrix form of the equations and adjoint of the coefficient matrix), p8, marks 2; carries the case passage numbers",the checker saw a printed part the vault lacks,not_a_part
+SQP2627-041-Q13,options,A) 1 | B) sqrt(2) | C) +/-sqrt(3) | D) +/-2,A) 1 | B) sqrt(2) | C) +-sqrt(3) | D) +-2,"options differ at C, D",vault right
+SQP2627-041-Q24,numbers,1 2 3 4 6,-2 1 3 4 6,only in the checker's reading: ['-2']; only in the vault: ['2'],vault right
