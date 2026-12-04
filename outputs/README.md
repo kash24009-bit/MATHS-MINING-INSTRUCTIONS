@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-04T07:21:29Z · batch B00.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-04T07:29:18Z · batch B00.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B00-20261204-0721-771r.json](vault/MAT-VAULT-B00-20261204-0721-771r.json) · 771 rows in all
+- Newest vault: [MAT-VAULT-B00-20261204-0729-771r.json](vault/MAT-VAULT-B00-20261204-0729-771r.json) · 771 rows in all
 - Checks: 16/16 pass
 
 Status - batch 0 · 60 question rows saved · years closed: none yet
@@ -12,7 +12,6 @@ Done
 
 Next (my work, in order)
 - Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
-- B0 S6 classify the sample paper's rows: the project's first codes (MAT-10 and its note)
 - 41 received file(s) waiting to be mined.
 
 Optional (yours)

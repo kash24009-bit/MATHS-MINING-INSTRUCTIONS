@@ -174,3 +174,8 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: MAT-VAULT-B00-20261204-0721-771r.json
+
+## 2026-12-04T07:29:18Z | checkpoint | S6 classify 2027 (sample paper): 54/54 rows coded, review without changes
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: MAT-VAULT-B00-20261204-0729-771r.json
