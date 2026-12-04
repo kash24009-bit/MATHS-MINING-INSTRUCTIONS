@@ -1,0 +1,6 @@
+# Gate log - batch B00
+Every line below was written by mat_gate.py from the data, never typed.
+
+## 2026-12-04T06:01:18Z | checkpoint | B0 seed: SYLLABUS 55 rows from MAT-05, REGISTRY 89 DRAFT seeds from MAT-06; inventory 43 documents
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B00-20261204-0601-187r.json
