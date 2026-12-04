@@ -1,5 +1,5 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-04T06:09:19Z · batch B00.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-04T06:09:21Z · batch B00.*
 
 ## Where things stand
 - Newest vault: [MAT-VAULT-B00-20261204-0609-303r.json](vault/MAT-VAULT-B00-20261204-0609-303r.json) · 303 rows in all
@@ -14,6 +14,7 @@ Next (my work, in order)
 - Batch 0: verify blueprint from SQP 2026-27; verify syllabus; seed; vault round-trip test; mine SQP 2026-27 + scheme.
 - B0 S2a constants of the 2026-27 sample paper
 - B0 S3 SQP2627-041 ledger with its BLUEPRINTS row
+- B0 S5 SQP2627-041 scheme
 - 43 received file(s) waiting to be mined.
 
 Optional (yours)
