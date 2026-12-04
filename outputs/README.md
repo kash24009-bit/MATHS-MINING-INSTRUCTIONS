@@ -1,5 +1,5 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-04T07:37:29Z · batch B00.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-04T07:37:32Z · batch B00.*
 
 ## Where things stand
 - Newest vault: [MAT-VAULT-B00-20261204-0737-852r.json](vault/MAT-VAULT-B00-20261204-0737-852r.json) · 852 rows in all
@@ -11,7 +11,14 @@ Done
 - 2027: 1 file(s) fully mined
 
 Next (my work, in order)
-- Waiting for the next year's files.
+- Y2026 S2a constants saved for every paper that prints them (instructions pages)
+- Y2026 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
+- Y2026 S3 2026-6511 ledger (origin of series 65/1)
+- Y2026 S3 2026-6521 ledger (origin of series 65/2)
+- Y2026 S3 2026-6531 ledger (origin of series 65/3)
+- Y2026 S3 2026-6541 ledger (origin of series 65/4)
+- Y2026 S3 2026-6551 ledger (origin of series 65/5)
+- Y2026 S3 2026C-6571 ledger (origin of series 65/7, compartment)
 - 41 received file(s) waiting to be mined.
 
 Optional (yours)
