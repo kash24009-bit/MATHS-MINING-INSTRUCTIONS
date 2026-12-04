@@ -1,0 +1,11 @@
+instance_id,q_no,side,part,section,q_type,has_figure,case_id,vi_alt,file_id,source_page,why
+SQP2627-041-Q01,1,,,A,MCQ,y,,,FL-705d2d63fe,1,text-layer
+SQP2627-041-Q06,6,,,A,MCQ,n,,,FL-705d2d63fe,2,sample
+SQP2627-041-Q09,9,,,A,MCQ,n,,,FL-705d2d63fe,2,text-layer
+SQP2627-041-Q13,13,,,A,MCQ,n,,,FL-705d2d63fe,3,sample
+SQP2627-041-Q20,20,,,A,AR,n,,,FL-705d2d63fe,4,sample
+SQP2627-041-Q24,24,,,B,NUM,n,,,FL-705d2d63fe,4,sample
+SQP2627-041-Q25,25,,,B,GRF,y,,,FL-705d2d63fe,5,text-layer
+SQP2627-041-Q27,27,,,C,APP,y,,,FL-705d2d63fe,5,direction
+SQP2627-041-Q28B,28,B,,C,NUM,n,,,FL-705d2d63fe,5,sample
+SQP2627-041-Q38-ii,38,,ii,E,APP,y,CS-SQP2627-041-Q38,,FL-705d2d63fe,8,sample
