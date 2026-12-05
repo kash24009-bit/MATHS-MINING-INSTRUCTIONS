@@ -1,18 +1,17 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T04:24:24Z · batch B01.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T08:14:53Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B01-20261205-0424-5006r.json](vault/MAT-VAULT-B01-20261205-0424-5006r.json) · 5006 rows in all
+- Newest vault: [MAT-VAULT-B01-20261205-0814-5048r.json](vault/MAT-VAULT-B01-20261205-0814-5048r.json) · 5048 rows in all
 - Checks: 16/16 pass
 
 Status - batch 1 · 1147 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 7 file(s) fully mined
+- 2026: 8 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 65/3/2 (65_3_2_CBSE_XII_Mathematics_041.pdf)
 - Y2026 S5 scheme 65/3/3 (65_3_3_CBSE_XII_Mathematics_041.pdf)
 - Y2026 S5 scheme 65/4/1 (MS_XII_041_Mathematics_65_4_1_2025-26.pdf)
 - Y2026 S5 scheme 65/4/2 (MS_XII_041_Mathematics_65_4_2_2025-26.pdf)
@@ -20,7 +19,8 @@ Next (my work, in order)
 - Y2026 S5 scheme 65/5/1 (MS_XII_041_Mathematics_65-5-1_2025-26.pdf)
 - Y2026 S5 scheme 65/5/2 (MS_XII_041_Mathematics_65-5-2_2025-26.pdf)
 - Y2026 S5 scheme 65/5/3 (MS_XII_041_Mathematics_65-5-3_2025-26.pdf)
-- 14 received file(s) waiting to be mined.
+- Y2026 S5 scheme 65/7/1 (MATHEMATICS\MS_XII_041_Mathematics_65-7-1_2025-26_(Supplementary)_(1).pdf)
+- 13 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -35,7 +35,7 @@ Optional (yours)
 | 2026-6522 | 65/2/2 | MAIN | 56 | 14 | 42 | 17 | 127 | 34 |
 | 2026-6523 | 65/2/3 | MAIN | 56 | 14 | 42 | 17 | 126 | 33 |
 | 2026-6531 | 65/3/1 | MAIN | 57 | 57 | 0 | 17 | 147 | 124 |
-| 2026-6532 | 65/3/2 | MAIN | 58 | 14 | 44 | 17 | 114 | 0 |
+| 2026-6532 | 65/3/2 | MAIN | 58 | 14 | 44 | 17 | 121 | 34 |
 | 2026-6533 | 65/3/3 | MAIN | 58 | 14 | 44 | 17 | 114 | 0 |
 | 2026-6541 | 65/4/1 | MAIN | 52 | 52 | 0 | 7 | 98 | 0 |
 | 2026-6542 | 65/4/2 | MAIN | 52 | 11 | 41 | 7 | 98 | 0 |
