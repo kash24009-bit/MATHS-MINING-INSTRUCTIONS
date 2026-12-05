@@ -1,23 +1,22 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T13:25:47Z · batch B01.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T13:36:09Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B01-20261205-1325-5890r.json](vault/MAT-VAULT-B01-20261205-1325-5890r.json) · 5890 rows in all
+- Newest vault: [MAT-VAULT-B01-20261205-1336-6047r.json](vault/MAT-VAULT-B01-20261205-1336-6047r.json) · 6047 rows in all
 - Checks: 16/16 pass
 
 Status - batch 1 · 1147 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 19 file(s) fully mined
+- 2026: 20 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 65/B/7 (MATHEMATICS\MS_XII_041_Mathematics_65(B)_7_2025-26_(Supplementary).pdf)
 - Y2026 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (MAT-08 Y§11)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 2 received file(s) waiting to be mined.
+- 1 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -44,7 +43,7 @@ Optional (yours)
 | 2026C-6571 | 65/7/1 | COMPT | 53 | 53 | 0 | 8 | 124 | 124 |
 | 2026C-6572 | 65/7/2 | COMPT | 53 | 11 | 42 | 8 | 101 | 29 |
 | 2026C-6573 | 65/7/3 | COMPT | 53 | 11 | 42 | 8 | 105 | 31 |
-| 2026C-65B7 | 65/B/7 | COMPT | 54 | 54 | 0 | 0 | 108 | 0 |
+| 2026C-65B7 | 65/B/7 | COMPT | 54 | 54 | 0 | 0 | 139 | 125 |
 | SQP2627-041 |  | SQP | 60 | 60 | 0 | 15 | 151 | 140 |
 
 ## Reports
