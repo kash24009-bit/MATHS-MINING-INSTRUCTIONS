@@ -1,5 +1,5 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T03:22:41Z · batch B01.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T03:22:44Z · batch B01.*
 
 ## Where things stand
 - Newest vault: [MAT-VAULT-B01-20261205-0322-4375r.json](vault/MAT-VAULT-B01-20261205-0322-4375r.json) · 4375 rows in all
@@ -11,7 +11,6 @@ Done
 - 2027: 1 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
 - Y2026 S5 scheme 65/1/1 (MS_XII_041_Mathematics_65-1-1_2025-26.pdf)
 - Y2026 S5 scheme 65/1/2 (MS_XII_041_Mathematics_65-1-2_2025-26.pdf)
 - Y2026 S5 scheme 65/1/3 (MS_XII_041_Mathematics_65-1-3_2025-26.pdf)
@@ -19,6 +18,7 @@ Next (my work, in order)
 - Y2026 S5 scheme 65/2/2 (MS_XII_041_Mathematics_65-2-2_2025-26.pdf)
 - Y2026 S5 scheme 65/2/3 (MS_XII_041_Mathematics_65-2-3_2025-26.pdf)
 - Y2026 S5 scheme 65/3/1 (65_3_1_CBSE_XII_Mathematics_041.pdf)
+- Y2026 S5 scheme 65/3/2 (65_3_2_CBSE_XII_Mathematics_041.pdf)
 - 21 received file(s) waiting to be mined.
 
 Optional (yours)
