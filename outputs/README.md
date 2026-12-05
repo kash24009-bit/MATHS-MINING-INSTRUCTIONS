@@ -1,18 +1,17 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T03:59:07Z · batch B01.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T04:06:37Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B01-20261205-0359-4761r.json](vault/MAT-VAULT-B01-20261205-0359-4761r.json) · 4761 rows in all
+- Newest vault: [MAT-VAULT-B01-20261205-0406-4804r.json](vault/MAT-VAULT-B01-20261205-0406-4804r.json) · 4804 rows in all
 - Checks: 16/16 pass
 
 Status - batch 1 · 1147 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 4 file(s) fully mined
+- 2026: 5 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 65/2/2 (MS_XII_041_Mathematics_65-2-2_2025-26.pdf)
 - Y2026 S5 scheme 65/2/3 (MS_XII_041_Mathematics_65-2-3_2025-26.pdf)
 - Y2026 S5 scheme 65/3/1 (65_3_1_CBSE_XII_Mathematics_041.pdf)
 - Y2026 S5 scheme 65/3/2 (65_3_2_CBSE_XII_Mathematics_041.pdf)
@@ -20,7 +19,8 @@ Next (my work, in order)
 - Y2026 S5 scheme 65/4/1 (MS_XII_041_Mathematics_65_4_1_2025-26.pdf)
 - Y2026 S5 scheme 65/4/2 (MS_XII_041_Mathematics_65_4_2_2025-26.pdf)
 - Y2026 S5 scheme 65/4/3 (MS_XII_041_Mathematics_65_4_3_2025-26.pdf)
-- 17 received file(s) waiting to be mined.
+- Y2026 S5 scheme 65/5/1 (MS_XII_041_Mathematics_65-5-1_2025-26.pdf)
+- 16 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -32,7 +32,7 @@ Optional (yours)
 | 2026-6512 | 65/1/2 | MAIN | 55 | 14 | 41 | 15 | 127 | 35 |
 | 2026-6513 | 65/1/3 | MAIN | 55 | 14 | 41 | 15 | 127 | 36 |
 | 2026-6521 | 65/2/1 | MAIN | 56 | 56 | 0 | 17 | 148 | 118 |
-| 2026-6522 | 65/2/2 | MAIN | 56 | 14 | 42 | 17 | 119 | 0 |
+| 2026-6522 | 65/2/2 | MAIN | 56 | 14 | 42 | 17 | 127 | 34 |
 | 2026-6523 | 65/2/3 | MAIN | 56 | 14 | 42 | 17 | 118 | 0 |
 | 2026-6531 | 65/3/1 | MAIN | 57 | 57 | 0 | 17 | 112 | 0 |
 | 2026-6532 | 65/3/2 | MAIN | 58 | 14 | 44 | 17 | 114 | 0 |
