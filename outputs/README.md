@@ -1,18 +1,17 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T09:31:15Z · batch B01.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T13:05:49Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B01-20261205-0931-5672r.json](vault/MAT-VAULT-B01-20261205-0931-5672r.json) · 5672 rows in all
+- Newest vault: [MAT-VAULT-B01-20261205-1305-5708r.json](vault/MAT-VAULT-B01-20261205-1305-5708r.json) · 5708 rows in all
 - Checks: 16/16 pass
 
 Status - batch 1 · 1147 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 16 file(s) fully mined
+- 2026: 17 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 65/7/2 (MATHEMATICS\MS_XII_041_Mathematics_65_7_2_2025-26_(Supplementary)_(1).pdf)
 - Y2026 S5 scheme 65/7/3 (MATHEMATICS\MS_XII_041_Mathematics_65-7-3_2025-26_-_Supplementary_(1).pdf)
 - Y2026 S5 scheme 65/B (MS_XII_041_Mathematics_65B_2025-26.pdf)
 - Y2026 S5 scheme 65/B/7 (MATHEMATICS\MS_XII_041_Mathematics_65(B)_7_2025-26_(Supplementary).pdf)
@@ -20,7 +19,7 @@ Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 5 received file(s) waiting to be mined.
+- 4 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -45,7 +44,7 @@ Optional (yours)
 | 2026-6553 | 65/5/3 | MAIN | 53 | 11 | 42 | 4 | 101 | 28 |
 | 2026-65B | 65/B | MAIN | 54 | 54 | 0 | 0 | 108 | 0 |
 | 2026C-6571 | 65/7/1 | COMPT | 53 | 53 | 0 | 8 | 124 | 124 |
-| 2026C-6572 | 65/7/2 | COMPT | 53 | 11 | 42 | 8 | 95 | 0 |
+| 2026C-6572 | 65/7/2 | COMPT | 53 | 11 | 42 | 8 | 101 | 29 |
 | 2026C-6573 | 65/7/3 | COMPT | 53 | 11 | 42 | 8 | 99 | 0 |
 | 2026C-65B7 | 65/B/7 | COMPT | 54 | 54 | 0 | 0 | 108 | 0 |
 | SQP2627-041 |  | SQP | 60 | 60 | 0 | 15 | 151 | 140 |
