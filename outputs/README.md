@@ -1,18 +1,17 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T08:59:21Z · batch B01.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T09:09:20Z · batch B01.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B01-20261205-0859-5447r.json](vault/MAT-VAULT-B01-20261205-0859-5447r.json) · 5447 rows in all
+- Newest vault: [MAT-VAULT-B01-20261205-0909-5482r.json](vault/MAT-VAULT-B01-20261205-0909-5482r.json) · 5482 rows in all
 - Checks: 16/16 pass
 
 Status - batch 1 · 1147 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 13 file(s) fully mined
+- 2026: 14 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 scheme 65/5/2 (MS_XII_041_Mathematics_65-5-2_2025-26.pdf)
 - Y2026 S5 scheme 65/5/3 (MS_XII_041_Mathematics_65-5-3_2025-26.pdf)
 - Y2026 S5 scheme 65/7/1 (MATHEMATICS\MS_XII_041_Mathematics_65-7-1_2025-26_(Supplementary)_(1).pdf)
 - Y2026 S5 scheme 65/7/2 (MATHEMATICS\MS_XII_041_Mathematics_65_7_2_2025-26_(Supplementary)_(1).pdf)
@@ -20,7 +19,8 @@ Next (my work, in order)
 - Y2026 S5 scheme 65/B (MS_XII_041_Mathematics_65B_2025-26.pdf)
 - Y2026 S5 scheme 65/B/7 (MATHEMATICS\MS_XII_041_Mathematics_65(B)_7_2025-26_(Supplementary).pdf)
 - Y2026 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (MAT-08 Y§11)
-- 8 received file(s) waiting to be mined.
+- Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 7 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -41,7 +41,7 @@ Optional (yours)
 | 2026-6542 | 65/4/2 | MAIN | 52 | 11 | 41 | 7 | 104 | 25 |
 | 2026-6543 | 65/4/3 | MAIN | 52 | 11 | 41 | 7 | 105 | 25 |
 | 2026-6551 | 65/5/1 | MAIN | 53 | 53 | 0 | 4 | 123 | 127 |
-| 2026-6552 | 65/5/2 | MAIN | 53 | 11 | 42 | 4 | 93 | 0 |
+| 2026-6552 | 65/5/2 | MAIN | 53 | 11 | 42 | 4 | 99 | 28 |
 | 2026-6553 | 65/5/3 | MAIN | 53 | 11 | 42 | 4 | 95 | 0 |
 | 2026-65B | 65/B | MAIN | 54 | 54 | 0 | 0 | 108 | 0 |
 | 2026C-6571 | 65/7/1 | COMPT | 53 | 53 | 0 | 8 | 94 | 0 |
