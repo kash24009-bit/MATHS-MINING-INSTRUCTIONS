@@ -262,3 +262,16 @@ Every line below was written by mat_gate.py from the data, never typed.
 - status erratum ER-B01-018: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: MAT-VAULT-B01-20261204-2158-4041r.json
+
+## 2026-12-05T03:09:43Z | 2026-65B | S4 | GATE PASS
+- part files: BLUEPRINTS 1, CASES 3, INSTANCES 54, FORMULAE 108
+- merged 1 row(s) into l1/BLUEPRINTS.csv · now 20
+- merged 3 row(s) into l1/CASES.csv · now 60
+- merged 54 row(s) into l1/INSTANCES.csv · now 1093
+- merged 108 row(s) into l1/FORMULAE.csv · now 2174
+- check-paper: PASS · 2026-65B · 38/38 questions · total 80/80
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- status erratum ER-B01-019: NEW -> IN-PROGRESS
+- PROGRESS: line updated (2026C-65B7 still to do)
+- pack: MAT-VAULT-B01-20261205-0309-4208r.json
