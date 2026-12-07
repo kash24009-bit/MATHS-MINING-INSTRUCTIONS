@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-05T18:46:50Z · batch B01.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-07T11:30:25Z · batch B02.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B01-20261205-1846-6047r.json](vault/MAT-VAULT-B01-20261205-1846-6047r.json) · 6047 rows in all
+- Newest vault: [MAT-VAULT-B02-20261207-1130-6232r.json](vault/MAT-VAULT-B02-20261207-1130-6232r.json) · 6232 rows in all
 - Checks: 16/16 pass
 
-Status - batch 1 · 1147 question rows saved · years closed: none yet
+Status - batch 2 · 1147 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -15,7 +15,7 @@ Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 1 received file(s) waiting to be mined.
+- 47 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -52,3 +52,4 @@ Optional (yours)
 ## Gate logs (every save, every double-read decision)
 - [GATE-LOG-B00.md](logs/GATE-LOG-B00.md)
 - [GATE-LOG-B01.md](logs/GATE-LOG-B01.md)
+- [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)

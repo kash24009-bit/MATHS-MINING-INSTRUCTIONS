@@ -1,0 +1,9 @@
+# Gate log - batch B02
+Every line below was written by mat_gate.py from the data, never typed.
+
+## 2026-12-07T11:30:25Z | S1-2025 | OTHER | GATE PASS
+- part files: ERRATA 139
+- merged 139 row(s) into l1/ERRATA.csv · now 378
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B02-20261207-1130-6232r.json
