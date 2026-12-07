@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-07T11:38:55Z · batch B02.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-07T11:53:58Z · batch B02.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B02-20261207-1138-6232r.json](vault/MAT-VAULT-B02-20261207-1138-6232r.json) · 6232 rows in all
+- Newest vault: [MAT-VAULT-B02-20261207-1153-6414r.json](vault/MAT-VAULT-B02-20261207-1153-6414r.json) · 6414 rows in all
 - Checks: 16/16 pass
 
-Status - batch 2 · 1147 question rows saved · years closed: none yet
+Status - batch 2 · 1203 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,11 +16,11 @@ Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S3 2025-6511 ledger (origin of series 65/1)
 - Y2025 S3 2025-6521 ledger (origin of series 65/2)
 - Y2025 S3 2025-6541 ledger (origin of series 65/4)
 - Y2025 S3 2025-6551 ledger (origin of series 65/5)
-- 47 received file(s) waiting to be mined.
+- Y2025 S3 2025-6561 ledger (origin of series 65/6)
+- 46 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -28,6 +28,7 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
+| 2025-6511 | 65/1/1 | MAIN | 56 | 56 | 0 | 14 | 107 | 0 |
 | 2026-6511 | 65/1/1 | MAIN | 54 | 54 | 0 | 16 | 145 | 120 |
 | 2026-6512 | 65/1/2 | MAIN | 55 | 14 | 41 | 15 | 127 | 35 |
 | 2026-6513 | 65/1/3 | MAIN | 55 | 14 | 41 | 15 | 127 | 36 |
