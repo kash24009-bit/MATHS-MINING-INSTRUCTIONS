@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-11T07:55:01Z · batch B03.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-11T08:08:01Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B03-20261211-0755-9646r.json](vault/MAT-VAULT-B03-20261211-0755-9646r.json) · 9646 rows in all
+- Newest vault: [MAT-VAULT-B03-20261211-0808-9801r.json](vault/MAT-VAULT-B03-20261211-0808-9801r.json) · 9801 rows in all
 - Checks: 16/16 pass
 
-Status - batch 3 · 2283 question rows saved · years closed: none yet
+Status - batch 3 · 2336 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,11 +16,11 @@ Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S4 visually-impaired papers (compared with every series): 2025-65B, 2025C-65BS
+- Y2025 S4 visually-impaired papers (compared with every series): 2025-65B done (B03: 53 rows = 0 shuffle + 53 new; 0 figures, 97 formulae; check-paper PASS 38/38, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2025C-65BS
 - Y2025 S5 scheme 65/1/1 (XII_MS 041_65-1-1 Mathematics 2024-25_.pdf)
 - Y2025 S5 scheme 65/1/2 (XII_MS 041_65-1-2 Mathematics 2024-25_.pdf)
 - Y2025 S5 scheme 65/1/3 (XII_MS 041_65-1-3 Mathematics 2024-25_.pdf)
-- 26 received file(s) waiting to be mined.
+- 25 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -46,6 +46,7 @@ Optional (yours)
 | 2025-6571 | 65/7/1 | MAIN | 53 | 53 | 0 | 12 | 94 | 0 |
 | 2025-6572 | 65/7/2 | MAIN | 53 | 12 | 41 | 12 | 93 | 0 |
 | 2025-6573 | 65/7/3 | MAIN | 53 | 12 | 41 | 12 | 96 | 0 |
+| 2025-65B | 65/B | MAIN | 53 | 53 | 0 | 0 | 97 | 0 |
 | 2025C-65S1 | 65/S/1 | COMPT | 53 | 53 | 0 | 1 | 100 | 0 |
 | 2025C-65S2 | 65/S/2 | COMPT | 53 | 12 | 41 | 1 | 101 | 0 |
 | 2025C-65S3 | 65/S/3 | COMPT | 54 | 14 | 40 | 1 | 101 | 0 |
