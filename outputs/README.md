@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-11T06:37:42Z · batch B03.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-11T06:47:44Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B03-20261211-0637-8233r.json](vault/MAT-VAULT-B03-20261211-0637-8233r.json) · 8233 rows in all
+- Newest vault: [MAT-VAULT-B03-20261211-0647-8400r.json](vault/MAT-VAULT-B03-20261211-0647-8400r.json) · 8400 rows in all
 - Checks: 16/16 pass
 
-Status - batch 3 · 1797 question rows saved · years closed: none yet
+Status - batch 3 · 1856 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,11 +16,11 @@ Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S4 siblings 65/4: 2025-6542 done (B03: 56 rows = 41 shuffle + 15 new; 7 figures, 88 formulae; check-paper PASS 38/38, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2025-6543
 - Y2025 S4 siblings 65/5: 2025-6552, 2025-6553
 - Y2025 S4 siblings 65/6: 2025-6562, 2025-6563
 - Y2025 S4 siblings 65/7: 2025-6572, 2025-6573
-- 35 received file(s) waiting to be mined.
+- Y2025 S4 siblings 65/S: 2025C-65S2, 2025C-65S3
+- 34 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -36,6 +36,7 @@ Optional (yours)
 | 2025-6523 | 65/2/3 | MAIN | 53 | 12 | 41 | 16 | 101 | 0 |
 | 2025-6541 | 65/4/1 | MAIN | 55 | 55 | 0 | 7 | 87 | 0 |
 | 2025-6542 | 65/4/2 | MAIN | 56 | 15 | 41 | 7 | 88 | 0 |
+| 2025-6543 | 65/4/3 | MAIN | 59 | 18 | 41 | 7 | 96 | 0 |
 | 2025-6551 | 65/5/1 | MAIN | 54 | 54 | 0 | 6 | 84 | 0 |
 | 2025-6561 | 65/6/1 | MAIN | 54 | 54 | 0 | 9 | 81 | 0 |
 | 2025-6571 | 65/7/1 | MAIN | 53 | 53 | 0 | 12 | 94 | 0 |
