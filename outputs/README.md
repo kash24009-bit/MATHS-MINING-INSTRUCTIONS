@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-07T13:03:09Z · batch B02.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-11T05:48:14Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B02-20261207-1303-7213r.json](vault/MAT-VAULT-B02-20261207-1303-7213r.json) · 7213 rows in all
+- Newest vault: [MAT-VAULT-B03-20261211-0548-7372r.json](vault/MAT-VAULT-B03-20261211-0548-7372r.json) · 7372 rows in all
 - Checks: 16/16 pass
 
-Status - batch 2 · 1472 question rows saved · years closed: none yet
+Status - batch 3 · 1525 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,11 +16,11 @@ Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2025 S3 2025C-65S1 ledger (origin of series 65/S, compartment)
 - Y2025 S4 siblings 65/1: 2025-6512, 2025-6513
 - Y2025 S4 siblings 65/2: 2025-6522, 2025-6523
 - Y2025 S4 siblings 65/4: 2025-6542, 2025-6543
-- 41 received file(s) waiting to be mined.
+- Y2025 S4 siblings 65/5: 2025-6552, 2025-6553
+- 40 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -34,6 +34,7 @@ Optional (yours)
 | 2025-6551 | 65/5/1 | MAIN | 54 | 54 | 0 | 6 | 84 | 0 |
 | 2025-6561 | 65/6/1 | MAIN | 54 | 54 | 0 | 9 | 81 | 0 |
 | 2025-6571 | 65/7/1 | MAIN | 53 | 53 | 0 | 12 | 94 | 0 |
+| 2025C-65S1 | 65/S/1 | COMPT | 53 | 53 | 0 | 1 | 100 | 0 |
 | 2026-6511 | 65/1/1 | MAIN | 54 | 54 | 0 | 16 | 145 | 120 |
 | 2026-6512 | 65/1/2 | MAIN | 55 | 14 | 41 | 15 | 127 | 35 |
 | 2026-6513 | 65/1/3 | MAIN | 55 | 14 | 41 | 15 | 127 | 36 |
@@ -64,3 +65,4 @@ Optional (yours)
 - [GATE-LOG-B00.md](logs/GATE-LOG-B00.md)
 - [GATE-LOG-B01.md](logs/GATE-LOG-B01.md)
 - [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)
+- [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
