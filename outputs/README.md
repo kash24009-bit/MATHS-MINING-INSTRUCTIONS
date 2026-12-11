@@ -1,5 +1,5 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-11T08:18:11Z · batch B03.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-11T08:18:27Z · batch B03.*
 
 ## Where things stand
 - Newest vault: [MAT-VAULT-B03-20261211-0818-9961r.json](vault/MAT-VAULT-B03-20261211-0818-9961r.json) · 9961 rows in all
@@ -15,11 +15,11 @@ Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
 - Y2025 S5 scheme 65/1/1 (XII_MS 041_65-1-1 Mathematics 2024-25_.pdf)
 - Y2025 S5 scheme 65/1/2 (XII_MS 041_65-1-2 Mathematics 2024-25_.pdf)
 - Y2025 S5 scheme 65/1/3 (XII_MS 041_65-1-3 Mathematics 2024-25_.pdf)
 - Y2025 S5 scheme 65/2/1 (XII_MS 041_65-2-1 Mathematics 2024-25.pdf)
+- Y2025 S5 scheme 65/2/2 (XII_MS 041_65-2-2 Mathematics 2024-25.pdf)
 - 24 received file(s) waiting to be mined.
 
 Optional (yours)

@@ -238,3 +238,8 @@ Every line below was written by mat_gate.py from the data, never typed.
 - status erratum ER-B03-017: NEW -> IN-PROGRESS
 - PROGRESS: line ticked
 - pack: MAT-VAULT-B03-20261211-0818-9961r.json
+
+## 2026-12-11T08:18:27Z | checkpoint | every 2025 paper has a BLUEPRINTS row (23/23)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: MAT-VAULT-B03-20261211-0818-9961r.json
