@@ -1,0 +1,15 @@
+instance_id,field,part_value,check_value,detail,resolved
+2025C-65S3-Q03,options,A) zero | B) 5 | C) 2 sqrt(5) | D) +/- 5,A) zero | B) 5 | C) 2sqrt(5) | D) +-5,options differ at D,vault right
+2025-6511-Q02,options,A) vec(a) || vec(b) | B) vec(a) perpendicular to vec(b) | C) |vec(b)| > |vec(a)| | D) |vec(a)| = |vec(b)|,A) vec(a) || vec(b) | B) vec(a) perp vec(b) | C) |vec(b)| > |vec(a)| | D) |vec(a)| = |vec(b)|,options differ at C,vault right
+2025-6511-Q15,numbers,,-1,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2025C-65S1-Q02,numbers,2,-1 2,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2025C-65S1-Q05,options,A) +/- 5 | B) -5 | C) 5 | D) 0,A) +-5 | B) -5 | C) 5 | D) 0,options differ at A,vault right
+2025C-65BS-Q36-i,numbers,10 15 25,10 100 110 15 150 200 25,"only in the checker's reading: ['100', '110', '150', '200']; only in the vault: -",vault right
+2025-6521-Q01,numbers,,2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2025-6521-Q01,options,A) ((vec(a).vec(b))/(|vec(b)|^2)) vec(b) | B) (vec(a).vec(b))/(|vec(b)|) | C) (vec(a).vec(b))/(|vec(a)|) | D) ((vec(a).vec(b))/(|vec(a)|^2)) vec(b),A) ((vec(a).vec(b))/|vec(b)|^2) vec(b) | B) (vec(a).vec(b))/|vec(b)| | C) (vec(a).vec(b))/|vec(a)| | D) ((vec(a).vec(b))/|vec(a)|^2) vec(b),"options differ at F, G, H, 9, 10, 11, 12",vault right
+2025-6521-Q14,options,A) diagram F-2025-6521-01 | B) diagram F-2025-6521-02 | C) diagram F-2025-6521-03 | D) diagram F-2025-6521-04,A) [Venn figure: A inside B] | B) [Venn figure: B inside A] | C) [Venn figure: A and B overlapping] | D) [Venn figure: A and B disjoint],"options differ at A, B, C, D",vault right
+2025-6513-Q17,numbers,,-1,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2025C-65S2-Q01,numbers,2,-1 2,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2025C-65S2-Q02,options,A) zero | B) 3 | C) 2 sqrt(3) | D) +/- 2 sqrt(3),A) zero | B) 3 | C) 2sqrt(3) | D) +-2sqrt(3),options differ at D,vault right
+2025-6571-Q25A,numbers,0 1 10 2 3,0 1 10 2 3 4,only in the checker's reading: ['4']; only in the vault: -,vault right
+2025-6512-Q16,numbers,,-1,only in the checker's reading: ['-1']; only in the vault: -,vault right

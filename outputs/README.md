@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-12T07:45:55Z · batch B03.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-12T08:17:17Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B03-20261212-0745-11777r.json](vault/MAT-VAULT-B03-20261212-0745-11777r.json) · 11777 rows in all
+- Newest vault: [MAT-VAULT-B03-20261212-0817-11777r.json](vault/MAT-VAULT-B03-20261212-0817-11777r.json) · 11777 rows in all
 - Checks: 16/16 pass
 
 Status - batch 3 · 2390 question rows saved · years closed: none yet
@@ -17,7 +17,6 @@ Next (my work, in order)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S5 scheme 65/6/3 (XII_MS 041_65-6-3 Mathematics 2024-25_.pdf)
-- Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (MAT-08 Y§11)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
@@ -75,6 +74,7 @@ Optional (yours)
 | SQP2627-041 |  | SQP | 60 | 60 | 0 | 15 | 151 | 140 |
 
 ## Reports
+- [MAT-YEARCHECK-2025.md](reports/MAT-YEARCHECK-2025.md)
 - [MAT-YEARCHECK-2026.md](reports/MAT-YEARCHECK-2026.md)
 - [MAT-YEARCHECK-2027.md](reports/MAT-YEARCHECK-2027.md)
 
