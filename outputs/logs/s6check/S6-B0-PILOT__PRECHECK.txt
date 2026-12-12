@@ -1,0 +1,6 @@
+pilot rows: CLASSIFY batch 0, 58 leader rows
+PASS | (1) no unit in flight for the pilot rows: pyqkit validate **16/16 checks pass.** Quarantined papers: none.
+PASS | coverage: 58 rows on the sheet, 58 decided, 0 undecided, 0 not on the sheet, 0 duplicated
+PASS | no PENDING decision (0 found)
+PASS | every decided code exists in REGISTRY (0 missing)
+PASS | no DRAFT, ALIAS or SPLIT code decided (0 found)

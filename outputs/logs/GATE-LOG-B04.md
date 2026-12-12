@@ -22,3 +22,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-12T09:48:49Z | checkpoint | YC-2025-2025-6563 mini year check: 11 scheme parts, 44 values, 0 mismatches
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B04-20261212-0948-11809r.json
+
+## 2026-12-12T09:51:14Z | S6-FOLLOW-2025 | OTHER | GATE PASS
+- part files: CLASSIFY 4
+- merged 4 row(s) into j/CLASSIFY.csv · now 62
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B04-20261212-0951-11813r.json
