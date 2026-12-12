@@ -387,3 +387,13 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-12T06:49:52Z | checkpoint | S5 2025-6563 quarantined: 65/6/3 scheme pays 3 marks for 2-mark Q23 (queued)
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B03-20261212-0649-11039r.json
+
+## 2026-12-12T06:57:27Z | 2025-6571 | S5 | GATE PASS
+- part files: FORMULAE 28, STEP-AWARDS 117, ERRATA 1
+- merged 28 row(s) into l1/FORMULAE.csv · now 5005
+- merged 117 row(s) into l1/STEP-AWARDS.csv · now 2446
+- merged 1 row(s) into l1/ERRATA.csv · now 425
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: MAT-VAULT-B03-20261212-0657-11185r.json
