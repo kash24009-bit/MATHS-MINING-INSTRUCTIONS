@@ -1,0 +1,12 @@
+instance_id,step_marks,key,numbers,note
+2025-6563-Q23,1 | 1 | 1,,"f increasing in R - (-1, 1); f'(x) = 0 at x = 1, -1","p8. Three marks of 1 printed, sum 3, on a Section B question (p7 header: VSA questions of 2 marks each). Marks sit against the lines: 1 beside f'(x) = 1 - (1)/(x^2) = (x^2 - 1)/(x^2); 1 between that line and 'f'(x) = 0 gives x = 1, -1'; 1 between 'f is decreasing in (-1, 0) U (0, 1) as f'(x) < 0' and 'f is increasing in R - (-1, 1) as f'(x) > 0'. No unit printed. Each 1 confirmed on a 300 dpi crop."
+2025-6563-Q02,1,D,,"p3. Ans '(D) square matrix', mark 1 (300 dpi crop)."
+2025-6563-Q03,1,A,,"p3. Ans '(A) y = sec^-1 x', mark 1 (300 dpi crop)."
+2025-6563-Q09,1,B,x = e^-1,"p4. Ans '(B) x = e^-1', mark 1 (300 dpi crop)."
+2025-6563-Q12,1,A,"2, 2","p5. Ans '(A) 2, 2' (order 2, degree 2), mark 1 (300 dpi crop)."
+2025-6563-Q18,1,B,0.316,"p7. Ans '(B) 0.316', mark 1 (300 dpi crop)."
+2025-6563-Q25,1 | 0.5 | 0.5,,theta = cos^-1((11)/(14)); cos theta = (11)/(14),p9. 1 beside cos theta = ((2 x 3) + (1 x 2) + (-3 x -1))/(sqrt(14)sqrt(14)); 0.5 beside cos theta = (11)/(14); 0.5 beside theta = cos^-1((11)/(14)). Sum 2. No unit printed. Halves confirmed on a 300 dpi crop.
+2025-6563-Q26,1 | 1 | 1,,"x = -14, x = -2","p9. 1 beside [1 x 1][[7 + 2x], [12 + x], [21 + 2x]] = 0; 1 beside x^2 + 16x + 28 = 0; 1 beside x = -14, x = -2 (line (x + 14)(x + 2) = 0 carries no mark of its own). Sum 3. 300 dpi crop."
+2025-6563-Q31,1 | 1.5 | 0.5,,(29)/(63),"p12. 1 beside P(white ball transferred) = 4/9, P(black ball transferred) = 5/9; 1.5 (printed as 1 1/2) beside P(white ball drawn from bag II) = (4/9)(7/14) + (5/9)(6/14); 0.5 beside = 29/63. Sum 3. Halves confirmed on a 300 dpi crop."
+2025-6563-Q33,1 | 2 | 1 | 1,,ab[(sqrt(3))/(2) + (pi)/(3)],"p13-14. p13: 1 beside 'Correct Graph:' (ellipse with lines x = -a/2 and x = a/2, region between shaded); 2 beside Required area = (4b)/(a) int_0^(a/2) sqrt(a^2 - x^2) dx. p14: 1 beside = (4b)/(a)[(x)/(2)sqrt(a^2 - x^2) + (a^2)/(2)sin^-1((x)/(a))]_0^(a/2); 1 beside = ab[(sqrt(3))/(2) + (pi)/(3)] (line (4b)/(a)[(a)/(4)*(sqrt(3)a)/(2) + (a^2)/(2)*(pi)/(6)] has no mark of its own). Sum 5. No unit printed (no 'sq units'). 300 dpi crops."
+2025-6563-Q35,1 | 1 | 2 | 1,,determinant = 0; lines intersect,"p14-15. p14: 1 beside Drs of AB <4,6,2>. p15: 1 beside Drs of CD <-7, -5, 0>; 2 beside the determinant det[[3 - 0, 9 - (-1), 4 - (-1)], [4, 6, 2], [-7, -5, 0]]; 1 beside = 3(+10) -10(+14) +5(22) = 0. Final statement 'Hence lines intersect each other' carries no mark of its own. Sum 5. 300 dpi crops."
