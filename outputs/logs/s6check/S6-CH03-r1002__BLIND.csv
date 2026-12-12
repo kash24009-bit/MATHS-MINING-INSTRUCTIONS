@@ -1,0 +1,12 @@
+instance_id,code,confidence,reason
+2025-6541-Q02,MA-03-027,H,"Scoring line ""(A) [1]"" keys A^2 + B^2 = A + B, reached only by simplifying with the given relations AB = A and BA = B, the skeleton of a matrix expression simplified with a given product relation."
+2025-6561-Q01,MA-03-022,H,"Scoring line ""(B) [1]"" keys the order n x m for B, fixed by the multiplication rule from AB' and B'A being defined, i.e. an order found from conformability."
+2025-6572-Q22,MA-03-006,H,"Lines ""Let A = [[x], [y]]"" [0.5], ""3x - y = 2, y = -5"" [0.5], ""x = -1"" [0.5] and ""2x - 3y = -17 ... L.H.S. != R.H.S. Therefore The matrix 'A' does not exist"" [0.5] are exactly the unknown-matrix product-equation skeleton ending with a failed remaining equation."
+2025-65B-Q03,MA-03-017,H,"Scoring line ""(B) [1]"" keys x + y + z + m = 12, found by equating the entries of A with those of the scalar matrix 6I, which this MCQ code names."
+2025-65B-Q05,MA-03-034,H,"Scoring line ""(B) [1]"" keys A^2 - AB - BA + B^2, the expansion of (A - B)^2 that keeps the order of every product without assuming commutativity."
+2026-6531-Q02,MA-03-035,H,"Scoring line ""(A) [1]"" keys x + y = -1, the coefficients of A^-1 read from the relation A^2 = 4A + 3I, i.e. an inverse found from a polynomial relation."
+2026-6541-Q19,MA-03-033,H,"Scoring line ""(B) [1]"" judges the claim that AB need not equal BA against a reason about commuting diagonal matrices, the A-R pattern on non-commuting products."
+2026-6551-Q04,MA-03-023,H,"Scoring line ""(C) [1]"" keys C = -(A + B), the matrix that makes the sum A + B + C equal to the zero matrix."
+2026-6553-Q01,MA-03-028,H,"Scoring line ""(B) [1]"" keys that A - A' is skew symmetric, a decision whether an expression built from A and its transpose is symmetric or skew symmetric."
+2026-6553-Q02,MA-03-014,H,"Scoring line ""(D) [1]"" keys b_ij = 0 when i != j, the defining condition on the entries of a diagonal matrix."
+2026C-6571-Q09,MA-03-021,H,"Scoring line ""(B) [1]"" keys C_12 = -16, one named element of the product AB of two given matrices."
