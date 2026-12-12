@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2025-6511-Q12,MA-09-017,H,"MCQ scored only by the key '(B) [1]' (1/sqrt(y)): the equation is linear in x (dx/dy - x/(2y) = y^2), so the skill is finding the integrating factor of a linear equation in x after writing it in standard form."
+2025-6551-Q15,MA-09-009,H,"MCQ scored only by the key '(C) [1]': order 2 and degree 1 read from the highest derivative d^2y/dx^2 and its power, giving their sum 3."
+2025-6561-Q34A,MA-09-004,H,"Lines 'dy/dx = yx^2/(x^3 + y^3) [0.5]', 'Put y = vx ... dy/dx = v + x dv/dx [1]', '(1/v^4 + 1/v) dv = -dx/x [1]', 'Integrating ... [1]' and '-x^3/(3y^3) + log|y| = C [0.5]' are the homogeneous general-solution skeleton with no given condition."
+2025C-65BS-Q28A,MA-09-004,H,"Lines 'dy/dx = (x - y)/(x + y) [0.5]', 'Let y = vx => dy/dx = v + x dv/dx ... [1]', '(1/2) log|v^2 + 2v - 1| = -log|x| + log C [1]' and 'y^2 + 2xy - x^2 = ... K [0.5]' follow the homogeneous skeleton to a general solution, no condition."
+2025C-65S1-Q14,MA-09-014,H,"MCQ scored only by the key '(B) [1]': dy/dx = 2x e^(x^2) e^y separates to e^(-y) dy = 2x e^(x^2) dx, giving e^(x^2) + e^(-y) = C, the general solution of a separable equation."
+2025C-65S3-Q18,MA-09-017,H,"MCQ scored only by the key '(D) [1]': rewriting as dy/dx + (1 - 1/x)y = 1/x gives I.F. = e^(x - log x) = e^x/x, the integrating factor after standard linear form."
+2026-6551-Q14,MA-09-014,H,"MCQ scored only by the key '(A) [1]': e^y dy = e^(3x) dx integrates to 3e^y = e^(3x) + C, choosing the general solution of a separable equation."
+2026-65B-Q28A,MA-09-004,H,"Lines 'dy/dx = y/x - tan(y/x) [0.5]', 'Put y = vx => dy/dx = v + x dv/dx [1]', 'cot v dv = (-1/x) dx [1]' and 'x sin(y/x) = c [0.5]' are the homogeneous general-solution skeleton with no given condition."
