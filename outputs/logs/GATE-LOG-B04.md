@@ -4,3 +4,13 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-12T09:38:54Z | checkpoint | kit 2026-12-12: V09 accepts a board over-award only on a row flagged BOARD-OVER-AWARD (her ruling on Q-065)
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B04-20261212-0938-11777r.json
+
+## 2026-12-12T09:45:53Z | 2025-6563 | S5 | GATE PASS
+- part files: FORMULAE 5, STEP-AWARDS 25, ERRATA 2
+- merged 5 row(s) into l1/FORMULAE.csv · now 5119
+- merged 25 row(s) into l1/STEP-AWARDS.csv · now 2947
+- merged 2 row(s) into l1/ERRATA.csv · now 434
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: MAT-VAULT-B04-20261212-0945-11809r.json
