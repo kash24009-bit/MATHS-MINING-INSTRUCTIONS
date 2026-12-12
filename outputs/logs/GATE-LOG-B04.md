@@ -128,3 +128,11 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-12T10:45:20Z | checkpoint | S6-CH09-r1040 blind check: sample 8 of 77, agreement 100.0%, 0 disagreements; PROOF PASS; Q-093 queued; 7 group members to re-decide in S6-GFIX
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B04-20261212-1045-13500r.json
+
+## 2026-12-12T10:46:39Z | S6-GFIX-09 | OTHER | GATE PASS
+- part files: CLASSIFY 0, ERRATA 23
+- merged 0 row(s) into j/CLASSIFY.csv · now 1593
+- merged 23 row(s) into l1/ERRATA.csv · now 457
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B04-20261212-1046-13523r.json
