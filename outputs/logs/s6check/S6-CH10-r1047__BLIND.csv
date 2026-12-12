@@ -1,0 +1,11 @@
+instance_id,code,confidence,reason
+2025-6521-Q24,MA-10-021,H,"Scoring lines ""vec(alpha) and vec(beta) are collinear => (x - 2)/(3 + 2x) = 1/(-2) [1.5]"" and ""x = 1/4 [0.5]"" are exactly the skeleton of coefficients set proportional from collinearity, then the unknown."
+2025-6541-Q11,MA-10-028,H,"MCQ scored only by the key ""(C) [1]"" on the length of the median through A as half the magnitude of the sum of the side vectors AB and AC."
+2025-6571-Q16,MA-10-034,H,"MCQ scored only by the key ""(A) [1]"", where the relation (orthogonal) is found by squaring the given relation |a + b| = |a - b| among sums and magnitudes."
+2025-6571-Q36-i,MA-10-031,H,"Scoring line ""The Complete figure of their entire movement plan ... the paths from B to C and from A to C added, arrowheads towards C [1]"" is the skeleton of completing the figure with remaining paths drawn as vectors."
+2025-6571-Q36A-iii,MA-10-056,H,"Scoring lines ""theta = cos^-1 ((vec(a) . vec(b))/(|vec(a)||vec(b)|)) ... = pi/3 [1]"" and ""|vec(a) x vec(b)| = |vec(a)||vec(b)| sin theta ... = sqrt(3) [1]"" match angle from dot product then cross product magnitude."
+2026-6521-Q14,MA-10-014,H,"MCQ scored only by the key ""(C) [1]"", choosing the vector of magnitude 3 from its direction angles (equal with x and y axes, perpendicular to z)."
+2026-6541-Q16,MA-10-020,H,"MCQ scored only by the key ""(B) [1]"", finding p and q from a zero cross product, i.e. the unknowns that make two vectors parallel."
+2026-6551-Q30B,MA-10-044,H,"Scoring lines ""|vec(a)| = |vec(b)| = |vec(c)| = 1 [0.5]"", the expansion by dot products ""[1.5]"", the rewrite with the square of the sum ""[0.5]"" and ""= 9 - |vec(a) + vec(b) + vec(c)|^2 <= 9 [0.5]"" are this code's skeleton line for line."
+2026-65B-Q12,MA-10-034,H,"MCQ scored only by the key ""(D) [1]"", where the angle is found by squaring |a + 2b| = 1 with unit magnitudes, an angle from a relation among sums and magnitudes."
+2026C-6571-Q35A,MA-10-057,H,"Scoring lines ""vec(gamma) perp vec(alpha) and vec(gamma) perp vec(beta) [1]"", ""mutually perpendicular [1]"", magnitudes of cross products ""[1]"", ""|vec(beta)| = 1 [1]"", ""|vec(gamma)| = |vec(alpha)| [0.5]"" and ""Projection ... = 0 [0.5]"" match this code's skeleton exactly."
