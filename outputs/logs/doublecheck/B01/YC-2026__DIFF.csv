@@ -1,0 +1,131 @@
+instance_id,field,part_value,check_value,detail,resolved
+2026-6522-Q29-extra,missing-part,,"MISSING: Q29 OR side (b), p15: Mother, Father and Son line up at random for a family picture; E: Son on one end, F: Father in the middle; Find P(E/F). Mark 3. Skeleton lists only 29A-i and 29A-ii.",the checker saw a printed part the vault lacks,not_a_part
+2026-6522-Q32-extra,missing-part,,"MISSING: Q32 p17 prints further demands after the domain: 'Hence, find the value of x for which p(x) = pi/6' and 'Also, write the range of 2p(x) + pi/2'; skeleton lists only d1 (if the split puts them in d2/d3).",the checker saw a printed part the vault lacks,not_a_part
+2026-6522-Q34-extra,missing-part,,"MISSING: Q34 OR side (b), p17: Obtain the value of Delta = det[[1 + x, 1, 1], [1, 1 + y, 1], [1, 1, 1 + z]] in terms of x, y and z; further, if Delta = 0 and x, y, z non-zero reals, prove x^-1 + y^-1 + z^-1 = -1. Mark 5.",the checker saw a printed part the vault lacks,not_a_part
+2026-6522-Q35-extra,missing-part,,"MISSING: Q35 OR side (a), p17: Find the sub-interval of (0, pi) in which f(x) = tan^-1(sin x - cos x) is increasing and decreasing. Mark 5.",the checker saw a printed part the vault lacks,not_a_part
+2026-6511-Q38-extra,missing-part,,"MISSING: Q38 p23 also prints (i) Represent the given equations C_1 and C_2 with the help of a diagram [1]; (iii)(a) Using integration find the area of region covered by the roundabout [2]; OR (iii)(b) Using integration, find the area of region covered by circular pond [2]. Skeleton lists only Q38-ii.",the checker saw a printed part the vault lacks,not_a_part
+2026-6521-Q27-extra,missing-part,,"MISSING: Q27 OR side (a), p15: Evaluate int_(pi/12)^(5pi/12) dx/(1 + sqrt(cot x)). Mark 3.",the checker saw a printed part the vault lacks,not_a_part
+2026-6521-Q31-extra,missing-part,,"MISSING: Q31 OR side (b), p17: Mother, Father and Son line up at random for a family picture; E: Son on one end, F: Father in the middle; Find P(E/F). Mark 3.",the checker saw a printed part the vault lacks,not_a_part
+2026-6521-Q32-extra,missing-part,,"MISSING: Q32 OR side (b), p19: Obtain Delta = det[[1 + x, 1, 1], [1, 1 + y, 1], [1, 1, 1 + z]] in terms of x, y, z; further if Delta = 0, x, y, z non-zero reals, prove x^-1 + y^-1 + z^-1 = -1. Mark 5.",the checker saw a printed part the vault lacks,not_a_part
+2026-6521-Q33-extra,missing-part,,"MISSING: Q33 OR side (a), p19: Find the sub intervals in which f(x) = cot^-1 (sin x + cos x), x in (0, pi) is increasing and decreasing. Mark 5.",the checker saw a printed part the vault lacks,not_a_part
+2026-6521-Q34-extra,missing-part,,"MISSING: Q34 p19 prints further demands after the domain: 'Hence, find the value of x for which g(x) = pi/3' and 'Also, write the range of cos^-1 x other than its principal branch'; skeleton lists only d1 (if the split puts them in d2/d3).",the checker saw a printed part the vault lacks,not_a_part
+2026-6512-Q36-extra,missing-part,,"MISSING: Q36 p19 also prints (i) What are the possible amounts, the person can win? [1] and (ii)(a) What is the probability that the person wins atleast Rs 2,00,000? [2] (OR side of (ii)(b)). Skeleton lists only Q36-iii and Q36B-ii.",the checker saw a printed part the vault lacks,not_a_part
+2026-6513-Q30-extra,missing-part,,"MISSING: Q30 OR side (a), p15: Find the general solution of the differential equation (y^2 - x^2)dx = 2xy dy. Mark 3.",the checker saw a printed part the vault lacks,not_a_part
+2026-6513-Q34-extra,missing-part,,"MISSING: Q34 OR side (a), p17: If A = [[0, 2, 1], [-2, -1, -2], [1, -1, 0]], find A^-1 and use it to solve -2y + z = 7, 2x - y - z = 8, x - 2y = 10. Mark 5.",the checker saw a printed part the vault lacks,not_a_part
+2026-6513-Q36-extra,missing-part,,"MISSING: Q36 p19 also prints (i) Represent the given equations C_1 and C_2 with the help of a diagram [1]; (ii) Express y as a function of x, (y = f(x)), for both C_1 an C_2 [1]; (iii)(a) Using integration find the area of region covered by the roundabout [2] (OR side of (iii)(b)). Skeleton lists only Q36B-iii.",the checker saw a printed part the vault lacks,not_a_part
+2026-6523-Q26-extra,missing-part,,"MISSING: Q26 OR side (b), p15: Mother, Father and Son line up at random for a family picture; E: Son on one end, F: Father in the middle; Find P(E/F). Mark 3.",the checker saw a printed part the vault lacks,not_a_part
+2026-6523-Q33-extra,missing-part,,"MISSING: Q33 p17 prints three demands (domain of q(x) = cos^-1 (4x^2 - 3); Hence x for q(x) = 0; Also range of 3q(x) - pi); skeleton lists only d2, so at least d1 is not in the skeleton.",the checker saw a printed part the vault lacks,not_a_part
+2026-6523-Q35-extra,missing-part,,"MISSING: Q35 OR side (b), p19: Obtain Delta = det[[1 + x, 1, 1], [1, 1 + y, 1], [1, 1, 1 + z]] in terms of x, y, z; further if Delta = 0, x, y, z non-zero reals, prove x^-1 + y^-1 + z^-1 = -1. Mark 5.",the checker saw a printed part the vault lacks,not_a_part
+2026-6531-Q25-extra,missing-part,,"MISSING: Q25 (b), the OR side printed on p13 (bottom band, after OR): 'Find the vector equation of a line passing through the origin and perpendicular to both the lines vec(r) = 2i^ - j^ + 2k^ + lambda(3i^ + 4j^ + 2k^) and vec(r) = mu(i^ - j^ + k^).' 2 marks from Section B heading; the skeleton lists only 2026-6531-Q25A",the checker saw a printed part the vault lacks,not_a_part
+2026-6552-Q36-extra,missing-part,,"MISSING: Q36 (i) 'The person taking vaccine A_2 will get infected.' mark 1, English p19 (bottom); Case Study - 1 passage on p19 above it.",the checker saw a printed part the vault lacks,not_a_part
+2026-6552-Q36-extra,missing-part,,"MISSING: Q36 (ii) 'If a person is chosen randomly, he/she will be protected from the infection.' mark 1, English p19 (bottom).",the checker saw a printed part the vault lacks,not_a_part
+2026-6542-Q21-extra,missing-part,,"MISSING: Q21 (b) OR side, English p13: unit vector vec(a) at angle pi/4 with x-axis, pi/3 with y-axis, acute angle theta with z-axis; find theta and the components of vec(a).",the checker saw a printed part the vault lacks,not_a_part
+2026-6543-Q22-extra,missing-part,,"MISSING: Q22 (b) OR side, English p13: unit vector vec(a) at angle pi/4 with x-axis, pi/3 with y-axis, acute angle theta with z-axis; find theta and the components of vec(a).",the checker saw a printed part the vault lacks,not_a_part
+2026-6551-Q22-extra,missing-part,,"MISSING: Q22 (a) side, English p13: 'Differentiate x^x with respect to x log x.'",the checker saw a printed part the vault lacks,not_a_part
+2026-6551-Q30-extra,missing-part,,"MISSING: Q30 (a) side, English p15: toys A, B, C on one line with position vectors 55i^ - 2j^, 5i^ + 8j^ and ai^ - 52j^; find 'a' (read at 180 dpi).",the checker saw a printed part the vault lacks,not_a_part
+2026-6551-Q36-extra,missing-part,,"MISSING: Q36 (i) 'How many relations are possible from Set A -> Set B ?' mark 1, English p19 (bottom); Case Study - 1 passage on p19: 7 students out of 80, Set A = {G_1, G_2, G_3, G_4}, Set B = {B_1, B_2, B_3}.",the checker saw a printed part the vault lacks,not_a_part
+2026-6551-Q37-extra,missing-part,,"MISSING: Q37 (i) 'The person taking vaccine A_2 will get infected.' mark 1, English p21 (bottom); Case Study - 2 passage on p21: 25%, 35%, 40% given A_1, A_2, A_3; protection 60%, 55%, 50%.",the checker saw a printed part the vault lacks,not_a_part
+2026-6551-Q37-extra,missing-part,,"MISSING: Q37 (ii) 'If a person is chosen randomly, he/she will be protected from the infection.' mark 1, English p21 (bottom).",the checker saw a printed part the vault lacks,not_a_part
+2026-6541-Q25-extra,missing-part,,"MISSING: Q25 (b) OR side, English p13: unit vector vec(a) at angle pi/4 with x-axis, pi/3 with y-axis, acute angle theta with z-axis; find theta and the components of vec(a).",the checker saw a printed part the vault lacks,not_a_part
+2026-6541-Q26-extra,missing-part,,"MISSING: Q26 (a) side, English p15: A = R - {3}, B = R - {1}, f : A -> B, f(x) = (x - 2)/(x - 3); find whether f is one-one and onto (read at 180 dpi).",the checker saw a printed part the vault lacks,not_a_part
+2026-6541-Q28-extra,missing-part,,"MISSING: Q28 (b) OR side, English p15: differentiate tan^-1((sqrt(1 + x^2) - sqrt(1 - x^2))/(sqrt(1 + x^2) + sqrt(1 - x^2))) with respect to cos^-1 x^2 (read at 180 dpi).",the checker saw a printed part the vault lacks,not_a_part
+2026-6541-Q34-extra,missing-part,,"MISSING: Q34 (b) OR side, English p19: general solution of (x^3 - 3xy^2) dx = (y^3 - 3x^2 y) dy (read at 180 dpi).",the checker saw a printed part the vault lacks,not_a_part
+2026-65B-Q28-extra,missing-part,,"MISSING: Q28 OR side (a) 'Solve the differential equation : x dy/dx = y - x tan (y/x)', p17 (English page), printed above Q28 (b); skeleton lists only 2026-65B-Q28B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6573-Q23-extra,missing-part,,"MISSING: Q23 OR side (a) 'Determine a and b if f(x) is a continuous function' with f(x) = 2 (x <= 3), ax + b (3 < x < 5), 5 (x >= 5), p13 (English page); skeleton lists only 2026C-6573-Q23B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6573-Q26-extra,missing-part,,"MISSING: Q26 OR side (a) line through (1, -1, 2) parallel to x-axis and its shortest distance from vec(r) = 2i^ + j^ - k^ + mu(3i^ - 5j^ + 2k^), p15 (English page); skeleton lists only 2026C-6573-Q26B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6573-Q33-extra,missing-part,,"MISSING: Q33 OR side (a) area bounded by the curve y = x^2 and the line y = 2, p19 (English page); skeleton lists only 2026C-6573-Q33B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6573-Q35-extra,missing-part,,"MISSING: Q35 OR side (a) vectors alpha, beta, gamma with alpha x beta = gamma, beta x gamma = alpha, |beta| = 1, |alpha| = |gamma|; projection of alpha on beta, p19 (English page); skeleton lists only 2026C-6573-Q35B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6571-Q22-extra,missing-part,,"MISSING: Q22 OR side (a) 'Determine a and b if f(x) is a continuous function' with f(x) = 2 (x <= 3), ax + b (3 < x < 5), 5 (x >= 5), p13 (English page); skeleton lists only 2026C-6571-Q22B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6571-Q26-extra,missing-part,,"MISSING: Q26 OR side (a) relation R = {(x, y) : x, y in N, x + 2y = 25}: domain, range, equivalence, p15 (English page); skeleton lists only 2026C-6571-Q26B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6571-Q29-extra,missing-part,,"MISSING: Q29 OR side (a) line through (1, -1, 2) parallel to x-axis and its shortest distance from vec(r) = 2i^ + j^ - k^ + mu(3i^ - 5j^ + 2k^), p15 (English page); skeleton lists only 2026C-6571-Q29B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6571-Q33-extra,missing-part,,"MISSING: Q33 OR side (a) area bounded by the curve y = x^2 and the line y = 2, p17 (English page); skeleton lists only 2026C-6571-Q33B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6571-Q35-extra,missing-part,,"MISSING: Q35 OR side (a) vectors alpha, beta, gamma with alpha x beta = gamma, beta x gamma = alpha, |beta| = 1, |alpha| = |gamma|; projection of alpha on beta, p19 (English page); skeleton lists only 2026C-6571-Q35B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-65B7-Q21-extra,missing-part,,"MISSING: Q21 OR side (b) 'If A' = [[2, 4], [3, 6], [1, 5]] and B = [[1, 1, 2], [-1, 3, 2]], then find A' - B'', p13 (English page); skeleton lists only 2026C-65B7-Q21A.",the checker saw a printed part the vault lacks,not_a_part
+2026C-65B7-Q35-extra,missing-part,,"MISSING: Q35 OR side (b) three coins tossed; events A (three heads or three tails), B (at most two heads), C (at least two heads); independence of (A, C) and (B, C), p19 (English page); skeleton lists only 2026C-65B7-Q35A.",the checker saw a printed part the vault lacks,not_a_part
+2026C-65B7-Q37-extra,missing-part,,"MISSING: Q37 sub-part (ii) 'Write the area of garden A(x) as a function of x.' (1 mark), p23 (English page); skeleton lists only 2026C-65B7-Q37-i.",the checker saw a printed part the vault lacks,not_a_part
+2026C-65B7-Q37-extra,missing-part,,"MISSING: Q37 sub-part (iii)(a) 'Find the value of x at which A(x) is maximum.' (2 marks), p23 (English page); skeleton lists only 2026C-65B7-Q37-i.",the checker saw a printed part the vault lacks,not_a_part
+2026C-65B7-Q37-extra,missing-part,,"MISSING: Q37 sub-part (iii)(b) OR 'Find the maximum value of A(x).' (2 marks), p23 (English page); skeleton lists only 2026C-65B7-Q37-i.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6572-Q25-extra,missing-part,,"MISSING: Q25 OR side (a) 'Determine a and b if f(x) is a continuous function' with f(x) = 2 (x <= 3), ax + b (3 < x < 5), 5 (x >= 5), p15 (English page); skeleton lists only 2026C-6572-Q25B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6572-Q30-extra,missing-part,,"MISSING: Q30 OR side (a) line through (1, -1, 2) parallel to x-axis and its shortest distance from vec(r) = 2i^ + j^ - k^ + mu(3i^ - 5j^ + 2k^), p17 (English page); skeleton lists only 2026C-6572-Q30B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6572-Q33-extra,missing-part,,"MISSING: Q33 OR side (a) vectors alpha, beta, gamma with alpha x beta = gamma, beta x gamma = alpha, |beta| = 1, |alpha| = |gamma|; projection of alpha on beta, p19 (English page); skeleton lists only 2026C-6572-Q33B.",the checker saw a printed part the vault lacks,not_a_part
+2026C-6572-Q35-extra,missing-part,,"MISSING: Q35 OR side (a) area bounded by the curve y = x^2 and the line y = 2, p19 (English page); skeleton lists only 2026C-6572-Q35B.",the checker saw a printed part the vault lacks,not_a_part
+2026-6522-Q32-d1,marks_part,,5,marks differ,vault right
+2026-6522-Q32-d1,numbers,1 2 6,-1 1 2 6,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026-6552-Q05,numbers,-1 1 4 5,-1 -4 -5 1,"only in the checker's reading: ['-4', '-5']; only in the vault: ['4', '5']",vault right
+2026-6552-Q11,numbers,1 3 4,-4 0 1 3,"only in the checker's reading: ['-4', '0']; only in the vault: ['4']",vault right
+2026-6552-Q21,numbers,6 7,-1 6 7,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026-6511-Q30,numbers,0 13 15 2 3 6 7,-15 -3 0 13 2 6 7,"only in the checker's reading: ['-15', '-3']; only in the vault: ['15', '3']",vault right
+2026-6542-Q13,numbers,0 2 3 4 5,-2 0 3 4 5,only in the checker's reading: ['-2']; only in the vault: ['2'],vault right
+2026-6542-Q21A,numbers,-2 2 3 4 5,-2 3 4 5,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-6532-Q03,numbers,1,-2 1,only in the checker's reading: ['-2']; only in the vault: -,vault right
+2026-6532-Q12,numbers,1 2,-1 1 2,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026-6532-Q16,numbers,,2 3,"only in the checker's reading: ['2', '3']; only in the vault: -",vault right
+2026-6532-Q32A,figure_values,0 1 1.23457e+06 1.23457e+07 100 19 30 50 500 60 70 9,1.23457e+06 1.23457e+07 100 19 30 4 50 70 9,only in the checker's reading: ['4']; only in the vault: -,vault right
+2026-6532-Q37-i,figure_values,-1 -2 -3 0 1 2 3 4 5,-1 -2 -3 0 1 11 2 3 4 5,only in the checker's reading: ['11']; only in the vault: -,vault right
+2026-6532-Q38A-iii,numbers,16 20 2026 22 6 6531,2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2026-6543-Q15,numbers,0 2 3 4 5,-2 0 3 4 5,only in the checker's reading: ['-2']; only in the vault: ['2'],vault right
+2026-6543-Q22A,numbers,-2 2 3 4 5,-2 3 4 5,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-6543-Q27,numbers,-1 0 1 2 3 4 5,-1 -5 0 1 2 3 4,only in the checker's reading: ['-5']; only in the vault: ['5'],vault right
+2026-6551-Q01,numbers,,2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2026-6551-Q02,numbers,,2 3,"only in the checker's reading: ['2', '3']; only in the vault: -",vault right
+2026-6551-Q06,numbers,-1 1 4 5,-1 -4 -5 1,"only in the checker's reading: ['-4', '-5']; only in the vault: ['4', '5']",vault right
+2026-6551-Q11,numbers,-5 1,-1 -5 1,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026-6551-Q13,numbers,1,1 2 3,"only in the checker's reading: ['2', '3']; only in the vault: -",vault right
+2026-6551-Q22B,numbers,0,0 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2026-6521-Q34-d1,marks_part,,5,marks differ,vault right
+2026-6521-Q34-d1,numbers,1 3,-1 1 3,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026-65B-Q05,numbers,,-3 3,"only in the checker's reading: ['-3', '3']; only in the vault: -",vault right
+2026-65B-Q23,numbers,2 4,2 3 4,only in the checker's reading: ['3']; only in the vault: -,vault right
+2026-65B-Q32B,numbers,2 3 5 6 7 8 9,-1 2 3 5 6 7 8 9,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026C-6573-Q10,numbers,0 2 4 9,-2 -4 0 1 9,"only in the checker's reading: ['-2', '-4', '1']; only in the vault: ['2', '4']",vault right
+2026C-6573-Q11,numbers,0 2 6 8,-6 2 6 8,only in the checker's reading: ['-6']; only in the vault: -,vault right
+2026C-6573-Q12,numbers,1 3,0 1 3 4,"only in the checker's reading: ['0', '4']; only in the vault: -",vault right
+2026C-6573-Q17,numbers,2 3 4,-2 3 4,only in the checker's reading: ['-2']; only in the vault: ['2'],vault right
+2026C-6573-Q21,numbers,-6 2 3 5 6 8,-5 -6 2 3 6 8,only in the checker's reading: ['-5']; only in the vault: ['5'],vault right
+2026C-6573-Q23B,numbers,-48 1 2 6,-48 1 2 3 6,only in the checker's reading: ['3']; only in the vault: -,vault right
+2026C-6573-Q37-i,numbers,-3 -5 1 2 3 4 5 6,-3 -5 -6 1 2 3 4 5 6,only in the checker's reading: ['-6']; only in the vault: -,vault right
+2026C-6573-Q37B-iii,numbers,-18 -3 1 2 3 4 5 6 8,-18 -5 2 3 4 5 8,only in the checker's reading: ['-5']; only in the vault: -,vault right
+2026-6512-Q30,numbers,,-1 0 1,"only in the checker's reading: ['-1', '0', '1']; only in the vault: -",vault right
+2026-6533-Q05,numbers,1 4,-1 1 4,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026-6533-Q09,numbers,,2 3,"only in the checker's reading: ['2', '3']; only in the vault: -",vault right
+2026-6533-Q12,numbers,2,-1 2,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026-6533-Q14,numbers,1,1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2026-6533-Q35A,figure_values,0 1 1.23457e+06 1.23457e+07 100 19 30 50 500 60 70 9,1.23457e+06 1.23457e+07 100 19 30 4 50 70 9,only in the checker's reading: ['4']; only in the vault: -,vault right
+2026-6533-Q36-i,figure_values,-1 -2 -3 0 1 2 3 4 5,-1 -2 -3 0 1 11 2 3 4 5,only in the checker's reading: ['11']; only in the vault: -,vault right
+2026-6533-Q37A-iii,numbers,16 20 2026 22 6 6531,2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2026C-6571-Q07,numbers,-2 3,-1 -2 3,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026C-6571-Q10,numbers,,-1,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026C-6571-Q11,numbers,3 5 6 7,-5 -7 3 5 6 7,"only in the checker's reading: ['-5', '-7']; only in the vault: -",vault right
+2026C-6571-Q15,numbers,2 3 4,-2 3 4,only in the checker's reading: ['-2']; only in the vault: ['2'],vault right
+2026C-6571-Q16,numbers,1 3,0 1 3 4,"only in the checker's reading: ['0', '4']; only in the vault: -",vault right
+2026C-6571-Q17,options,A) bar(A) and B are independent. | B) Being independent does not indicate that they are mutually exclusive. | C) P(bar(A) n bar(B)) = [1 - P(bar(A))] [1 - P(bar(B))]. | D) P(bar(A) n bar(B)) = [1 - P(A)] [1 - P(B)].,A) bar(A) and B are independent. | B) Being independent does not indicate that they are mutually exclusive. | C) P(bar(A) cap bar(B)) = [1 - P(bar(A))] [1 - P(bar(B))]. | D) P(bar(A) cap bar(B)) = [1 - P(A)] [1 - P(B)].,"options differ at C, D",vault right
+2026C-6571-Q21,numbers,-2 -20 3,-2 -20 -3 3,only in the checker's reading: ['-3']; only in the vault: -,vault right
+2026C-6571-Q22B,numbers,-48 1 2 6,-48 1 2 3 6,only in the checker's reading: ['3']; only in the vault: -,vault right
+2026C-6571-Q26B,numbers,2 7,-7 2 7,only in the checker's reading: ['-7']; only in the vault: -,vault right
+2026C-6571-Q36-i,numbers,-3 -5 1 2 3 4 5 6,-3 -5 -6 1 2 3 4 5 6,only in the checker's reading: ['-6']; only in the vault: -,vault right
+2026C-6571-Q36B-iii,numbers,-18 -3 1 2 3 4 5 6 8,-18 -5 2 3 4 5 8,only in the checker's reading: ['-5']; only in the vault: -,vault right
+2026C-65B7-Q11,numbers,-3 -6 1 10 2 3 5 6 8,-10 -2 -3 -6 1 2 5 6 8,"only in the checker's reading: ['-10', '-2']; only in the vault: ['10', '3']",vault right
+2026C-65B7-Q12,numbers,1 2 3 4 5 7,-1 -3 -5 1 2 3 4 5 7,"only in the checker's reading: ['-1', '-3', '-5']; only in the vault: -",vault right
+2026C-65B7-Q13,numbers,2,-2 2,only in the checker's reading: ['-2']; only in the vault: -,vault right
+2026-6513-Q30B,numbers,0 1,0 1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2026-6513-Q35,numbers,,2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2026-6523-Q33-d2,marks_part,,5,marks differ,vault right
+2026-6523-Q33-d2,numbers,3 4,-1 0 3 4,"only in the checker's reading: ['-1', '0']; only in the vault: -",vault right
+2026C-6572-Q03,numbers,6 7,-1 6 7,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026C-6572-Q07,numbers,-2 3,-1 -2 3,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026C-6572-Q09,numbers,0 2 4 9,-2 -4 0 1 9,"only in the checker's reading: ['-2', '-4', '1']; only in the vault: ['2', '4']",vault right
+2026C-6572-Q12,numbers,2 3 4,-2 3 4,only in the checker's reading: ['-2']; only in the vault: ['2'],vault right
+2026C-6572-Q17,numbers,1 3,0 1 3 4,"only in the checker's reading: ['0', '4']; only in the vault: -",vault right
+2026C-6572-Q25B,numbers,-48 1 2 6,-48 1 2 3 6,only in the checker's reading: ['3']; only in the vault: -,vault right
+2026C-6572-Q38-i,numbers,-3 -5 1 2 3 4 5 6,-3 -5 -6 1 2 3 4 5 6,only in the checker's reading: ['-6']; only in the vault: -,vault right
+2026C-6572-Q38B-iii,numbers,-18 -3 1 2 3 4 5 6 8,-18 -5 2 3 4 5 8,only in the checker's reading: ['-5']; only in the vault: -,vault right
+2026-6531-Q01,numbers,2 5,-1 2 5,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2026-6531-Q02,numbers,3 4,-1 2 3 4,"only in the checker's reading: ['-1', '2']; only in the vault: -",vault right
+2026-6531-Q05,numbers,,2 3,"only in the checker's reading: ['2', '3']; only in the vault: -",vault right
+2026-6531-Q34A,figure_values,0 1 1.23457e+06 1.23457e+07 100 19 30 50 500 60 70 9,1.23457e+06 1.23457e+07 100 19 30 4 50 70 9,only in the checker's reading: ['4']; only in the vault: -,vault right
+2026-6531-Q36A-iii,numbers,16 20 2026 22 6 6531,2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2026-6531-Q38-i,figure_values,-1 -2 -3 0 1 2 3 4 5,-1 -2 -3 0 1 11 2 3 4 5,only in the checker's reading: ['11']; only in the vault: -,vault right
+2026-6553-Q04,numbers,-1 1 4 5,-1 -4 -5 1,"only in the checker's reading: ['-4', '-5']; only in the vault: ['4', '5']",vault right
+2026-6553-Q13,numbers,,2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2026-6541-Q16,numbers,0 2 3 4 5,-2 0 3 4 5,only in the checker's reading: ['-2']; only in the vault: ['2'],vault right
+2026-6541-Q25A,numbers,-2 2 3 4 5,-2 3 4 5,only in the checker's reading: -; only in the vault: ['2'],vault right

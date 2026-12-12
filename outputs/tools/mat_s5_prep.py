@@ -34,6 +34,7 @@ def answers(fid, first, last):
         for line in page_text(fid, p).splitlines():
             if not begun:
                 begun = bool(re.search(r'(?-i:VALUE\s*POINT)|MARKING\s+SCHEME\s*:', line, re.I))   # B10: header capitals only; examiner rule 4's prose 'value points' started the count early
+                begun = begun or bool(re.match(r'\s*Q\.?\s*No\.?\s+ANS\b', line, re.I))   # MAT B00: the 2026-27 sample-paper scheme heads its answer table 'Q. No.  ANS  HINTS/SOLUTION  Marks' (Maths-MS.pdf: located 0 of 38 before)
                 if not ans_head.match(line):
                     continue
                 begun = True

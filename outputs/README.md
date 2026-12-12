@@ -1,0 +1,85 @@
+# Mathematics (041) PYQ mining · dashboard
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-12T08:17:17Z · batch B03.*
+
+## Where things stand
+- Newest vault: [MAT-VAULT-B03-20261212-0817-11777r.json](vault/MAT-VAULT-B03-20261212-0817-11777r.json) · 11777 rows in all
+- Checks: 16/16 pass
+
+Status - batch 3 · 2390 question rows saved · years closed: none yet
+
+Done
+- 2027: 1 file(s) fully mined
+- 2026: 20 file(s) fully mined
+- 2025: 22 file(s) fully mined
+
+Next (my work, in order)
+- Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2025 S5 scheme 65/6/3 (XII_MS 041_65-6-3 Mathematics 2024-25_.pdf)
+- Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 2 received file(s) waiting to be mined.
+
+Optional (yours)
+- Nothing needed right now.
+
+## Papers in the vault
+| paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
+|---|---|---|---|---|---|---|---|---|
+| 2025-6511 | 65/1/1 | MAIN | 56 | 56 | 0 | 14 | 138 | 126 |
+| 2025-6512 | 65/1/2 | MAIN | 55 | 14 | 41 | 14 | 112 | 34 |
+| 2025-6513 | 65/1/3 | MAIN | 55 | 13 | 42 | 14 | 110 | 29 |
+| 2025-6521 | 65/2/1 | MAIN | 53 | 53 | 0 | 16 | 126 | 111 |
+| 2025-6522 | 65/2/2 | MAIN | 53 | 12 | 41 | 16 | 105 | 21 |
+| 2025-6523 | 65/2/3 | MAIN | 53 | 12 | 41 | 16 | 106 | 22 |
+| 2025-6541 | 65/4/1 | MAIN | 55 | 55 | 0 | 7 | 115 | 117 |
+| 2025-6542 | 65/4/2 | MAIN | 56 | 15 | 41 | 7 | 96 | 32 |
+| 2025-6543 | 65/4/3 | MAIN | 59 | 18 | 41 | 7 | 108 | 44 |
+| 2025-6551 | 65/5/1 | MAIN | 54 | 54 | 0 | 6 | 110 | 118 |
+| 2025-6552 | 65/5/2 | MAIN | 54 | 11 | 43 | 6 | 90 | 27 |
+| 2025-6553 | 65/5/3 | MAIN | 54 | 11 | 43 | 6 | 90 | 29 |
+| 2025-6561 | 65/6/1 | MAIN | 54 | 54 | 0 | 9 | 111 | 121 |
+| 2025-6562 | 65/6/2 | MAIN | 53 | 11 | 42 | 9 | 89 | 31 |
+| 2025-6563 | 65/6/3 | MAIN | 53 | 11 | 42 | 8 | 81 | 0 |
+| 2025-6571 | 65/7/1 | MAIN | 53 | 53 | 0 | 12 | 122 | 117 |
+| 2025-6572 | 65/7/2 | MAIN | 53 | 12 | 41 | 12 | 99 | 33 |
+| 2025-6573 | 65/7/3 | MAIN | 53 | 12 | 41 | 12 | 102 | 25 |
+| 2025-65B | 65/B | MAIN | 53 | 53 | 0 | 0 | 124 | 117 |
+| 2025C-65BS | 65/B/S | COMPT | 54 | 54 | 0 | 0 | 133 | 122 |
+| 2025C-65S1 | 65/S/1 | COMPT | 53 | 53 | 0 | 1 | 127 | 127 |
+| 2025C-65S2 | 65/S/2 | COMPT | 53 | 12 | 41 | 1 | 108 | 31 |
+| 2025C-65S3 | 65/S/3 | COMPT | 54 | 14 | 40 | 1 | 105 | 21 |
+| 2026-6511 | 65/1/1 | MAIN | 54 | 54 | 0 | 16 | 145 | 120 |
+| 2026-6512 | 65/1/2 | MAIN | 55 | 14 | 41 | 15 | 127 | 35 |
+| 2026-6513 | 65/1/3 | MAIN | 55 | 14 | 41 | 15 | 127 | 36 |
+| 2026-6521 | 65/2/1 | MAIN | 56 | 56 | 0 | 17 | 148 | 118 |
+| 2026-6522 | 65/2/2 | MAIN | 56 | 14 | 42 | 17 | 127 | 34 |
+| 2026-6523 | 65/2/3 | MAIN | 56 | 14 | 42 | 17 | 126 | 33 |
+| 2026-6531 | 65/3/1 | MAIN | 57 | 57 | 0 | 17 | 147 | 124 |
+| 2026-6532 | 65/3/2 | MAIN | 58 | 14 | 44 | 17 | 121 | 34 |
+| 2026-6533 | 65/3/3 | MAIN | 58 | 14 | 44 | 17 | 120 | 29 |
+| 2026-6541 | 65/4/1 | MAIN | 52 | 52 | 0 | 7 | 129 | 109 |
+| 2026-6542 | 65/4/2 | MAIN | 52 | 11 | 41 | 7 | 104 | 25 |
+| 2026-6543 | 65/4/3 | MAIN | 52 | 11 | 41 | 7 | 105 | 25 |
+| 2026-6551 | 65/5/1 | MAIN | 53 | 53 | 0 | 4 | 123 | 127 |
+| 2026-6552 | 65/5/2 | MAIN | 53 | 11 | 42 | 4 | 99 | 28 |
+| 2026-6553 | 65/5/3 | MAIN | 53 | 11 | 42 | 4 | 101 | 28 |
+| 2026-65B | 65/B | MAIN | 54 | 54 | 0 | 0 | 138 | 113 |
+| 2026C-6571 | 65/7/1 | COMPT | 53 | 53 | 0 | 8 | 124 | 124 |
+| 2026C-6572 | 65/7/2 | COMPT | 53 | 11 | 42 | 8 | 101 | 29 |
+| 2026C-6573 | 65/7/3 | COMPT | 53 | 11 | 42 | 8 | 105 | 31 |
+| 2026C-65B7 | 65/B/7 | COMPT | 54 | 54 | 0 | 0 | 139 | 125 |
+| SQP2627-041 |  | SQP | 60 | 60 | 0 | 15 | 151 | 140 |
+
+## Reports
+- [MAT-YEARCHECK-2025.md](reports/MAT-YEARCHECK-2025.md)
+- [MAT-YEARCHECK-2026.md](reports/MAT-YEARCHECK-2026.md)
+- [MAT-YEARCHECK-2027.md](reports/MAT-YEARCHECK-2027.md)
+
+## Gate logs (every save, every double-read decision)
+- [GATE-LOG-B00.md](logs/GATE-LOG-B00.md)
+- [GATE-LOG-B01.md](logs/GATE-LOG-B01.md)
+- [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)
+- [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)

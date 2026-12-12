@@ -1,0 +1,74 @@
+instance_id,step_marks,key,numbers,note
+2025-6511-Q38-i,1 | 1,,P(A) = 18/1000 or 9/500,"p22: event definitions and P(E_i), P(A|E_i) lines carry no mark; 1 beside '= 1/10 x 5/100 + 2/10 x 3/100 + 7/10 x 1/100'; 1 beside '= 18/1000 or 9/500'"
+2025-6511-Q36-ii,1,,,"p19: 1 beside '(ii) A = xy = (x/3)(300 - 2x)' (a function of x, no numerical answer). Note under Q36 allows other boundary equations (2x+2y, 2x+4y, 4x+4y, 4x+3y = 300) with marks given accordingly"
+2025-6511-Q35,1.5 | 0.5 | 0.5 | 1 | 0.5 | 1,,"x = 90, y = 65, z = 25 (students in Sports, Music, Drama)","p18: 1½ beside 'x - y - z = 0, x - 2y = -40, x + y + z = 180'; ½ beside A, B, X matrices; ½ beside '|A| = -4 != 0'; 1 beside adj A; ½ beside A^-1 = (1/4)[[2,0,2],[1,-2,1],[-3,2,1]]; 1 beside X = A^-1 B = [90, 65, 25]. Sum 5"
+2025-6511-Q30B,0.5 | 1 | 1 | 0.5,,P(A) = 11/30,"Ans(b), p14: ½ beside defining E_1, E_2 (and A); 1 beside 'P(E1)=1/3, P(E2)=2/3, P(A|E1)=0.4, P(A|E2)=0.35'; 1 beside '=1/3 x 0.4 + 2/3 x 0.35'; ½ beside '=11/30'. Sum 3"
+2025-6511-Q15,1,(A),,key (A) printed with its option text; 1 beside the Ans line; p6
+2025-6511-Q32A,1 | 1 | 1 | 0.5 | 1.5,,,"Ans(a), p15, proof (no numerical answer): 1 beside 'Let x = sin A, y = sin B'; 1 beside the 2cos((A+B)/2)cos((A-B)/2) = 2a cos((A+B)/2) sin((A-B)/2) line; 1 beside 'cot((A-B)/2) = a => A - B = 2cot^-1 a'; ½ beside 'sin^-1 x - sin^-1 y = 2cot^-1 a'; 1½ beside '1/sqrt(1-x^2) - 1/sqrt(1-y^2) dy/dx = 0'. Sum 5"
+2025-6512-Q12,1,(B),,p6: key (B) e^x/x (the question stem is above on the same page); 1 beside the Ans line
+2025-6512-Q13,1,(D),,p6: key (D) a_23 > a_32; 1 beside the Ans line
+2025-6513-Q11,1,(D),,p5: key (D) 'May or may not be consistent if |A| = 0 and (adj A) B = 0'; 1 beside the Ans line
+2025-6513-Q33,1 | 1 | 1 | 1 | 0.5 | 0.5,,a[tan^-1(sqrt(x/a)).(x/a) - sqrt(x/a) + tan^-1(sqrt(x/a))] + C or (a + x) tan^-1(sqrt(x/a)) - sqrt(ax) + C,"p16 (A33): 1 beside 'Put x = a tan^2 theta, dx = 2a tan theta sec^2 theta d theta'; 1 beside the substituted integral; 1 beside '= 2a int theta.(tan theta sec^2 theta) d theta'; 1 beside the by-parts line; ½ beside '= a[theta tan^2 theta - (tan theta - theta)] + C'; ½ beside the back-substituted answer. Sum 5"
+2025-6521-Q03,1,(D),,p3: key (D) 2 int_0^a f(x) dx; 1 beside the Ans line
+2025-6521-Q01,1,(A),,"p3 (answers headed '1.', not 'Q1.'): key (A) (a.b/|b|^2) vec(b); 1 beside the Ans line"
+2025-6521-Q34B-d2,1,,"AA': (x - 2)/(10/3) = (y - 1)/(8/3) = (z - 2)/(2/3), or 3(x - 2)/5 = 3(y - 1)/4 = 3(z - 2)/1","p18, 34(b) Ans as a whole (5 marks), in printed order: ½ beside 'P ... (lambda + 4, -lambda + 2, -lambda + 2) for some lambda'; ½ beside 'Drs of AP are <lambda + 2, -lambda + 1, -lambda>'; 1 beside 'lambda = -1/3'; ½ beside 'coordinates of P are (11/3, 7/3, 7/3)' (the foot); 1½ beside 'alpha = 16/3, beta = 11/3, gamma = 8/3' (image A' (16/3, 11/3, 8/3)); 1 beside the equation of AA'. I give the AA' line (1) as the second demand, the line joining AA'; the skeleton does not say which demand d2 is, so check the mapping"
+2025-6521-Q34A,1 | 1 | 2 | 1,,S.D. = 12/sqrt(3) = 4 sqrt(3),"p17, 34(a) Ans: 1 between the vec(a_1), vec(a_2) line and the vec(b_1), vec(b_2) line (beside vec(b_1) = 2i^ + j^ - 3k^, vec(b_2) = 2i^ - 7j^ + 5k^); 1 beside 'vec(a_2) - vec(a_1) = 4i^ - 16j^'; 2 beside 'vec(b_1) x vec(b_2) = -16i^ - 16j^ - 16k^'; 1 beside 'S.D. = ... = 12/sqrt(3) = 4 sqrt(3)'. Sum 5"
+2025-6521-Q17,1,(B),,p7: key (B) AB = BA; 1 beside the Ans line
+2025-6522-Q01,1,(C),,"p3: key (C) (0, 1/2); 1 beside the Ans line"
+2025-6522-Q12,1,(C),6 sq units,p6: key (C) 6 sq units; 1 beside the Ans line
+2025-6523-Q33,2 | 1.5 | 1.5,,sqrt(2) sin^-1(sin x - cos x) + C,p18: no mark beside 'I = int (sin x + cos x)/sqrt(sin x cos x) dx'; 2 beside '= sqrt(2) int (sin x + cos x)/sqrt(sin 2x) dx'; 1½ beside 'Put sin x - cos x = t => (cos x + sin x) dx = dt'; 1½ beside '= sqrt(2) sin^-1(sin x - cos x) + C'. Sum 5
+2025-6523-Q11,1,(A),E(X) = -1.8,p5: key (A) -1.8; 1 beside the Ans line
+2025-6541-Q26B-i,1,,"R = {(1, 5), (2, 4)}","p10, A26.(b): 1 beside '(i) R = {(1,5),(2,4)}'; (ii) 1 and (iii) 1 follow on their own lines"
+2025-6541-Q10,1,(C),,p5 (A10): key (C) skew symmetric matrix; 1 beside the answer line
+2025-6541-Q29B,0.5 | 1.5 | 1,,Mean = 0,"p12, A29.(b): ½ beside 'Possible values of X are -2, 0, 2'; 1½ beside the table P(X) = 1/4, 2/4 = 1/2, 1/4 for X = -2, 0, 2; 1 beside 'Mean = sum X P(X) = -2(1/4) + 0(1/2) + 2(1/4) = 0'. Sum 3"
+2025-6541-Q13,1,(C),,p6 (A13): key (C) is an increasing function; 1 beside the answer line
+2025-6541-Q38-i,0.5 | 1 | 0.5,,log|T - 25| = -kt + log 60,"p22, A38 part (i): no mark beside 'dT/dt = -k(T - 25)'; ½ beside 'dT/(T - 25) = -k dt'; 1 beside 'log|T - 25| = -kt + C ...(a)' (the integral line above it has none); 'When t = 0, T = 85 => log 60 = C' has no mark of its own; ½ beside 'Using in equation (a), log|T - 25| = -kt + log 60 ...(b)'. Part (ii) follows from 'When k = 0.03' (1, ½ ...). Sum (i) 2"
+2025-6541-Q20,1,(B),,"p7 (A20): A-R key (B) 'Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).'; 1 beside it"
+2025-6542-Q07,1,(A),-24,p4 (A7): key (A) -24; 1 beside the answer line
+2025-6542-Q34A,1 | 1 | 1.5 | 1 | 0.5,,I = pi/8,"p15, A34.(a): 1 beside 'I = int_0^(pi/4) tan x sec^2 x/(1 + tan^4 x) dx' (after dividing by cos^4 x); 1 printed between 'Put tan^2 x = t => 2 tan x sec^2 x dx = dt' and 'when x = 0, t = 0; when x = pi/4, t = 1'; 1½ beside 'I = (1/2) int_0^1 dt/(1 + t^2)'; 1 beside '= (1/2)[tan^-1 t]_0^1'; ½ beside '= pi/8'. Sum 5. (A34.(b) on the same page: 'Due to printing error, the given function is not integrable. So full marks may be given for every attempt.' 5)"
+2025-6543-Q34B,0.5 | 0.5 | 0.5 | 0.5 | 1 | 1.5 | 0.5,,(1/6) log|1 - cos x| + (1/2) log|1 + cos x| - (2/3) log|1 + 2cos x| + C,"p17, A34.(b), I = int dx/(sin x + sin 2x): ½ beside '= int dx/(sin x(1 + 2cos x))'; ½ beside '= int sin x/(sin^2 x(1 + 2cos x)) dx'; ½ beside '= int sin x/((1 - cos x)(1 + cos x)(1 + 2cos x)) dx'; ½ beside 'Put cos x = t => sin x dx = dt' (sic: printed without the minus sign; the next line carries I = -int ...); 1 beside the partial fractions '-(1/6) int dt/(1 - t) + (1/2) int dt/(1 + t) - (4/3) int dt/(1 + 2t)'; 1½ beside '(1/6) log|1 - t| + (1/2) log|1 + t| - (2/3) log|1 + 2t| + C'; ½ beside the answer in cos x. Sum 5; partial fractions checked"
+2025-6543-Q04,1,(A),0,p3 (A4): key (A) 0; 1 beside the answer line
+2025-6551-Q22,0.5 | 1 | 0.5,,(dV/dt) at r = 8 = 20 mm^3/s,"p8: no mark beside 'dS/dt = 5 mm^2/s, (dV/dt)_(r=8) = ?'; ½ beside 'S = 4 pi r^2 => dS/dt = 8 pi r dr/dt => dr/dt = 5/(8 pi r)'; 1 beside 'V = (4/3) pi r^3 => dV/dt = 4 pi r^2 dr/dt => dV/dt = (5/2) r'; ½ beside '(dV/dt)_(r=8) = 20 mm^3/s'. Sum 2"
+2025-6551-Q01,1,(B),,"p3: key (B) [[125, 0, 0], [0, 125, 0], [0, 0, 125]]; 1 beside the Ans line"
+2025-6551-Q04,1,(C),x = ±7,p3: key (C) ±7; 1 beside the Ans line
+2025-6551-Q31A-i,0.5 | 0.5 | 1,,P(A ∩ B) = 0.06 or 3/50,"p13, Ans (a): ½ beside a brace over 'Let A be the event of buying colouring book and B be the event of buying coloured box'; ½ beside 'P(A) = 0.7, P(B) = 0.2, P(A/B) = 0.3'; both are printed before the '(i)' label (setup shared by (a)); then '(i) P(A/B) = P(A ∩ B)/P(B) => 0.3 = P(A ∩ B)/0.2' with no mark; 1 beside 'P(A ∩ B) = 0.06 or 3/50'. Part (ii) continues on p14, not read"
+2025-6551-Q34B,1 | 1 | 1 | 1 | 1,,dy/dx = -(x^x (1 + log x) + y^x log y + y x^(y-1))/(x y^(x-1) + x^y log x),"p16, Ans (b): 1 beside 'Let u = y^x, v = x^y and w = x^x => du/dx + dv/dx + dw/dx = 0 ...(i)'; 1 beside 'du/dx = y^x((x/y) dy/dx + log y) = x y^(x-1) dy/dx + y^x log y'; 1 beside 'dv/dx = x^y(y/x + log x dy/dx) = y x^(y-1) + x^y log x dy/dx'; 1 beside 'dw/dx = x^x (1 + log x)'; 1 beside the final dy/dx. Sum 5. (Ans (a) above: 2 | 2 | 1)"
+2025-6552-Q21,1 | 0.5 | 0.5,,"Domain = (-inf, -1] ∪ [0, inf)","p8: 1 beside 'Domain of sec^-1 x is (-inf, -1] ∪ [1, inf)'; ½ beside '2x + 1 <= -1 or 2x + 1 >= 1 => x <= -1 or x >= 0'; ½ beside 'Domain = (-inf, -1] ∪ [0, inf)'. Sum 2"
+2025-6552-Q22,0.5 | 0.5 | 1,,dV/dt = -48 pi cm^3/s (volume decreasing at 48 pi cm^3/s),"p8: ½ beside 'dr/dt = -2 cm/s, dh/dt = 3 cm/s, (dV/dt)_(r=4, h=6) = ?'; ½ beside 'V = pi r^2 h => dV/dt = 2 pi r (dr/dt) h + pi r^2 dh/dt'; 1 beside 'dV/dt = 2 pi(4)(-2)(6) + pi(4)^2(3) = -48 pi cm^3/s'. Sum 2"
+2025-6553-Q03,1,(B),,p3: key (B) |A| = k^n |B|; 1 beside the Ans line
+2025-6553-Q21,1 | 0.5 | 0.5,,"Domain = [-2, -sqrt(2)] ∪ [sqrt(2), 2]","p8: 1 beside 'Domain of sin^-1 x is [-1, 1]'; ½ beside '-1 <= x^2 - 3 <= 1 => 2 <= x^2 <= 4'; ½ beside 'Domain = [-2, -sqrt(2)] ∪ [sqrt(2), 2]'. Sum 2"
+2025-6561-Q04,1,(A),,"p4, first line: 'Ans (A) skew-symmetric matrix' 1, the answer that closes Q4 (its question is printed on p3, not read); 1 beside it"
+2025-6561-Q30B,1 | 1 | 1,,r = 3i^ - j^ - 2k^ + mu(3j^ + 4k^); (x - 3)/0 = (y + 1)/3 = (z + 2)/4,"Ans (b) runs over pp12-13: p12, 1 beside 'Vector parallel to given line = 3j^ + 4k^'; p13, 1 beside 'Vector equation is r = 3i^ - j^ - 2k^ + mu(3j^ + 4k^)'; p13, 1 beside 'Cartesian equation is (x - 3)/0 = (y + 1)/3 = (z + 2)/4'. Sum 3"
+2025-6561-Q36-ii,1,,|A| = 50,"p16: 1 beside '(ii) |A| = 50 != 0, hence A^-1 exists' (A = [[4, 3, 2], [2, 4, 6], [6, 2, 3]], checked)"
+2025-6561-Q09,1,(D),,p4: key (D) 'f is differentiable at x = 0'; 1 beside the Ans line
+2025-6561-Q27A,0.5 | 1 | 0.5 | 1,,y = 3 sin^-1 x; dy/dx = 3/sqrt(1 - x^2),"p10, Ans (a): one cell printed '½ + 1 + ½' beside 'x = sin t gives y = sin^-1(sin 3t) = 3t = 3 sin^-1 x'; 1 beside 'dy/dx = 3/sqrt(1 - x^2)'. Then 'Aliter: dy/dx = (3 - 12x^2)/sqrt(1 - (3x - 4x^3)^2)' with 3 printed beside it (a full alternative route, not an extra line). Sum 3"
+2025-6562-Q09,1,(A),,p4: key (A) 'Minimum value of f does not exist' (the incorrect statement for f(x) = x^2); 1 beside the Ans line
+2025-6562-Q31,0.5 | 0.5 | 1 | 0.5 | 0.5,,"P(X) = 27/64, 27/64, 9/64, 1/64 for X = 0, 1, 2, 3; Mean = 3/4","p12 (crop q6562-31): ½ beside 'P(H) = 3/4, P(T) = 1/4'; ½ beside the X row '0 1 2 3'; 1 beside the P(X) row '27/64 27/64 9/64 1/64'; ½ beside the XP(X) row '0 27/64 18/64 3/64'; ½ beside 'Mean = 3/4'. Sum 3; values checked"
+2025-6571-Q37-i,0.5 | 0.5,,"Order = 1, Degree = 1","p21: one cell printed '½ + ½' beside '(i) Order = 1, Degree = 1'"
+2025-6571-Q31A,1 | 0.5 | 1 | 0.5,,lambda = -5,"p14, Ans (a): 1 beside 'Let vec(d) = vec(b) + vec(c) = (2 + lambda)i^ - 6j^ + 2k^'; ½ beside 'd^ = ((2 + lambda)i^ - 6j^ + 2k^)/sqrt((2 + lambda)^2 + 40)'; 1 beside 'vec(a).d^ = (i^ - j^ + 2k^).(...) = 1'; ½ beside '(2 + lambda) + 6 + 4 = sqrt((2 + lambda)^2 + 40) => lambda = -5'. Sum 3; lambda checked"
+2025-6571-Q06,1,(C),25,p4 (crop q6571-06): key (C) 25; 1 beside the Ans line
+2025-6571-Q36-i,1,,,"p19: 1 beside '(i) The Complete figure of their entire movement plan is:' with the printed figure (O, A, B, C; vec(a), vec(b), 5 vec(a) - 2 vec(b)); no numerical answer"
+2025-6571-Q33,1 | 0.5 | 0.5 | 0.5 | 1 | 1 | 0.5,,Area = 16 + 16 pi - 16 - 8 pi = 8 pi cm^2,p17: 1 beside 'Correct graph'; ½ beside 'Equation of the circular tabletop: x^2 + y^2 = 64'; ½ beside 'Equation of line (scratch): x = y'; ½ beside 'The line and circle intersect at x = 4 sqrt(2)'; 1 beside '= int_0^(4 sqrt(2)) x dx + int_(4 sqrt(2))^8 sqrt(64 - x^2) dx'; 1 beside '= [x^2/2]_0^(4 sqrt(2)) + [(x/2) sqrt(64 - x^2) + 32 sin^-1(x/8)]_(4 sqrt(2))^8'; ½ printed between '= 32/2 + 32 sin^-1 1 - 2 sqrt(2).4 sqrt(2) - 32 sin^-1(1/sqrt(2))' and '= 16 + 16 pi - 16 - 8 pi = 8 pi cm^2'. Sum 5; area checked
+2025-6572-Q14,1,(A),,p6: key (A) sin^-1(a^x)/log_e a + C; 1 beside the Ans line
+2025-6572-Q10,1,(B),,p5: key (B) symmetric; 1 beside the Ans line
+2025-6573-Q14,1,(B),,p6: key (B) -(1/12) tan^-1(3e^-x/4) + C; 1 beside the Ans line
+2025-6573-Q24,1.5 | 0.5,,Min Z = 9,"p10: 1½ beside the corner-point table (A(3,2): 21; B(0,5): 15; C(0,3): 9 for Z = 5x + 3y); ½ beside 'Min (Z) = 9'. Sum 2; values checked"
+2025-65B-Q17,1,(D),,p6 (crop q65B-16-17): key (D) I Quadrant; 1 beside the Ans line
+2025-65B-Q16,1,(C),,p6 (crop q65B-16-17): key (C) 'at the corner points of the feasible region'; 1 beside the Ans line
+2025-65B-Q37-i,1.5 | 0.5,,P(G) = 511/5000,"p19: P(B) = 26/60, P(C) = 28/60, P(G|B) = 0.02, P(G|C) = 0.20 at the top of the page carry no mark (the answer begins on p18, not read); 1½ beside '(i) P(G) = P(A)P(G|A) + P(B)P(G|B) + P(C)P(G|C)' (the substitution line '= 6/60 x 0.002 + 26/60 x 0.02 + 28/60 x 0.2' under it carries none); ½ beside '= 511/5000'. Sum 2; value checked"
+2025-65B-Q12,1,(B),,p5: key (B) e^x.1/(1 + x) + C; 1 beside the Ans line
+2025-65B-Q30,1 | 1 | 1,,3a = b,"p12 (crop q65B-30): no mark beside 'Z = ax + by'; 1 beside 'At (3, 4), Z = 3a + 4b'; 1 beside 'At (0, 5), Z = 5b'; '3a + 4b = 0 + 5b' has no mark; 1 beside '3a = b'. Sum 3"
+2025C-65BS-Q24B,0.5 | 0.5 | 0.5 | 0.5,,vec(d) = 117i^ - 6j^ - 54k^,"p10, Ans(b): no mark beside 'Vector vec(d) is perpendicular to both vec(a) and vec(b)'; ½ beside 'So vec(d) = lambda(vec(a) x vec(b))'; ½ beside 'vec(a) x vec(b) = det[[i^, j^, k^], [2, 3, 4], [4, -3, 9]] = 39i^ - 2j^ - 18k^'; ½ beside '13 lambda = 39 => lambda = 3' (the c.d = 39 lines above carry none); ½ beside 'vec(d) = 3(39i^ - 2j^ - 18k^) = 117i^ - 6j^ - 54k^'. Sum 2; cross product and lambda checked"
+2025C-65BS-Q19,1,(A),,p8: A-R key (A) 'Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).'; 1 beside it
+2025C-65BS-Q07,1,(C),,p4: key (C) -tan sqrt(x)/sqrt(x); 1 beside the Ans line
+2025C-65BS-Q18,1,(D),7/12,p8: key (D) 7/12; 1 beside the Ans line
+2025C-65BS-Q21,1 | 1,,15,p9: 1 beside 'sec^2(tan^-1 3) + cosec^2(cot^-1 2) = 1 + tan^2(tan^-1 3) + 1 + cot^2(cot^-1 2)'; 1 beside '= 1 + 3^2 + 1 + 2^2 = 15'. Sum 2
+2025C-65S1-Q02,1,(D),,"p3: key (D) [-1/2, 1/2]; 1 beside the Ans line"
+2025C-65S1-Q21A,1 | 0.5 | 0.5,,pi,"p9, Ans(a): one cell printed '1 + ½' beside '= (pi - pi/3) + 2(pi/6)'; ½ beside '= pi'. Sum 2"
+2025C-65S1-Q31A,2.5 | 0.5,,19/45,"p14, Ans(a): 2½ beside '= (1/2 x 2/3 x 1/3 x 4/5) + (1/2 x 2/3 x 1/3 x 4/5 + 1/2 x 1/3 x 1/3 x 4/5 + 1/2 x 2/3 x 2/3 x 4/5 + 1/2 x 2/3 x 1/3 x 1/5)' (the two lines above it carry none); ½ beside '= 19/45'. Sum 3; value checked"
+2025C-65S1-Q37A-iii,1 | 1,,,"p20, (iii)(a) proof (no numerical answer): 1 beside 'therefore f is one-one'; 1 beside 'therefore f is onto' (after 'As Co-domain = Range = {1, 4, 9, 16, ...}'). Sum 2"
+2025C-65S1-Q12,1,(B),,p6: key (B) a = b/2; 1 beside the Ans line
+2025C-65S2-Q21,1 | 0.5 | 0.5,,-1,
+2025C-65S2-Q08,1,B,37/3 sq units,
+2025C-65S3-Q03,1,D,±5,
+2025C-65S3-Q04,1,B,9,
