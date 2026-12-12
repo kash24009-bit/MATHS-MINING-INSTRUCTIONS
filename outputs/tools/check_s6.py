@@ -260,6 +260,82 @@ def cmd_proof(a):
     return 0 if ok else 1
 
 
+def _detail_tables():
+    steps = {}
+    for s in K.table(V, "l1/STEP-AWARDS.csv"):
+        steps.setdefault(s["instance_id"], []).append(s)
+    for v in steps.values():
+        v.sort(key=lambda s: int(s["step_no"] or 0))
+    cases = {c["case_id"]: c for c in K.table(V, "l1/CASES.csv")}
+    figs = {}
+    for f in K.table(V, "l1/FIGURES.csv"):
+        figs.setdefault(f["instance_id"], []).append(f)
+    return steps, cases, figs
+
+
+def _groups(chapters):
+    G = rd(os.path.join(V, "work", "S6-GROUPS.csv"))
+    lead = {g["group_id"]: g["instance_id"] for g in G if g["leader"] == "y"}
+    return [dict(g, leader_id=lead[g["group_id"]]) for g in G
+            if g["leader"] != "y" and (not chapters or g["chapter"] in chapters)]
+
+
+def cmd_members(a):
+    """Member check (coordinator's ask, 12 Dec): every repeat-group member that took its leader's code by script,
+    shown with its own scoring lines beside its current code's skeleton, for a reader to test by MAT-10 §3.1."""
+    u = a.unit
+    chapters = set(c.zfill(2) for c in a.chapters.split(",")) if a.chapters else set()
+    reg, cl, inst = vault_tables()
+    steps, cases, figs = _detail_tables()
+    M = _groups(chapters)
+    wr(o(u, "MEMBERS.csv"), ["group_id", "chapter", "instance_id", "leader_id", "code_now"],
+       [{"group_id": m["group_id"], "chapter": m["chapter"], "instance_id": m["instance_id"],
+         "leader_id": m["leader_id"], "code_now": cl.get(m["instance_id"], {}).get("code", "")} for m in M])
+    L = [f"# {u} · repeat-group member check · check_s6.py",
+         f"Members (non-leader rows of the repeat groups) in chapters {', '.join(sorted(chapters)) or 'all'}: {len(M)}.",
+         "For each member decide by MAT-10 §3.1 whether its current code passes (KEEP) or not (WRONG, with the VERIFIED code that passes).",
+         "Write the file <unit>__CHECK.csv: group_id,instance_id,code_now,verdict,code_right,reason.", "",
+         "## Codebook of the chapters (VERIFIED)"]
+    chs = sorted({m["chapter"] for m in M})
+    for c, g in sorted(reg.items()):
+        if g["chapter"] in chs and g["status"] == "VERIFIED":
+            L.append(f"- {c} {g['q_type']} · {g['name']} · {g['asks_you_to']} · skeleton: {g['skeleton']}")
+    L += ["", "## Members"]
+    for m in M:
+        i = m["instance_id"]
+        L += ["", f"{m['group_id']} · leader {m['leader_id']} · code now {cl.get(i, {}).get('code', '')}",
+              render_row(i, inst, steps, cases, figs)]
+    with open(o(u, "SHEET.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(L) + "\n")
+    print(f"members {u}: {len(M)} members -> {o(u, 'SHEET.md')}")
+    return 0
+
+
+def cmd_members_proof(a):
+    u = a.unit
+    reg, cl, inst = vault_tables()
+    want = {r["instance_id"]: r for r in rd(o(u, "MEMBERS.csv"))}
+    chk = {r["instance_id"]: r for r in rd(o(u, "CHECK.csv"))}
+    out = []
+    out.append(line(set(chk) == set(want), f"every member checked ({len(set(chk) & set(want))} of {len(want)})"))
+    wrong = [r for r in chk.values() if r["verdict"] == "WRONG"]
+    nf = [r["instance_id"] for r in wrong if cl.get(r["instance_id"], {}).get("code") != r["code_right"]]
+    out.append(line(not nf, f"every WRONG member now carries its right code in CLASSIFY ({len(nf)} not: {' '.join(nf)})"))
+    bad = [i for i in want if reg.get(cl.get(i, {}).get("code", ""), {}).get("status") != "VERIFIED"]
+    out.append(line(not bad, f"every member's code is VERIFIED ({len(bad)} not)"))
+    ok = all(x.startswith("PASS") for x in out)
+    L = [f"# {u} · PROOF · repeat-group member check", "",
+         f"- members checked: {len(chk)}", f"- mismatches: {len(wrong)}", f"- fixed through ERRATA: {len(wrong) - len(nf)}", "",
+         "| member | group | code before | verdict | code right | reason |", "|---|---|---|---|---|---|"]
+    for r in chk.values():
+        L.append(f"| {r['instance_id']} | {r['group_id']} | {r['code_now']} | {r['verdict']} | {r['code_right']} | {r['reason']} |")
+    L += ["", "## Checks"] + [f"- {x}" for x in out] + ["", f"Result: {'PASS' if ok else 'FAIL'}"]
+    with open(o(u, "PROOF.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(L) + "\n")
+    print(f"members-proof {u}: {'PASS' if ok else 'FAIL'} | members {len(chk)} | mismatches {len(wrong)} | fixed {len(wrong) - len(nf)}")
+    return 0 if ok else 1
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd", required=True)
@@ -268,9 +344,11 @@ def main():
         p.add_argument("--unit", required=True)
         if c == "sample":
             p.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    p = sp.add_parser("members"); p.add_argument("--unit", required=True); p.add_argument("--chapters", default="")
+    p = sp.add_parser("members-proof"); p.add_argument("--unit", required=True)
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
-    sys.exit({"pre": cmd_pre, "pilot": cmd_pilot, "sample": cmd_sample, "compare": cmd_compare, "proof": cmd_proof}[a.cmd](a))
+    sys.exit({"pre": cmd_pre, "pilot": cmd_pilot, "sample": cmd_sample, "compare": cmd_compare, "proof": cmd_proof, "members": cmd_members, "members-proof": cmd_members_proof}[a.cmd](a))
 
 
 if __name__ == "__main__":

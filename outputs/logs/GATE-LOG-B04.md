@@ -151,3 +151,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-12T10:55:47Z | checkpoint | S6-CH10-r1047 blind check: sample 10 of 95, agreement 100.0%, 0 disagreements; PROOF PASS; Q-094 queued
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B04-20261212-1055-13781r.json
+
+## 2026-12-12T10:57:07Z | checkpoint | S6 member check, chapters 01-10: repeat groups only in 07 (1 member) and 09 (18); 19 checked, 0 mismatch after S6-GFIX-09; PROOF PASS
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B04-20261212-1057-13781r.json
