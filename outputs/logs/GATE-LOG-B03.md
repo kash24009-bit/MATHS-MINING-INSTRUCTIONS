@@ -383,3 +383,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: MAT-VAULT-B03-20261212-0643-11039r.json
+
+## 2026-12-12T06:49:52Z | checkpoint | S5 2025-6563 quarantined: 65/6/3 scheme pays 3 marks for 2-mark Q23 (queued)
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B03-20261212-0649-11039r.json
