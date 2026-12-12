@@ -155,3 +155,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-12T10:57:07Z | checkpoint | S6 member check, chapters 01-10: repeat groups only in 07 (1 member) and 09 (18); 19 checked, 0 mismatch after S6-GFIX-09; PROOF PASS
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B04-20261212-1057-13781r.json
+
+## 2026-12-12T11:02:49Z | S6-CH11-r1057 | OTHER | GATE PASS
+- part files: CLASSIFY 187
+- merged 187 row(s) into j/CLASSIFY.csv · now 1991
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B04-20261212-1102-13985r.json
