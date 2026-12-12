@@ -1,0 +1,8 @@
+instance_id,code,confidence,reason
+2025-6573-Q34,MA-09-011,M,"Linear chain with a given condition: ""dx/dy + cot y . x = cos y, which is a linear order differential equation"", ""I.F. = e^(int cot y dy) = sin y"", ""x(sin y) = int cos y . sin y dy"", then ""For x = 0, y = 0, C = 0"" and the particular solution; M only because MA-09-011's skeleton names the dy/dx + Py = Q form while this row is linear in x."
+2025-65B-Q28A,MA-09-006,H,"Separable with a given condition: ""dy/dx = (1 + x^2)(1 + y^2)"", ""int dy/(1 + y^2) = int (1 + x^2) dx => tan^-1 y = x + x^3/3 + C"", then ""y = 1 when x = 0 => C = pi/4"" and the particular solution."
+2025C-65S1-Q29A,MA-09-005,H,"Linear, general solution only: ""dy/dx - (1/x) . y = 2x"", ""I.F. = e^(-int (1/x) dx) = 1/x"", ""y . (1/x) = int 2x . (1/x) dx"", ""y = 2x^2 + Cx""; no condition is used."
+2026-6513-Q30B,MA-09-006,H,"Separable with a given condition: ""dy/(1 + y^2) = -e^x/(1 + e^(2x)) dx"", integrated via e^x = t to ""tan^-1 y + tan^-1(e^x) = C"", then ""When x = 1, y = 0 => C = tan^-1(e)"" and the particular solution."
+2026-6521-Q29B,MA-09-005,H,"Linear in x, general solution only: ""dx/dy + (1/(y log y)) * x = 2/(y^2 log y)"", ""I.F. = ... = log y"", ""x * log y = int (2/y^2) dy"", ""x log y = -2/y + C""; MA-09-005 allows dx/dy + Px = Q."
+2026-6531-Q29B,MA-09-006,H,"Separable with a given condition: ""int e^y/(2 - e^y) dy = int 1/(x + 1) dx"", substitution ""2 - e^y = t"" giving ""(x + 1)(2 - e^y) = c"", then ""Put x = y = 0; c = 1"" and the particular solution."
+2026C-65B7-Q30B,MA-09-006,H,"Separable with a given condition: ""y/(1 + y^2) dy = x/(1 + x^2) dx"", ""Integrating both sides (1/2) log(1 + y^2) = (1/2) log(1 + x^2) + log C"", then ""as y(1) = 0 ... C^2 = 1/2"" and the particular solution."

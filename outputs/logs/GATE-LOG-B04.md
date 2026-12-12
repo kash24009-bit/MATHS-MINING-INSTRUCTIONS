@@ -136,3 +136,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: MAT-VAULT-B04-20261212-1046-13523r.json
+
+## 2026-12-12T10:47:15Z | checkpoint | S6-GFIX-09: 7 wrong-group rows re-decided (23 ERRATA); blind 7 of 7, agreement 100.0%; PROOF PASS
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B04-20261212-1047-13523r.json
