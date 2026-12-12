@@ -29,3 +29,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: MAT-VAULT-B04-20261212-0951-11813r.json
+
+## 2026-12-12T09:55:45Z | S6-CH01-r0951 | OTHER | GATE PASS
+- part files: CLASSIFY 180
+- merged 180 row(s) into j/CLASSIFY.csv · now 242
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B04-20261212-0955-12008r.json
