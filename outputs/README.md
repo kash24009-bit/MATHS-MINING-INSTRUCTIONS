@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-12T05:29:57Z · batch B03.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-12T05:38:11Z · batch B03.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B03-20261212-0529-10199r.json](vault/MAT-VAULT-B03-20261212-0529-10199r.json) · 10199 rows in all
+- Newest vault: [MAT-VAULT-B03-20261212-0538-10337r.json](vault/MAT-VAULT-B03-20261212-0538-10337r.json) · 10337 rows in all
 - Checks: 16/16 pass
 
 Status - batch 3 · 2390 question rows saved · years closed: none yet
@@ -10,18 +10,18 @@ Status - batch 3 · 2390 question rows saved · years closed: none yet
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
-- 2025: 3 file(s) fully mined
+- 2025: 4 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 S5 scheme 65/2/1 (XII_MS 041_65-2-1 Mathematics 2024-25.pdf)
 - Y2025 S5 scheme 65/2/2 (XII_MS 041_65-2-2 Mathematics 2024-25.pdf)
 - Y2025 S5 scheme 65/2/3 (XII_MS 041_65-2-3 Mathematics 2024-25.pdf)
 - Y2025 S5 scheme 65/4/1 (XII_MS 041_65-4-1 Mathematics 2024-25.pdf)
 - Y2025 S5 scheme 65/4/2 (XII_MS 041_65-4-2 Mathematics 2024-25.pdf)
-- 21 received file(s) waiting to be mined.
+- Y2025 S5 scheme 65/4/3 (XII_MS 041_65-4-3 Mathematics 2024-25.pdf)
+- 20 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -32,7 +32,7 @@ Optional (yours)
 | 2025-6511 | 65/1/1 | MAIN | 56 | 56 | 0 | 14 | 138 | 126 |
 | 2025-6512 | 65/1/2 | MAIN | 55 | 14 | 41 | 14 | 112 | 34 |
 | 2025-6513 | 65/1/3 | MAIN | 55 | 13 | 42 | 14 | 110 | 29 |
-| 2025-6521 | 65/2/1 | MAIN | 53 | 53 | 0 | 16 | 100 | 0 |
+| 2025-6521 | 65/2/1 | MAIN | 53 | 53 | 0 | 16 | 126 | 111 |
 | 2025-6522 | 65/2/2 | MAIN | 53 | 12 | 41 | 16 | 101 | 0 |
 | 2025-6523 | 65/2/3 | MAIN | 53 | 12 | 41 | 16 | 101 | 0 |
 | 2025-6541 | 65/4/1 | MAIN | 55 | 55 | 0 | 7 | 87 | 0 |
