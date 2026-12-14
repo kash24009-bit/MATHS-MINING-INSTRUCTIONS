@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T07:23:20Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T07:29:46Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-0723-17199r.json](vault/MAT-VAULT-B05-20261214-0723-17199r.json) · 17199 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-0729-17365r.json](vault/MAT-VAULT-B05-20261214-0729-17365r.json) · 17365 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 3226 question rows saved · years closed: none yet
+Status - batch 5 · 3278 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,12 +16,12 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2024 S4 siblings 65/S: 2024C-65S2, 2024C-65S3
+- Y2024 S4 siblings 65/S: 2024C-65S2 done (B05: 52 rows = 38 shuffle + 14 new; 11 figures, 98 formulae; check-paper PASS 38/38, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2024C-65S3
 - Y2024 S4 visually-impaired papers (compared with every series): 2024-65B
 - Y2024 S5 scheme 65/1/1 (MS XII MATH-65-1-1-2024.pdf)
 - Y2024 S5 scheme 65/1/2 (MS XII MATH-65-1-2-2024.pdf)
 - Y2024 S5 scheme 65/1/3 (MS XII MATH-65-1-3-2024.pdf)
-- 24 received file(s) waiting to be mined.
+- 23 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -45,6 +45,7 @@ Optional (yours)
 | 2024-6552 | 65/5/2 | MAIN | 52 | 13 | 39 | 6 | 100 | 0 |
 | 2024-6553 | 65/5/3 | MAIN | 52 | 13 | 39 | 6 | 99 | 0 |
 | 2024C-65S1 | 65/S/1 | COMPT | 52 | 52 | 0 | 11 | 96 | 0 |
+| 2024C-65S2 | 65/S/2 | COMPT | 52 | 14 | 38 | 11 | 98 | 0 |
 | 2025-6511 | 65/1/1 | MAIN | 56 | 56 | 0 | 14 | 138 | 126 |
 | 2025-6512 | 65/1/2 | MAIN | 55 | 14 | 41 | 14 | 112 | 34 |
 | 2025-6513 | 65/1/3 | MAIN | 55 | 13 | 42 | 14 | 110 | 29 |
