@@ -734,3 +734,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-14T11:45:06Z | checkpoint | Instructor I-1 (3 years): mining_instructor.py edition 2026-12-14 applies ERRATA (MB5-8); analyse+check PASS 11/11; notes updated; teacher edition rebuilt for 3 years (CH10 split at cap); check_teacher.py PASS
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B05-20261214-1145-20310r.json
+
+## 2026-12-14T11:46:29Z | checkpoint | S6 2024 proofs for S6-GFIX-13, S6-REVIEW-2024-2B and -3B (s6_extra_proof_2024.py) PASS
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B05-20261214-1146-20310r.json

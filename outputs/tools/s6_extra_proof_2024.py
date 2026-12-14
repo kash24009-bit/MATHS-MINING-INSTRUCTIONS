@@ -108,6 +108,41 @@ def main():
         checks.append((f"{to} name now '{reg.get(to, {}).get('name')}' ({u}B)", reg.get(to, {}).get("name") == newname))
         write(u, f"Review by MAT-10 §9 step 1: one merge ({frm} into {to}), no split, no re-code; {u}B widened {to}'s name and asks to hold the merged rows ({u}__DECISIONS.md).", checks)
 
+    # S6-GFIX-13: applies the CH13 blind ruling (FIX) to 2024-6511-Q11 and its shuffles
+    adj = [a for a in rd(os.path.join(D, "S6-CH13-r1116__ADJUDICATE.csv")) if a.get("ruling", list(a.values())[3]) == "FIX"]
+    e13 = rd(os.path.join(DONE, "S6-GFIX-13-OTHER", "S6-GFIX-13__ERRATA.csv"))
+    dec13 = rd(os.path.join(DONE, "S6-GFIX-13-OTHER", "S6-GFIX-13__DECISIONS.csv"))
+    checks = []
+    for a in adj:
+        vals = list(a.values())
+        i, final = vals[0], vals[4]
+        checks.append((f"S6-CH13-r1116 ruling FIX on {i}: final {final}; S6-GFIX-13 decided "
+                       f"{next((d['code'] for d in dec13 if d['instance_id'] == i), '-')}; vault now {now(i)}",
+                       now(i) == canon(final) and any(d["instance_id"] == i and canon(d["code"]) == canon(final) for d in dec13)))
+    for x in e13:
+        i = x["row_id"]
+        checks.append((f"{x['errata_id']}: {i} {x['field']} {x['old']} -> {x['new']}; vault now {cls.get(i, {}).get(x['field'], '')}",
+                       x["errata_id"] in eids and cls.get(i, {}).get(x["field"]) == x["new"]))
+    sh = [x["row_id"] for x in e13 if x["field"] == "code" and ins[x["row_id"]]["rel"] == "shuffle"]
+    checks.append((f"shuffles carried with their origin: {len(sh)}", all(now(i) == now(ins[i]["rel_to"]) for i in sh)))
+    write("S6-GFIX-13", "Correction unit for the one blind-check disagreement of S6-CH13-r1116 ruled FIX (its ruling and blind reading are in that unit's proof); it writes the ruled code to the row and its shuffles.", checks)
+
+    # S6-REVIEW-2024-2B and -3B: registry name and asks widened, no row changed
+    for u, code in (("S6-REVIEW-2024-2B", "MA-09-018"), ("S6-REVIEW-2024-3B", "MA-13-013")):
+        new = rd(os.path.join(DONE, f"{u}-OTHER", f"{u}__REGISTRY.csv"))
+        before = rd(os.path.join(DONE, f"{u}-OTHER", f"{u}__REGISTRY-BEFORE.csv"))
+        c = rd(os.path.join(DONE, f"{u}-OTHER", f"{u}__CLASSIFY.csv"))
+        r = reg.get(code, {})
+        nb = next((b for b in before if b["code"] == code), {})
+        nn = next((b for b in new if b["code"] == code), {})
+        eu = [e for e in errata if u in (e.get("reason", "") + e.get("evidence", ""))]
+        checks = [(f"{code} name was '{nb.get('name')}', now '{r.get('name')}'", r.get("name") == nn.get("name") and nb.get("name") != nn.get("name")),
+                  (f"{code} asks now as the unit wrote it ({len(nn.get('asks_you_to', '').split())} words, starts 'Asks you to')",
+                   r.get("asks_you_to") == nn.get("asks_you_to") and nn.get("asks_you_to", "").startswith("Asks you to")),
+                  (f"{code} status {r.get('status')}", r.get("status") == "VERIFIED"),
+                  (f"CLASSIFY rows written: {len(c)}; ERRATA rows citing {u}: {len(eu)}", len(c) == 0 and not eu)]
+        write(u, f"Registry-only unit after {u[:-1]}'s merge: widens {code}'s name and asks to hold the merged rows; no row changes, so no blind sample.", checks)
+
 
 if __name__ == "__main__":
     main()
