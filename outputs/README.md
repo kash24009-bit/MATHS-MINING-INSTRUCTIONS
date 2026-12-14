@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T06:27:51Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T06:33:45Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-0627-15709r.json](vault/MAT-VAULT-B05-20261214-0627-15709r.json) · 15709 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-0633-15876r.json](vault/MAT-VAULT-B05-20261214-0633-15876r.json) · 15876 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 2755 question rows saved · years closed: none yet
+Status - batch 5 · 2807 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,12 +16,12 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2024 S4 siblings 65/1: 2024-6512 done (B05: 52 rows = 39 shuffle + 13 new; 13 figures, 97 formulae; check-paper PASS 38/38, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2024-6513
 - Y2024 S4 siblings 65/2: 2024-6522, 2024-6523
 - Y2024 S4 siblings 65/3: 2024-6532, 2024-6533
 - Y2024 S4 siblings 65/4: 2024-6542, 2024-6543
 - Y2024 S4 siblings 65/5: 2024-6552, 2024-6553
-- 33 received file(s) waiting to be mined.
+- Y2024 S4 siblings 65/S: 2024C-65S2, 2024C-65S3
+- 32 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -31,6 +31,7 @@ Optional (yours)
 |---|---|---|---|---|---|---|---|---|
 | 2024-6511 | 65/1/1 | MAIN | 52 | 52 | 0 | 13 | 96 | 0 |
 | 2024-6512 | 65/1/2 | MAIN | 52 | 13 | 39 | 13 | 97 | 0 |
+| 2024-6513 | 65/1/3 | MAIN | 52 | 13 | 39 | 13 | 97 | 0 |
 | 2024-6521 | 65/2/1 | MAIN | 52 | 52 | 0 | 16 | 93 | 0 |
 | 2024-6531 | 65/3/1 | MAIN | 52 | 52 | 0 | 14 | 91 | 0 |
 | 2024-6541 | 65/4/1 | MAIN | 53 | 53 | 0 | 14 | 91 | 0 |
