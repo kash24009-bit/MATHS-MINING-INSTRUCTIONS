@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""mat_final_check.py - the final proof of her plan of 2026-12-12 (step G1). Reads only; prints PASS or FAIL per line.
+"""mat_final_check.py - the final proof of her plan of 2026-12-12 (step G1); extended to 2024 by her plan of 2026-12-14 (step E). Reads only; prints PASS or FAIL per line.
 
 Inputs: the vault (through the kit, so ERRATA apply), outputs/instructor/MAT (the E files), outputs/instructor/MAT/teacher
 (the F files), outputs/logs/s6check and outputs/logs/doublecheck/B04. Exit 0 only when every line passes.
@@ -14,7 +14,12 @@ R = "/home/user/maths-mining-instructions/outputs"
 E = os.path.join(R, "instructor", "MAT")
 T = os.path.join(E, "teacher")
 S6 = os.path.join(R, "logs", "s6check")
-RUN_SHA_AT_ANALYSE = "c35ea43e3af0786fb23fdbbd0513246576a4cc39a80c53abf853ffbf9ed833e0"  # sha256 of INSTRUCTOR-RUN.json right after analyse (14 Dec)
+RUN_SHA_AT_ANALYSE = "a16ebc3ee99056a5cddabf8b0bdf7a7263add0d26b3530027c2f1938940a112e"  # sha256 of INSTRUCTOR-RUN.json right after the 3-year analyse (14 Dec, commit df9732d)
+
+# the B04 units (2025 and 2026 rows); their part files are not in this session's work/done, so they are named here
+UNITS_B04 = ["S6-B0-PILOT", "S6-FOLLOW-2025", "S6-CH01-r0951", "S6-CH02-r0958", "S6-CH03-r1002", "S6-CH04-r1008", "S6-CH05-r1013",
+             "S6-CH06-r1020", "S6-CH07-r1026", "S6-CH08-r1035", "S6-CH09-r1040", "S6-GFIX-09", "S6-CH10-r1047", "S6-CH11-r1057",
+             "S6-CH12-r1103", "S6-CH13-r0420", "S6-MEMBERS-01-10", "S6-MEMBERS-11-13", "S6-REVIEW-1", "S6-REVIEW-2", "S6-REVIEW-3"]
 
 results = []
 
@@ -44,6 +49,7 @@ def main():
     canon, reg = K.canon_map(V)
     code_of = {r["instance_id"]: canon(r["code"]) for r in K.table(V, "j/CLASSIFY.csv") if r["code"]}
     board = [r for r in inst if r["exam"] in ("MAIN", "COMPT") and r.get("vi_alt", "") != "y"]
+    NY = len({r["year"] for r in board})
     refs = {}
     for r in board:
         refs.setdefault(ref(r), set()).add(code_of.get(r["instance_id"], ""))
@@ -95,8 +101,8 @@ def main():
         if not t:
             continue
         ny = int(t["n_years"] or 0)
-        want = f"asked in {ny} of 2 years" if ny else "not yet on a board paper (0 of 2 years"
-        if want not in ln or f" · {t['difficulty']} · " not in ln or fn != f"CH{t['chapter']}.md":
+        want = f"asked in {ny} of {NY} years" if ny else f"not yet on a board paper (0 of {NY} years"
+        if want not in ln or f" · {t['difficulty']} · " not in ln or not re.fullmatch(rf"CH{t['chapter']}(-\d+)?\.md", fn):
             mism.append(c)
         if (t["keep_return"] == "Return") != ("returned for now" in ln):
             mism.append(c + " tier")
@@ -114,13 +120,14 @@ def main():
     def rep_n(label):
         m = re.search(r"^\| " + re.escape(label) + r" \| (\d+) \|$", rep, re.M)
         return int(m.group(1)) if m else None
-    want = {"kept": rep_n("Keep - Possible"), "returned": rep_n("Return"), "Asked in both board years": rep_n("Every year"),
-            "Asked in one year": rep_n("Once"), "Only on the 2027 sample paper": rep_n("Sample paper only"),
+    want = {"Core": rep_n("Keep - Core"), "Likely": rep_n("Keep - Likely"), "Possible": rep_n("Keep - Possible"),
+            "returned": rep_n("Return"), "every year": rep_n("Every year"), "most years": rep_n("Most years"),
+            "one year": rep_n("Once"), "sample paper only": rep_n("Sample paper only"),
             "Easy": rep_n("Easy"), "Medium": rep_n("Medium"), "Hard": rep_n("Hard")}
-    got = {"kept": re.search(r"; (\d+) kept", ov), "returned": re.search(r"(\d+) returned for now", ov),
-           "Asked in both board years": re.search(r"Asked in both board years: (\d+)", ov),
-           "Asked in one year": re.search(r"Asked in one year: (\d+)", ov),
-           "Only on the 2027 sample paper": re.search(r"Only on the 2027 sample paper: (\d+)", ov),
+    got = {"Core": re.search(r"Kept: Core (\d+)", ov), "Likely": re.search(r"Likely (\d+)", ov),
+           "Possible": re.search(r"Possible (\d+)", ov), "returned": re.search(r"Returned for now: (\d+)", ov),
+           "every year": re.search(r"Asked in every board year: (\d+)", ov), "most years": re.search(r"In most years: (\d+)", ov),
+           "one year": re.search(r"In one year: (\d+)", ov), "sample paper only": re.search(r"Only on the 2027 sample paper: (\d+)", ov),
            "Easy": re.search(r"Easy (\d+)", ov), "Medium": re.search(r"Medium (\d+)", ov), "Hard": re.search(r"Hard (\d+)", ov)}
     diff = [k for k in want if want[k] is None or not got[k] or int(got[k].group(1)) != want[k]]
     line(not diff, f"the overview's sort counts equal INSTRUCTOR-REPORT.md's tables ({len(want) - len(diff)} of {len(want)} equal{': differ ' + ', '.join(diff) if diff else ''})")
@@ -136,7 +143,8 @@ def main():
         if b >= cap:
             caps.append(f"{os.path.basename(f)} {b}")
     nch = len(glob.glob(os.path.join(T, "CH*.md")))
-    line(not caps and nch == len(by_ch), f"size caps met: {nch} chapter files under 25 KB (largest {max(os.path.getsize(f) for f in glob.glob(os.path.join(T, 'CH*.md')))} bytes), overview under 10 KB ({os.path.getsize(os.path.join(T, 'MATHS-2027-OVERVIEW.md'))} bytes){'; over: ' + ', '.join(caps) if caps else ''}")
+    chs = {re.match(r"CH(\d\d)", os.path.basename(f)).group(1) for f in glob.glob(os.path.join(T, "CH*.md"))}
+    line(not caps and chs == set(by_ch), f"size caps met: {nch} chapter files for {len(chs)} chapters, each under 25 KB (largest {max(os.path.getsize(f) for f in glob.glob(os.path.join(T, 'CH*.md')))} bytes), overview under 10 KB ({os.path.getsize(os.path.join(T, 'MATHS-2027-OVERVIEW.md'))} bytes){'; over: ' + ', '.join(caps) if caps else ''}")
 
     # 4 · RUN.json fingerprints unchanged
     run_p = os.path.join(E, "INSTRUCTOR-RUN.json")
@@ -150,7 +158,7 @@ def main():
 
     # 5 · every S6 unit has its __PROOF.md, and it passes
     units = sorted({os.path.basename(d)[:-len("-OTHER")] for d in glob.glob(os.path.join(V, "work", "done", "S6-*-OTHER"))}
-                   | {"S6-B0-PILOT", "S6-MEMBERS-01-10", "S6-MEMBERS-11-13", "S6-REVIEW-1"})
+                   | set(UNITS_B04) | {"S6-MEMBERS-2024", "S6-REVIEW-2024-1"})
     noproof, failproof = [], []
     for u in units:
         p = os.path.join(S6, f"{u}__PROOF.md")
@@ -170,6 +178,30 @@ def main():
     ticked = bool(re.search(r"^- \[x\] Y2025 S5 scheme 65/6/3", prog, re.M))
     line(len(yc) >= 3 and os.path.exists(rpt) and ticked,
          f"the 65/6/3 mini check is saved ({len(yc)} files in logs/doublecheck/B04, report {'present' if os.path.exists(rpt) else 'MISSING'}, PROGRESS line {'ticked' if ticked else 'OPEN'})")
+
+    # 8 · 2024: papers, schemes, year check, Instructor check, teacher recount
+    prog_lines = [l for l in prog.splitlines() if l.startswith("- [") and " Y2024 " in l]
+    p24 = sorted({r["paper_id"] for r in inst if r["year"] == "2024" and r["exam"] in ("MAIN", "COMPT")})
+    pass24 = [p for p in p24 if any(re.search(re.escape(p) + r" done \([^)]*check-paper PASS 38/38, 80/80", l) for l in prog_lines)]
+    line(bool(p24) and len(pass24) == len(p24), f"2024: every paper saved with check-paper PASS 38/38, 80/80 ({len(pass24)} of {len(p24)} papers)")
+    sch = [l for l in prog_lines if " S5 scheme " in l]
+    sch_open = [re.search(r"S5 scheme (\S+)", l).group(1) for l in sch if l.startswith("- [ ]")]
+    codes24 = {r["paper_code"] for r in inst if r["year"] == "2024"}
+    no_paper = [c for c in sch_open if c not in codes24]
+    line(len(no_paper) == len(sch_open), f"2024: {len(sch) - len(sch_open)} of {len(sch)} schemes saved; open {len(sch_open)}, each with no question paper in the vault ({', '.join(sch_open) or 'none'})")
+    yc_rpt = os.path.join(R, "reports", "MAT-YEARCHECK-2024.md")
+    yc_tick = any(l.startswith("- [x] Y2024 YC") for l in prog_lines)
+    yc_txt = open(yc_rpt, encoding="utf-8").read() if os.path.exists(yc_rpt) else ""
+    yc_n = re.search(r"values compared: (\d+); mismatches: (\d+)", yc_txt)
+    yc_r = re.search(r"real errors found and fixed: (\d+)", yc_txt)
+    line(yc_tick and bool(yc_n) and bool(yc_r), f"2024 year check saved and ticked (values compared {yc_n.group(1) if yc_n else '?'}, mismatches {yc_n.group(2) if yc_n else '?'}, real errors fixed {yc_r.group(1) if yc_r else '?'})")
+    s6t = all(any(l.startswith("- [x] Y2024 " + k) for l in prog_lines) for k in ("S6", "S7"))
+    line(s6t, "2024 S6 sorting and S7 derive ticked in PROGRESS")
+    mi = subprocess.run([sys.executable, "/mnt/project/mining_instructor.py", "check"], capture_output=True, text=True, cwd=os.path.join(R, "..")).stdout
+    mi_pass = len(re.findall(r"^PASS \d+", mi, re.M)); mi_all = len(re.findall(r"^(?:PASS|FAIL) \d+", mi, re.M))
+    line("CHECK PASS" in mi and mi_pass == mi_all, f"mining_instructor.py check: {mi_pass} of {mi_all} lines pass")
+    tc = subprocess.run([sys.executable, os.path.join(R, "tools", "check_teacher.py")], capture_output=True, text=True).stdout
+    line("TEACHER PROOF PASS" in tc, f"check_teacher.py recount: {len(re.findall(r'^PASS ', tc, re.M))} of {len(re.findall(r'^(?:PASS|FAIL) ', tc, re.M))} lines pass")
 
     # 7 · the vault validates and the S6 coverage is complete
     v = subprocess.run([sys.executable, "/home/claude/pyqkit.py", "validate", V], capture_output=True, text=True).stdout

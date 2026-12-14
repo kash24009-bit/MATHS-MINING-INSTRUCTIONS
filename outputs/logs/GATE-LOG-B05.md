@@ -738,3 +738,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-14T11:46:29Z | checkpoint | S6 2024 proofs for S6-GFIX-13, S6-REVIEW-2024-2B and -3B (s6_extra_proof_2024.py) PASS
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B05-20261214-1146-20310r.json
+
+## 2026-12-14T11:48:26Z | checkpoint | E: mat_final_check.py extended to 2024 (22/22 PASS); MAT-S6-VERIFICATION.md with the 2024 units and totals rows
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B05-20261214-1148-20310r.json
