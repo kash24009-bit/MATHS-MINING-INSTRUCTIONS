@@ -1,0 +1,2 @@
+instance_id,code,confidence,reason
+2024-6511-Q32A,MA-04-030,H,"Find A^-1 through determinant and adjoint, then solve the given system whose coefficient matrix is A itself (not its transpose) as X = A^-1 B; same lines as MA-04-030: |A| non-zero, adjoint, inverse, AX = B and values."
