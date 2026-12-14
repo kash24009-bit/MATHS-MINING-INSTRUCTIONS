@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T08:59:50Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T09:02:42Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-0859-18626r.json](vault/MAT-VAULT-B05-20261214-0859-18626r.json) · 18626 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-0902-18635r.json](vault/MAT-VAULT-B05-20261214-0902-18635r.json) · 18635 rows in all
 - Checks: 16/16 pass
 
 Status - batch 5 · 3384 question rows saved · years closed: none yet
@@ -37,7 +37,7 @@ Optional (yours)
 | 2024-6522 | 65/2/2 | MAIN | 52 | 14 | 38 | 16 | 102 | 40 |
 | 2024-6523 | 65/2/3 | MAIN | 52 | 14 | 38 | 16 | 102 | 34 |
 | 2024-6531 | 65/3/1 | MAIN | 52 | 52 | 0 | 14 | 123 | 124 |
-| 2024-6532 | 65/3/2 | MAIN | 52 | 11 | 41 | 14 | 97 | 27 |
+| 2024-6532 | 65/3/2 | MAIN | 52 | 11 | 41 | 14 | 98 | 34 |
 | 2024-6533 | 65/3/3 | MAIN | 52 | 11 | 41 | 14 | 98 | 29 |
 | 2024-6541 | 65/4/1 | MAIN | 53 | 53 | 0 | 14 | 121 | 117 |
 | 2024-6542 | 65/4/2 | MAIN | 53 | 13 | 40 | 14 | 101 | 23 |
