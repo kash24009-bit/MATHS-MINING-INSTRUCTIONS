@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6511-Q13,MA-05-027,H,"Chain rule MCQ: derivative of sin(x^2), a function of a function, evaluated at a point; the key alone carries the mark."
+2024-6513-Q22B,MA-05-007,H,"Implicit differentiation: both sides of x^(1/3)+y^(1/3)=1 differentiated and dy/dx solved (1 1/2), then its value at the point (1/2)."
+2024-6522-Q25A,MA-05-004,H,"Differentiability at a point: |cos x| rewritten piecewise, left-hand and right-hand derivatives from their limits, conclusion from comparing them."
+2024-6533-Q02,MA-05-038,M,"Second order derivative MCQ: d^2y/dx^2 of y = sin^-1 x written in terms of y; the demand is the second derivative, not the first-derivative inverse trig MCQ (MA-05-029)."
+2024-6541-Q07,MA-05-019,H,"Continuity MCQ: k equal to the limit at 0 of (sqrt(4+x)-2)/x, found by rationalising; the key alone carries the mark."
+2024-6541-Q22B,MA-05-037,M,"Logarithms of both sides of x^y = e^(x-y) taken, then differentiated to the stated dy/dx; the scheme solves for y explicitly before a quotient rule instead of differentiating implicitly, so the chain differs slightly from the skeleton."
+2024C-65S1-Q06,MA-05-027,H,"Chain rule MCQ: derivative of log sqrt(sec sqrt(x)), a composite of several layers, evaluated at a point; key only."
+2024C-65S2-Q07,MA-05-046,H,"Parametric MCQ: dy/dx for x = at^2, y = 2at as the ratio of the parameter derivatives; key only."

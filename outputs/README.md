@@ -1,21 +1,24 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T04:52:50Z · batch B04.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T11:48:26Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B04-20261214-0452-14434r.json](vault/MAT-VAULT-B04-20261214-0452-14434r.json) · 14434 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-1148-20310r.json](vault/MAT-VAULT-B05-20261214-1148-20310r.json) · 20310 rows in all
 - Checks: 16/16 pass
 
-Status - batch 4 · 2390 question rows saved · years closed: none yet
+Status - batch 5 · 3384 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
+- 2024: 19 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 1 received file(s) waiting to be mined.
+- Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
+- Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 2 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -23,6 +26,25 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
+| 2024-6511 | 65/1/1 | MAIN | 52 | 52 | 0 | 13 | 127 | 121 |
+| 2024-6512 | 65/1/2 | MAIN | 52 | 13 | 39 | 13 | 105 | 38 |
+| 2024-6513 | 65/1/3 | MAIN | 52 | 13 | 39 | 13 | 105 | 41 |
+| 2024-6521 | 65/2/1 | MAIN | 52 | 52 | 0 | 16 | 125 | 122 |
+| 2024-6522 | 65/2/2 | MAIN | 52 | 14 | 38 | 16 | 102 | 40 |
+| 2024-6523 | 65/2/3 | MAIN | 52 | 14 | 38 | 16 | 102 | 34 |
+| 2024-6531 | 65/3/1 | MAIN | 52 | 52 | 0 | 14 | 123 | 124 |
+| 2024-6532 | 65/3/2 | MAIN | 52 | 11 | 41 | 14 | 98 | 34 |
+| 2024-6533 | 65/3/3 | MAIN | 52 | 11 | 41 | 14 | 98 | 29 |
+| 2024-6541 | 65/4/1 | MAIN | 53 | 53 | 0 | 14 | 121 | 117 |
+| 2024-6542 | 65/4/2 | MAIN | 53 | 13 | 40 | 14 | 101 | 23 |
+| 2024-6543 | 65/4/3 | MAIN | 54 | 14 | 40 | 15 | 106 | 27 |
+| 2024-6551 | 65/5/1 | MAIN | 52 | 52 | 0 | 6 | 131 | 110 |
+| 2024-6552 | 65/5/2 | MAIN | 52 | 13 | 39 | 6 | 107 | 30 |
+| 2024-6553 | 65/5/3 | MAIN | 52 | 13 | 39 | 6 | 105 | 25 |
+| 2024-65B | 65/B | MAIN | 54 | 54 | 0 | 0 | 131 | 114 |
+| 2024C-65S1 | 65/S/1 | COMPT | 52 | 52 | 0 | 11 | 128 | 106 |
+| 2024C-65S2 | 65/S/2 | COMPT | 52 | 14 | 38 | 11 | 106 | 29 |
+| 2024C-65S3 | 65/S/3 | COMPT | 52 | 14 | 38 | 11 | 105 | 28 |
 | 2025-6511 | 65/1/1 | MAIN | 56 | 56 | 0 | 14 | 138 | 126 |
 | 2025-6512 | 65/1/2 | MAIN | 55 | 14 | 41 | 14 | 112 | 34 |
 | 2025-6513 | 65/1/3 | MAIN | 55 | 13 | 42 | 14 | 110 | 29 |
@@ -70,8 +92,10 @@ Optional (yours)
 
 ## Reports
 - [MAT-S6-VERIFICATION.md](reports/MAT-S6-VERIFICATION.md)
+- [MAT-YEAR-2024.xlsx](reports/MAT-YEAR-2024.xlsx)
 - [MAT-YEAR-2025.xlsx](reports/MAT-YEAR-2025.xlsx)
 - [MAT-YEAR-2026.xlsx](reports/MAT-YEAR-2026.xlsx)
+- [MAT-YEARCHECK-2024.md](reports/MAT-YEARCHECK-2024.md)
 - [MAT-YEARCHECK-2025-2025-6563.md](reports/MAT-YEARCHECK-2025-2025-6563.md)
 - [MAT-YEARCHECK-2025.md](reports/MAT-YEARCHECK-2025.md)
 - [MAT-YEARCHECK-2026.md](reports/MAT-YEARCHECK-2026.md)
@@ -83,3 +107,4 @@ Optional (yours)
 - [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)
 - [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
 - [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
+- [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)

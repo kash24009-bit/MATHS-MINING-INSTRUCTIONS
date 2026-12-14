@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6512-Q18,MA-07-019,H,MCQ asking for an unknown upper limit that makes a definite integral take a given value; the evaluate-or-find-unknown definite integral MCQ skeleton.
+2024-6513-Q34A,MA-07-025,H,"Substitution cos x = t turns the integrand into a rational function with a repeated linear factor, split by partial fractions and integrated, then returned to x; the substitute-then-partial-fractions skeleton."
+2024-6522-Q22,MA-07-007,M,"Substitution x^3 = t with its differential gives the special standard form 1/(t^2 + a^2), integrated to an inverse tangent; the special-forms skeleton, here evaluated between limits rather than with a constant."
+2024-6523-Q12,MA-07-016,H,MCQ where sqrt(1 + sin 2x) is simplified by identities to sin x + cos x on the given interval and integrated by standard results.
+2024-6541-Q28,MA-07-008,H,"Linear numerator over the square root of a quadratic: numerator written as A times the derivative of the quadratic plus B, one part by substitution, the other by completing the square."
+2024C-65S1-Q11,MA-07-020,H,"MCQ where x^3 cos^2 x is odd over a symmetric interval, so the property gives zero."
+2024C-65S1-Q12,MA-07-018,H,"MCQ where the integrand is e^x times f + f' with f = 1/(x - 1)^2, recognised as the derivative of e^x f."
+2024C-65S2-Q11,MA-07-012,M,"MCQ where e^(3 log x) simplifies to x^3 and the integral x^3/(x^4 + 1) is done by the substitution t = x^4 + 1 to a logarithm; substitution MCQ, though the log-law step also touches MA-07-016."

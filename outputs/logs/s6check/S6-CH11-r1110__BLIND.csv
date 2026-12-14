@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6511-Q09,MA-11-015,H,MCQ using that the squares of the direction cosines add to one: 3k^2 three times equals 1 gives k. Fits the unknown-from-squares skeleton.
+2024-6513-Q32,MA-11-034,H,"Mirror image of a line parallel to the mirror line: foot of perpendicular from P on l, mid-point gives the image Q, image line through Q parallel to l. Same lines as the MA-11-034 skeleton."
+2024-6521-Q09,MA-11-016,H,MCQ on the foot of the perpendicular from a point to a coordinate axis (the x-axis).
+2024-6522-Q32,MA-11-031,H,"Unknown p from the scalar product of the directions set to zero, then general points equated, parameters solved, third equation checked and point of intersection: the MA-11-031 chain with the same marks."
+2024-6541-Q15,MA-11-023,H,MCQ: unknown making two Cartesian lines perpendicular after putting them in standard form.
+2024-6541-Q35A,MA-11-011,M,"Distance between parallel lines by the cross product of the join with the common direction over its modulus. The scheme adds the given line in standard form and writing the parallel line through the point, a routine step but marked."
+2024-6541-Q35B,MA-11-032,H,"Direction ratios read, sum of products set to zero gives k, cross product of the two directions gives the required direction, vector equation through the point: exactly the MA-11-032 skeleton."
+2024C-65S1-Q16,MA-11-013,M,"MCQ reading direction ratios (not cosines) from a Cartesian line after putting it in standard form; same standard-form skill as MA-11-013, which names direction cosines."

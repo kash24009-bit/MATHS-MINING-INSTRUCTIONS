@@ -11,10 +11,12 @@ Commands
 
 Paths: --vault /home/claude/vault, --out /mnt/user-data/outputs/instructor/<SUBJECT> (the project's outputs/).
 Edition 2026-12-01 (first edition; tested on the Physics vault B12, 6,978 rows).
+Edition 2026-12-14: tables are read through the kit's pyqkit.table when it is present, so ERRATA apply (a raw read
+missed every code fix of a year not yet closed: found by the Maths teacher edition's recount, B05).
 """
 import argparse, collections, csv, datetime as dt, hashlib, io, itertools, json, os, random, re, statistics, sys
 
-EDITION = "2026-12-01"
+EDITION = "2026-12-14"
 BOARD = ("MAIN", "T1", "T2")             # board papers: what a prediction is about
 SEEN = BOARD + ("COMPT",)                # every paper that counts as "asked before"
 SUBJECTS = {"PH": "Physics (042)", "CH": "Chemistry (043)", "MA": "Mathematics (041)"}
@@ -29,10 +31,33 @@ GUARD = "TOOL OUTPUT - regenerate with mining_instructor.py analyse; never edit 
 
 
 # ---------------------------------------------------------------------------------------------- loading
+_KIT = []
+
+
+def _kit():
+    """The kit's own table reader (pyqkit.table), which applies the vault's ERRATA rows. Until a year is closed its
+    corrections live only as ERRATA rows, so a raw read of l1/ or j/ would miss every fix (edition 2026-12-14)."""
+    if not _KIT:
+        K = None
+        for d in ("/home/claude", os.path.dirname(os.path.abspath(__file__))):
+            if os.path.exists(os.path.join(d, "pyqkit.py")):
+                sys.path.insert(0, d)
+                try:
+                    import pyqkit as K  # noqa: E402
+                except Exception:
+                    K = None
+                break
+        _KIT.append(K)
+    return _KIT[0]
+
+
 def table(v, rel):
     p = os.path.join(v, rel)
     if not os.path.exists(p):
         return []
+    K = _kit()
+    if K is not None and rel != "l1/ERRATA.csv":
+        return [dict(r) for r in K.table(v, rel)]
     with open(p, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
@@ -42,7 +67,7 @@ def sha_file(p):
 
 
 INPUTS = ("l1/INSTANCES.csv", "j/CLASSIFY.csv", "j/REGISTRY.csv", "j/SYLLABUS.csv", "l1/STEP-AWARDS.csv",
-          "l1/BLUEPRINTS.csv")              # STATE.json is left out: every gate checkpoint rewrites its time stamp
+          "l1/BLUEPRINTS.csv", "l1/ERRATA.csv")              # STATE.json is left out: every gate checkpoint rewrites its time stamp
 
 
 def yint(s):

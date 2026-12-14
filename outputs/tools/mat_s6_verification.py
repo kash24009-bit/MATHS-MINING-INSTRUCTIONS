@@ -5,6 +5,8 @@ Reads only outputs/logs/s6check/*__PROOF.md and *__PRECHECK.txt, the committed p
 and the output of mat_final_check.py. Every number is parsed or counted here, never typed.
 """
 import csv, glob, os, re, subprocess, sys
+sys.path.insert(0, "/home/claude")
+import pyqkit as K  # noqa: E402
 
 R = "/home/user/maths-mining-instructions/outputs"
 S6 = os.path.join(R, "logs", "s6check")
@@ -12,6 +14,15 @@ DONE = "/home/claude/vault/work/done"
 ORDER = ["S6-B0-PILOT", "S6-FOLLOW-2025", "S6-CH01-r0951", "S6-CH02-r0958", "S6-CH03-r1002", "S6-CH04-r1008", "S6-CH05-r1013",
          "S6-CH06-r1020", "S6-CH07-r1026", "S6-CH08-r1035", "S6-CH09-r1040", "S6-GFIX-09", "S6-CH10-r1047", "S6-CH11-r1057",
          "S6-CH12-r1103", "S6-CH13-r0420", "S6-MEMBERS-01-10", "S6-MEMBERS-11-13", "S6-REVIEW-1", "S6-REVIEW-2", "S6-REVIEW-3"]
+ORDER_2024 = ["S6-FOLLOW-2024", "S6-CH01-r1031", "S6-CH02-r1037", "S6-CH03-r1040", "S6-CH04-r1043", "S6-GFIX-04", "S6-CH05-r1047",
+              "S6-CH06-r1052", "S6-CH07-r1056", "S6-CH08-r1059", "S6-CH09-r1102", "S6-CH10-r1105", "S6-CH11-r1110", "S6-CH12-r1114",
+              "S6-CH13-r1116", "S6-GFIX-13", "S6-MEMBERS-2024", "S6-GFIX-09B", "S6-REVIEW-2024-1", "S6-REVIEW-2024-2",
+              "S6-REVIEW-2024-2B", "S6-REVIEW-2024-3", "S6-REVIEW-2024-3B"]
+WHAT_2024 = {"S6-FOLLOW-2024": "group follow (members copy the leader)", "S6-GFIX-04": "applies chapter 04's fix to 2024-6511-Q32A",
+             "S6-GFIX-13": "applies chapter 13's blind-check fix", "S6-MEMBERS-2024": "member check, every repeat group with a 2024 row",
+             "S6-GFIX-09B": "applies the member check's fixes", "S6-REVIEW-2024-1": "review, chapters 01-05",
+             "S6-REVIEW-2024-2": "review, chapters 06-10", "S6-REVIEW-2024-2B": "widens MA-09-018's name after the merge",
+             "S6-REVIEW-2024-3": "review, chapters 11-13", "S6-REVIEW-2024-3B": "widens MA-13-013's name after the merge"}
 WHAT = {"S6-B0-PILOT": "step B: the 58 rows sorted at Batch 0", "S6-FOLLOW-2025": "group follow (members copy the leader)",
         "S6-GFIX-09": "re-decided the chapter 09 members", "S6-MEMBERS-01-10": "member check, chapters 01-10",
         "S6-MEMBERS-11-13": "member check, chapters 11-13", "S6-REVIEW-1": "review, chapters 01-05",
@@ -30,10 +41,28 @@ def count_csv(p):
         return sum(1 for _ in csv.DictReader(f))
 
 
-def main():
+def errata_count(u, errata):
+    """ERRATA rows the unit wrote: its committed part file when this session holds it, else the vault's ERRATA rows that
+    name the unit, plus its merge rows ("S6 merge A -> B", the merge named in the unit's proof)."""
+    p = os.path.join(DONE, f"{u}-OTHER", f"{u}__ERRATA.csv")
+    if os.path.exists(p):
+        return count_csv(p)
+    proof = open(os.path.join(S6, f"{u}__PROOF.md"), encoding="utf-8").read() if os.path.exists(os.path.join(S6, f"{u}__PROOF.md")) else ""
+    n = 0
+    for e in errata:
+        r = e.get("reason", "")
+        if re.match(r"S6 pattern sorting " + re.escape(u) + r"[ (]", r):
+            n += 1
+        m = re.match(r"S6 merge (\S+ -> \S+) \(ALIAS\)", r)
+        if m and m.group(1) in proof:
+            n += 1
+    return n
+
+
+def build(order, what, errata):
     rows, tot = [], {"sheet": 0, "decided": 0, "cls": 0, "sample": 0, "agree": 0, "dis": 0, "fix": 0, "err": 0, "mem": 0, "mis": 0,
                      "pass": 0, "lines": 0}
-    for u in ORDER:
+    for u in order:
         p = os.path.join(S6, f"{u}__PROOF.md")
         txt = open(p, encoding="utf-8").read() if os.path.exists(p) else ""
         res = "PASS" if re.search(r"^(?:- )?result: PASS\s*$", txt, re.M | re.I) else "FAIL"
@@ -49,9 +78,12 @@ def main():
         fix = num(r"fixes through ERRATA: (\d+)", txt)
         mem = num(r"^- members checked: (\d+)", txt)
         mis = num(r"^- mismatches: (\d+)", txt)
-        err = count_csv(os.path.join(DONE, f"{u}-OTHER", f"{u}__ERRATA.csv"))
-        if u == "S6-FOLLOW-2025":
-            sheet = decided = cls = str(count_csv(os.path.join(DONE, f"{u}-OTHER", f"{u}__CLASSIFY.csv")))
+        err = errata_count(u, errata)
+        if u.startswith("S6-FOLLOW-"):
+            n = count_csv(os.path.join(DONE, f"{u}-OTHER", f"{u}__CLASSIFY.csv"))
+            if not n:  # part file not in this session: count the rows its proof lists, one table line each
+                n = len(re.findall(r"^\| 20\d\d\S* \| MA-\d\d-\d+ \|", txt, re.M))
+            sheet = decided = cls = str(n)
         for k, v in (("sheet", sheet), ("decided", decided), ("cls", cls), ("sample", sample), ("agree", agree), ("dis", dis),
                      ("fix", fix), ("mem", mem), ("mis", mis)):
             tot[k] += int(v) if v else 0
@@ -59,15 +91,29 @@ def main():
         tot["pass"] += npass
         tot["lines"] += npass + nfail
         agr = f"{agree} of {sample} ({pct})" if sample and agree is not None else "-"
-        rows.append(f"| {u} | {WHAT.get(u, 'chapter ' + u[5:7])} | {sheet or '-'} | {decided or '-'} | {cls or '-'} | {sample or '-'} | {agr} | "
+        rows.append(f"| {u} | {what.get(u, 'chapter ' + u[5:7])} | {sheet or '-'} | {decided or '-'} | {cls or '-'} | {sample or '-'} | {agr} | "
                     f"{dis or ('0' if sample else '-')} | {fix or '0'} | {err} | {(mem + ' / ' + mis) if mem else '-'} | {npass} of {npass + nfail} · {res} |")
+    return rows, tot
+
+
+def total_row(label, n, tot):
     pct = f"{100 * tot['agree'] / tot['sample']:.1f}%" if tot["sample"] else "-"
-    total = (f"| **Totals** | {len(ORDER)} units | {tot['sheet']} | {tot['decided']} | {tot['cls']} | {tot['sample']} | "
-             f"{tot['agree']} of {tot['sample']} ({pct}) | {tot['dis']} | {tot['fix']} | {tot['err']} | {tot['mem']} / {tot['mis']} | "
-             f"{tot['pass']} of {tot['lines']} |")
+    return (f"| **{label}** | {n} units | {tot['sheet']} | {tot['decided']} | {tot['cls']} | {tot['sample']} | "
+            f"{tot['agree']} of {tot['sample']} ({pct}) | {tot['dis']} | {tot['fix']} | {tot['err']} | {tot['mem']} / {tot['mis']} | "
+            f"{tot['pass']} of {tot['lines']} |")
+
+
+def main():
+    errata = K.table("/home/claude/vault", "l1/ERRATA.csv")
+    rows, tot = build(ORDER, WHAT, errata)
+    total = total_row("Totals", len(ORDER), tot)
+    rows24, tot24 = build(ORDER_2024, WHAT_2024, errata)
+    total24 = total_row("Totals 2024", len(ORDER_2024), tot24)
+    both = {k: tot[k] + tot24[k] for k in tot}
+    total_all = total_row("Totals, all sorted years", len(ORDER) + len(ORDER_2024), both)
     cov = subprocess.run([sys.executable, "/mnt/project/mat_s6.py", "coverage"], capture_output=True, text=True, cwd="/home/claude").stdout.rstrip()
     fc = subprocess.run([sys.executable, os.path.join(R, "tools", "mat_final_check.py")], capture_output=True, text=True).stdout.strip()
-    out = ["# MAT-S6-VERIFICATION · Mathematics (041) · S6 pattern sorting, batch B04 (12 and 14 Dec 2026)", "",
+    out = ["# MAT-S6-VERIFICATION · Mathematics (041) · S6 pattern sorting, batches B04 (12 and 14 Dec 2026) and B05 (2024, 14 Dec 2026)", "",
            "Written by outputs/tools/mat_s6_verification.py from the proof files in outputs/logs/s6check and the committed part files. "
            "Each sorted unit got the per-unit check of her plan (step C): the tool and gate checks, coverage, a blind 10% sample "
            "(at least 8; all rows when 8 or fewer) with the fixed seed 20261212, every disagreement ruled by MAT-10's pattern test.", "",
@@ -76,17 +122,27 @@ def main():
            "members checked / mismatches · proof check lines passed.", "",
            "| unit | what | sheet rows | decided | CLASSIFY rows | sample | agreement | disagreements | fixes | ERRATA | members / mismatches | checks |",
            "|---|---|---|---|---|---|---|---|---|---|---|---|"] + rows + [total, "",
+           "## The 2024 units, batch B05 (14 Dec 2026)", "",
+           "Same columns and the same per-unit check. S6-FOLLOW-2024's rows were written by script from their leader or origin; "
+           "its proof checks each one against the member check or the origin's code now.", "",
+           "| unit | what | sheet rows | decided | CLASSIFY rows | sample | agreement | disagreements | fixes | ERRATA | members / mismatches | checks |",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|"] + rows24 + [total24, total_all, "",
            "Notes",
            "- The S6-B0-PILOT row is step B (the 58 classify rows already in the vault, checked before any new sorting).",
            "- The S6-FOLLOW-2025 rows were group members given their leader's code; S6-GFIX-09 re-decided them (blind-checked) and the member check confirmed them (its proof lists each row).",
            "- The review units decide no rows by a sheet except S6-REVIEW-3, whose re-coded leader row was blind-checked; S6-REVIEW-1 changed nothing and S6-REVIEW-2 made one merge (their proofs list the checks).",
            "- Chapter 12 decided one row beyond its sheet: the optional visually-impaired alternative of the sample paper's Q25 (the tool and the gate accept it; check_s6 counts it apart).",
+           "- 2024: S6-GFIX-04 re-decided the row the chapter 04 reader found on a wrong code (its own blind check is in its proof); "
+           "S6-GFIX-13 applied chapter 13's FIX ruling; S6-GFIX-09B applied the mismatches of S6-MEMBERS-2024; the B units only widen a "
+           "merged code's name. The 2024 proofs of the units without a sheet are written by s6_extra_proof_2024.py.",
            "- The totals add each unit's own column, so rows re-decided by S6-FOLLOW-2025, S6-GFIX-09 and S6-REVIEW-3 count again. The rows of the vault, each sorted once, are the coverage below.",
            "", "Coverage (mat_s6.py coverage):", "", "```", cov, "```",
            "", "## The final proof check (mat_final_check.py)", "", "```", fc, "```", ""]
     path = os.path.join(R, "reports", "MAT-S6-VERIFICATION.md")
     open(path, "w", encoding="utf-8").write("\n".join(out))
     print(total)
+    print(total24)
+    print(total_all)
     print(fc.splitlines()[-1])
 
 

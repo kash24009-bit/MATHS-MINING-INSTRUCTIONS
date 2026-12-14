@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6513-Q23,MA-06-039,H,"Critical point from f'=0, sign of f'' there, local minimum value stated: the second-derivative local-extrema skeleton for a given function."
+2024-6521-Q36-i,MA-06-033,H,"Given speed substituted into the case's fuel formula and F worked out, with unit: one-mark substitution skeleton."
+2024-6531-Q27B,MA-06-006,H,"Derivative, critical point in [1,2], values at critical and end points, greatest and least stated: absolute extrema on a closed interval."
+2024-6531-Q33A,MA-06-040,H,"Constant a from f'(1)=0 at the given local maximum, derivative factorised for all critical points, f'' signs and points stated: same chain and marks."
+2024-6531-Q33B,MA-06-007,H,"Variables named, perimeter and rolling used to write V in one variable, dV/dx=0, second-derivative sign, dimensions stated: optimisation word problem."
+2024-6551-Q23,MA-06-001,H,"Area of a circle and its circumference related through r, chain rule links dA/dt to dC/dt, rate found at r=5 with unit: connected-rates skeleton."
+2024-65B-Q36-ii,MA-06-026,M,"Case's given function: dy/dx=0 gives x=4 and d2y/dx2<0 confirms the maximum (separate half mark), so find where an already formed function is greatest; not MA-06-010, which marks no second-derivative test."
+2024C-65S1-Q10,MA-06-016,H,MCQ: rate of change of circumference from C=2 pi r and the given dr/dt; option from the key.

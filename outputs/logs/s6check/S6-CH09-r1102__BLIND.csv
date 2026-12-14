@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6513-Q02,MA-09-014,H,Separable equation log y dy = dx integrated (by parts) and the general solution chosen from four options; separable general-solution MCQ.
+2024-6521-Q07,MA-09-016,H,"Choose the F(x,y) that does not make dy/dx = F(x,y) homogeneous; homogeneous-function identification MCQ."
+2024-6542-Q09,MA-09-020,H,Count the arbitrary constants in a particular solution (zero); arbitrary-constants count MCQ.
+2024-6543-Q09,MA-09-017,H,Equation already in linear form dy/dx + Py = Q; choose the integrating factor e^(int 2/x dx) = x^2; integrating-factor MCQ.
+2024-6551-Q14,MA-09-009,H,Read the highest-order derivative to give the order (4); order-and-degree MCQ.
+2024-6552-Q14,MA-09-014,H,"dy/dx = e^x e^y separated and integrated, general solution chosen from four options; separable general-solution MCQ."
+2024-65B-Q29B,MA-09-011,H,"Linear form dy/dx + Py = Q, I.F. sec^2 x, y times I.F. = integral of Q times I.F. with constant, constant from y(pi/3)=0 and particular solution; same lines as the linear particular-solution skeleton, marks grouped coarser."
+2024C-65S1-Q14,MA-09-020,H,Count the arbitrary constants in the general solution of a first-order equation (one); arbitrary-constants count MCQ.

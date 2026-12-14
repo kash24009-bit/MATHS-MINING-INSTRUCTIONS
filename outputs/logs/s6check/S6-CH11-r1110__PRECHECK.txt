@@ -1,0 +1,6 @@
+PASS | mat_s6.py check --unit S6-CH11-r1110: exit 0; ["CHECK PASS S6-CH11-r1110: 80 CLASSIFY rows · codes used by this unit's origin rows: 22; used once: 12"]
+PASS | mat_gate.py check S6-CH11-r1110 --stage OTHER: exit 0; ['CHECK PASS | S6-CH11-r1110 | CLASSIFY 80 | no check-paper at this stage | validate 16/16 checks pass']
+PASS | coverage: 40 rows on the sheet, 40 decided, 0 undecided, 0 not on the sheet, 0 duplicated (plus 0 optional VI row(s) decided: none)
+PASS | no PENDING decision (0 found)
+PASS | every decided code exists in REGISTRY (0 missing)
+PASS | no DRAFT, ALIAS or SPLIT code decided (0 found)

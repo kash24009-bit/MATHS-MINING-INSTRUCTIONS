@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6512-Q28,MA-12-002,H,"Bounded region drawn from three constraints, corners tabulated and max stated; graph 1.5, table 1, optimum 0.5, exactly the bounded graphical skeleton."
+2024-6521-Q10,MA-12-020,H,MCQ recalling the name of the common region of all constraints (feasible region).
+2024-6531-Q10,MA-12-020,H,MCQ recalling the name of the restrictions on the decision variables (constraints).
+2024-6531-Q17,MA-12-017,H,MCQ choosing the group of constraints that bound a shaded feasible region on a graph.
+2024-6541-Q30,MA-12-002,H,"Bounded region ABCD drawn and shaded, corner table, maximum stated; graph 1.5, table 1, optimum 0.5 as in the bounded graphical skeleton."
+2024-6543-Q30-i,MA-12-007,M,"Feasible region shown in a printed figure with its corners marked; evaluate Z at each corner and state the maximum (1.5 for the part); fits the shown-region skeleton, though the printed corner coordinates make it close to MA-12-003."
+2024-6552-Q35,MA-12-002,M,"Bounded region drawn from the constraints, corners evaluated and maximum stated; the scheme gives the tie on segment BC no mark of its own, so the bounded graphical skeleton holds with marks split differently (3.5/0.5/1)."
+2024-65B-Q30,MA-12-003,H,Corner points given in the stem; evaluate z at each (2) and state max and min with their points (1).

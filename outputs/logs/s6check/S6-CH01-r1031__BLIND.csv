@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6512-Q13,MA-01-024,H,MCQ asking the number of equivalence classes of a relation; exactly the equivalence-class MCQ skeleton (correct option only).
+2024-6521-Q02,MA-01-021,H,"MCQ choosing whether a given function is one-one, onto, bijective or neither; the one-one/onto MCQ skeleton."
+2024-6522-Q14,MA-01-024,H,MCQ asking which statement about equivalence classes is not true; named in MA-01-024's own description.
+2024-6523-Q33A,MA-01-023,H,"Show f is neither one-one nor onto (f(x1)=f(x2) to two cases, 2; range smaller than codomain, 2) then solve f(x)=3 for all roots (1): MA-01-023's skeleton line for line with the same marks."
+2024-6533-Q33,MA-01-004,M,"Onto by solving y=f(x) for x and reading the range R-{1} so the codomain needs a=1 (2 1/2), then one-one by f(x1)=f(x2) reduced to x1=x2 (2 1/2): the 5-mark one-one/onto skeleton; choosing a as the range is the onto line read backwards, not a new law."
+2024-6551-Q36A-i,MA-01-002,L,"Case sub-part asking only whether R (parallel lines) is symmetric, 1 mark: it is MA-01-002's symmetric line (reversed pair in R, 1); only one of its three property lines is asked, and no one-property relation code exists (MA-01-016 is the one-property code for functions only), so NEW is the alternative."
+2024-6551-Q36A-iii,MA-01-003,H,"Set of lines related to y=3x+2 under the parallel relation, 2 marks: the equivalence class of a given element written from the relation's rule (y=3x+c)."
+2024C-65S2-Q32,NEW,M,"Test reflexive, symmetric, transitive each with a counterexample (1, 1 1/2, 1 1/2) as in MA-01-002, plus a separately marked sub-result (1): solve x <= x^2 for all x with (x,x) in S; the extra marked part fails §3.2 rule 4, and MA-01-022 needs a proof of equivalence and a class, not this."

@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6511-Q34,MA-08-002,H,"Part of an ellipse between two vertical lines, area by symmetry as 4 times the integral over one quadrant with the standard sqrt(a^2-x^2) antiderivative; figure credited."
+2024-6521-Q35,MA-08-002,L,"Parabola y^2=4x regions cut by vertical lines, one in the first quadrant and one doubled by symmetry, each integrated; the extra ratio line and the 2-mark figure sit at the edge of the skeleton (MA-08-001 is the close alternative)."
+2024-6531-Q34,MA-08-002,H,"Part of a circle between x=-2 and x=2, area as 4 times the quadrant integral of sqrt(16-x^2) with the standard antiderivative; figure credited."
+2024-6533-Q35,MA-08-002,H,"Part of the circle y=sqrt(4-x^2) between x=-1 and x=1, area by symmetry as twice one integral with the standard antiderivative; figure credited."
+2024-6551-Q13,MA-08-011,H,MCQ: area under the parabola y^2=4x and the x-axis between given limits x=0 and x=1; key only.
+2024-6551-Q33,MA-08-002,H,"Whole ellipse 4x^2+y^2=36 put in standard form, area as 4 times the quadrant integral with the standard antiderivative; graph credited."
+2024C-65S1-Q33A,MA-08-002,M,"Part of the circle y=sqrt(4-x^2) between the given lines x=-sqrt(2) and x=sqrt(3), integrated directly between the lines with the standard antiderivative; graph credited."
+2024C-65S1-Q33B,MA-08-001,H,"Area between y=x^2, the y-axis and the lines y=1, y=3 written as the integral of x in y between the given limits and evaluated; graph credited."
