@@ -4,3 +4,4 @@ PASS | coverage: 1 rows on the sheet, 1 decided, 0 undecided, 0 not on the sheet
 PASS | no PENDING decision (0 found)
 PASS | every decided code exists in REGISTRY (0 missing)
 PASS | no DRAFT, ALIAS or SPLIT code decided (0 found)
+PASS | after the commit (f4c99d2): GATE PASS, pyqkit validate 16/16 (the tool checks above ran before the commit, when the part files still existed)

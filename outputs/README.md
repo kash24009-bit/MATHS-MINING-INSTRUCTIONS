@@ -1,5 +1,5 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T04:43:23Z · batch B04.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T04:43:47Z · batch B04.*
 
 ## Where things stand
 - Newest vault: [MAT-VAULT-B04-20261214-0443-14434r.json](vault/MAT-VAULT-B04-20261214-0443-14434r.json) · 14434 rows in all
@@ -13,7 +13,6 @@ Done
 - 2025: 23 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
