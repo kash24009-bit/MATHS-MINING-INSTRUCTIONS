@@ -60,14 +60,19 @@ def vault_tables():
     return reg, cl, inst
 
 
-def coverage(todo, dec, reg):
-    """Step 2 on a unit's own files: rows on the sheet = rows decided; none PENDING; codes exist; none DRAFT/ALIAS/SPLIT."""
+def coverage(todo, dec, reg, inst=None):
+    """Step 2 on a unit's own files: rows on the sheet = rows decided; none PENDING; codes exist; none DRAFT/ALIAS/SPLIT.
+    14 Dec: an optional visually impaired alternative (vi_alt = y) may be decided without being on the sheet, as
+    MAT-10 and mat_s6.py expand allow; it is counted apart, never as an error."""
     t = [r["instance_id"] for r in todo]
     d = [r["instance_id"] for r in dec]
+    vi = {i for i in set(d) - set(t) if inst and (inst.get(i) or {}).get("vi_alt") == "y"}
+    extra = set(d) - set(t) - vi
     res = []
-    res.append(line(sorted(t) == sorted(d) and len(set(d)) == len(d),
+    res.append(line(not (set(t) - set(d)) and not extra and len(set(d)) == len(d),
                     f"coverage: {len(t)} rows on the sheet, {len(d)} decided, {len(set(t) - set(d))} undecided, "
-                    f"{len(set(d) - set(t))} not on the sheet, {len(d) - len(set(d))} duplicated"))
+                    f"{len(extra)} not on the sheet, {len(d) - len(set(d))} duplicated"
+                    f" (plus {len(vi)} optional VI row(s) decided: {' '.join(sorted(vi)) or 'none'})"))
     pend = [r["instance_id"] for r in dec if "PENDING" in ",".join(r.values())]
     res.append(line(not pend, f"no PENDING decision ({len(pend)} found)"))
     miss = sorted({r["code"] for r in dec if r["code"] not in reg})
@@ -86,11 +91,14 @@ def cmd_pre(a):
         txt = (p.stdout + p.stderr)
         ok = p.returncode == 0 and "CHECK PASS" in txt and "FAIL" not in txt.replace("FAILS", "")
         res.append(line(ok, f"{label}: exit {p.returncode}; {[l for l in txt.splitlines() if 'CHECK' in l][-1:] or txt.strip().splitlines()[-1:]}"))
-    todo = rd(os.path.join(V, "work", f"{u}__TODO.csv"))
-    dec = rd(os.path.join(V, "work", f"{u}__DECISIONS.csv"))
-    reg, _, _ = vault_tables()
+    wd = os.path.join(V, "work")
+    if not os.path.exists(os.path.join(wd, f"{u}__TODO.csv")):      # after the gate commit the unit's files sit in done/
+        wd = os.path.join(V, "work", "done", f"{u}-OTHER")
+    todo = rd(os.path.join(wd, f"{u}__TODO.csv"))
+    dec = rd(os.path.join(wd, f"{u}__DECISIONS.csv"))
+    reg, _, inst = vault_tables()
     # REGISTRY rows the unit applied are already in j/REGISTRY.csv (mat_s6.py registry); read them from there.
-    res += coverage(todo, dec, reg)
+    res += coverage(todo, dec, reg, inst)
     wr(o(u, "TODO.csv"), ["instance_id"], todo)
     wr(o(u, "DECISIONS.csv"), list(dec[0].keys()) if dec else ["instance_id", "code"], dec)
     with open(o(u, "PRECHECK.txt"), "w") as f:
@@ -213,7 +221,7 @@ def cmd_proof(a):
     reg, cl, inst = vault_tables()
     res = []
     pre = open(o(u, "PRECHECK.txt")).read().strip().splitlines() if os.path.exists(o(u, "PRECHECK.txt")) else []
-    res.append(line(bool(pre) and all(l.startswith(("PASS", "pilot")) for l in pre), "pre-commit checks (1) and (2) passed (PRECHECK.txt)"))
+    res.append(line(bool(pre) and all(l.startswith(("PASS", "pilot")) for l in pre if not l.startswith("#")), "pre-commit checks (1) and (2) passed (PRECHECK.txt)"))
     todo = rd(o(u, "TODO.csv"))
     # coverage again, now on the vault after the commit and any FIX
     now = [cl[t["instance_id"]] for t in todo if t["instance_id"] in cl]
