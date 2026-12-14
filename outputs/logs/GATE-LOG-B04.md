@@ -177,3 +177,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-14T04:20:06Z | checkpoint | S6-CH12-r1103 blind check: sample 8 of 64, agreement 100.0%, 0 disagreements; PROOF PASS; check_s6.py accepts the optional VI row (14 Dec fix); no repeat groups in 12
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B04-20261214-0420-14117r.json
+
+## 2026-12-14T04:27:00Z | S6-CH13-r0420 | OTHER | GATE PASS
+- part files: CLASSIFY 280
+- merged 280 row(s) into j/CLASSIFY.csv · now 2389
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B04-20261214-0427-14426r.json
