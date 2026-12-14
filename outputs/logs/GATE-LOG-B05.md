@@ -691,3 +691,11 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: MAT-VAULT-B05-20261214-1131-20304r.json
+
+## 2026-12-14T11:36:23Z | S6-REVIEW-2024-3 | OTHER | GATE PASS
+- part files: CLASSIFY 0, ERRATA 6
+- merged 0 row(s) into j/CLASSIFY.csv · now 3383
+- merged 6 row(s) into l1/ERRATA.csv · now 631
+- validate after merge: 16/16 checks pass (already failing before: V14)
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B05-20261214-1136-20310r.json
