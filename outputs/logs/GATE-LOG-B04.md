@@ -200,3 +200,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass (already failing before: V14)
 - PROGRESS: not touched (stage OTHER)
 - pack: MAT-VAULT-B04-20261214-0438-14427r.json
+
+## 2026-12-14T04:38:32Z | checkpoint | S6-REVIEW-2 (chapters 06-10): 1 merge (MA-10-015 into MA-10-009, 1 row), 0 splits, 0 re-codes; queued rows kept; Q-089 Q-091 Q-093 closed
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B04-20261214-0438-14427r.json
