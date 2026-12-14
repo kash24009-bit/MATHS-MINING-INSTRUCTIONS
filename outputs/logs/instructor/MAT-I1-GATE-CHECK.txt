@@ -1,0 +1,14 @@
+GATE PASS (PREVIEW): Mathematics (041), 2389 classified rows, board years 2025, 2026
+--- check (after INSTRUCTOR-NOTES.md):
+PASS 1 the vault is unchanged since analyse
+PASS 2 every output reproduces byte for byte from the vault
+PASS 3 every pattern appears exactly once in the tiers
+PASS 4 no DRAFT, ALIAS or SPLIT code is tiered or mapped
+PASS 5 no deleted or under-check topic is in Keep
+PASS 6 every Return has its reason
+PASS 7 Return held at most 5% of the backtest marks (0%)
+PASS 8 the 2027 map's sections add up to the blueprint (80 marks)
+PASS 9 every file that shows a chance names its calibration
+PASS 10 every number in INSTRUCTOR-NOTES.md is copied from one line of the tool's files
+PASS 11 trust is claimed only where every baseline is beaten
+CHECK PASS
