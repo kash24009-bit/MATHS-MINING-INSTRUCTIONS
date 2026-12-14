@@ -367,3 +367,13 @@ Every line below was written by mat_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: MAT-VAULT-B05-20261214-0837-18378r.json
+
+## 2026-12-14T08:43:34Z | 2024-6533 | S5 | GATE PASS
+- part files: FORMULAE 6, STEP-AWARDS 29, ERRATA 1
+- merged 6 row(s) into l1/FORMULAE.csv · now 7076
+- merged 29 row(s) into l1/STEP-AWARDS.csv · now 3523
+- merged 1 row(s) into l1/ERRATA.csv · now 579
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: MAT-VAULT-B05-20261214-0843-18414r.json
