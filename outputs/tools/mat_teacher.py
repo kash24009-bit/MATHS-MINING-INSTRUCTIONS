@@ -29,6 +29,9 @@ TYPE_WORDS = {
     "CMP": "compare",
 }
 DIFF = {"E": "Easy", "M": "Medium", "H": "Hard"}
+CAP = 25600          # bytes, a chapter file (her plan of 2026-12-12, step F)
+CAP_OVERVIEW = 10240  # bytes, the overview
+NOTE_CONT = "The chapter continues in {nxt}, numbering carried on."
 
 
 def sha(p):
@@ -109,13 +112,17 @@ def main():
     preview = run.get("preview", False)
     stamp = "PREVIEW (not every year is closed)" if preview else "all mined years closed"
 
+    for fn in os.listdir(OUT):  # parts of an earlier run are rebuilt below, never left stale
+        if re.fullmatch(r"CH\d\d-\d+\.md", fn):
+            os.remove(os.path.join(OUT, fn))
     for ch in sorted(per_chapter):
-        lines = [f"# Chapter {ch} · {chap_name.get(ch, '')} · Mathematics 2027 · teacher edition · {stamp}",
-                 "",
-                 f"Patterns in this chapter: {len(per_chapter[ch])}. Numbered in the Mining Instructor's learning order. "
-                 f"Board papers counted: {P} ({', '.join(board_years)}, main and compartment). "
-                 "No chance figures are shown: see MATHS-2027-OVERVIEW.md for why.",
-                 ""]
+        head = [f"# Chapter {ch} · {chap_name.get(ch, '')} · Mathematics 2027 · teacher edition · {stamp}",
+                "",
+                f"Patterns in this chapter: {len(per_chapter[ch])}. Numbered in the Mining Instructor's learning order. "
+                f"Board papers counted: {P} ({', '.join(board_years)}, main and compartment). "
+                "No chance figures are shown: see MATHS-2027-OVERVIEW.md for why.",
+                ""]
+        items = []
         for i, t in enumerate(per_chapter[ch], 1):
             c = t["code"]
             rows = by_code.get(c, [])
@@ -147,41 +154,63 @@ def main():
                 extra = f" · returned for now ({t['reason']}): learn it last, never skip it"
             if c in sqp_codes and ny:
                 extra += " · also on the 2027 sample paper"
-            lines.append(f"{i}. **{name}.** It {asks} · {asked} · {came} · {t['difficulty']} · "
+            items.append(f"{i}. **{name}.** It {asks} · {asked} · {came} · {t['difficulty']} · "
                          f"type: {typ}{extra} · PROOF: {ptxt} ({c})")
             run_out["patterns"][c] = {"chapter": ch, "n": i, "n_years": ny, "papers": len(papers),
                                      "proof": [r["instance_id"] for r in proof], "tier": t["keep_return"],
                                      "difficulty": t["difficulty"]}
-        lines.append("")
-        p = os.path.join(OUT, f"CH{ch}.md")
-        open(p, "w", encoding="utf-8").write("\n".join(lines))
+        # size cap: a chapter file over CAP is cut at pattern boundaries into CHnn.md, CHnn-2.md, ...
+        chunks, cur = [], []
+        for it in items:
+            if cur and len(("\n".join(head + cur + [it, "", "", NOTE_CONT])).encode("utf-8")) >= CAP:
+                chunks.append(cur)
+                cur = []
+            cur.append(it)
+        chunks.append(cur)
+        for k, chunk in enumerate(chunks, 1):
+            fn = f"CH{ch}.md" if k == 1 else f"CH{ch}-{k}.md"
+            h = list(head)
+            if len(chunks) > 1:
+                h[0] += f" · part {k} of {len(chunks)}"
+            body = h + chunk + [""]
+            if k < len(chunks):
+                body += [NOTE_CONT.format(nxt=f"CH{ch}-{k + 1}.md"), ""]
+            open(os.path.join(OUT, fn), "w", encoding="utf-8").write("\n".join(body))
 
     # overview
     tc = Counter(t["keep_return"] for t in tiers)
     fc = Counter(t["frequency"] for t in tiers)
     dc = Counter(t["difficulty"] for t in tiers)
+    rc = Counter(t["reason"] for t in tiers if t["keep_return"] == "Return")
+    trust_line = next((l.strip()[2:] for l in open(os.path.join(E, "INSTRUCTOR-REPORT.md"), encoding="utf-8")
+                       if l.startswith("- Chance figures")), "")
     ov = [f"# Mathematics 2027 · teacher edition · overview · {stamp}", "",
           "## Read this first: how far the counts can be trusted",
-          f"The vault holds {len(board_years)} board years ({', '.join(board_years)}). The Mining Instructor's chance figures "
-          "need at least two earlier years to test a prediction against, so for Mathematics they are uncalibrated: "
-          "no percentage chance is shown anywhere in this edition, only counts of years and papers. "
-          f"Its own words: \"{calib_line}\". With no calibrated chance, every pattern gets the same priority, so the "
-          "learning order inside a chapter is the tool's tie order, which is the patterns' code order (the order in which the codes were issued). "
-          "Use it as a map of what the board asks, not as a forecast.", "",
+          f"The vault holds {len(board_years)} board years ({', '.join(board_years)}). The Mining Instructor's own words: "
+          f"\"{trust_line}\" and \"{calib_line}\". So no percentage chance is shown anywhere in this edition, "
+          "only counts of years and papers. The learning order inside a chapter is the Instructor's rank "
+          "(expected marks per unit of difficulty); use it as a map of what the board asks, not as a forecast.",
+          "A 2024 question part that asks two things was mined as one row (the 2025 and 2026 rows split such parts); "
+          "it counts once, under its own pattern.", "",
           "## The sort", "",
-          f"- Patterns: {len(tiers)} in {len(per_chapter)} chapters; {tc.get('Keep - Possible', 0)} kept, "
-          f"{tc.get('Return', 0)} returned for now (deleted or under-check topics; still listed in their chapter).",
-          f"- Asked in both board years: {fc.get('Every year', 0)}. Asked in one year: {fc.get('Once', 0)}. "
-          f"Only on the 2027 sample paper: {fc.get('Sample paper only', 0)}.",
+          f"- Patterns: {len(tiers)} in {len(per_chapter)} chapters. Kept: Core {tc.get('Keep - Core', 0)}, "
+          f"Likely {tc.get('Keep - Likely', 0)}, Possible {tc.get('Keep - Possible', 0)}. "
+          f"Returned for now: {tc.get('Return', 0)} ("
+          + "; ".join(f"{v} {k}" for k, v in sorted(rc.items())) + "), still listed in their chapter.",
+          f"- Asked in every board year: {fc.get('Every year', 0)}. In most years: {fc.get('Most years', 0)}. "
+          f"In one year: {fc.get('Once', 0)}. Only on the 2027 sample paper: {fc.get('Sample paper only', 0)}.",
           f"- Difficulty: Easy {dc.get('Easy', 0)}, Medium {dc.get('Medium', 0)}, Hard {dc.get('Hard', 0)}.", "",
           "## Chapters", "",
-          "| chapter | patterns | both years | one year | sample paper only | returned |",
-          "|---|---|---|---|---|---|"]
+          "| chapter | patterns | every year | most years | one year | sample paper only | returned | files |",
+          "|---|---|---|---|---|---|---|---|"]
     for ch in sorted(per_chapter):
         ts = per_chapter[ch]
         f2 = Counter(t["frequency"] for t in ts)
-        ov.append(f"| {ch} {chap_name.get(ch, '')} | {len(ts)} | {f2.get('Every year', 0)} | {f2.get('Once', 0)} | "
-                  f"{f2.get('Sample paper only', 0)} | {sum(1 for t in ts if t['keep_return'] == 'Return')} |")
+        files = sorted((fn for fn in os.listdir(OUT) if re.fullmatch(rf"CH{ch}(-\d+)?\.md", fn)),
+                       key=lambda fn: (len(fn), fn))
+        ov.append(f"| {ch} {chap_name.get(ch, '')} | {len(ts)} | {f2.get('Every year', 0)} | {f2.get('Most years', 0)} | "
+                  f"{f2.get('Once', 0)} | {f2.get('Sample paper only', 0)} | "
+                  f"{sum(1 for t in ts if t['keep_return'] == 'Return')} | {', '.join(files)} |")
     ov += ["", "## Case-based questions, by chapter and year", "",
            "Each case is one board question with sub-parts (paper · question number). Compartment papers are marked C.", ""]
     pc = {}
@@ -213,7 +242,7 @@ def main():
     run_out["instructor_run_sha256_after"] = run_after
     json.dump(run_out, open(os.path.join(OUT, "TEACHER-RUN.json"), "w"), indent=1, sort_keys=True)
     big = [(fn, v["bytes"]) for fn, v in run_out["files"].items()
-           if v["bytes"] >= (10240 if fn.startswith("MATHS") else 25600)]
+           if v["bytes"] >= (CAP_OVERVIEW if fn.startswith("MATHS") else CAP)]
     print(f"teacher: {len(run_out['patterns'])} patterns in {len(per_chapter)} chapter files + overview; "
           f"cases {ncase}; over cap: {big or 'none'}; INSTRUCTOR-RUN.json unchanged: {run_before == run_after}")
 

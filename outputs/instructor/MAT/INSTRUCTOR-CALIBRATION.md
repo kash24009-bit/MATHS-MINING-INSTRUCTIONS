@@ -10,14 +10,14 @@ frac = share of eligible earlier years it was asked in; last = asked the year be
 |---|---|---|---|
 | 1 | 37 | 22% | 4% |
 | 2 | 37 | 22% | 5% |
-| 3 | 37 | 22% | 1% |
+| 3 | 37 | 24% | 2% |
 | 4 | 37 | 35% | 4% |
 | 5 | 38 | 32% | 3% |
 | 6 | 37 | 59% | 8% |
-| 7 | 37 | 59% | 9% |
-| 8 | 37 | 57% | 8% |
-| 9 | 37 | 73% | 13% |
-| 10 | 38 | 84% | 33% |
+| 7 | 37 | 65% | 10% |
+| 8 | 37 | 54% | 7% |
+| 9 | 37 | 70% | 15% |
+| 10 | 38 | 84% | 31% |
 
 Return groups: 1 (together 4% of the backtest years' marks; the limit is 5%).
 
@@ -38,8 +38,8 @@ Predicting 2026:
 | baseline | families | baseline covers | instructor covers |
 |---|---|---|---|
 | last year only | 87 | 99% | 99% |
-| kit default score | 35 | 70% | 70% |
-| random x100 (mean) | 35 | 39% | 70% |
+| kit default score | 35 | 69% | 69% |
+| random x100 (mean) | 35 | 39% | 69% |
 
 Families - trust NOT claimed: at least one baseline matched or beat the instructor in a backtest year.
 
@@ -47,8 +47,8 @@ Families - trust NOT claimed: at least one baseline matched or beat the instruct
 
 | predicting | level | asked in | came back |
 |---|---|---|---|
-| 2026 | pattern | 1 of 2 years | 71/224 = 32% |
-| 2026 | pattern | 2 of 2 years | 102/148 = 69% |
+| 2026 | pattern | 1 of 2 years | 73/225 = 32% |
+| 2026 | pattern | 2 of 2 years | 101/147 = 69% |
 | 2026 | family | 1 of 2 years | 4/11 = 36% |
 | 2026 | family | 2 of 2 years | 69/77 = 90% |
 
@@ -56,8 +56,8 @@ Families - trust NOT claimed: at least one baseline matched or beat the instruct
 
 | predicting | asked in | incl. last year | not last year |
 |---|---|---|---|
-| 2026 | 1 yrs | 47/129 = 36% | 24/95 = 25% |
-| 2026 | 2 yrs | 102/148 = 69% | - |
+| 2026 | 1 yrs | 48/130 = 37% | 25/95 = 26% |
+| 2026 | 2 yrs | 101/147 = 69% | - |
 
 ## The sample paper as a signal
 

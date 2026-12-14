@@ -17,16 +17,16 @@
 - Fix: 2025C-65BS-Q16 is a single strict inequality (Class XI) tagged to linear programming.
 
 ## (b) Five things she must not miss
-- 108 patterns were asked in every board year, 2024, 2025 and 2026: this is the core of the syllabus as the board asks it.
-- 193 patterns were asked only once: the paper sweeps the syllabus, so no short list covers it.
+- 107 patterns were asked in every board year, 2024, 2025 and 2026: this is the core of the syllabus as the board asks it.
+- 192 patterns were asked only once: the paper sweeps the syllabus, so no short list covers it.
 - The 2027 sample paper keeps 38 questions for 80 marks in the same five sections as 2024, 2025 and 2026.
-- MA-07-016 was printed word for word in 2024, 2025 and 2026, 3 copies; MA-09-011, MA-09-014 and MA-10-042 repeat word for word in two of the years: practise those stems exactly.
+- MA-07-016 was printed word for word in 2024, 2025 and 2026, 3 copies; MA-09-011 and MA-09-014 repeat word for word in two of the years: practise those stems exactly.
 - MA-05-009, logarithmic differentiation for a power of a function, is Hard, chance 84% and 5 marks: learn it from a worked board answer first.
 
 ## (c) The watch list and the yearly tweaks, for 2027
 - 13 patterns are only on the sample paper: a watch list, never Core on that alone.
 - Each watch-list pattern shows chance 22%, the lowest group, so all of them sit in Return: Return is a sort for study time, not a deletion.
-- Return holds 156 patterns, most of them asked once.
+- Return holds 157 patterns, most of them asked once.
 - The Return groups held 4% of the backtest years' marks; the limit is 5%.
 - Predicting 2026: 89% of its marks were patterns already asked, and 99% came from skill families already asked (2024+2025).
 - The oldest year, 2024, added 11% of the marks on its own (with 1 newer years: 78%): the third year earned its place.

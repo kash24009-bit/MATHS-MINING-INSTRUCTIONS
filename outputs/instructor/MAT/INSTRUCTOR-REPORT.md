@@ -12,23 +12,23 @@ _TOOL OUTPUT - regenerate with mining_instructor.py analyse; never edit by hand_
 
 |  | patterns |
 |---|---|
-| Keep - Core | 196 |
-| Keep - Likely | 46 |
+| Keep - Core | 197 |
+| Keep - Likely | 44 |
 | Keep - Possible | 42 |
-| Return | 156 |
+| Return | 157 |
 
 | asked | patterns |
 |---|---|
-| Every year | 108 |
-| Most years | 126 |
-| Once | 193 |
+| Every year | 107 |
+| Most years | 128 |
+| Once | 192 |
 | Sample paper only | 13 |
 
 | difficulty | patterns |
 |---|---|
 | Easy | 152 |
-| Medium | 265 |
-| Hard | 23 |
+| Medium | 266 |
+| Hard | 22 |
 
 Return holds the lowest-chance groups, which together held 4% of the backtest years' marks, plus deleted topics and forms the syllabus blocks. Nothing is deleted from the vault.
 
@@ -36,31 +36,31 @@ Return holds the lowest-chance groups, which together held 4% of the backtest ye
 
 | # | pattern | chapter | asked | chance | marks | difficulty |
 |---|---|---|---|---|---|---|
-| 1 | MA-08-002 Find the area enclosed by a circle, parabola or ellipse | 08 | Every year | 84% | 5 | Medium |
-| 2 | MA-11-006 Find the foot of the perpendicular from a point to a line | 11 | Every year | 84% | 5 | Medium |
-| 3 | MA-04-030 Find the inverse of the coefficient matrix and solve a given system | 04 | Every year | 73% | 5 | Medium |
-| 4 | MA-08-005 Find an area where part of the region lies below the x-axis | 08 | Every year | 73% | 5 | Medium |
-| 5 | MA-11-011 Find the shortest distance between two parallel lines | 11 | Every year | 73% | 5 | Medium |
-| 6 | MA-05-009 Use logarithmic differentiation for a power of a function | 05 | Every year | 84% | 5 | Hard |
-| 7 | MA-11-004 Find the shortest distance between two skew lines | 11 | Every year | 84% | 4 | Medium |
-| 8 | MA-04-008 Form and solve linear equations from a word problem | 04 | Most years | 59% | 5 | Medium |
-| 9 | MA-05-016 Find the second derivative of parametric functions at a point | 05 | Every year | 59% | 5 | Medium |
-| 10 | MA-07-023 Integrate a rational function with linear and quadratic factors by partial fractions | 07 | Most years | 59% | 5 | Medium |
-| 11 | MA-04-032 Solve a system using a product equal to a multiple of I | 04 | Every year | 57% | 5 | Medium |
-| 12 | MA-11-002 Write the vector and Cartesian equations of a line | 11 | Most years | 84% | 2.5 | Easy |
-| 13 | MA-01-001 Check whether a relation is an equivalence relation | 01 | Every year | 84% | 3 | Medium |
-| 14 | MA-01-004 Show a function is one-one, onto or both | 01 | Every year | 84% | 3 | Medium |
-| 15 | MA-07-007 Integrate expressions with a quadratic in the denominator or a root | 07 | Every year | 84% | 3 | Medium |
-| 16 | MA-07-029 Evaluate a definite integral using the sum of limits minus variable property | 07 | Every year | 84% | 3 | Medium |
-| 17 | MA-09-004 Solve a homogeneous differential equation | 09 | Every year | 84% | 3 | Medium |
-| 18 | MA-09-011 Find the particular solution of a linear differential equation | 09 | Every year | 84% | 3 | Medium |
-| 19 | MA-12-002 Solve a linear programming problem graphically on a bounded region | 12 | Every year | 84% | 3 | Medium |
-| 20 | MA-07-027 Simplify an inverse trigonometric integrand by substitution, then integrate by parts | 07 | Most years | 59% | 5 | Hard |
-| 21 | MA-11-021 Find a line through the point of intersection of two lines | 11 | Most years | 59% | 5 | Hard |
-| 22 | MA-08-007 Find the area under a modulus function between given lines | 08 | Most years | 59% | 4 | Medium |
-| 23 | MA-11-005 Show that two lines intersect and find the point | 11 | Most years | 59% | 4 | Medium |
-| 24 | MA-11-020 Find a point on a line at a stated distance | 11 | Most years | 59% | 4 | Medium |
-| 25 | MA-04-031 Solve a system whose coefficients form the transpose of a matrix | 04 | Every year | 57% | 5 | Hard |
+| 1 | MA-04-030 Find the inverse of the coefficient matrix and solve a given system | 04 | Every year | 84% | 5 | Medium |
+| 2 | MA-08-002 Find the area enclosed by a circle, parabola or ellipse | 08 | Every year | 84% | 5 | Medium |
+| 3 | MA-11-006 Find the foot of the perpendicular from a point to a line | 11 | Every year | 84% | 5 | Medium |
+| 4 | MA-08-005 Find an area where part of the region lies below the x-axis | 08 | Every year | 70% | 5 | Medium |
+| 5 | MA-09-011 Find the particular solution of a linear differential equation | 09 | Every year | 70% | 5 | Medium |
+| 6 | MA-11-011 Find the shortest distance between two parallel lines | 11 | Every year | 70% | 5 | Medium |
+| 7 | MA-05-009 Use logarithmic differentiation for a power of a function | 05 | Every year | 84% | 5 | Hard |
+| 8 | MA-11-004 Find the shortest distance between two skew lines | 11 | Every year | 84% | 4 | Medium |
+| 9 | MA-04-008 Form and solve linear equations from a word problem | 04 | Most years | 65% | 5 | Medium |
+| 10 | MA-05-016 Find the second derivative of parametric functions at a point | 05 | Every year | 65% | 5 | Medium |
+| 11 | MA-07-023 Integrate a rational function with linear and quadratic factors by partial fractions | 07 | Most years | 59% | 5 | Medium |
+| 12 | MA-11-021 Find a line through the point of intersection of two lines | 11 | Most years | 59% | 5 | Medium |
+| 13 | MA-04-031 Solve a system whose coefficients form the transpose of a matrix | 04 | Every year | 65% | 5 | Hard |
+| 14 | MA-04-032 Solve a system using a product equal to a multiple of I | 04 | Every year | 54% | 5 | Medium |
+| 15 | MA-11-002 Write the vector and Cartesian equations of a line | 11 | Most years | 84% | 2.5 | Easy |
+| 16 | MA-11-020 Find a point on a line at a stated distance | 11 | Most years | 65% | 4 | Medium |
+| 17 | MA-01-001 Check whether a relation is an equivalence relation | 01 | Every year | 84% | 3 | Medium |
+| 18 | MA-01-004 Show a function is one-one, onto or both | 01 | Every year | 84% | 3 | Medium |
+| 19 | MA-07-007 Integrate expressions with a quadratic in the denominator or a root | 07 | Every year | 84% | 3 | Medium |
+| 20 | MA-07-029 Evaluate a definite integral using the sum of limits minus variable property | 07 | Every year | 84% | 3 | Medium |
+| 21 | MA-09-004 Solve a homogeneous differential equation | 09 | Every year | 84% | 3 | Medium |
+| 22 | MA-09-005 Solve a linear differential equation using an integrating factor | 09 | Every year | 84% | 3 | Medium |
+| 23 | MA-09-010 Find the particular solution of a homogeneous differential equation | 09 | Every year | 84% | 3 | Medium |
+| 24 | MA-12-002 Solve a linear programming problem graphically on a bounded region | 12 | Every year | 84% | 3 | Medium |
+| 25 | MA-07-027 Simplify an inverse trigonometric integrand by substitution, then integrate by parts | 07 | Most years | 59% | 5 | Hard |
 
 ## Most asked (every eligible year)
 
@@ -73,6 +73,7 @@ Return holds the lowest-chance groups, which together held 4% of the backtest ye
 | MA-02-003 Find the domain or range of an inverse trigonometric function | 02 | 2024 2025 2026 | 84% |
 | MA-03-028 Decide whether a matrix expression is symmetric or skew symmetric (MCQ) | 03 | 2024 2025 2026 | 84% |
 | MA-04-013 Find an unknown that gives a determinant a stated value (MCQ) | 04 | 2024 2025 2026 | 84% |
+| MA-04-030 Find the inverse of the coefficient matrix and solve a given system | 04 | 2024 2025 2026 | 84% |
 | MA-05-004 Check differentiability of a function at a point | 05 | 2024 2025 2026 | 84% |
 | MA-05-005 Differentiate a composite function using the chain rule | 05 | 2024 2025 2026 | 84% |
 | MA-05-007 Find the derivative of an implicit function | 05 | 2024 2025 2026 | 84% |
@@ -93,19 +94,18 @@ Return holds the lowest-chance groups, which together held 4% of the backtest ye
 | MA-07-029 Evaluate a definite integral using the sum of limits minus variable property | 07 | 2024 2025 2026 | 84% |
 | MA-08-002 Find the area enclosed by a circle, parabola or ellipse | 08 | 2024 2025 2026 | 84% |
 | MA-09-004 Solve a homogeneous differential equation | 09 | 2024 2025 2026 | 84% |
+| MA-09-005 Solve a linear differential equation using an integrating factor | 09 | 2024 2025 2026 | 84% |
 | MA-09-009 Find the order and degree of a differential equation (MCQ) | 09 | 2024 2025 2026 | 84% |
-| MA-09-011 Find the particular solution of a linear differential equation | 09 | 2024 2025 2026 | 84% |
-| MA-09-014 Solve a separable differential equation and choose its general solution (MCQ) | 09 | 2024 2025 2026 | 84% |
 
 ## Hard and likely (learn with a worked example first)
 
 | pattern | chapter | chance | marks |
 |---|---|---|---|
 | MA-05-009 Use logarithmic differentiation for a power of a function | 05 | 84% | 5 |
+| MA-04-031 Solve a system whose coefficients form the transpose of a matrix | 04 | 65% | 5 |
 | MA-07-027 Simplify an inverse trigonometric integrand by substitution, then integrate by parts | 07 | 59% | 5 |
-| MA-11-021 Find a line through the point of intersection of two lines | 11 | 59% | 5 |
-| MA-04-031 Solve a system whose coefficients form the transpose of a matrix | 04 | 57% | 5 |
-| MA-06-007 Solve a maxima or minima word problem | 06 | 57% | 5 |
+| MA-11-029 Find the line through the intersection of two lines, perpendicular to both | 11 | 59% | 5 |
+| MA-06-007 Solve a maxima or minima word problem | 06 | 54% | 5 |
 | MA-05-028 Differentiate one inverse trigonometric function with respect to another | 05 | 59% | 3 |
 | MA-04-001 Find the unknown values that make a determinant of order three zero | 04 | 35% | 5 |
 | MA-11-028 Find an unknown from the shortest distance between two lines | 11 | 35% | 5 |
