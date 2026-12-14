@@ -1,0 +1,4551 @@
+{
+ "cases_listed": 132,
+ "edition": "2026-12-14",
+ "files": {
+  "CH01.md": {
+   "bytes": 8551,
+   "sha256": "7b7baf658421b360a4d95d153ae4e3c0b2251fd7a15a3f40e195c151163b8566"
+  },
+  "CH02.md": {
+   "bytes": 6787,
+   "sha256": "ffba7d460a06cb05812e8d3e4bfa2db1147b85c0b8f4dfc8ebee31507f52d49e"
+  },
+  "CH03.md": {
+   "bytes": 14247,
+   "sha256": "ec3c88918ece2d15e413ba98c31837c7ff5ac2a7e682ace1743f7eb753ede45b"
+  },
+  "CH04.md": {
+   "bytes": 12839,
+   "sha256": "2fe82b19a21c0dae366d387d97c1d19da199c11ceebd9706fcabf991a20cf9e6"
+  },
+  "CH05.md": {
+   "bytes": 17011,
+   "sha256": "6acc994c09b6a06ccd8ad3c7754c0d2e27850d59481cbdb8b52a281154855251"
+  },
+  "CH06.md": {
+   "bytes": 13321,
+   "sha256": "63f9a96631fb817fac1ce4b3e9e0b4470e35465f17ab2bd4b2c52a48b168e055"
+  },
+  "CH07.md": {
+   "bytes": 12496,
+   "sha256": "3bea8baa36875edafe2472f983ecc789ce2886f2eb39e84181a6b38fa86d6bf0"
+  },
+  "CH08.md": {
+   "bytes": 6169,
+   "sha256": "35d7a512afdca6792cc455d4fa0261db754c1a565c90c2f775d56ff018c1dade"
+  },
+  "CH09.md": {
+   "bytes": 7578,
+   "sha256": "5003953e032b1bc78b57f4995c54deed533ad061ba733e143b727b9f013226de"
+  },
+  "CH10.md": {
+   "bytes": 22982,
+   "sha256": "e6eebd2e0490b60b4ce6b35929062239843404f037914019bc74e54ea5fa518e"
+  },
+  "CH11.md": {
+   "bytes": 11765,
+   "sha256": "bb032ad179e0ca4557e936a629d6826a39821f8ffcf5a7a8a81b1ae53266632d"
+  },
+  "CH12.md": {
+   "bytes": 7673,
+   "sha256": "f73d8aea1d6a164f22a4264d91378344662b7d762249c5b3580abe24469feb30"
+  },
+  "CH13.md": {
+   "bytes": 16807,
+   "sha256": "3495096614119e3f373355de94b5c90de3cdfc1453453ee9850afde1f3e5fd05"
+  },
+  "MATHS-2027-OVERVIEW.md": {
+   "bytes": 4257,
+   "sha256": "128f665709691d63ce23421f8629cf3ba17c6e0d6d8a6c15a43724145ff82bd9"
+  }
+ },
+ "inputs": {
+  "instructor/INSTRUCTOR-CALIBRATION.md": "d26617b25dce561bd36f6214dc677cdc16da92c536adc15f239b0d84900ccb33",
+  "instructor/INSTRUCTOR-REPORT.md": "3343049fc0657a7153da127bcae04a0d7455f7bc3538c4e474f01dfc8c22f074",
+  "instructor/INSTRUCTOR-RUN.json": "c35ea43e3af0786fb23fdbbd0513246576a4cc39a80c53abf853ffbf9ed833e0",
+  "instructor/INSTRUCTOR-TIERS.csv": "b4386e5ebb1f469bde61eb1f2a3d7f1b9d48251a2042f1d7ebaa5135812dd92a",
+  "j/CLASSIFY.csv": "acf606ba9238880302352ad238604b00ca5f195e629463e5d24922c06a5b9aa3",
+  "j/REGISTRY.csv": "9bb7cd8f61637edab3966500a8a083423fa7158394b9b9adb85b259a3d4d4b84",
+  "j/SYLLABUS.csv": "a40f93ed36045ed283f65f68c21f27db2dcf6a50eaf134c982d72ef18e5fe3fe",
+  "l1/CASES.csv": "18b7b22ff1d027594aba2a1683cede220ad7c32872486a550ca2b458d0f064c2",
+  "l1/ERRATA.csv": "12e6ed7f1ab16ce18eb6e71c0886af448510aa6b132ecc38954ed98b23ce13ef",
+  "l1/INSTANCES.csv": "50f1ff5e6d7e27cb7d44d07d70f8302facbb522414887832a8e2b74360cbc52c"
+ },
+ "instructor_run_sha256_after": "c35ea43e3af0786fb23fdbbd0513246576a4cc39a80c53abf853ffbf9ed833e0",
+ "instructor_run_sha256_before": "c35ea43e3af0786fb23fdbbd0513246576a4cc39a80c53abf853ffbf9ed833e0",
+ "patterns": {
+  "MA-01-001": {
+   "chapter": "01",
+   "difficulty": "Medium",
+   "n": 1,
+   "n_years": 2,
+   "papers": 20,
+   "proof": [
+    "2026C-6571-Q23",
+    "2026C-6571-Q26A-d2",
+    "2026C-65B7-Q32A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-002": {
+   "chapter": "01",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6531-Q23B-d1",
+    "2026-65B-Q36-ii",
+    "2025-6521-Q27"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-004": {
+   "chapter": "01",
+   "difficulty": "Medium",
+   "n": 3,
+   "n_years": 2,
+   "papers": 28,
+   "proof": [
+    "2026C-6571-Q26B",
+    "2026C-65B7-Q32B",
+    "2026-6511-Q32B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-005": {
+   "chapter": "01",
+   "difficulty": "Easy",
+   "n": 4,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6551-Q36-i",
+    "2025-6521-Q36-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-006": {
+   "chapter": "01",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-007": {
+   "chapter": "01",
+   "difficulty": "Easy",
+   "n": 6,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6511-Q37-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-008": {
+   "chapter": "01",
+   "difficulty": "Medium",
+   "n": 7,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6531-Q23B-d2",
+    "2025-6511-Q37B-iii",
+    "2025-6521-Q36B-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-009": {
+   "chapter": "01",
+   "difficulty": "Easy",
+   "n": 8,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6521-Q01",
+    "2026-6522-Q12",
+    "2026-6523-Q05"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-010": {
+   "chapter": "01",
+   "difficulty": "Medium",
+   "n": 9,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025C-65BS-Q01"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-011": {
+   "chapter": "01",
+   "difficulty": "Easy",
+   "n": 10,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2026C-6571-Q19",
+    "2026-6551-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-012": {
+   "chapter": "01",
+   "difficulty": "Easy",
+   "n": 11,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6521-Q36A-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-013": {
+   "chapter": "01",
+   "difficulty": "Easy",
+   "n": 12,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-65B-Q36-i",
+    "2025-6541-Q26B-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-014": {
+   "chapter": "01",
+   "difficulty": "Medium",
+   "n": 13,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026C-6571-Q26A-d1",
+    "2025C-65S1-Q37-i",
+    "2025-6541-Q26B-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-015": {
+   "chapter": "01",
+   "difficulty": "Medium",
+   "n": 14,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2026-6532-Q34-d2",
+    "2026-6533-Q33-d2"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-016": {
+   "chapter": "01",
+   "difficulty": "Medium",
+   "n": 15,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6521-Q21A",
+    "2025C-65S1-Q37-ii",
+    "2025-65B-Q38-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-017": {
+   "chapter": "01",
+   "difficulty": "Easy",
+   "n": 16,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6551-Q36B-iii",
+    "2025-6521-Q36-ii",
+    "2025-6551-Q37-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-018": {
+   "chapter": "01",
+   "difficulty": "Easy",
+   "n": 17,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6551-Q36-ii",
+    "2025-6541-Q26B-ii",
+    "2025-6551-Q37B-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-019": {
+   "chapter": "01",
+   "difficulty": "Easy",
+   "n": 18,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026-6541-Q20",
+    "2025C-65S1-Q19",
+    "2025-6511-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-020": {
+   "chapter": "01",
+   "difficulty": "Easy",
+   "n": 19,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6561-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-01-021": {
+   "chapter": "01",
+   "difficulty": "Medium",
+   "n": 20,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026-65B-Q01",
+    "2025-6541-Q03",
+    "2025-6541-Q09"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-001": {
+   "chapter": "02",
+   "difficulty": "Easy",
+   "n": 1,
+   "n_years": 2,
+   "papers": 11,
+   "proof": [
+    "2026-6511-Q25B",
+    "2026-6512-Q25B",
+    "2026-6513-Q23B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-002": {
+   "chapter": "02",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026C-65B7-Q26",
+    "2026-6541-Q21",
+    "2026-6551-Q21"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-003": {
+   "chapter": "02",
+   "difficulty": "Easy",
+   "n": 3,
+   "n_years": 2,
+   "papers": 11,
+   "proof": [
+    "2026-6522-Q32-d2",
+    "2026-6523-Q33-d2",
+    "2025-6541-Q23B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-005": {
+   "chapter": "02",
+   "difficulty": "Easy",
+   "n": 4,
+   "n_years": 2,
+   "papers": 17,
+   "proof": [
+    "2026-6511-Q01",
+    "2026-6512-Q12",
+    "2026-6513-Q05"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-006": {
+   "chapter": "02",
+   "difficulty": "Easy",
+   "n": 5,
+   "n_years": 2,
+   "papers": 14,
+   "proof": [
+    "2026C-6571-Q07",
+    "2026C-6573-Q07",
+    "2026-6541-Q03"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-007": {
+   "chapter": "02",
+   "difficulty": "Easy",
+   "n": 6,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026-6541-Q01",
+    "2026-6542-Q01",
+    "2026-6543-Q01"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-008": {
+   "chapter": "02",
+   "difficulty": "Medium",
+   "n": 7,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026C-6571-Q04",
+    "2026C-6572-Q03",
+    "2025-6522-Q05"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-009": {
+   "chapter": "02",
+   "difficulty": "Medium",
+   "n": 8,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6511-Q25A",
+    "2026-6512-Q25A",
+    "2026-6513-Q23A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-010": {
+   "chapter": "02",
+   "difficulty": "Medium",
+   "n": 9,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025C-65BS-Q21"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-011": {
+   "chapter": "02",
+   "difficulty": "Medium",
+   "n": 10,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-65B-Q02"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-012": {
+   "chapter": "02",
+   "difficulty": "Medium",
+   "n": 11,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6513-Q24"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-013": {
+   "chapter": "02",
+   "difficulty": "Medium",
+   "n": 12,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6521-Q34-d1",
+    "2026-6522-Q32-d1",
+    "2026-6523-Q33-d1"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-014": {
+   "chapter": "02",
+   "difficulty": "Easy",
+   "n": 13,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-6521-Q34-d2"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-015": {
+   "chapter": "02",
+   "difficulty": "Easy",
+   "n": 14,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6571-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-02-016": {
+   "chapter": "02",
+   "difficulty": "Medium",
+   "n": 15,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025-6511-Q18",
+    "2025-6561-Q03"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-002": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 1,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-6571-Q21",
+    "2026C-6572-Q21",
+    "2026C-6573-Q21"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-003": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-6571-Q30A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-004": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 3,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6541-Q27",
+    "2026-6541-Q37B-iii",
+    "2026-6542-Q27"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-006": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 4,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2025-6561-Q26",
+    "2025-6572-Q22"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-007": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026C-65B7-Q36A-iii",
+    "2025C-65BS-Q36A-iii",
+    "2025-6571-Q27B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-008": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 6,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2025C-65S2-Q02",
+    "2025C-65S3-Q03"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-009": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 7,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-010": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 8,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6521-Q03",
+    "2025-6521-Q04"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-011": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 9,
+   "n_years": 2,
+   "papers": 2,
+   "proof": [
+    "2026C-65B7-Q36-i",
+    "2025C-65BS-Q36-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-012": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 10,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6521-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-013": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 11,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2026-6511-Q02",
+    "2026-6512-Q13"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-014": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 12,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2026-6513-Q06",
+    "2026-6553-Q02"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-015": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 13,
+   "n_years": 2,
+   "papers": 11,
+   "proof": [
+    "2026C-65B7-Q03",
+    "2025C-65S3-Q02",
+    "2025-6541-Q10"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-016": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 14,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-65B-Q02",
+    "2025-6571-Q03"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-017": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 15,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2025-6511-Q13",
+    "2025-6513-Q06",
+    "2025-6571-Q07"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-018": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 16,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6541-Q02",
+    "2026-6542-Q02",
+    "2026-6543-Q02"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-019": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 17,
+   "n_years": 2,
+   "papers": 2,
+   "proof": [
+    "2026C-65B7-Q21A",
+    "2025-6562-Q26"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-020": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 18,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6563-Q26"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-021": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 19,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-6571-Q09"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-022": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 20,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026C-65B7-Q02",
+    "2026-6531-Q04",
+    "2026-6532-Q15"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-023": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 21,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6551-Q04"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-024": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 22,
+   "n_years": 2,
+   "papers": 3,
+   "proof": [
+    "2026-65B-Q21A",
+    "2025-6543-Q21",
+    "2025-6573-Q22"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-025": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 23,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-6551-Q01"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-026": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 24,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025C-65S1-Q01",
+    "2025-6551-Q01"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-027": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 25,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6531-Q05",
+    "2026-6551-Q02",
+    "2025-6541-Q02"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-028": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 26,
+   "n_years": 2,
+   "papers": 18,
+   "proof": [
+    "2026C-6571-Q02",
+    "2026-6511-Q06",
+    "2026-6512-Q17"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-029": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 27,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025C-65BS-Q04"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-030": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 28,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6511-Q03",
+    "2025-6553-Q08"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-031": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 29,
+   "n_years": 1,
+   "papers": 8,
+   "proof": [
+    "2026C-6571-Q01",
+    "2026-6521-Q04",
+    "2026-6522-Q15"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-032": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 30,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026C-65B7-Q21B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-033": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 31,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6541-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-034": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 32,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026-6521-Q02",
+    "2025-6521-Q10",
+    "2025-6521-Q17"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-035": {
+   "chapter": "03",
+   "difficulty": "Medium",
+   "n": 33,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026-6531-Q02",
+    "2025C-65S1-Q04"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-036": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 34,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6521-Q05"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-03-037": {
+   "chapter": "03",
+   "difficulty": "Easy",
+   "n": 35,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6511-Q01"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-001": {
+   "chapter": "04",
+   "difficulty": "Hard",
+   "n": 1,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6511-Q33B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-004": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6541-Q37A-iii",
+    "2025-6561-Q36A-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-005": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 3,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-006": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 4,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6542-Q21"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-007": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-65B-Q32B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-008": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 6,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026-6531-Q34A",
+    "2026-6551-Q32",
+    "2026-6552-Q32"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-009": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 7,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-010": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 8,
+   "n_years": 1,
+   "papers": 5,
+   "proof": [
+    "2025C-65S3-Q06",
+    "2025-6511-Q06",
+    "2025-6571-Q06"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-011": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 9,
+   "n_years": 2,
+   "papers": 2,
+   "proof": [
+    "2026C-65B7-Q19",
+    "2025C-65BS-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-012": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 10,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6522-Q04"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-013": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 11,
+   "n_years": 2,
+   "papers": 16,
+   "proof": [
+    "2026C-6571-Q03",
+    "2026C-65B7-Q01",
+    "2026-6511-Q05"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-014": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 12,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026-6511-Q04",
+    "2025C-65S1-Q03",
+    "2025-6551-Q06"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-015": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 13,
+   "n_years": 2,
+   "papers": 10,
+   "proof": [
+    "2026C-6571-Q08",
+    "2025C-65BS-Q02",
+    "2025C-65BS-Q03"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-016": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 14,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6541-Q21"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-017": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 15,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6521-Q32B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-018": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 16,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6551-Q07",
+    "2026-65B-Q04",
+    "2025C-65S2-Q04"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-019": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 17,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6541-Q04"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-020": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 18,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-65B-Q21B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-021": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 19,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025C-65S1-Q05"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-022": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 20,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6541-Q37-ii",
+    "2025-6561-Q36-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-023": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 21,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6531-Q06",
+    "2026-6532-Q17",
+    "2026-6533-Q10"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-024": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 22,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2025-6512-Q06",
+    "2025-6543-Q07"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-025": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 23,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6551-Q05",
+    "2025-6511-Q15"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-026": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 24,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-65B-Q07"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-027": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 25,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6531-Q34B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-028": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 26,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6541-Q32"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-029": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 27,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6541-Q37-i",
+    "2025-6561-Q36-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-030": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 28,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026C-6571-Q30B",
+    "2026-65B-Q32A",
+    "2025C-65S2-Q32"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-031": {
+   "chapter": "04",
+   "difficulty": "Hard",
+   "n": 29,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6511-Q33A",
+    "2025C-65S1-Q32",
+    "2025-6521-Q35B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-032": {
+   "chapter": "04",
+   "difficulty": "Medium",
+   "n": 30,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6521-Q32A",
+    "2025C-65S3-Q33",
+    "2025-6521-Q35A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-04-033": {
+   "chapter": "04",
+   "difficulty": "Easy",
+   "n": 31,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6513-Q11"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-001": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 1,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2026-6511-Q21A",
+    "2026-6521-Q38A-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-002": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-6571-Q22A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-004": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 3,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026-6521-Q38B-iii",
+    "2026-6541-Q22B",
+    "2025-6521-Q25B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-005": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 4,
+   "n_years": 2,
+   "papers": 11,
+   "proof": [
+    "2026C-6571-Q27",
+    "2026C-6572-Q27",
+    "2026C-6573-Q27"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-006": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 1,
+   "papers": 5,
+   "proof": [
+    "2025C-65BS-Q22B",
+    "2025C-65BS-Q33A",
+    "2025-6561-Q27A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-007": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 6,
+   "n_years": 2,
+   "papers": 18,
+   "proof": [
+    "2026-6511-Q21B",
+    "2026-6541-Q28A",
+    "2026-6551-Q33A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-008": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 7,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6571-Q23A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-009": {
+   "chapter": "05",
+   "difficulty": "Hard",
+   "n": 8,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026-6551-Q33B",
+    "2025C-65S1-Q33A",
+    "2025-6512-Q32B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-010": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 9,
+   "n_years": 1,
+   "papers": 7,
+   "proof": [
+    "2026-6521-Q22",
+    "2026-6522-Q25",
+    "2026-6523-Q23"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-011": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 10,
+   "n_years": 2,
+   "papers": 10,
+   "proof": [
+    "2026-6551-Q22B",
+    "2025-6521-Q29A",
+    "2025-6551-Q23B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-012": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 11,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-013": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 12,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-014": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 13,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025C-65S2-Q06"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-015": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 14,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-016": {
+   "chapter": "05",
+   "difficulty": "Hard",
+   "n": 15,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6512-Q32",
+    "2026-6513-Q35",
+    "2025-6511-Q32B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-017": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 16,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2025-6511-Q20",
+    "2025-6571-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-018": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 17,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6541-Q22A",
+    "2025C-65BS-Q22A",
+    "2025-6541-Q27A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-019": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 18,
+   "n_years": 2,
+   "papers": 18,
+   "proof": [
+    "2026-6531-Q07",
+    "2026-6541-Q07",
+    "2026-6551-Q06"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-020": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 19,
+   "n_years": 1,
+   "papers": 5,
+   "proof": [
+    "2025-6541-Q08",
+    "2025-6571-Q08",
+    "2025-6573-Q08"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-021": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 20,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026C-6571-Q05",
+    "2026C-65B7-Q04",
+    "2025-6541-Q12"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-022": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 21,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025C-65S1-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-023": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 22,
+   "n_years": 2,
+   "papers": 11,
+   "proof": [
+    "2026-6541-Q08",
+    "2025C-65BS-Q08",
+    "2025-6511-Q05"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-024": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 23,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6521-Q14"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-025": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 24,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6571-Q09"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-026": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 25,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6521-Q38-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-027": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 26,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026C-6571-Q14",
+    "2026C-65B7-Q05",
+    "2026-6541-Q05"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-028": {
+   "chapter": "05",
+   "difficulty": "Hard",
+   "n": 27,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6541-Q28B",
+    "2025-6512-Q32A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-029": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 28,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2026C-6571-Q10",
+    "2026-6531-Q08",
+    "2026-6532-Q01"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-030": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 29,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026-6551-Q08",
+    "2026-65B-Q07",
+    "2025-65B-Q09"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-031": {
+   "chapter": "05",
+   "difficulty": "Easy",
+   "n": 30,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026C-6572-Q14",
+    "2026-6521-Q07",
+    "2026-6522-Q18"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-032": {
+   "chapter": "05",
+   "difficulty": "Hard",
+   "n": 31,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6521-Q29B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-033": {
+   "chapter": "05",
+   "difficulty": "Hard",
+   "n": 32,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2025-6511-Q32A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-034": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 33,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6543-Q04"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-035": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 34,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026-6551-Q22A",
+    "2025-6511-Q21A",
+    "2025-6551-Q34A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-036": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 35,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026C-6573-Q14"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-037": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 36,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6531-Q30",
+    "2025-6521-Q25A",
+    "2025-6561-Q22B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-038": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 37,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025-6541-Q04",
+    "2025-6561-Q08"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-039": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 38,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2025C-65S1-Q07",
+    "2025C-65S3-Q08"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-040": {
+   "chapter": "05",
+   "difficulty": "Hard",
+   "n": 39,
+   "n_years": 2,
+   "papers": 3,
+   "proof": [
+    "2026C-65B7-Q33",
+    "2026-6511-Q34",
+    "2025C-65BS-Q33B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-05-041": {
+   "chapter": "05",
+   "difficulty": "Medium",
+   "n": 40,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-6571-Q22B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-001": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 1,
+   "n_years": 2,
+   "papers": 10,
+   "proof": [
+    "2026C-65B7-Q22",
+    "2026-6511-Q22",
+    "2026-6541-Q36-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-002": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 2,
+   "papers": 30,
+   "proof": [
+    "2026C-65B7-Q27A",
+    "2026-6511-Q36B-iii",
+    "2026-6521-Q33A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-003": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 3,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025-6541-Q22B",
+    "2025-6552-Q26"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-004": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 4,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6542-Q25"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-005": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6521-Q38-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-006": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 6,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026C-6572-Q28",
+    "2026C-6573-Q28",
+    "2026C-65B7-Q27B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-007": {
+   "chapter": "06",
+   "difficulty": "Hard",
+   "n": 7,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6521-Q33B",
+    "2026-6522-Q35B",
+    "2026-6523-Q32B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-008": {
+   "chapter": "06",
+   "difficulty": "Hard",
+   "n": 8,
+   "n_years": 2,
+   "papers": 2,
+   "proof": [
+    "2026-65B-Q33B",
+    "2025-6573-Q29"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-009": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 9,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-65B-Q05",
+    "2025-6521-Q02"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-010": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 10,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6561-Q37-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-011": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 11,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-012": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 12,
+   "n_years": 1,
+   "papers": 8,
+   "proof": [
+    "2025C-65BS-Q23",
+    "2025C-65S1-Q23",
+    "2025-6552-Q22"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-013": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 13,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6521-Q23B",
+    "2026-6551-Q26",
+    "2026-6552-Q26"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-014": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 14,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2025-6541-Q25",
+    "2025-65B-Q23"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-015": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 15,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025C-65S3-Q23",
+    "2025-6541-Q33-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-016": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 16,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6531-Q09",
+    "2026-6543-Q06",
+    "2025-6521-Q11"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-017": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 17,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026C-6571-Q11",
+    "2026C-6572-Q11",
+    "2026-6541-Q06"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-018": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 18,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2026C-6573-Q11",
+    "2026-6542-Q06"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-019": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 19,
+   "n_years": 1,
+   "papers": 9,
+   "proof": [
+    "2025-6512-Q22",
+    "2025-6513-Q22",
+    "2025-6521-Q23"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-020": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 20,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025C-65BS-Q09",
+    "2025-6541-Q05"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-021": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 21,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2025-6541-Q13",
+    "2025-6571-Q11"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-022": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 22,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-65B-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-023": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 23,
+   "n_years": 2,
+   "papers": 17,
+   "proof": [
+    "2026C-6571-Q37-i",
+    "2026C-65B7-Q37-i",
+    "2026-6511-Q36-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-024": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 24,
+   "n_years": 2,
+   "papers": 24,
+   "proof": [
+    "2026C-6571-Q37-ii",
+    "2026C-65B7-Q37-ii",
+    "2026-6511-Q36-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-025": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 25,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6551-Q38-i",
+    "2025C-65BS-Q37-ii",
+    "2025-6551-Q36-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-026": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 26,
+   "n_years": 2,
+   "papers": 30,
+   "proof": [
+    "2026C-6571-Q37A-iii",
+    "2026C-65B7-Q37A-iii",
+    "2026-6511-Q36A-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-027": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 27,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026C-6571-Q28"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-028": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 28,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2025C-65S1-Q26"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-029": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 29,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6551-Q10"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-030": {
+   "chapter": "06",
+   "difficulty": "Easy",
+   "n": 30,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6511-Q07",
+    "2026-6512-Q18",
+    "2026-6513-Q11"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-031": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 31,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2025-6563-Q09",
+    "2025-65B-Q10"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-06-032": {
+   "chapter": "06",
+   "difficulty": "Medium",
+   "n": 32,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026C-6571-Q06",
+    "2026-6521-Q08",
+    "2025-6562-Q09"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-002": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 1,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026C-65B7-Q23",
+    "2026-6531-Q26A",
+    "2025C-65BS-Q27A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-003": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6512-Q30A",
+    "2025-6521-Q22",
+    "2025-6542-Q28"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-004": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 3,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6513-Q27A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-005": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 4,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6511-Q26",
+    "2026-6512-Q30",
+    "2026-6513-Q26"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-006": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 2,
+   "papers": 2,
+   "proof": [
+    "2026-65B-Q23",
+    "2025-6541-Q28"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-007": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 6,
+   "n_years": 2,
+   "papers": 11,
+   "proof": [
+    "2026C-6571-Q32",
+    "2026C-65B7-Q28A",
+    "2026-6521-Q37-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-008": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 7,
+   "n_years": 1,
+   "papers": 7,
+   "proof": [
+    "2026-6521-Q26",
+    "2026-6522-Q30",
+    "2026-6523-Q27"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-010": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 8,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026C-6573-Q32",
+    "2026-6511-Q28",
+    "2025-6541-Q34B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-011": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 9,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6522-Q31"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-012": {
+   "chapter": "07",
+   "difficulty": "Easy",
+   "n": 10,
+   "n_years": 2,
+   "papers": 10,
+   "proof": [
+    "2026C-65B7-Q06",
+    "2026-6511-Q08",
+    "2025C-65S1-Q10"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-013": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 11,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-014": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 12,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6521-Q28"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-015": {
+   "chapter": "07",
+   "difficulty": "Easy",
+   "n": 13,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2025C-65S1-Q11",
+    "2025-6561-Q10"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-016": {
+   "chapter": "07",
+   "difficulty": "Easy",
+   "n": 14,
+   "n_years": 2,
+   "papers": 16,
+   "proof": [
+    "2026-6522-Q01",
+    "2026-6523-Q12",
+    "2026-6551-Q10"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-017": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 15,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026-6531-Q10",
+    "2026-6532-Q03",
+    "2026-6533-Q14"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-018": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 16,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026C-6571-Q13",
+    "2026C-6572-Q13",
+    "2026C-6573-Q13"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-019": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 17,
+   "n_years": 2,
+   "papers": 17,
+   "proof": [
+    "2026C-6571-Q12",
+    "2026C-6571-Q16",
+    "2026-6521-Q09"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-020": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 18,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026-6511-Q09",
+    "2026-6531-Q11",
+    "2025C-65BS-Q11"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-021": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 19,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6511-Q27A",
+    "2025-6521-Q31"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-022": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 20,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025-6561-Q32A",
+    "2025-6573-Q32A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-023": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 21,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6541-Q32A",
+    "2026-65B-Q27B",
+    "2025C-65S2-Q26B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-024": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 22,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026C-65B7-Q28B",
+    "2026-6511-Q27B",
+    "2025-6571-Q32A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-025": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 23,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026-6531-Q28A",
+    "2025-6541-Q34A",
+    "2025-6543-Q34B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-026": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 24,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6551-Q27A",
+    "2025-6511-Q28A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-027": {
+   "chapter": "07",
+   "difficulty": "Hard",
+   "n": 25,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6531-Q26B",
+    "2026-6541-Q32B",
+    "2025-6513-Q33"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-028": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 26,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026C-65B7-Q29",
+    "2026-6521-Q27B",
+    "2025C-65BS-Q27B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-029": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 27,
+   "n_years": 2,
+   "papers": 18,
+   "proof": [
+    "2026C-6572-Q32",
+    "2026-6521-Q27A",
+    "2026-6531-Q27"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-07-030": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 28,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6523-Q31"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-001": {
+   "chapter": "08",
+   "difficulty": "Easy",
+   "n": 1,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026C-6571-Q33A",
+    "2026-6531-Q38A-iii",
+    "2025-6551-Q32"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-002": {
+   "chapter": "08",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 2,
+   "papers": 18,
+   "proof": [
+    "2026C-6571-Q33B",
+    "2026C-65B7-Q34",
+    "2026-6511-Q38A-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-004": {
+   "chapter": "08",
+   "difficulty": "Hard",
+   "n": 3,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-005": {
+   "chapter": "08",
+   "difficulty": "Medium",
+   "n": 4,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6542-Q33",
+    "2026-6543-Q33",
+    "2026-65B-Q34"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-006": {
+   "chapter": "08",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6511-Q10",
+    "2026-6551-Q12",
+    "2025-6551-Q13"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-007": {
+   "chapter": "08",
+   "difficulty": "Medium",
+   "n": 6,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6541-Q33",
+    "2025-6511-Q31",
+    "2025-6553-Q32"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-008": {
+   "chapter": "08",
+   "difficulty": "Hard",
+   "n": 7,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2025C-65S1-Q34",
+    "2025-6571-Q33"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-009": {
+   "chapter": "08",
+   "difficulty": "Hard",
+   "n": 8,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-65B-Q34"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-010": {
+   "chapter": "08",
+   "difficulty": "Medium",
+   "n": 9,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6521-Q37B-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-011": {
+   "chapter": "08",
+   "difficulty": "Easy",
+   "n": 10,
+   "n_years": 2,
+   "papers": 13,
+   "proof": [
+    "2026-6541-Q11",
+    "2025C-65S1-Q08",
+    "2025C-65S2-Q08"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-012": {
+   "chapter": "08",
+   "difficulty": "Medium",
+   "n": 11,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025C-65BS-Q12"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-013": {
+   "chapter": "08",
+   "difficulty": "Medium",
+   "n": 12,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026-6521-Q10",
+    "2026-6531-Q12",
+    "2025-6511-Q17"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-014": {
+   "chapter": "08",
+   "difficulty": "Easy",
+   "n": 13,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2026-6511-Q38-ii",
+    "2026-6521-Q37-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-015": {
+   "chapter": "08",
+   "difficulty": "Easy",
+   "n": 14,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6531-Q38-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-08-016": {
+   "chapter": "08",
+   "difficulty": "Easy",
+   "n": 15,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6511-Q38-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-001": {
+   "chapter": "09",
+   "difficulty": "Easy",
+   "n": 1,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6571-Q37-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-003": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-65B-Q28B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-004": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 3,
+   "n_years": 2,
+   "papers": 18,
+   "proof": [
+    "2026C-65B7-Q30A",
+    "2026-6511-Q29A",
+    "2026-6512-Q27A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-005": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 4,
+   "n_years": 2,
+   "papers": 13,
+   "proof": [
+    "2026C-6573-Q34",
+    "2026-6521-Q29B",
+    "2026-6551-Q28"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-006": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 2,
+   "papers": 10,
+   "proof": [
+    "2026C-65B7-Q30B",
+    "2026-6511-Q29B",
+    "2026-6512-Q27B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-007": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 6,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2025-6541-Q38-i",
+    "2025-6571-Q37-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-008": {
+   "chapter": "09",
+   "difficulty": "Easy",
+   "n": 7,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-009": {
+   "chapter": "09",
+   "difficulty": "Easy",
+   "n": 8,
+   "n_years": 2,
+   "papers": 23,
+   "proof": [
+    "2026-6511-Q12",
+    "2026-6512-Q05",
+    "2026-6513-Q16"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-010": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 9,
+   "n_years": 2,
+   "papers": 10,
+   "proof": [
+    "2026C-6571-Q34",
+    "2026C-6572-Q34",
+    "2026-6521-Q29A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-011": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 10,
+   "n_years": 2,
+   "papers": 10,
+   "proof": [
+    "2026-6532-Q27B",
+    "2026-6541-Q34A",
+    "2025C-65BS-Q28B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-012": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 11,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2025-6541-Q38-ii",
+    "2025-6571-Q37A-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-013": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 12,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6531-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-014": {
+   "chapter": "09",
+   "difficulty": "Easy",
+   "n": 13,
+   "n_years": 2,
+   "papers": 15,
+   "proof": [
+    "2026C-65B7-Q07",
+    "2026-6521-Q11",
+    "2026-6522-Q04"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-015": {
+   "chapter": "09",
+   "difficulty": "Easy",
+   "n": 14,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-65B-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-016": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 15,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6531-Q13",
+    "2025-6511-Q04"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-017": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 16,
+   "n_years": 2,
+   "papers": 17,
+   "proof": [
+    "2026C-65B7-Q08",
+    "2026-6511-Q11",
+    "2026-6521-Q12"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-09-018": {
+   "chapter": "09",
+   "difficulty": "Easy",
+   "n": 17,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6541-Q13"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-001": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 1,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6511-Q23",
+    "2025-6511-Q25B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-002": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 1,
+   "papers": 9,
+   "proof": [
+    "2025-6521-Q21B",
+    "2025-6551-Q25",
+    "2025-6561-Q24A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-003": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 3,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6511-Q25A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-004": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 4,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026C-65B7-Q24B",
+    "2026-6513-Q24",
+    "2026-6551-Q24B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-005": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 2,
+   "papers": 11,
+   "proof": [
+    "2026-6541-Q25A",
+    "2026-65B-Q24",
+    "2025-6551-Q24A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-006": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 6,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-6541-Q24"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-008": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 7,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6551-Q16",
+    "2025C-65BS-Q15"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-009": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 8,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026C-65B7-Q09"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-010": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 9,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-011": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 10,
+   "n_years": 2,
+   "papers": 3,
+   "proof": [
+    "2026C-65B7-Q10",
+    "2025-6513-Q02",
+    "2025-65B-Q15"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-012": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 11,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-013": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 12,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6541-Q25B",
+    "2025-6521-Q21A",
+    "2025-6561-Q24B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-014": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 13,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6521-Q14"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-016": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 14,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6531-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-017": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 15,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6551-Q30A",
+    "2025C-65S1-Q24A",
+    "2025-65B-Q24B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-018": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 16,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6511-Q14"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-019": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 17,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-6571-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-020": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 18,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6541-Q16",
+    "2025-6512-Q02",
+    "2025-6571-Q15"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-021": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 19,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6521-Q24"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-022": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 20,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6511-Q29B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-023": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 21,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6541-Q06"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-024": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 22,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6551-Q17"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-025": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 23,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6521-Q13",
+    "2025-6561-Q16"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-026": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 24,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-6542-Q24"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-027": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 25,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6521-Q24"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-028": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 26,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6541-Q11"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-029": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 27,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2026-6511-Q24",
+    "2026-6543-Q24"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-030": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 28,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6522-Q24"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-031": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 29,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6571-Q36-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-032": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 30,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6571-Q36-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-033": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 31,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026C-65B7-Q24A",
+    "2026-6531-Q24",
+    "2025-6551-Q30A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-034": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 32,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026-65B-Q12",
+    "2025-6511-Q11",
+    "2025-6521-Q12"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-035": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 33,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025C-65BS-Q24A",
+    "2025-6523-Q24",
+    "2025-65B-Q24A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-036": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 34,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6531-Q15",
+    "2025C-65S1-Q16",
+    "2025-6551-Q18"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-037": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 35,
+   "n_years": 2,
+   "papers": 10,
+   "proof": [
+    "2026C-6571-Q15",
+    "2026-6511-Q13",
+    "2026-6551-Q17"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-038": {
+   "chapter": "10",
+   "difficulty": "Easy",
+   "n": 36,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-65B-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-039": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 37,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6551-Q24A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-040": {
+   "chapter": "10",
+   "difficulty": "Hard",
+   "n": 38,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6571-Q31A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-041": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 39,
+   "n_years": 2,
+   "papers": 3,
+   "proof": [
+    "2026C-65B7-Q13",
+    "2025-6521-Q01",
+    "2025-6523-Q12"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-042": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 40,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6531-Q14",
+    "2025-6523-Q01"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-043": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 41,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6522-Q01"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-044": {
+   "chapter": "10",
+   "difficulty": "Hard",
+   "n": 42,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6551-Q30B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-045": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 43,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-65B-Q30"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-046": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 44,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6551-Q30B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-047": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 45,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-6512-Q21"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-048": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 46,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6541-Q17",
+    "2025-6522-Q12"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-049": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 47,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6511-Q23"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-050": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 48,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-65B-Q13"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-051": {
+   "chapter": "10",
+   "difficulty": "Hard",
+   "n": 49,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6541-Q35A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-052": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 50,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-6571-Q35B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-053": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 51,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025C-65BS-Q24B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-054": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 52,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6511-Q15",
+    "2025C-65S1-Q17"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-055": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 53,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026-6521-Q19",
+    "2025-6561-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-056": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 54,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2025C-65S1-Q24B",
+    "2025-6571-Q36A-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-057": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 55,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-6571-Q35A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-058": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 56,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6551-Q24B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-10-059": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 57,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025C-65S1-Q30"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-001": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 1,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025C-65BS-Q25"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-002": {
+   "chapter": "11",
+   "difficulty": "Easy",
+   "n": 2,
+   "n_years": 2,
+   "papers": 16,
+   "proof": [
+    "2026C-6571-Q36-ii",
+    "2026C-65B7-Q25",
+    "2026C-65B7-Q38-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-003": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 3,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6551-Q25",
+    "2025C-65S1-Q25",
+    "2025-6563-Q25"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-004": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 4,
+   "n_years": 2,
+   "papers": 17,
+   "proof": [
+    "2026C-6571-Q29A",
+    "2026-6541-Q30B",
+    "2026-65B-Q35"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-005": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 2,
+   "papers": 13,
+   "proof": [
+    "2026C-65B7-Q38A-iii",
+    "2026-6531-Q35A",
+    "2025C-65BS-Q35B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-006": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 6,
+   "n_years": 2,
+   "papers": 15,
+   "proof": [
+    "2026C-6571-Q36A-iii",
+    "2026-6522-Q23",
+    "2026-6543-Q35"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-007": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 7,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-6511-Q35"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-008": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 8,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-009": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 9,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6531-Q25B",
+    "2025C-65S2-Q25",
+    "2025-6541-Q35B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-010": {
+   "chapter": "11",
+   "difficulty": "Easy",
+   "n": 10,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6541-Q37-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-011": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 11,
+   "n_years": 2,
+   "papers": 14,
+   "proof": [
+    "2026C-6571-Q36B-iii",
+    "2026-6513-Q32",
+    "2026-6531-Q35B-d1"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-012": {
+   "chapter": "11",
+   "difficulty": "Easy",
+   "n": 12,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026C-65B7-Q20",
+    "2026-6521-Q20",
+    "2025C-65BS-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-013": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 13,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6521-Q15",
+    "2026-6522-Q08",
+    "2026-6523-Q01"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-014": {
+   "chapter": "11",
+   "difficulty": "Easy",
+   "n": 14,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-65B7-Q11",
+    "2026-6531-Q17",
+    "2026-6532-Q10"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-015": {
+   "chapter": "11",
+   "difficulty": "Easy",
+   "n": 15,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025-6521-Q06",
+    "2025-6542-Q06"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-016": {
+   "chapter": "11",
+   "difficulty": "Easy",
+   "n": 16,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-6511-Q16",
+    "2026-6512-Q09",
+    "2026-6513-Q02"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-017": {
+   "chapter": "11",
+   "difficulty": "Easy",
+   "n": 17,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6521-Q09",
+    "2025-6521-Q13"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-018": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 18,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2026-6521-Q25",
+    "2026-6523-Q21"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-019": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 19,
+   "n_years": 2,
+   "papers": 11,
+   "proof": [
+    "2026-65B-Q25",
+    "2025-6511-Q34A-d1",
+    "2025-6521-Q34B-d1"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-020": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 20,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026-6541-Q30A",
+    "2025-6511-Q34B-d1",
+    "2025-6551-Q35B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-021": {
+   "chapter": "11",
+   "difficulty": "Hard",
+   "n": 21,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6512-Q33",
+    "2026-6541-Q35",
+    "2026-6542-Q35"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-022": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 22,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026C-6571-Q36-i",
+    "2026-6531-Q25A",
+    "2026-6531-Q35B-d2"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-023": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 23,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026C-65B7-Q12"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-024": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 24,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6511-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-025": {
+   "chapter": "11",
+   "difficulty": "Easy",
+   "n": 25,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6531-Q16"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-026": {
+   "chapter": "11",
+   "difficulty": "Easy",
+   "n": 26,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-6533-Q03"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-027": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 27,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-6571-Q29B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-11-028": {
+   "chapter": "11",
+   "difficulty": "Hard",
+   "n": 28,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6551-Q35B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-002": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 1,
+   "n_years": 2,
+   "papers": 25,
+   "proof": [
+    "2026-6511-Q30",
+    "2026-6521-Q30",
+    "2026-6522-Q28"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-003": {
+   "chapter": "12",
+   "difficulty": "Easy",
+   "n": 2,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026C-65B7-Q31"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-004": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 3,
+   "n_years": 2,
+   "papers": 12,
+   "proof": [
+    "2026C-6571-Q31",
+    "2025-6511-Q27",
+    "2025-6523-Q28"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-005": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 4,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2025-6522-Q28",
+    "2025-6543-Q31"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-006": {
+   "chapter": "12",
+   "difficulty": "Easy",
+   "n": 5,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026C-6571-Q24",
+    "2026C-6572-Q24",
+    "2026C-6573-Q24"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-007": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 6,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6573-Q24"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-008": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 7,
+   "n_years": 2,
+   "papers": 3,
+   "proof": [
+    "2026-65B-Q31",
+    "2025C-65BS-Q30",
+    "2025-65B-Q30"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-009": {
+   "chapter": "12",
+   "difficulty": "Easy",
+   "n": 8,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026-6511-Q18",
+    "2026-6521-Q16",
+    "2025-6521-Q16"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-010": {
+   "chapter": "12",
+   "difficulty": "Easy",
+   "n": 9,
+   "n_years": 2,
+   "papers": 6,
+   "proof": [
+    "2026C-65B7-Q15",
+    "2025C-65BS-Q17",
+    "2025-6511-Q16"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-011": {
+   "chapter": "12",
+   "difficulty": "Easy",
+   "n": 10,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-65B-Q15"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-012": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 11,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6551-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-013": {
+   "chapter": "12",
+   "difficulty": "Easy",
+   "n": 12,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6521-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-014": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 13,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6551-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-015": {
+   "chapter": "12",
+   "difficulty": "Easy",
+   "n": 14,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6541-Q20"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-016": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 15,
+   "n_years": 2,
+   "papers": 11,
+   "proof": [
+    "2026-6541-Q14",
+    "2025C-65BS-Q16",
+    "2025-6551-Q16"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-017": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 16,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6521-Q17"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-018": {
+   "chapter": "12",
+   "difficulty": "Easy",
+   "n": 17,
+   "n_years": 2,
+   "papers": 16,
+   "proof": [
+    "2026-6511-Q17",
+    "2026-6551-Q15",
+    "2026-65B-Q14"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-12-019": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 18,
+   "n_years": 2,
+   "papers": 10,
+   "proof": [
+    "2026C-65B7-Q14",
+    "2026-6541-Q15",
+    "2025C-65S1-Q12"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-001": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 1,
+   "n_years": 2,
+   "papers": 7,
+   "proof": [
+    "2026-6521-Q31B",
+    "2026-6551-Q31A-i",
+    "2025-6542-Q29A"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-002": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 2,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026C-6571-Q25A",
+    "2025C-65BS-Q31A-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-003": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 3,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2026C-65B7-Q35B",
+    "2026-6551-Q31B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-004": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 4,
+   "n_years": 2,
+   "papers": 32,
+   "proof": [
+    "2026-6511-Q31A",
+    "2026-6541-Q31",
+    "2026-6541-Q38-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-005": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 5,
+   "n_years": 2,
+   "papers": 38,
+   "proof": [
+    "2026C-6571-Q38-i",
+    "2026C-65B7-Q35A",
+    "2026-6521-Q36A-iii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-006": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 31,
+   "n_years": 1,
+   "papers": 9,
+   "proof": [
+    "2025-6521-Q30A",
+    "2025-6541-Q29B",
+    "2025-6562-Q31"
+   ],
+   "tier": "Return"
+  },
+  "MA-13-008": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 6,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-65B-Q18"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-009": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 7,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026C-65B7-Q17",
+    "2026-65B-Q17",
+    "2025-6571-Q18"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-010": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 8,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-011": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 9,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025-6543-Q29B-ii",
+    "2025-6551-Q31A-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-012": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 10,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026C-6571-Q25B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-013": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 11,
+   "n_years": 1,
+   "papers": 9,
+   "proof": [
+    "2026-6521-Q36-ii",
+    "2026-6531-Q37-ii",
+    "2026-6551-Q37-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-014": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 12,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2026-6521-Q36-i",
+    "2026-6531-Q37-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-015": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 13,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025-6543-Q29B-i",
+    "2025-6571-Q25B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-016": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 14,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6511-Q31B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-017": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 15,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [
+    "2025-6541-Q36-i",
+    "2025-6551-Q31A-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-018": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 16,
+   "n_years": 2,
+   "papers": 15,
+   "proof": [
+    "2026-6511-Q37-iii",
+    "2026-6521-Q31A-i",
+    "2026-6531-Q31-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-019": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 17,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-65B-Q31B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-020": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 18,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6521-Q30B"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-021": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 19,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026-6521-Q18",
+    "2025-6513-Q07",
+    "2025-6521-Q07"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-022": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 20,
+   "n_years": 2,
+   "papers": 9,
+   "proof": [
+    "2026C-6572-Q18",
+    "2026C-6573-Q18",
+    "2026C-65B7-Q18"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-023": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 21,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2026-65B-Q16"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-024": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 22,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025-6551-Q02"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-025": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 23,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6511-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-026": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 24,
+   "n_years": 2,
+   "papers": 8,
+   "proof": [
+    "2026C-65B7-Q16",
+    "2026-6541-Q18",
+    "2026-6542-Q18"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-027": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 25,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2026C-6571-Q18",
+    "2026-6531-Q18"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-028": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 26,
+   "n_years": 2,
+   "papers": 5,
+   "proof": [
+    "2026C-6571-Q17",
+    "2025-6511-Q07"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-029": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 27,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2025C-65S1-Q18"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-030": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 28,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2026-65B-Q20",
+    "2025-6541-Q19"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-031": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 32,
+   "n_years": 1,
+   "papers": 7,
+   "proof": [
+    "2025C-65BS-Q31B",
+    "2025-6541-Q29A",
+    "2025-6551-Q31B-i"
+   ],
+   "tier": "Return"
+  },
+  "MA-13-032": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 33,
+   "n_years": 1,
+   "papers": 7,
+   "proof": [
+    "2025-6511-Q30A-ii",
+    "2025-6543-Q29A-iii",
+    "2025-6551-Q31B-ii"
+   ],
+   "tier": "Return"
+  },
+  "MA-13-033": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 34,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025-6511-Q30A-i",
+    "2025-6543-Q29A-i"
+   ],
+   "tier": "Return"
+  },
+  "MA-13-034": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 35,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "2025C-65S1-Q31B",
+    "2025-6542-Q29B-i"
+   ],
+   "tier": "Return"
+  },
+  "MA-13-035": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 36,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2025-6542-Q29B-ii",
+    "2025-6543-Q29A-ii"
+   ],
+   "tier": "Return"
+  },
+  "MA-13-036": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 29,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6511-Q37-i"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-037": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 30,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "2026-6511-Q37A-ii"
+   ],
+   "tier": "Keep - Possible"
+  },
+  "MA-13-038": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 37,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6522-Q11"
+   ],
+   "tier": "Return"
+  },
+  "MA-13-039": {
+   "chapter": "13",
+   "difficulty": "Easy",
+   "n": 38,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "2025-6523-Q11"
+   ],
+   "tier": "Return"
+  }
+ }
+}

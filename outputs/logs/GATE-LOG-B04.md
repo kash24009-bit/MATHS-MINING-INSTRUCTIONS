@@ -242,3 +242,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: MAT-VAULT-B04-20261214-0447-14434r.json
+
+## 2026-12-14T04:50:05Z | checkpoint | Teacher edition (preview): 13 chapter files + overview, from mat_teacher.py; INSTRUCTOR-RUN.json unchanged
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B04-20261214-0450-14434r.json
