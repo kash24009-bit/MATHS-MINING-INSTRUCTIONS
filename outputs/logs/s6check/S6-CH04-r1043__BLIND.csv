@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6522-Q33A,MA-04-039,H,"Inverse of A through cofactors and adjoint, then (AB)^-1 = B^-1 A^-1 by the reversal law and its determinant; same lines and marks as the code's skeleton."
+2024-6531-Q18,MA-04-037,H,MCQ choosing the inverse of a given order-three diagonal matrix.
+2024-6541-Q02,MA-04-026,H,"MCQ choosing the matrix whose inverse is a given two by two matrix, by inverting the given inverse."
+2024-6541-Q34,MA-04-030,H,"Determinant non-zero, adjoint, inverse, system written as AX = B and X = A^-1 B multiplied out to the unknowns; coefficient matrix is A itself, not its transpose."
+2024-6542-Q04,MA-04-035,H,"MCQ on elements of row 2 times cofactors of row 1, which sum to zero."
+2024-6542-Q34,MA-04-032,H,"Product of two given matrices worked out as 7I, inverse read as (1/7)B, then the system solved with X = A^-1 C."
+2024-6543-Q34,MA-04-031,H,"Inverse of A found, but the system's coefficient matrix is A^T, so X = (A^-1)^T B; the transpose step is the extra idea of this code."
+2024-6551-Q04,MA-04-038,H,"MCQ finding an unknown entry of a matrix stated to be the inverse of a given matrix, from their product being the identity."
