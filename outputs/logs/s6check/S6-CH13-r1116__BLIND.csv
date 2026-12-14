@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6511-Q11,MA-13-023,H,MCQ: equal conditional probabilities P(A|B)=P(A'|B) lead to a relation between the events (P(A n B) = P(B)/2); the deduce-a-relation MCQ skeleton.
+2024-6521-Q38-i,MA-13-014,M,"One-mark case part: the probability of one group (no crash) read from the case percentage, here as one minus the given crash probability; the complement adds no scoring line."
+2024-6531-Q11,MA-13-022,H,"MCQ: addition rule gives P(E n F) from the union, then P(F|E) by the conditional formula; linking the conditional formula with the addition rule."
+2024-6541-Q31A,MA-13-005,H,"Lost-card problem: causes (lost card King or not), their probabilities and the event's probability under each, then Bayes' theorem for the cause; the Bayes skeleton."
+2024-6541-Q31B,MA-13-006,L,"Values of X, the probability of each written as a table, and the mean as sum of x P(x) match MA-13-006; the biased-die step and the two-throw product chain are those of MA-13-031, which lacks the marked mean, so either code carries one extra half-mark line."
+2024-6541-Q38-i,MA-13-018,H,Independent selections: at least one selected as one minus the product of the complements; the complementary-case skeleton of combining independent events.
+2024-65B-Q18,MA-13-026,H,"MCQ: problem solved means at least one solves, one minus the product of the complements of independent events."
+2024-65B-Q38-i,MA-13-018,H,Independent players: all three miss as the product of the complements of each hit probability; combining independent events for an all-or-none case.
