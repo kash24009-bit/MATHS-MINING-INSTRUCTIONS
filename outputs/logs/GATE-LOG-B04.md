@@ -204,3 +204,11 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-14T04:38:32Z | checkpoint | S6-REVIEW-2 (chapters 06-10): 1 merge (MA-10-015 into MA-10-009, 1 row), 0 splits, 0 re-codes; queued rows kept; Q-089 Q-091 Q-093 closed
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B04-20261214-0438-14427r.json
+
+## 2026-12-14T04:43:23Z | S6-REVIEW-3 | OTHER | GATE PASS
+- part files: CLASSIFY 0, ERRATA 6
+- merged 0 row(s) into j/CLASSIFY.csv · now 2389
+- merged 6 row(s) into l1/ERRATA.csv · now 464
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B04-20261214-0443-14434r.json
