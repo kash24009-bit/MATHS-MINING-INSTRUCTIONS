@@ -323,6 +323,11 @@ def prepare(a):
         ofid[p] = f[0]['file_id'] if f else None
     # text layers
     kinds = classify_pages(pdf)
+    # B05 (2024): a maths-heavy English page can come out 'unsettled' (symbol share >= 0.03), and the
+    # segmenter then never starts the next question. --en-pages names this paper's English pages, read on
+    # the thumbnails; the origin's English pages are the source_page of its own rows on disk.
+    for p_ in [int(x) for x in a.en_pages.split(',') if x]:
+        kinds[p_] = 'en'
     s_q = segment(pdf, sorted(kinds), kinds)
     o_q, o_pdf = {}, {}
     for p in opids:
@@ -330,7 +335,11 @@ def prepare(a):
             continue
         op = resolve_pdf(ofid[p]); o_pdf[p] = op
         if op:
-            k2 = classify_pages(op); o_q[p] = segment(op, sorted(k2), k2)
+            k2 = classify_pages(op)
+            for r_ in rows:
+                if r_['paper_id'] == p and str(r_.get('source_page', '')).isdigit():
+                    k2[int(r_['source_page'])] = 'en'   # B05: pages its rows were read from are English
+            o_q[p] = segment(op, sorted(k2), k2)
     first_origin = opids[0] if opids else ''
     secs = sections(a.pid) or sections(first_origin)
     expect_n = 0
@@ -625,6 +634,7 @@ if __name__ == '__main__':
     ap.add_argument('--add-repeat', action='store_true'); ap.add_argument('--q', default=''); ap.add_argument('--origin-q', default='')
     ap.add_argument('--page', default=''); ap.add_argument('--only', default='')
     ap.add_argument('--extra-pages', default='', help='with --add-repeat: page keys such as "ARSET_page=11" (B08)')
+    ap.add_argument('--en-pages', default='', help='this paper\'s English pages that the text layer leaves unsettled, read on the thumbnails (B05)')
     a = ap.parse_args()
     if a.write_repeats:
         write_repeats(a)
