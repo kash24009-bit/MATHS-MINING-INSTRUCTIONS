@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T07:44:35Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T07:52:58Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-0744-17687r.json](vault/MAT-VAULT-B05-20261214-0744-17687r.json) · 17687 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-0752-17840r.json](vault/MAT-VAULT-B05-20261214-0752-17840r.json) · 17840 rows in all
 - Checks: 16/16 pass
 
 Status - batch 5 · 3384 question rows saved · years closed: none yet
@@ -11,17 +11,18 @@ Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
+- 2024: 1 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2024 S5 scheme 65/1/1 (MS XII MATH-65-1-1-2024.pdf)
 - Y2024 S5 scheme 65/1/2 (MS XII MATH-65-1-2-2024.pdf)
 - Y2024 S5 scheme 65/1/3 (MS XII MATH-65-1-3-2024.pdf)
 - Y2024 S5 scheme 65/2/1 (MS XII MATH - 65-2-1-2024.pdf)
 - Y2024 S5 scheme 65/2/2 (MS XII MATH - 65-2-2-2024.pdf)
 - Y2024 S5 scheme 65/2/3 (MS XII MATH - 65-2-3-2024.pdf)
-- 21 received file(s) waiting to be mined.
+- Y2024 S5 scheme 65/3/1 (MS XII MATH - 65-3-1-2024.pdf)
+- 20 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -29,7 +30,7 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
-| 2024-6511 | 65/1/1 | MAIN | 52 | 52 | 0 | 13 | 96 | 0 |
+| 2024-6511 | 65/1/1 | MAIN | 52 | 52 | 0 | 13 | 127 | 121 |
 | 2024-6512 | 65/1/2 | MAIN | 52 | 13 | 39 | 13 | 97 | 0 |
 | 2024-6513 | 65/1/3 | MAIN | 52 | 13 | 39 | 13 | 97 | 0 |
 | 2024-6521 | 65/2/1 | MAIN | 52 | 52 | 0 | 16 | 93 | 0 |
