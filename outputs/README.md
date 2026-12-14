@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T04:43:50Z · batch B04.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T04:45:47Z · batch B04.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B04-20261214-0443-14434r.json](vault/MAT-VAULT-B04-20261214-0443-14434r.json) · 14434 rows in all
+- Newest vault: [MAT-VAULT-B04-20261214-0445-14434r.json](vault/MAT-VAULT-B04-20261214-0445-14434r.json) · 14434 rows in all
 - Checks: 16/16 pass
 
 Status - batch 4 · 2390 question rows saved · years closed: none yet
@@ -13,7 +13,6 @@ Done
 - 2025: 23 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
@@ -71,6 +70,8 @@ Optional (yours)
 | SQP2627-041 |  | SQP | 60 | 60 | 0 | 15 | 151 | 140 |
 
 ## Reports
+- [MAT-YEAR-2025.xlsx](reports/MAT-YEAR-2025.xlsx)
+- [MAT-YEAR-2026.xlsx](reports/MAT-YEAR-2026.xlsx)
 - [MAT-YEARCHECK-2025-2025-6563.md](reports/MAT-YEARCHECK-2025-2025-6563.md)
 - [MAT-YEARCHECK-2025.md](reports/MAT-YEARCHECK-2025.md)
 - [MAT-YEARCHECK-2026.md](reports/MAT-YEARCHECK-2026.md)

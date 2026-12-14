@@ -12,7 +12,7 @@ import argparse, csv, datetime as dt, glob, hashlib, io, json, math, os, random,
 import subprocess, sys, tempfile, zipfile
 from collections import Counter, defaultdict
 
-KIT_EDITION = "2026-12-12"
+KIT_EDITION = "2026-12-14"
 SCHEMA_EDITION = "2026-09-29"
 csv.field_size_limit(10**8)
 
@@ -1458,6 +1458,9 @@ def cmd_export_xlsx(a):
         for row in ws.iter_rows():
             for cell in row:
                 cell.font = Font(name="Arial", size=10, bold=(cell.row == 1))
+                # kit 2026-12-14: a scoring line that starts with "=" ("=> dy/dx = ...") was written as a formula and showed #VALUE! or #N/A; data cells are text
+                if cell.row > 1 and isinstance(cell.value, str) and cell.value.startswith("="):
+                    cell.data_type = "s"
         ws.freeze_panes = "A2"
         for i, c in enumerate(cols, 1):
             width = max([len(str(c))] + [len(str(r.get(c, ""))) for r in rows[:200]])
