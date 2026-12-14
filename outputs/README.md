@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T09:09:51Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T09:16:12Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-0909-18778r.json](vault/MAT-VAULT-B05-20261214-0909-18778r.json) · 18778 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-0916-18816r.json](vault/MAT-VAULT-B05-20261214-0916-18816r.json) · 18816 rows in all
 - Checks: 16/16 pass
 
 Status - batch 5 · 3384 question rows saved · years closed: none yet
@@ -11,18 +11,18 @@ Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
-- 2024: 13 file(s) fully mined
+- 2024: 14 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2024 S5 scheme 65/5/2 (MS XII MATH - 65-5-2 .pdf)
 - Y2024 S5 scheme 65/5/3 (MS XII MATH - 65-5-3.pdf)
 - Y2024 S5 scheme 65/B (MS XII MATH -65(B) - 2024.pdf)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
 - Y2024 S5 scheme 65/S/1 (MARKING SCHEME - 65-S-1.pdf)
 - Y2024 S5 scheme 65/S/2 (MARKING SCHEME - 65-S-2 .pdf)
-- 8 received file(s) waiting to be mined.
+- Y2024 S5 scheme 65/S/3 (MARKING SCHEME - 65-S-3.pdf)
+- 7 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -43,7 +43,7 @@ Optional (yours)
 | 2024-6542 | 65/4/2 | MAIN | 53 | 13 | 40 | 14 | 101 | 23 |
 | 2024-6543 | 65/4/3 | MAIN | 54 | 14 | 40 | 15 | 106 | 27 |
 | 2024-6551 | 65/5/1 | MAIN | 52 | 52 | 0 | 6 | 131 | 110 |
-| 2024-6552 | 65/5/2 | MAIN | 52 | 13 | 39 | 6 | 100 | 0 |
+| 2024-6552 | 65/5/2 | MAIN | 52 | 13 | 39 | 6 | 107 | 30 |
 | 2024-6553 | 65/5/3 | MAIN | 52 | 13 | 39 | 6 | 99 | 0 |
 | 2024-65B | 65/B | MAIN | 54 | 54 | 0 | 0 | 97 | 0 |
 | 2024C-65S1 | 65/S/1 | COMPT | 52 | 52 | 0 | 11 | 96 | 0 |
