@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T07:05:34Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T07:12:56Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-0705-16701r.json](vault/MAT-VAULT-B05-20261214-0705-16701r.json) · 16701 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-0712-16874r.json](vault/MAT-VAULT-B05-20261214-0712-16874r.json) · 16874 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 3068 question rows saved · years closed: none yet
+Status - batch 5 · 3122 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,12 +16,12 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2024 S4 siblings 65/4: 2024-6542 done (B05: 53 rows = 40 shuffle + 13 new; 14 figures, 96 formulae; check-paper PASS 38/38, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2024-6543
 - Y2024 S4 siblings 65/5: 2024-6552, 2024-6553
 - Y2024 S4 siblings 65/S: 2024C-65S2, 2024C-65S3
 - Y2024 S4 visually-impaired papers (compared with every series): 2024-65B
 - Y2024 S5 scheme 65/1/1 (MS XII MATH-65-1-1-2024.pdf)
-- 27 received file(s) waiting to be mined.
+- Y2024 S5 scheme 65/1/2 (MS XII MATH-65-1-2-2024.pdf)
+- 26 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -40,6 +40,7 @@ Optional (yours)
 | 2024-6533 | 65/3/3 | MAIN | 52 | 11 | 41 | 14 | 92 | 0 |
 | 2024-6541 | 65/4/1 | MAIN | 53 | 53 | 0 | 14 | 91 | 0 |
 | 2024-6542 | 65/4/2 | MAIN | 53 | 13 | 40 | 14 | 96 | 0 |
+| 2024-6543 | 65/4/3 | MAIN | 54 | 14 | 40 | 15 | 99 | 0 |
 | 2024-6551 | 65/5/1 | MAIN | 52 | 52 | 0 | 6 | 99 | 0 |
 | 2024C-65S1 | 65/S/1 | COMPT | 52 | 52 | 0 | 11 | 96 | 0 |
 | 2025-6511 | 65/1/1 | MAIN | 56 | 56 | 0 | 14 | 138 | 126 |
