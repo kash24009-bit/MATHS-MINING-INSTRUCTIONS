@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6511-Q07,MA-10-054,M,"Dot product found from the sine of the angle between unit vectors via cos = +/-sqrt(1 - sin^2); fits the MCQ skeleton relating dot and cross products through sine and cosine, though sin is given directly rather than through a cross product."
+2024-6522-Q27,MA-10-033,H,"Square the unit-magnitude relation |2a+3b| = 1, expand by dot products with values, get cos theta = -1 and the angle: exactly the squared-relation-to-angle skeleton."
+2024-6531-Q20,MA-10-062,H,A-R on whether the projection of a on b equals the projection of b on a; same claim and reason type as the code.
+2024-6541-Q12,MA-10-064,H,"MCQ choosing the kind of triangle three side vectors form, by magnitudes and dot products."
+2024-6541-Q13,MA-10-069,H,"MCQ on the sum of squared magnitudes of the cross products of a with i, j, k."
+2024-6541-Q37-i,NEW,M,"Distance between two points as the magnitude of the vector joining them (joining vector 1/2, magnitude 1/2). MA-10-032 has no magnitude line and MA-10-001 adds a marked scaling step this row does not ask, so neither passes strictly; nearest is MA-10-001's first two lines."
+2024-65B-Q37-i,MA-10-032,M,"Vector AB as terminal minus initial position vector, its components read as direction ratios; one joining vector for 1 mark with no new idea beyond the code's skeleton."
+2024-65B-Q37B-iii,NEW,M,"Any vector perpendicular to two given vectors written as their cross product by the determinant (1 + 1), with no unit vector or scaling. MA-10-005 adds a marked magnitude-and-scaling line this row lacks, and MA-10-011 is the MCQ; a written cross-product-only pattern is needed."
