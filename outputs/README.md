@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T07:35:41Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T07:44:24Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-0735-17531r.json](vault/MAT-VAULT-B05-20261214-0735-17531r.json) · 17531 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-0744-17687r.json](vault/MAT-VAULT-B05-20261214-0744-17687r.json) · 17687 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 3330 question rows saved · years closed: none yet
+Status - batch 5 · 3384 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,12 +16,12 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2024 S4 visually-impaired papers (compared with every series): 2024-65B
 - Y2024 S5 scheme 65/1/1 (MS XII MATH-65-1-1-2024.pdf)
 - Y2024 S5 scheme 65/1/2 (MS XII MATH-65-1-2-2024.pdf)
 - Y2024 S5 scheme 65/1/3 (MS XII MATH-65-1-3-2024.pdf)
 - Y2024 S5 scheme 65/2/1 (MS XII MATH - 65-2-1-2024.pdf)
-- 22 received file(s) waiting to be mined.
+- Y2024 S5 scheme 65/2/2 (MS XII MATH - 65-2-2-2024.pdf)
+- 21 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -44,6 +44,7 @@ Optional (yours)
 | 2024-6551 | 65/5/1 | MAIN | 52 | 52 | 0 | 6 | 99 | 0 |
 | 2024-6552 | 65/5/2 | MAIN | 52 | 13 | 39 | 6 | 100 | 0 |
 | 2024-6553 | 65/5/3 | MAIN | 52 | 13 | 39 | 6 | 99 | 0 |
+| 2024-65B | 65/B | MAIN | 54 | 54 | 0 | 0 | 97 | 0 |
 | 2024C-65S1 | 65/S/1 | COMPT | 52 | 52 | 0 | 11 | 96 | 0 |
 | 2024C-65S2 | 65/S/2 | COMPT | 52 | 14 | 38 | 11 | 98 | 0 |
 | 2024C-65S3 | 65/S/3 | COMPT | 52 | 14 | 38 | 11 | 98 | 0 |
