@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6511-Q32B,MA-03-038,H,"Matrix times its given inverse set equal to I, product worked out, entries equated to find a, b, x, y, then the expression evaluated; scheme lines match the 038 skeleton mark for mark."
+2024-6521-Q01,MA-03-014,M,"Uses the defining property of a scalar matrix (off-diagonal entries zero) to get the product of all elements; closest to recalling the condition or property of a matrix type, though it adds a small computation."
+2024-6522-Q06,MA-03-041,H,Counts the scalar matrices of order 3 with entries from a given set (one per common diagonal value).
+2024-6541-Q03,MA-03-026,M,"Compute powers of the given matrix (its square is zero) and so the polynomial I - A + A^2 - ...; a power or polynomial of a given matrix, with the series cut off by A^2 = O."
+2024-6542-Q05,MA-03-042,H,Square the matrix and find the scalar k for which A^2 - kA - 5I = O.
+2024-6543-Q04,MA-03-042,H,Square the matrix and find the scalar k for which A^2 + 7I = kA.
+2024-6551-Q02,MA-03-029,H,"Unknown entries of a skew symmetric matrix from opposite off-diagonal entries, then an expression in them."
+2024-65B-Q02,MA-03-029,H,Unknown entries a and b of a skew symmetric matrix from opposite off-diagonal entries.
