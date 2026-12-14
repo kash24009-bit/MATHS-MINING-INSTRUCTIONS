@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T05:55:21Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T06:02:47Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-0555-15053r.json](vault/MAT-VAULT-B05-20261214-0555-15053r.json) · 15053 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-0602-15216r.json](vault/MAT-VAULT-B05-20261214-0602-15216r.json) · 15216 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 2546 question rows saved · years closed: none yet
+Status - batch 5 · 2599 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -16,12 +16,12 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2024 S3 2024-6541 ledger (origin of series 65/4)
 - Y2024 S3 2024-6551 ledger (origin of series 65/5)
 - Y2024 S3 2024C-65S1 ledger (origin of series 65/S, compartment)
 - Y2024 S4 siblings 65/1: 2024-6512, 2024-6513
 - Y2024 S4 siblings 65/2: 2024-6522, 2024-6523
-- 37 received file(s) waiting to be mined.
+- Y2024 S4 siblings 65/3: 2024-6532, 2024-6533
+- 36 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -32,6 +32,7 @@ Optional (yours)
 | 2024-6511 | 65/1/1 | MAIN | 52 | 52 | 0 | 13 | 96 | 0 |
 | 2024-6521 | 65/2/1 | MAIN | 52 | 52 | 0 | 16 | 93 | 0 |
 | 2024-6531 | 65/3/1 | MAIN | 52 | 52 | 0 | 14 | 91 | 0 |
+| 2024-6541 | 65/4/1 | MAIN | 53 | 53 | 0 | 14 | 91 | 0 |
 | 2025-6511 | 65/1/1 | MAIN | 56 | 56 | 0 | 14 | 138 | 126 |
 | 2025-6512 | 65/1/2 | MAIN | 55 | 14 | 41 | 14 | 112 | 34 |
 | 2025-6513 | 65/1/3 | MAIN | 55 | 13 | 42 | 14 | 110 | 29 |
