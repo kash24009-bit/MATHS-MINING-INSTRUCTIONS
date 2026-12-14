@@ -1,7 +1,7 @@
-# The 2027 paper as the evidence predicts it · Mathematics (041) · vault batch B04 · board years 2025, 2026 · years closed: none · PREVIEW (not every year is closed)
+# The 2027 paper as the evidence predicts it · Mathematics (041) · vault batch B05 · board years 2024, 2025, 2026 · years closed: none · PREVIEW (not every year is closed)
 _TOOL OUTPUT - regenerate with mining_instructor.py analyse; never edit by hand_
 
-This is the menu (which skills, in which section, at what marks), not the wording. Chance = how often patterns with this score came back (uncalibrated (fewer than two earlier board years for any target)).
+This is the menu (which skills, in which section, at what marks), not the wording. Chance = how often patterns with this score came back (backtested on 2026).
 
 Blueprint (SQP2627-041, P38): 38 questions, 80 marks; sections A:1-20:1;B:21-25:2;C:26-31:3;D:32-35:5;E:36-38:4; internal choice B:21,23;C:28,29,30;D:32,34;E:36,37. Section marks add up to 80.
 
@@ -11,88 +11,88 @@ Asks, in earlier papers of this blueprint: MCQ 93%, AR 7%
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
-| MA-01-009 Identify the properties of a given relation (MCQ) | 01 | 2025 2026 | - | Easy |
-| MA-01-011 Judge a claim that a relation is an equivalence relation (A-R) | 01 | 2026 | - | Easy |
-| MA-01-019 Judge a claim that a function is one-one, onto or bijective (A-R) | 01 | 2025 2026 | - | Easy |
-| MA-01-020 Judge the domain of a sum of two functions (A-R) | 01 | 2025 | - | Easy |
-| MA-01-021 Decide whether a function is one-one, onto or both (MCQ) | 01 | 2025 2026 | - | Medium |
-| MA-02-005 Find the domain or range of an inverse trigonometric function (MCQ) | 02 | 2025 2026 | - | Easy |
-| MA-02-006 Evaluate inverse trigonometric expressions using principal values (MCQ) | 02 | 2025 2026 | - | Easy |
-| MA-02-007 Identify an inverse trigonometric function from its graph (MCQ) | 02 | 2025 2026 | - | Easy |
-| MA-02-008 Reduce an inverse of a trigonometric value to the principal branch (MCQ) | 02 | 2025 2026 | - | Medium |
-| MA-02-011 Evaluate a trigonometric function of a non-standard inverse value (MCQ) | 02 | 2025 | - | Medium |
-| MA-02-015 Judge a claim about the domain of an inverse trigonometric function (A-R) | 02 | 2025 | - | Easy |
-| MA-02-016 Recognise a trigonometric function and its inverse as mirror graphs (MCQ) | 02 | 2025 | - | Medium |
+| MA-03-028 Decide whether a matrix expression is symmetric or skew symmetric (MCQ) | 03 | 2024 2025 2026 | 84% | Easy |
+| MA-05-019 Find the value that makes a function continuous at a point (MCQ) | 05 | 2024 2025 2026 | 84% | Easy |
+| MA-07-016 Simplify with identities or log laws, then integrate (MCQ) | 07 | 2024 2025 2026 | 84% | Easy |
+| MA-07-019 Evaluate a definite integral or find an unknown in it (MCQ) | 07 | 2024 2025 2026 | 84% | Easy |
+| MA-07-020 Use a property of definite integrals to evaluate or rewrite one (MCQ) | 07 | 2024 2025 2026 | 84% | Easy |
+| MA-09-009 Find the order and degree of a differential equation (MCQ) | 09 | 2024 2025 2026 | 84% | Easy |
+| MA-09-014 Solve a separable differential equation and choose its general solution (MCQ) | 09 | 2024 2025 2026 | 84% | Easy |
+| MA-04-013 Find an unknown that gives a determinant a stated value (MCQ) | 04 | 2024 2025 2026 | 84% | Medium |
+| MA-05-021 Find where a function is not continuous (MCQ) | 05 | 2024 2025 2026 | 84% | Medium |
+| MA-07-018 Recognise an integrand as the derivative of a product (MCQ) | 07 | 2024 2025 2026 | 84% | Medium |
+| MA-09-017 Find the integrating factor of a linear differential equation (MCQ) | 09 | 2024 2025 2026 | 84% | Medium |
+| MA-12-018 Find the optimum at given corner points (MCQ) | 12 | 2024 2025 2026 | 84% | Medium |
 
 ## Section B · questions 21-25 · 5 x 2 marks
 
-Asks, in earlier papers of this blueprint: NUM 74%, APP 10%, PRF 8%, CON 6%, GRF 2%
+Asks, in earlier papers of this blueprint: NUM 71%, PRF 12%, APP 9%, CON 7%, GRF 1%
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
-| MA-01-002 Decide which of reflexive, symmetric and transitive a relation is | 01 | 2025 2026 | - | Medium |
-| MA-01-004 Show a function is one-one, onto or both | 01 | 2025 2026 | - | Medium |
-| MA-01-008 Add the fewest ordered pairs to give a relation stated properties | 01 | 2025 2026 | - | Medium |
-| MA-01-016 Check whether a function given by a formula is one-one, or onto | 01 | 2025 2026 | - | Medium |
-| MA-02-001 Find the principal value of an inverse trigonometric expression | 02 | 2025 2026 | - | Easy |
-| MA-02-002 Evaluate inverse trigonometric expressions of angles outside the principal branch | 02 | 2025 2026 | - | Medium |
-| MA-02-003 Find the domain or range of an inverse trigonometric function | 02 | 2025 2026 | - | Easy |
-| MA-02-009 Simplify an inverse trigonometric expression to its simplest form | 02 | 2025 2026 | - | Medium |
-| MA-02-012 Solve an inverse trigonometric equation using a simplest form identity | 02 | 2025 | - | Medium |
-| MA-03-004 Evaluate a polynomial in a square matrix or show it is zero | 03 | 2025 2026 | - | Medium |
-| MA-03-006 Find an unknown matrix from a product equation | 03 | 2025 | - | Medium |
-| MA-03-024 Find the scalars for which a matrix satisfies a polynomial equation | 03 | 2025 2026 | - | Medium |
+| MA-08-002 Find the area enclosed by a circle, parabola or ellipse | 08 | 2024 2025 2026 | 84% | Medium |
+| MA-11-006 Find the foot of the perpendicular from a point to a line | 11 | 2024 2025 2026 | 84% | Medium |
+| MA-01-004 Show a function is one-one, onto or both | 01 | 2024 2025 2026 | 84% | Medium |
+| MA-07-007 Integrate expressions with a quadratic in the denominator or a root | 07 | 2024 2025 2026 | 84% | Medium |
+| MA-07-029 Evaluate a definite integral using the sum of limits minus variable property | 07 | 2024 2025 2026 | 84% | Medium |
+| MA-02-001 Find the principal value of an inverse trigonometric expression | 02 | 2024 2025 2026 | 84% | Easy |
+| MA-01-002 Decide which of reflexive, symmetric and transitive a relation is | 01 | 2024 2025 2026 | 84% | Medium |
+| MA-02-003 Find the domain or range of an inverse trigonometric function | 02 | 2024 2025 2026 | 84% | Medium |
+| MA-05-004 Check differentiability of a function at a point | 05 | 2024 2025 2026 | 84% | Medium |
+| MA-05-005 Differentiate a composite function using the chain rule | 05 | 2024 2025 2026 | 84% | Medium |
+| MA-05-007 Find the derivative of an implicit function | 05 | 2024 2025 2026 | 84% | Medium |
+| MA-05-037 Take logarithms of an equation in both variables to find the derivative | 05 | 2024 2025 2026 | 84% | Medium |
 
 ## Section C · questions 26-31 · 6 x 3 marks
 
-Asks, in earlier papers of this blueprint: NUM 55%, APP 21%, GRF 10%, PRF 8%, CON 5%
+Asks, in earlier papers of this blueprint: NUM 59%, APP 17%, GRF 10%, PRF 9%, CON 4%
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
-| MA-01-001 Check whether a relation is an equivalence relation | 01 | 2025 2026 | - | Medium |
-| MA-01-002 Decide which of reflexive, symmetric and transitive a relation is | 01 | 2025 2026 | - | Medium |
-| MA-01-004 Show a function is one-one, onto or both | 01 | 2025 2026 | - | Medium |
-| MA-01-013 List the elements of a relation given by a rule | 01 | 2025 2026 | - | Easy |
-| MA-01-014 Find the domain and range of a relation or function | 01 | 2025 2026 | - | Medium |
-| MA-01-018 Decide whether a relation is a function, with reason | 01 | 2025 2026 | - | Easy |
-| MA-02-002 Evaluate inverse trigonometric expressions of angles outside the principal branch | 02 | 2025 2026 | - | Medium |
-| MA-03-004 Evaluate a polynomial in a square matrix or show it is zero | 03 | 2025 2026 | - | Medium |
-| MA-03-006 Find an unknown matrix from a product equation | 03 | 2025 | - | Medium |
-| MA-03-007 Use matrix multiplication to find totals in a real-life situation | 03 | 2025 2026 | - | Medium |
-| MA-03-019 Find the product of two or three given matrices | 03 | 2025 2026 | - | Medium |
-| MA-03-020 Find an unknown from a product of matrices equal to zero | 03 | 2025 | - | Medium |
+| MA-11-006 Find the foot of the perpendicular from a point to a line | 11 | 2024 2025 2026 | 84% | Medium |
+| MA-05-009 Use logarithmic differentiation for a power of a function | 05 | 2024 2025 2026 | 84% | Hard |
+| MA-11-004 Find the shortest distance between two skew lines | 11 | 2024 2025 2026 | 84% | Medium |
+| MA-11-002 Write the vector and Cartesian equations of a line | 11 | 2025 2026 | 84% | Easy |
+| MA-01-001 Check whether a relation is an equivalence relation | 01 | 2024 2025 2026 | 84% | Medium |
+| MA-01-004 Show a function is one-one, onto or both | 01 | 2024 2025 2026 | 84% | Medium |
+| MA-07-007 Integrate expressions with a quadratic in the denominator or a root | 07 | 2024 2025 2026 | 84% | Medium |
+| MA-07-029 Evaluate a definite integral using the sum of limits minus variable property | 07 | 2024 2025 2026 | 84% | Medium |
+| MA-09-004 Solve a homogeneous differential equation | 09 | 2024 2025 2026 | 84% | Medium |
+| MA-09-011 Find the particular solution of a linear differential equation | 09 | 2024 2025 2026 | 84% | Medium |
+| MA-12-002 Solve a linear programming problem graphically on a bounded region | 12 | 2024 2025 2026 | 84% | Medium |
+| MA-01-002 Decide which of reflexive, symmetric and transitive a relation is | 01 | 2024 2025 2026 | 84% | Medium |
 
 ## Section D · questions 32-35 · 4 x 5 marks
 
-Asks, in earlier papers of this blueprint: NUM 72%, PRF 12%, APP 11%, CON 2%, GRF 2%, DEF 1%
+Asks, in earlier papers of this blueprint: NUM 72%, PRF 14%, APP 8%, GRF 3%, CON 2%, DEF 1%
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
-| MA-01-001 Check whether a relation is an equivalence relation | 01 | 2025 2026 | - | Medium |
-| MA-01-004 Show a function is one-one, onto or both | 01 | 2025 2026 | - | Medium |
-| MA-01-015 Find the pre-image of a value under a function | 01 | 2026 | - | Medium |
-| MA-02-003 Find the domain or range of an inverse trigonometric function | 02 | 2025 2026 | - | Easy |
-| MA-02-013 Find the domain of an inverse function and solve for a value | 02 | 2026 | - | Medium |
-| MA-02-014 Write a branch of an inverse trigonometric function other than the principal | 02 | 2026 | - | Easy |
-| MA-04-001 Find the unknown values that make a determinant of order three zero | 04 | 2026 | - | Hard |
-| MA-04-007 Verify a result about the adjoint or inverse of a matrix | 04 | 2026 | - | Medium |
-| MA-04-008 Form and solve linear equations from a word problem | 04 | 2025 2026 | - | Medium |
-| MA-04-017 Expand a symbolic determinant and deduce a relation from it | 04 | 2026 | - | Medium |
+| MA-08-002 Find the area enclosed by a circle, parabola or ellipse | 08 | 2024 2025 2026 | 84% | Medium |
+| MA-11-006 Find the foot of the perpendicular from a point to a line | 11 | 2024 2025 2026 | 84% | Medium |
+| MA-05-009 Use logarithmic differentiation for a power of a function | 05 | 2024 2025 2026 | 84% | Hard |
+| MA-11-004 Find the shortest distance between two skew lines | 11 | 2024 2025 2026 | 84% | Medium |
+| MA-11-002 Write the vector and Cartesian equations of a line | 11 | 2025 2026 | 84% | Easy |
+| MA-01-001 Check whether a relation is an equivalence relation | 01 | 2024 2025 2026 | 84% | Medium |
+| MA-01-004 Show a function is one-one, onto or both | 01 | 2024 2025 2026 | 84% | Medium |
+| MA-07-007 Integrate expressions with a quadratic in the denominator or a root | 07 | 2024 2025 2026 | 84% | Medium |
+| MA-07-029 Evaluate a definite integral using the sum of limits minus variable property | 07 | 2024 2025 2026 | 84% | Medium |
+| MA-09-004 Solve a homogeneous differential equation | 09 | 2024 2025 2026 | 84% | Medium |
 
 ## Section E · questions 36-38 · 3 x 4 marks
 
-Asks, in earlier papers of this blueprint: APP 53%, NUM 28%, CON 17%, PRF 1%, GRF 1%, DGM 1%
+Asks, in earlier papers of this blueprint: APP 56%, NUM 27%, CON 14%, GRF 2%, PRF 1%, DGM 1%
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|
-| MA-01-001 Check whether a relation is an equivalence relation | 01 | 2025 2026 | - | Medium |
-| MA-01-002 Decide which of reflexive, symmetric and transitive a relation is | 01 | 2025 2026 | - | Medium |
-| MA-01-004 Show a function is one-one, onto or both | 01 | 2025 2026 | - | Medium |
-| MA-01-005 Count the relations from one finite set to another | 01 | 2025 2026 | - | Easy |
-| MA-01-007 Identify which listed relations have a stated mix of properties | 01 | 2025 | - | Easy |
-| MA-01-008 Add the fewest ordered pairs to give a relation stated properties | 01 | 2025 2026 | - | Medium |
-| MA-01-012 Count the one-one functions from one finite set to another | 01 | 2025 | - | Easy |
-| MA-01-013 List the elements of a relation given by a rule | 01 | 2025 2026 | - | Easy |
+| MA-08-002 Find the area enclosed by a circle, parabola or ellipse | 08 | 2024 2025 2026 | 84% | Medium |
+| MA-11-004 Find the shortest distance between two skew lines | 11 | 2024 2025 2026 | 84% | Medium |
+| MA-11-002 Write the vector and Cartesian equations of a line | 11 | 2025 2026 | 84% | Easy |
+| MA-01-001 Check whether a relation is an equivalence relation | 01 | 2024 2025 2026 | 84% | Medium |
+| MA-01-004 Show a function is one-one, onto or both | 01 | 2024 2025 2026 | 84% | Medium |
+| MA-07-007 Integrate expressions with a quadratic in the denominator or a root | 07 | 2024 2025 2026 | 84% | Medium |
+| MA-02-001 Find the principal value of an inverse trigonometric expression | 02 | 2024 2025 2026 | 84% | Easy |
+| MA-01-002 Decide which of reflexive, symmetric and transitive a relation is | 01 | 2024 2025 2026 | 84% | Medium |
 
 ## Marks by unit (the official syllabus, VERIFIED at Batch 0)
 

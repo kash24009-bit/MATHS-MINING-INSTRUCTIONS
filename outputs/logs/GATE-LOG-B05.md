@@ -720,3 +720,8 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-14T11:38:02Z | checkpoint | S6 2024 extra proofs (FOLLOW, GFIX-09B, REVIEW-2024-1..3) PASS; s6_extra_proof_2024.py
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B05-20261214-1138-20310r.json
+
+## 2026-12-14T11:38:58Z | checkpoint | Instructor I-1 analysed (preview, 3 years)
+- validate: 16/16 checks pass
+- PROGRESS: open line added
+- pack: MAT-VAULT-B05-20261214-1138-20310r.json
