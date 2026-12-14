@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T11:36:42Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T11:37:18Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-1136-20310r.json](vault/MAT-VAULT-B05-20261214-1136-20310r.json) · 20310 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-1137-20310r.json](vault/MAT-VAULT-B05-20261214-1137-20310r.json) · 20310 rows in all
 - Checks: 16/16 pass
 
 Status - batch 5 · 3384 question rows saved · years closed: none yet
@@ -17,7 +17,6 @@ Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
-- Y2024 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - 2 received file(s) waiting to be mined.
 
@@ -93,6 +92,7 @@ Optional (yours)
 
 ## Reports
 - [MAT-S6-VERIFICATION.md](reports/MAT-S6-VERIFICATION.md)
+- [MAT-YEAR-2024.xlsx](reports/MAT-YEAR-2024.xlsx)
 - [MAT-YEAR-2025.xlsx](reports/MAT-YEAR-2025.xlsx)
 - [MAT-YEAR-2026.xlsx](reports/MAT-YEAR-2026.xlsx)
 - [MAT-YEARCHECK-2024.md](reports/MAT-YEARCHECK-2024.md)

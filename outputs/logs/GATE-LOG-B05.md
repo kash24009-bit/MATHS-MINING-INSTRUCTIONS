@@ -711,3 +711,8 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: MAT-VAULT-B05-20261214-1136-20310r.json
+
+## 2026-12-14T11:37:18Z | checkpoint | S7 derive and workbook 2024
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: MAT-VAULT-B05-20261214-1137-20310r.json
