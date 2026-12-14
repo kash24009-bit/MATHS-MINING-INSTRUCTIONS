@@ -1,0 +1,6 @@
+PASS | mat_s6.py check --unit S6-GFIX-09: exit 0; ["CHECK PASS S6-GFIX-09: 0 CLASSIFY rows · codes used by this unit's origin rows: 0; used once: 0"]
+PASS | mat_gate.py check S6-GFIX-09 --stage OTHER: exit 0; ['CHECK PASS | S6-GFIX-09 | CLASSIFY 0, ERRATA 23 | no check-paper at this stage | validate 16/16 checks pass']
+PASS | coverage: 7 rows on the sheet, 7 decided, 0 undecided, 0 not on the sheet, 0 duplicated
+PASS | no PENDING decision (0 found)
+PASS | every decided code exists in REGISTRY (0 missing)
+PASS | no DRAFT, ALIAS or SPLIT code decided (0 found)

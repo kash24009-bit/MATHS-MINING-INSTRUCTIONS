@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+SQP2627-041-Q06,MA-03-008,H,"MCQ choosing x so that the product [1 x][[1,0],[0,2]][[4],[-1]] equals O; only the key option (D) [1] is marked, matching the unknown-entry-from-product MCQ."
+SQP2627-041-Q10,MA-05-013,H,"MCQ asking the values of x for which the derivative of y = x^4 exceeds y; key (A) [1] only, exactly the derivative-greater-than-function inequality MCQ."
+SQP2627-041-Q17,MA-13-008,H,"MCQ for P(at least one 4 | sum a multiple of 5) on two throws of a die, found by counting equally likely outcomes; key (D) [1] only."
+SQP2627-041-Q18,MA-13-010,H,"MCQ finding k = P(B) for independent A, B from P(exactly one) = 1/3 using complements and the product rule; key (A) [1] only."
+SQP2627-041-Q19,MA-07-013,H,A-R judging the stated value of int_(-1)^1 |x - 2| dx = 4 against the even-function property and whether it explains it; key (B) [1] only.
+SQP2627-041-Q28B,MA-05-009,H,"Lines split y = u + v, take logs of each power and differentiate [1], write du/dx and dv/dx [1], add them for dy/dx [1]: the logarithmic-differentiation skeleton line for line."
+SQP2627-041-Q33,MA-07-010,H,"Lines rationalise [0.5], split into I1 - I2 [1], use the even property on I1 [1], evaluate I1 by the inverse-sine integral [1], I2 = 0 as odd [1], value [0.5]: the properties-of-definite-integrals skeleton exactly."
+SQP2627-041-Q34B,MA-08-004,H,"Lines are figure with shaded region [1], intersection points of y^2 = 2x and x = 2y [1], area as integral of upper minus lower [1], antiderivative at limits [1], area 16/3 sq units [1]: the curve-and-line area skeleton."

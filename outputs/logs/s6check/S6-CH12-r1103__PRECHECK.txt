@@ -1,0 +1,8 @@
+PASS | mat_s6.py check --unit S6-CH12-r1103: exit 0; ["CHECK PASS S6-CH12-r1103: 118 CLASSIFY rows · codes used by this unit's origin rows: 18; used once: 8"]
+PASS | mat_gate.py check S6-CH12-r1103 --stage OTHER: exit 0; ['CHECK PASS | S6-CH12-r1103 | CLASSIFY 118 | no check-paper at this stage | validate 16/16 checks pass']
+PASS | coverage: 63 rows on the sheet, 64 decided, 0 undecided, 0 not on the sheet, 0 duplicated (plus 1 optional VI row(s) decided: SQP2627-041-Q25-VI)
+PASS | no PENDING decision (0 found)
+PASS | every decided code exists in REGISTRY (0 missing)
+PASS | no DRAFT, ALIAS or SPLIT code decided (0 found)
+PASS | after the commit (62cbf28): pyqkit validate 16/16 checks pass, 14 Dec
+# Lines 1-2 were run before the gate commit on 12 Dec (kept from commit 62cbf28). The 12 Dec coverage line printed FAIL because check_s6.py did not yet accept the optional VI row SQP2627-041-Q25-VI, which MAT-10 and mat_s6.py expand allow; check_s6.py was fixed on 14 Dec and the coverage lines above are its re-run on the committed unit files (work/done).

@@ -1,0 +1,2 @@
+instance_id,vault_code,blind_code,blind_reason
+2026C-65B7-Q16,MA-13-026,MA-13-029,"Key ""(C) [1]"" only; the stem asks the probability of at least one head in 3 tosses of a coin (7/8), which MA-13-029 names directly, though MA-13-026 (at least one independent event from the product of complements) would also pass."

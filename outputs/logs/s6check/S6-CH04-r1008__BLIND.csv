@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2025-6511-Q15,MA-04-025,H,"MCQ choosing the statement that is not correct about inverses and adjoint of invertible matrices; key line ""(A) [1]"" only, matching the false-statement concept of MA-04-025."
+2025-6541-Q32,MA-04-028,H,"Lines ""(kA)((1/k) A^-1) = ... = I ... (kA)^-1 = (1/k) A^-1 [1]"", ""|A| = 4 != 0 [1]"", ""adjA [2]"", ""A^-1 [0.5]"", ""(3A)^-1 = (1/12)... [0.5]"" are exactly MA-04-028's skeleton (proof 1, applied with |A| 1, adjoint 2, inverse 1/2, scalar-multiple inverse 1/2)."
+2025-6542-Q21,MA-04-006,H,"Lines ""For unique solution, det[[5, -k], [7, -5]] != 0 [1]"" and ""k != 25/7 [1]"" match MA-04-006: determinant non-zero condition (1), excluded value (1)."
+2025-6553-Q33,MA-04-008,H,"Word problem: ""Let original speed ... x + y + z = 6 ... [1.5]"", ""|A| = 4 != 0 [0.5]"", ""AX = B => X = A^-1 B [0.5]"", ""adj(A) ... A^-1 [1.5]"", speeds stated ""[1]"" follow MA-04-008's form-and-solve skeleton."
+2025C-65BS-Q19,MA-04-011,H,"A-R on ""skew-symmetric matrix of order 3, then |A| = 0"" with reason ""|A| = |A'|""; key line ""(A) [1]"" only, exactly MA-04-011."
+2025C-65S1-Q05,MA-04-021,H,"MCQ asking ""The cofactor of the element a_32"" of a given determinant; key line ""(C) [1]"" only, matching MA-04-021."
+2025C-65S1-Q32,MA-04-031,H,"Lines ""|A| = 62 != 0 [0.5]"", ""adj A [2]"", ""A^-1 [0.5]"", ""A'.X = B ... X = (A')^-1 . B [0.5]"", ""X = (A^-1)' . B [0.5]"", ""x = 1, y = 1, z = 1 [1]"" are MA-04-031's transpose-system skeleton, not plain MA-04-030."
+2026-6551-Q07,MA-04-018,H,"MCQ: ""If the area of Delta ABC with vertices A(3, 1), B(-2, 1) and C(0, k) is 5 sq. units, then values of k""; key line ""(B) [1]"" only, matching MA-04-018 (unknown vertex from area)."

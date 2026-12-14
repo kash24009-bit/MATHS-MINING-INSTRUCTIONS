@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2025-6511-Q37-i,MA-01-007,H,"Picks from five listed relations on A the one with a stated mix of properties, scored only as ""(i) R_4 [1]"" with no working marked."
+2025-6541-Q03,MA-01-021,H,"Four-option choice of whether f(x) = x^3 + 5x + 1 is one-one, onto, both or neither, scored ""(C) [1]"" from the key."
+2025-6551-Q37-ii,MA-01-017,H,"Reason for the bijectivity verdict on a function from a finite set of 30 students given by a situation, scored by comparing range and codomain: ""Range = {1, 2, 3, 4, ..., 30} and codomain = N [0.5] | Since, Range != codomain => f is not onto and hence f is not bijective. [0.5]""."
+2025-65B-Q38A-iii,MA-01-004,M,"Proves both one-one and onto for f(x) = x^2 on N with the 004 skeleton, ""Let, f(x_1) = f(x_2) ... => x_1 = x_2. Hence, f is one-one [1]"" and ""For, y = 5 in N (codomain) there does not exist any x ... So f is not onto [1]"", only without a separate bijection line; M because both properties at 1 mark each also sit close to MA-01-016's per-property marking."
+2025C-65BS-Q01,MA-01-010,H,"Four-option count of the reflexive relations on A = {a, b}, scored ""(C) [1]"" from the key."
+2025C-65S1-Q19,MA-01-019,H,"Assertion-reason on the claim that f(x) = x^3 is one-one, with a reason about co-domain = range, scored ""(C) [1]"" from the key."
+2026-6551-Q36-ii,MA-01-018,H,"The deciding line is that R is not a function because one element has two images: ""No R is not injective [0.5] | It is not a function as G_1 has two images B_1 and B_2 [0.5]""."
+2026-65B-Q36A-iii,MA-01-002,M,"Tests named properties of R = {(x, y) : y divisible by x}, with a counterexample where one fails: ""R is not symmetric but is transitive as (1, 2) in R but (2, 1) not in R [2]""; M because only two of the three properties are asked and they are scored together."

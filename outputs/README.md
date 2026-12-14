@@ -1,26 +1,21 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-12T08:17:17Z · batch B03.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T04:52:50Z · batch B04.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B03-20261212-0817-11777r.json](vault/MAT-VAULT-B03-20261212-0817-11777r.json) · 11777 rows in all
+- Newest vault: [MAT-VAULT-B04-20261214-0452-14434r.json](vault/MAT-VAULT-B04-20261214-0452-14434r.json) · 14434 rows in all
 - Checks: 16/16 pass
 
-Status - batch 3 · 2390 question rows saved · years closed: none yet
+Status - batch 4 · 2390 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
-- 2025: 22 file(s) fully mined
+- 2025: 23 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2026 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 S5 scheme 65/6/3 (XII_MS 041_65-6-3 Mathematics 2024-25_.pdf)
-- Y2025 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 2 received file(s) waiting to be mined.
+- 1 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -42,7 +37,7 @@ Optional (yours)
 | 2025-6553 | 65/5/3 | MAIN | 54 | 11 | 43 | 6 | 90 | 29 |
 | 2025-6561 | 65/6/1 | MAIN | 54 | 54 | 0 | 9 | 111 | 121 |
 | 2025-6562 | 65/6/2 | MAIN | 53 | 11 | 42 | 9 | 89 | 31 |
-| 2025-6563 | 65/6/3 | MAIN | 53 | 11 | 42 | 8 | 81 | 0 |
+| 2025-6563 | 65/6/3 | MAIN | 53 | 11 | 42 | 8 | 86 | 25 |
 | 2025-6571 | 65/7/1 | MAIN | 53 | 53 | 0 | 12 | 122 | 117 |
 | 2025-6572 | 65/7/2 | MAIN | 53 | 12 | 41 | 12 | 99 | 33 |
 | 2025-6573 | 65/7/3 | MAIN | 53 | 12 | 41 | 12 | 102 | 25 |
@@ -74,6 +69,10 @@ Optional (yours)
 | SQP2627-041 |  | SQP | 60 | 60 | 0 | 15 | 151 | 140 |
 
 ## Reports
+- [MAT-S6-VERIFICATION.md](reports/MAT-S6-VERIFICATION.md)
+- [MAT-YEAR-2025.xlsx](reports/MAT-YEAR-2025.xlsx)
+- [MAT-YEAR-2026.xlsx](reports/MAT-YEAR-2026.xlsx)
+- [MAT-YEARCHECK-2025-2025-6563.md](reports/MAT-YEARCHECK-2025-2025-6563.md)
 - [MAT-YEARCHECK-2025.md](reports/MAT-YEARCHECK-2025.md)
 - [MAT-YEARCHECK-2026.md](reports/MAT-YEARCHECK-2026.md)
 - [MAT-YEARCHECK-2027.md](reports/MAT-YEARCHECK-2027.md)
@@ -83,3 +82,4 @@ Optional (yours)
 - [GATE-LOG-B01.md](logs/GATE-LOG-B01.md)
 - [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)
 - [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
+- [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
