@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2024-6511-Q38-i,MA-02-014,H,"Asks for a branch of sin^-1 other than the principal one, written as an interval; one-line DEF skeleton of MA-02-014."
+2024-6511-Q38B-iii,MA-02-003,H,"Argument 1 - x placed in [-1, 1] and solved for the domain, then the principal branch scaled by 2 for the range: MA-02-003's domain-and-range skeleton."
+2024-6521-Q21B,MA-02-003,H,"x^2 - 4 placed in [-1, 1] to give the domain as a union of intervals, range from the principal branch; no solve-for-a-value part, so MA-02-003 not MA-02-013."
+2024-6531-Q21,MA-02-010,H,"sec^2 and cosec^2 of non-standard inverse values rewritten by 1 + tan^2 and 1 + cot^2, then values substituted: MA-02-010's identity skeleton."
+2024-6532-Q24,MA-02-010,H,"sin^2 of cos^-1 and tan^2 of sec^-1 rewritten by Pythagorean identities through the inverse's own function, then substituted: MA-02-010."
+2024-6552-Q21,MA-02-001,H,Each inverse of a standard value replaced by its principal value (including cos^-1 and cot^-1 of negatives) and combined: MA-02-001.
+2024-65B-Q19,MA-02-017,H,A-R whose assertion gives the principal value of sec^-1 of a standard value and whose reason is a cosine value: MA-02-017.
+2024C-65S2-Q21,MA-02-002,H,sin^-1(sin 13pi/6) needs the angle rewritten into the principal branch before the sum is taken: MA-02-002's reduction skeleton.
