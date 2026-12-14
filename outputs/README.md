@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T09:34:37Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T09:40:25Z · batch B05.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-0934-19136r.json](vault/MAT-VAULT-B05-20261214-0934-19136r.json) · 19136 rows in all
+- Newest vault: [MAT-VAULT-B05-20261214-0940-19175r.json](vault/MAT-VAULT-B05-20261214-0940-19175r.json) · 19175 rows in all
 - Checks: 16/16 pass
 
 Status - batch 5 · 3384 question rows saved · years closed: none yet
@@ -11,18 +11,18 @@ Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
-- 2024: 17 file(s) fully mined
+- 2024: 18 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
-- Y2024 S5 scheme 65/S/2 (MARKING SCHEME - 65-S-2 .pdf)
 - Y2024 S5 scheme 65/S/3 (MARKING SCHEME - 65-S-3.pdf)
 - Y2024 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (MAT-08 Y§11)
 - Y2024 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 4 received file(s) waiting to be mined.
+- Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 3 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -47,7 +47,7 @@ Optional (yours)
 | 2024-6553 | 65/5/3 | MAIN | 52 | 13 | 39 | 6 | 105 | 25 |
 | 2024-65B | 65/B | MAIN | 54 | 54 | 0 | 0 | 131 | 114 |
 | 2024C-65S1 | 65/S/1 | COMPT | 52 | 52 | 0 | 11 | 128 | 106 |
-| 2024C-65S2 | 65/S/2 | COMPT | 52 | 14 | 38 | 11 | 98 | 0 |
+| 2024C-65S2 | 65/S/2 | COMPT | 52 | 14 | 38 | 11 | 106 | 29 |
 | 2024C-65S3 | 65/S/3 | COMPT | 52 | 14 | 38 | 11 | 98 | 0 |
 | 2025-6511 | 65/1/1 | MAIN | 56 | 56 | 0 | 14 | 138 | 126 |
 | 2025-6512 | 65/1/2 | MAIN | 55 | 14 | 41 | 14 | 112 | 34 |
