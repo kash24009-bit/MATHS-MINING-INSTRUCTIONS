@@ -1,0 +1,2 @@
+instance_id,vault_code,blind_code,blind_reason
+2024C-65S2-Q32,MA-01-002,NEW,"Test reflexive, symmetric, transitive each with a counterexample (1, 1 1/2, 1 1/2) as in MA-01-002, plus a separately marked sub-result (1): solve x <= x^2 for all x with (x,x) in S; the extra marked part fails §3.2 rule 4, and MA-01-022 needs a proof of equivalence and a class, not this."
