@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6521-Q35-d1,MA-01-004,H,"Onto shown by solving y=f(x) for x and range = codomain, not one-one by two elements with the same image (f(-1)=f(1)); this part holds both property tests, the pre-image part is separate, so the one-one/onto proof skeleton fits"
+2023-6531-Q32,MA-01-004,H,"Prove one-one by f(x1)=f(x2) reduced to x1=x2 and onto by solving y=f(x) for x in the domain, 2 1/2 each of 5: exactly the one-one and onto proof skeleton"
+2023-6541-Q34A,MA-01-001,H,"Reflexive, symmetric and transitive each shown from the defining condition, then the equivalence conclusion (1/2); no equivalence class asked, so not MA-01-022; marks split 1/1.5/2/0.5 is the same lines"
+2023-6541-Q34B-d1,MA-01-016,H,"This part tests one property only: one-one by f(x1)=f(x2) set up and reduced to x1=x2 (1+1); the onto check is a separate part, coded by its own demand"
+2023-6551-Q36B-III,MA-01-017,H,"Function on finite sets given as pairs; verdict not bijective with the reason that two elements share an image (not one-one), 1+1: the finite-set verdict-with-reason skeleton"
+2023-65B-Q32B-d1,MA-01-016,M,This part proves onto only: y=f(x) solved for x and range compared with the codomain (2 1/2 in one brace); one-one is the other part; M because its weight is that of MA-01-004's onto half
+2023C-65BC-Q21A,MA-01-014,H,"Relation given by a rule x+3y=12 on N: pairs found, domain as first elements, range as second elements (1+1)"
+2023C-65C1-Q35A,MA-01-002,M,"Each of reflexive, symmetric, transitive tested and shown to fail by a counterexample element, pair and triple; same lines as MA-01-002 split finer to 5 marks (1.5/1.5/2); no equivalence conclusion, so not MA-01-001"

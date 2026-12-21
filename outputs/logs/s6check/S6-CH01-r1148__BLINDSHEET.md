@@ -1,0 +1,97 @@
+# S6-CH01-r1148 · blind S6 sheet · check_s6.py · seed 20261212
+Leader rows in the unit: 29; sample 8 (10 %, at least 8; all when 8 or fewer), drawn with Python random.Random(20261212).sample over the sorted ids.
+
+Decide each row's code by MAT-10's pattern test (§3.1 to §3.4): pick the one code below whose scoring skeleton a student who has mastered it would use to score full marks on this row with no new idea. If no code passes, write NEW and describe the pattern.
+The decisions already made are hidden on purpose; do not open j/CLASSIFY.csv, work/, work/done/ or any S6 file.
+
+## Codebook (chapters 01; VERIFIED codes; DRAFT seeds listed for reference only, never to be chosen)
+- MA-01-001 [VERIFIED] CON · FAM-01-01 Equivalence relations · Check whether a relation is an equivalence relation · Asks you to check reflexive, symmetric and transitive for a given relation and say whether it is an equivalence relation. · skeleton: reflexive: every element related to itself, with reason from the defining condition (1 1/2); symmetric: from the given relation derive the reversed relation (1 1/2); transitive: combine the two given relations to get the third (1 1/2); conclusion that R is reflexive, symmetric and transitive, hence an equivalence relation (1/2)
+- MA-01-002 [VERIFIED] CON · FAM-01-01 Equivalence relations · Decide which of reflexive, symmetric and transitive a relation is · Asks you to test each property for a given relation, giving a reason where it holds and a counterexample where it fails. · skeleton: reflexive: every element related to itself, from the defining condition, or one element that is not (1); symmetric: the reversed pair shown to be in R, or a pair whose reverse is not (1); transitive: two given relations combined to give the third, or a counterexample triple (1)
+- MA-01-003 [VERIFIED] NUM · FAM-01-01 Equivalence relations · Find the equivalence class of an element · Asks you to list every element related to a given element under an equivalence relation. · skeleton: the set of all elements related to the given one, written from the relation's rule (2)
+- MA-01-004 [VERIFIED] PRF · FAM-01-02 Types of functions · Show a function is one-one, onto or both · Asks you to prove whether a given function is one-one and whether it is onto, and conclude if it is a bijection. · skeleton: one-one: f(x1) = f(x2) set up and reduced to x1 = x2, or two elements with the same image (1 1/2 of 3; 2 1/2 of 5); onto: y = f(x) solved for x and x shown to lie in the domain, so the range equals the codomain, or a codomain value with no pre-image (1 1/2 of 3; 2 1/2 of 5); conclusion one-one and onto, hence a bijection, or not (1/2 where printed)
+- MA-01-005 [VERIFIED] NUM · FAM-01-03 Counting relations and functions · Count the relations from one finite set to another · Asks you to count how many relations can be formed from one small finite set to another, using the number of subsets of their product. · skeleton: number of relations as 2 raised to the product of the two set sizes, evaluated (1)
+- MA-01-006 [VERIFIED] CON · FAM-01-02 Types of functions · Graph a relation, test if it is a function, injective and surjective · Asks you to draw the graph of a relation, check whether it is a function, then examine whether it is injective and whether it is surjective. · skeleton: correct graph of the relation (1); function: every element of the domain has a unique image in the codomain, read from the graph (1); injective tested: two elements with the same image, so many-one, not injective (1 1/2); surjective tested: range compared with the codomain, not surjective (1 1/2)
+- MA-01-007 [VERIFIED] CON · FAM-01-01 Equivalence relations · Identify which listed relations have a stated mix of properties · Asks you to pick, from several relations listed on a small set, the one or ones that have a stated mix of reflexive, symmetric and transitive. · skeleton: each relation that has exactly the stated properties named (1 for each relation named); no working is marked
+- MA-01-008 [VERIFIED] NUM · FAM-01-01 Equivalence relations · Add the fewest ordered pairs to give a relation stated properties · Asks you to write the smallest set of ordered pairs to add to a relation on a small set so that it becomes reflexive, an equivalence relation, or as stated. · skeleton: the ordered pairs to be added listed in full, every pair needed and no other (1 to 2, the whole part)
+- MA-01-009 [VERIFIED] MCQ · FAM-01-01 Equivalence relations · Identify the properties of a given relation (MCQ) · Asks you to choose, from four options, which of reflexive, symmetric and transitive a given relation is. · skeleton: correct option from the key (1); no working is marked
+- MA-01-010 [VERIFIED] MCQ · FAM-01-03 Counting relations and functions · Count the reflexive relations on a finite set (MCQ) · Asks you to choose, from four options, how many reflexive relations can be defined on a small finite set. · skeleton: correct option from the key (1); no working is marked
+- MA-01-011 [VERIFIED] AR · FAM-01-01 Equivalence relations · Judge a claim that a relation is an equivalence relation (A-R) · Asks you to judge whether a given relation is an equivalence relation, whether the stated reason about equivalence relations is true, and whether the reason explains the assertion. · skeleton: correct option from the key (1); no working is marked
+- MA-01-012 [VERIFIED] NUM · FAM-01-03 Counting relations and functions · Count the one-one functions from one finite set to another · Asks you to count the one-one functions from one small finite set to another, comparing the sizes of the two sets. · skeleton: number of one-one functions stated with the reason from the sizes of the two sets (2)
+- MA-01-013 [VERIFIED] NUM · FAM-01-04 Elements, domain and range of a relation · List the elements of a relation given by a rule · Asks you to write every ordered pair of a relation defined by a rule between small sets. · skeleton: every ordered pair satisfying the rule listed as the set R (1)
+- MA-01-014 [VERIFIED] NUM · FAM-01-04 Elements, domain and range of a relation · Find the domain and range of a relation or function · Asks you to find the domain and the range of a relation given by a rule, or the range of a function on a stated domain. · skeleton: relation listed as ordered pairs where the rule is an equation (1 where printed); domain as the set of first elements (1/2); range as the set of second elements or images (1/2)
+- MA-01-015 [VERIFIED] NUM · FAM-01-02 Types of functions · Find the pre-image of a value under a function · Asks you to find the element of the domain whose image is a given value, rejecting any root outside the domain. · skeleton: equation f(x) = given value solved, the root outside the domain rejected, the pre-image stated (1)
+- MA-01-016 [VERIFIED] CON · FAM-01-02 Types of functions · Check whether a function given by a formula is one-one, or onto · Asks you to test one property only, one-one or onto, of a function given by a formula, by working or by a counterexample. · skeleton: one-one: f(x1) = f(x2) set up (1) and reduced to x1 = x2, or two elements with the same image (1); onto: y = f(x) solved for x (1) and the range compared with the codomain, or a codomain value with no pre-image (1); a one-mark part gives only the deciding line
+- MA-01-017 [VERIFIED] CON · FAM-01-02 Types of functions · Decide whether a function on finite sets is one-one, onto or bijective · Asks you to decide whether a function from a finite set, given as pairs or by a situation, is one-one, onto or bijective, with the reason. · skeleton: verdict stated (1/2 to 1); reason: two elements with the same image, the range compared with the codomain, or the sizes of the two sets compared (1/2 to 1)
+- MA-01-018 [VERIFIED] CON · FAM-01-02 Types of functions · Decide whether a relation is a function, with reason · Asks you to decide whether a relation between two sets is a function, naming an element with no image or with two images. · skeleton: verdict with reason: an element of the domain with no image, or with two images (1)
+- MA-01-019 [VERIFIED] AR · FAM-01-02 Types of functions · Judge a claim that a function is one-one, onto or bijective (A-R) · Asks you to judge whether a claim that a function is one-one, onto or bijective is true, whether the reason is true, and whether it explains the claim. · skeleton: correct option from the key (1); no working is marked
+- MA-01-020 [VERIFIED] AR · FAM-01-05 Algebra of functions · Judge the domain of a sum of two functions (A-R) · Asks you to judge a claim about the domain of the sum of two functions, the reason that it is the intersection of their domains, and whether it explains. · skeleton: correct option from the key (1); no working is marked
+- MA-01-021 [VERIFIED] MCQ · FAM-01-02 Types of functions · Decide whether a function is one-one, onto or both (MCQ) · Asks you to choose, from four options, whether a given function is one-one, onto, both or neither, or which listed function is a bijection. · skeleton: correct option from the key (1); no working is marked
+- MA-01-022 [VERIFIED] PRF · FAM-01-01 Equivalence relations · Prove a relation is an equivalence relation and find an equivalence class · Asks you to prove that a given relation is reflexive, symmetric and transitive, then write the equivalence class of a given element. · skeleton: reflexive: every element related to itself, with reason from the defining condition (1); symmetric: from the given pair derive the reversed pair (1, or 1 1/2); transitive: combine the two given pairs to get the third (2); equivalence class of the given element listed (1, or 1/2 with the conclusion)
+- MA-01-023 [VERIFIED] PRF · FAM-01-02 Types of functions · Show a function is neither one-one nor onto and find a pre-image · Asks you to show that a given function is neither one-one nor onto, then find every element of the domain whose image is a given value. · skeleton: one-one: f(x1) = f(x2) reduced to two cases, so two elements share an image (2); onto: y = f(x) solved for x, the range found smaller than the codomain (2); equation f(x) = given value solved for all its roots (1)
+- MA-01-024 [VERIFIED] MCQ · FAM-01-01 Equivalence relations · Answer a question on the equivalence classes of a relation (MCQ) · Asks you to choose, from four options, the number of equivalence classes of a relation, or the statement about equivalence classes that is not true. · skeleton: correct option from the key (1); no working is marked
+- MA-01-025 [VERIFIED] AR · FAM-01-01 Equivalence relations · Judge a claim that a relation has or lacks one property (A-R) · Asks you to judge a claim that a relation has or lacks one property, such as reflexivity, whether the reason is true, and whether it explains the claim. · skeleton: correct option from the key (1); no working is marked
+- MA-01-026 [VERIFIED] MCQ · FAM-01-02 Types of functions · Find the codomain that makes a function onto (MCQ) · Asks you to choose, from four options, the codomain for which a given function becomes onto, that is, its range. · skeleton: correct option from the key (1); no working is marked
+- MA-01-027 [VERIFIED] NUM · FAM-01-03 Counting relations and functions · Count the functions from one finite set to another · Asks you to count how many functions can be formed from one small finite set to another, using the codomain size raised to the domain size. · skeleton: number of functions as the codomain size raised to the domain size, evaluated (1)
+- MA-01-028 [VERIFIED] AR · FAM-01-03 Counting relations and functions · Judge a claim on the number of onto functions (A-R) · Asks you to judge a claim about the number of onto functions between two finite sets, whether the stated counting rule is true, and whether it explains the claim. · skeleton: correct option from the key (1); no working is marked
+- MA-01-029 [VERIFIED] MCQ · FAM-01-04 Elements, domain and range of a relation · Identify an ordered pair that belongs to a relation (MCQ) · Asks you to choose, from four options, the ordered pair that belongs to a relation given by a rule. · skeleton: correct option from the key (1); no working is marked
+- MA-01-030 [VERIFIED] MCQ · FAM-01-04 Elements, domain and range of a relation · Find the value of a function at a given point (MCQ) · Asks you to choose, from four options, the value of a function given by a formula at a stated point of its domain. · skeleton: correct option from the key (1); no working is marked
+
+## Rows
+
+### 2023-6521-Q35-d1
+- chapter 01 · topic T-01-02 · q_type PRF · marks_part - · q_marks 5 · 2023 MAIN · rel origin
+- stem: A function f: [-4, 4] -> [0, 4] is given by f(x) = sqrt(16 - x^2). Show that f is an onto function but not a one-one function. Further, find all possible values of 'a' for which f(a) = sqrt(7).
+- givens: f: [-4, 4] -> [0, 4], f(x) = sqrt(16 - x^2)
+- unknown: f onto and not one-one
+- printed scoring lines (marks): Onto: Let y = sqrt(16 - x^2) => y >= 0 [0.5] | Squaring we get, x^2 = 16 - y^2 => x = +-sqrt(16 - y^2) [0.5] | For each y in [-4, 4], 'x' is a real number, therefore 0 <= y <= 4 => R_f = [0, 4] = Co-domain therefore 'f' is an onto function. [1.5] | One-One: f(-1) = f(1) = sqrt(15) but -1 != 1, therefore 'f' is not a one-one function. [1.5]
+
+### 2023-6531-Q32
+- chapter 01 · topic T-01-02 · q_type PRF · marks_part - · q_marks 5 · 2023 MAIN · rel origin
+- stem: Show that a function f : R -> R defined as f(x) = (5x - 3)/4 is both one-one and onto.
+- givens: f : R -> R, f(x) = (5x - 3)/4
+- unknown: f one-one and onto
+- printed scoring lines (marks): Let x_1, x_2 in R (Domain) such that f(x_1) = f(x_2) => (5x_1 - 3)/4 = (5x_2 - 3)/4 => 5x_1 = 5x_2 => x_1 = x_2 therefore f is one-one. (printed 2½ beside the bracketed block) [2.5] | Let y in R (co-domain). Then f(x) = y for some x. if, y = (5x - 3)/4, i.e., if, x = (4y + 3)/5, which in R(Domain); Thus, for every y in R(co - domain), there exists (4y + 3)/5 in R(domain) such that f((4y + 3)/5) = y; therefore Range of f = R = codomain of f. Hence, f is onto. (printed 2½ beside the bracketed block) [2.5]
+
+### 2023-6541-Q34A
+- chapter 01 · topic T-01-01 · q_type PRF · marks_part - · q_marks 5 · 2023 MAIN · rel origin
+- stem: (a) If N denotes the set of all natural numbers and R is the relation on N x N defined by (a, b) R (c, d), if ad(b + c) = bc(a + d). Show that R is an equivalence relation.
+- givens: R on N x N: (a, b) R (c, d) if ad(b + c) = bc(a + d)
+- unknown: R reflexive, symmetric and transitive
+- printed scoring lines (marks): (a) Reflexive: Here, (a, b) R (a, b) for all (a, b) in N X N since ab(b + a) = ba(a + b) is always true. [1] | Symmetric: Let (a, b) R (c, d) for all (a, b), (c, d) in N X N. Then, ad(b + c) = bc(a + d) => bc(a + d) = ad(b + c) => (c, d) R (a, b) (printed "1½ (For Symmetric)" beside the bracketed block) [1.5] | Transitive: Let (a, b) R (c, d) and (c, d) R (e, f) for all (a, b), (c, d), (e, f) in N X N. Then ad (b + c) = bc (a + d) and cf(d + e) = de(c + f) => (b + c)/bc = (a + d)/ad and (d + e)/de = (c + f)/cf; 1/c + 1/b = 1/d + 1/a => 1/e + 1/d = 1/f + 1/c; Adding, we get 1/c + 1/b + 1/e + 1/d = 1/d + 1/a + 1/f + 1/c => 1/b + 1/e = 1/a + 1/f => (e + b)/be = (f + a)/af => af (b + e) = be(a + f) => (a, b) R (e, f) (printed "2 For Transitive" beside the bracketed block on p18; the last two lines run on at the top of p19) [2] | Hence, R is equivalence relation. [0.5]
+
+### 2023-6541-Q34B-d1
+- chapter 01 · topic T-01-02 · q_type PRF · marks_part - · q_marks 5 · 2023 MAIN · rel origin
+- stem: (b) Let f : R - {-4/3} -> R be a function defined as f(x) = 4x/(3x + 4). Show that f is a one-one function. Also, check whether f is an onto function or not.
+- givens: f : R - {-4/3} -> R, f(x) = 4x/(3x + 4)
+- unknown: f one-one
+- printed scoring lines (marks): Or: (b) For one-one Let f(x_1) = f(x_2) for some x_1, x_2 in R - {-4/3} => 4x_1/(3x_1 + 4) = 4x_2/(3x_2 + 4) => 12x_1x_2 + 16x_1 = 12x_1x_2 + 16x_2 (the first lines are printed with no mark of their own) [1] | => 16x_1 = 16x_2 => x_1 = x_2 => f is one-one (the first and last lines are printed with no mark of their own) [1]
+
+### 2023-6551-Q36B-III
+- chapter 01 · topic T-01-02 · q_type CON · marks_part - · q_marks 4 · 2023 MAIN · rel origin
+- stem: (III) A function f : B -> G be defined by f = {(b_1, g_1), (b_2, g_2), (b_3, g_1)}. Check if f is bijective. Justify your answer.
+- givens: bike race: B = {b_1, b_2, b_3} boys and G = {g_1, g_2} girls selected for the final race (photograph F-2023-6551-06); f : B -> G, f = {(b_1, g_1), (b_2, g_2), (b_3, g_1)}
+- unknown: whether f is bijective
+- case passage: An organization held a bike race (photographed) for boys and girls with 28 participants, of whom three boys and two girls were selected for the final race; Ravi forms the sets B = {b_1, b_2, b_3} and G = {g_1, g_2}. The sub-parts ask for the number of relations and of functions from B to G, and either whether R (same sex) on B is an equivalence relation or whether f = {(b_1, g_1), (b_2, g_2), (b_3, g_1)} is bijective.
+- figure (photo, printed): Same photograph as F-2023-6551-03 (shared case figure of Q36: two motorcycle racers leaning into a bend). · values: none
+- printed scoring lines (marks): OR (III) Since f is not one-one function [1] | therefore f is not bijective [1]
+
+### 2023-65B-Q32B-d1
+- chapter 01 · topic T-01-02 · q_type PRF · marks_part - · q_marks 5 · 2023 MAIN · rel origin
+- stem: (b) Let A = R - {3} and B = R - {1} be two sets. Prove that the function f : A -> B given by f(x) = ((x - 2)/(x - 3)) is onto. Is the function f one-one ? Justify your answer.
+- givens: A = R - {3}; B = R - {1}; f : A -> B, f(x) = (x - 2)/(x - 3)
+- unknown: f onto
+- printed scoring lines (marks): For onto, Let y = f(x) => y = (x - 2)/(x - 3) => x = (3y - 2)/(y - 1); clearly y != 1 => R_f = R - {1} i.e. R_f = co-domain => f is onto. (2.5 printed beside a brace over these two lines) [2.5]
+
+### 2023C-65BC-Q21A
+- chapter 01 · topic T-01-01 · q_type NUM · marks_part - · q_marks 2 · 2023 COMPT · rel origin
+- stem: (a) Let the relation R be given as R = {(x, y) : x, y in N and x + 3y = 12}. Find the domain and range of R.
+- givens: R = {(x, y) : x, y in N and x + 3y = 12}
+- unknown: domain and range of R
+- printed scoring lines (marks): (a) y = (12 - x)/3; x, y in N; Domain = {3, 6, 9} (the first line is printed with no mark of its own) [1] | Range = {1, 2, 3} [1]
+
+### 2023C-65C1-Q35A
+- chapter 01 · topic T-01-01 · q_type PRF · marks_part - · q_marks 5 · 2023 COMPT · rel origin
+- stem: (a) Show that the relation S in set R of real numbers defined by S = {(a, b) : a <= b^3, a in R, b in R} is neither reflexive, nor symmetric, nor transitive.
+- givens: S = {(a, b) : a <= b^3, a in R, b in R} on R
+- unknown: S neither reflexive, nor symmetric, nor transitive
+- printed scoring lines (marks): (a) We have S = {(a, b : a <= b^3} (sic; {(a, b) : a <= b^3}) where a, b in R. (i) Reflexive: we observe that, 1/2 <= (1/2)^3 is not true. therefore (1/2, 1/2) not in S. So, S is not reflexive. (printed "1 ½") [1.5] | (ii) Symmetric: We observe that 1 <= 3^3 but not(3 <= 1^3) i.e., (1, 3) in S but (3, 1) not in S. So, S is not symmetric. (printed "1 ½") [1.5] | (iii) Transitive: We observe that, 10 <= 3^3 and 3 <= 2^3 but not(10 <= 2^3). i.e., (10, 3) in S and (3, 2) in S but (10, 2) not in S. So, S is not transitive. therefore S is neither reflexive nor symmetric, not (sic; nor) transitive. [2]
