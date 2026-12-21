@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T10:20:31Z · batch B06.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T10:28:07Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B06-20261221-1020-25400r.json](vault/MAT-VAULT-B06-20261221-1020-25400r.json) · 25400 rows in all
+- Newest vault: [MAT-VAULT-B06-20261221-1028-25533r.json](vault/MAT-VAULT-B06-20261221-1028-25533r.json) · 25533 rows in all
 - Checks: 16/16 pass
 
 Status - batch 6 · 4460 question rows saved · years closed: none yet
@@ -12,18 +12,18 @@ Done
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
 - 2024: 19 file(s) fully mined
-- 2023: 19 file(s) fully mined
+- 2023: 20 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2023 S5 scheme 65/B/C (041  Blind Marking Scheme_.pdf)
 - Y2023 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (MAT-08 Y§11)
 - Y2023 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 5 received file(s) waiting to be mined.
+- Y2023 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- 4 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -47,7 +47,7 @@ Optional (yours)
 | 2023-6552 | 65/5/2 | MAIN | 53 | 14 | 39 | 7 | 110 | 35 |
 | 2023-6553 | 65/5/3 | MAIN | 52 | 14 | 38 | 6 | 108 | 36 |
 | 2023-65B | 65/B | MAIN | 53 | 53 | 0 | 0 | 114 | 115 |
-| 2023C-65BC | 65/B/C | COMPT | 54 | 54 | 0 | 0 | 84 | 0 |
+| 2023C-65BC | 65/B/C | COMPT | 54 | 54 | 0 | 0 | 118 | 98 |
 | 2023C-65C1 | 65/C/1 | COMPT | 53 | 53 | 0 | 12 | 139 | 122 |
 | 2023C-65C2 | 65/C/2 | COMPT | 53 | 12 | 41 | 12 | 115 | 31 |
 | 2023C-65C3 | 65/C/3 | COMPT | 53 | 12 | 41 | 12 | 113 | 31 |
