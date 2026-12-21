@@ -630,3 +630,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-21T12:24:37Z | checkpoint | S6-GFIX-2023-09: group G0024 member 2023-6511-Q28A re-decided MA-09-006 -> MA-09-011 (reader, text); CH09 found it
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B06-20261221-1224-26261r.json
+
+## 2026-12-21T12:28:44Z | S6-CH10-r1224 | OTHER | GATE PASS
+- part files: CLASSIFY 88
+- merged 88 row(s) into j/CLASSIFY.csv · now 4154
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B06-20261221-1228-26362r.json
