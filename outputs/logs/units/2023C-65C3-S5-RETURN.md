@@ -1,0 +1,8 @@
+2023C-65C3 S5 (FL-c22556f38b pp 1-25): located 38 of 38 answers by content, numbering one to one with the paper; calibration 12/12 (400 dpi crops of keys Q1 Q5 Q6 Q14 Q15, Q21 cross product, Q23 and Q24 halves, Q29 A, B, C, Q30 table and 1½, Q32 result, Q33 adj A and 1½), bands stay the reading.
+Part files: STEP-AWARDS 31 lines on the 12 origin rows (5 MCQ key lines; Q21 2, Q23 3, Q24 3, Q29 4, Q30 3, Q32 5, Q33 6), FORMULAE 7 result rows EQ-2023C-65C3-107..113, ERRATA 1 (ER-B06-149, FL-c22556f38b status NEW -> DONE). Sum check by script: every part adds to its printed marks, 0 mismatches.
+Second look: every mark compared with the printed-marks list and the image; the list's six ** lines are page numbers read as totals and the split "1 ½" (Q33 adj A = 1.5) — no real miss.
+Shuffles: all 41 rows (shuffles of 65/C/1) compared line by line with the saved 65/C/1 lines on this scheme's bands: same keys, values and marks split everywhere, so none printed differently and no own lines were written; the worksheet's number flags were layout noise.
+Slips/doubts: Q30 "do (sic; does)" as 65/C/1; Q24 printed interval "[-1, 1] - {0}" kept with a note (f decreases on each half separately); Q21 gives one vector only; no numerical slip (all values computed in Python); no doubtful key. Q29 symbol mapping (scheme (Ax+B)/(x^2+1) + C/(x-1) vs paper row A/(x-1) + (Bx+C)/(x^2+1)) noted.
+Examiner instructions pp 1-2: same as 65/C/2 apart from the code and footer; layout differences in the conventions line of the draft. No queue items. No unsettled doubts, nothing unreadable; card and brief agree.
+LINT 0 warnings.
+CHECK PASS | 2023C-65C3 | FORMULAE 7, STEP-AWARDS 31, ERRATA 1 | no check-paper at this stage | validate 16/16 checks pass
