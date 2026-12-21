@@ -566,3 +566,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-21T12:08:38Z | checkpoint | S6-CH05-r1201 proof PASS (2023 chapter 05) blind 7 of 8; 1 disagreement ruled on scheme p21 image, fixed by S6-GFIX-2023-05 (new MA-05-051); Q-181 queued
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B06-20261221-1208-25933r.json
+
+## 2026-12-21T12:12:18Z | S6-CH06-r1208 | OTHER | GATE PASS
+- part files: CLASSIFY 113
+- merged 113 row(s) into j/CLASSIFY.csv · now 3864
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B06-20261221-1212-26050r.json
