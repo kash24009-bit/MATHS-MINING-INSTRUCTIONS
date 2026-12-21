@@ -16,3 +16,8 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: planned Y2023: 40 lines written from FILES
 - pack: MAT-VAULT-B06-20261221-0511-20483r.json
+
+## 2026-12-21T05:17:01Z | checkpoint | Y2023 S2a: no 2023 paper prints a constant (S2A-2023 reader, p1 and p3 of all 20 on images); Y2023 series and instructions in CONVENTIONS
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: MAT-VAULT-B06-20261221-0517-20483r.json
