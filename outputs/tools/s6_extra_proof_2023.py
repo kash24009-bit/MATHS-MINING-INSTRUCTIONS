@@ -163,6 +163,25 @@ def main():
                        and (nb.get("name") != nn.get("name") or nb.get("asks_you_to") != nn.get("asks_you_to"))
                        and r.get("asks_you_to", "").startswith("Asks you to") and r.get("status") == "VERIFIED"))
         allok &= write(u, f"Review by MAT-10 §9 step 1: one merge ({frm} into {to}); see {u}__DECISIONS.md for every code and pair tested.", checks)
+
+    # the B and C units of the reviews, each with its own proof (the review proof above covers them together)
+    for uu, kind, codes in (("S6-REVIEW-2023-1C", "re-code + registry", ("MA-05-011", "MA-05-050")),
+                            ("S6-REVIEW-2023-2B", "registry", ("MA-10-060",)),
+                            ("S6-REVIEW-2023-2C", "re-code", ()),
+                            ("S6-REVIEW-2023-3B", "registry", ("MA-11-006",))):
+        checks = [(f"{uu}: committed part files present", os.path.isdir(os.path.join(DONE, f"{uu}-OTHER")))]
+        checks += errata_checks(uu)
+        if part(uu, "ERRATA"):
+            checks.append(shuffles_follow(uu))
+        new = part(uu, "REGISTRY")
+        for c in codes:
+            nn = next((b for b in new if b["code"] == c), {})
+            r = reg.get(c, {})
+            checks.append((f"{c} in REGISTRY as {uu} wrote it: status {r.get('status')}, name '{r.get('name')}'",
+                           bool(nn) and all(r.get(k) == nn.get(k) for k in ("name", "asks_you_to", "status", "alias_of"))))
+        c = part(uu, "CLASSIFY")
+        checks.append((f"CLASSIFY rows written: {len(c)} (no new rows, so no blind sample)", len(c) == 0))
+        allok &= write(uu, f"Sub-unit of {uu[:-1]} ({kind}); its decisions are in {uu[:-1]}__DECISIONS.md.", checks)
     return 0 if allok else 1
 
 

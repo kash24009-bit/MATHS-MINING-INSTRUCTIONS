@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""mat_final_check.py - the final proof of her plan of 2026-12-12 (step G1); extended to 2024 by her plan of 2026-12-14 (step E). Reads only; prints PASS or FAIL per line.
+"""mat_final_check.py - the final proof of her plan of 2026-12-12 (step G1); extended to 2024 by her plan of 2026-12-14 (step E), and to 2023 by her plan of 2026-12-21 (MAT-2023-PROMPT.md step E). Reads only; prints PASS or FAIL per line.
 
 Inputs: the vault (through the kit, so ERRATA apply), outputs/instructor/MAT (the E files), outputs/instructor/MAT/teacher
 (the F files), outputs/logs/s6check and outputs/logs/doublecheck/B04. Exit 0 only when every line passes.
@@ -14,7 +14,7 @@ R = "/home/user/maths-mining-instructions/outputs"
 E = os.path.join(R, "instructor", "MAT")
 T = os.path.join(E, "teacher")
 S6 = os.path.join(R, "logs", "s6check")
-RUN_SHA_AT_ANALYSE = "a16ebc3ee99056a5cddabf8b0bdf7a7263add0d26b3530027c2f1938940a112e"  # sha256 of INSTRUCTOR-RUN.json right after the 3-year analyse (14 Dec, commit df9732d)
+RUN_SHA_AT_ANALYSE = "139b51962463cf561d52bce5565fb87b40c1f047ed52f21aafeabe6a76686d91"  # sha256 of INSTRUCTOR-RUN.json right after the 4-year analyse (21 Dec, B06, commit 298e733); the 3-year one (14 Dec, df9732d) was a16ebc3e...
 
 # the B04 units (2025 and 2026 rows); their part files are not in this session's work/done, so they are named here
 UNITS_B04 = ["S6-B0-PILOT", "S6-FOLLOW-2025", "S6-CH01-r0951", "S6-CH02-r0958", "S6-CH03-r1002", "S6-CH04-r1008", "S6-CH05-r1013",
@@ -158,7 +158,7 @@ def main():
 
     # 5 · every S6 unit has its __PROOF.md, and it passes
     units = sorted({os.path.basename(d)[:-len("-OTHER")] for d in glob.glob(os.path.join(V, "work", "done", "S6-*-OTHER"))}
-                   | set(UNITS_B04) | {"S6-MEMBERS-2024", "S6-REVIEW-2024-1"})
+                   | set(UNITS_B04) | {"S6-MEMBERS-2024", "S6-REVIEW-2024-1", "S6-MEMBERS-2023", "S6-REVIEW-2023-1"})
     noproof, failproof = [], []
     for u in units:
         p = os.path.join(S6, f"{u}__PROOF.md")
@@ -202,6 +202,43 @@ def main():
     line("CHECK PASS" in mi and mi_pass == mi_all, f"mining_instructor.py check: {mi_pass} of {mi_all} lines pass")
     tc = subprocess.run([sys.executable, os.path.join(R, "tools", "check_teacher.py")], capture_output=True, text=True).stdout
     line("TEACHER PROOF PASS" in tc, f"check_teacher.py recount: {len(re.findall(r'^PASS ', tc, re.M))} of {len(re.findall(r'^(?:PASS|FAIL) ', tc, re.M))} lines pass")
+
+    # 9 · 2023 (her plan of 2026-12-21): papers, schemes, year check with the scans, patterns, close
+    p23l = [l for l in prog.splitlines() if l.startswith("- [") and " Y2023 " in l]
+    p23 = sorted({r["paper_id"] for r in inst if r["year"] == "2023" and r["exam"] in ("MAIN", "COMPT")})
+    pass23 = [p for p in p23 if any(re.search(re.escape(p) + r" done \([^)]*check-paper PASS 38/38, 80/80", l) for l in p23l)]
+    line(len(p23) == 20 and len(pass23) == len(p23), f"2023: every paper saved with check-paper PASS 38/38, 80/80 ({len(pass23)} of {len(p23)} papers)")
+    sch23 = [l for l in p23l if " S5 scheme " in l]
+    line(len(sch23) == 20 and all(l.startswith("- [x]") for l in sch23), f"2023: {sum(l.startswith('- [x]') for l in sch23)} of {len(sch23)} schemes saved")
+    y3 = open(os.path.join(R, "reports", "MAT-YEARCHECK-2023.md"), encoding="utf-8").read()
+    n3 = re.search(r"values compared: (\d+); mismatches: (\d+)", y3)
+    f3 = re.search(r"real errors found and fixed: (\d+)", y3)
+    tick3 = any(l.startswith("- [x] Y2023 YC") for l in p23l)
+    line(tick3 and bool(n3) and bool(f3), f"2023 year check saved and ticked (values compared {n3.group(1) if n3 else '?'}, mismatches {n3.group(2) if n3 else '?'}, real errors fixed {f3.group(1) if f3 else '?'}; FIX-14 for the queued -21x rows)")
+    per = {m.group(1): (m.group(3), int(m.group(4))) for m in re.finditer(r"^\| (2023\S*) \| (\S+) \| (scan \(images only\)|born-digital) \| \d+ \| (\d+) \|", y3, re.M)}
+    scans = {p: n for p, (k, n) in per.items() if k.startswith("scan")}
+    born = {p: n for p, (k, n) in per.items() if k == "born-digital"}
+    line(len(per) == 20 and len(scans) == 5 and min(scans.values()) > max(born.values()),
+         f"2023 year check: rows checked per paper stated for {len(per)} papers; each of the {len(scans)} scans re-read more ({min(scans.values()) if scans else '?'} rows) than any born-digital paper (at most {max(born.values()) if born else '?'})")
+    vi = [p for p in ("2023-65B", "2023C-65BC") if per.get(p, ("", 0))[1] > 0]
+    comp = [p for p in per if p.startswith("2023C-65C") and per[p][1] > 0]
+    line(len(vi) == 2 and len(comp) == 3, f"2023 year check sample includes both VI papers ({len(vi)}) and the compartment series ({len(comp)} papers)")
+    ticks3 = {k: any(l.startswith("- [x] Y2023 " + k) for l in p23l) for k in ("S6", "S7", "S8")}
+    line(all(ticks3.values()), "2023 S6 sorting, S7 derive and S8 year-close ticked in PROGRESS (" + ", ".join(k for k, v in ticks3.items() if v) + ")")
+    yclose = subprocess.run([sys.executable, "/home/claude/pyqkit.py", "year-close", V, "2023", "--xlsx-dir", os.path.join(R, "reports")], capture_output=True, text=True, cwd="/tmp").stdout
+    line("YEAR-CLOSE 2023: PASS" in yclose, f"pyqkit year-close 2023: {len(re.findall(r'\| PASS \|', yclose))} of {len(re.findall(r'\| (?:PASS|FAIL) \|', yclose))} lines pass")
+    u23 = sorted({os.path.basename(d)[:-len("-OTHER")] for d in glob.glob(os.path.join(V, "work", "done", "S6-*2023*-OTHER"))} | {"S6-MEMBERS-2023", "S6-REVIEW-2023-1"})
+    ch23 = ["S6-CH01-r1148", "S6-CH02-r1152", "S6-CH03-r1154", "S6-CH04-r1157", "S6-CH05-r1201", "S6-CH06-r1208", "S6-CH07-r1213",
+            "S6-CH08-r1216", "S6-CH09-r1221", "S6-CH10-r1224", "S6-CH11-r1229", "S6-CH12-r1236", "S6-CH13-r1239"]  # the B06 chapter units (GATE-LOG-B06)
+    ch23 = [u for u in ch23 if os.path.exists(os.path.join(S6, f"{u}__BLIND.csv")) and os.path.exists(os.path.join(S6, f"{u}__PROOF.md"))]
+    agree = [re.search(r"blind agreement: (\d+) of (\d+)", open(os.path.join(S6, f"{u}__PROOF.md"), encoding="utf-8").read()) for u in ch23]
+    k = sum(int(a.group(1)) for a in agree if a); m_ = sum(int(a.group(2)) for a in agree if a)
+    dis = [(u, r["instance_id"]) for u in ch23 for r in csv.DictReader(open(os.path.join(S6, f"{u}__DISAGREE.csv"), encoding="utf-8"))]
+    adj = {(u, r["instance_id"]): r for u in ch23 if os.path.exists(os.path.join(S6, f"{u}__ADJUDICATE.csv"))
+           for r in csv.DictReader(open(os.path.join(S6, f"{u}__ADJUDICATE.csv"), encoding="utf-8"))}
+    ruled = [d for d in dis if d in adj and adj[d].get("crop") and os.path.exists(adj[d]["crop"].strip())]
+    line(len(ruled) == len(dis), f"2023 S6: every blind disagreement ruled with an existing page-image crop ({len(ruled)} of {len(dis)})")
+    line(len(ch23) == 13 and all(agree), f"2023 S6: 13 chapter units, each blind re-sorted ({len(ch23)} found; blind {k} of {m_} agree; every disagreement ruled on the page image in the unit's ADJUDICATE file)")
 
     # 7 · the vault validates and the S6 coverage is complete
     v = subprocess.run([sys.executable, "/home/claude/pyqkit.py", "validate", V], capture_output=True, text=True).stdout

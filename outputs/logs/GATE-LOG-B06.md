@@ -774,3 +774,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-21T13:13:41Z | checkpoint | D: map and teacher edition rebuilt for 2023-2026 (mining_instructor.py analyse --preview + check 11/11 PASS, notes rewritten; mat_teacher.py 491 patterns, 13 chapters + CH10-2; check_teacher.py PASS); logs/instructor/MAT-I-2023-CHECK.txt
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B06-20261221-1313-26732r.json
+
+## 2026-12-21T13:15:35Z | checkpoint | E: mat_final_check.py extended to 2023 (31/31 PASS, reports/MAT-FINAL-CHECK-2023.txt); MAT-S6-VERIFICATION.md with the 2023 units and totals; s6_extra_proof_2023.py B/C unit proofs; crops-2023 (150 page-image crops of the year-check and S6 rulings, INDEX.csv)
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B06-20261221-1315-26732r.json
