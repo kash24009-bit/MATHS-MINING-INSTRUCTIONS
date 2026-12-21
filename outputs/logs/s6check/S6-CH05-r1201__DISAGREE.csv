@@ -1,0 +1,2 @@
+instance_id,vault_code,blind_code,blind_reason
+2023-6541-Q36-i,MA-05-026,MA-05-004,"case sub-part coded by its own demand: the right-hand derivative at x = 1 from its limit, the modulus piece rewritten (|h - 2| = 2 - h); this is one line of the check-differentiability skeleton with no new idea; M because the sub-part asks only the RHD and no conclusion, and MA-05-026 (differentiate the piece on its interval) is the alternative if one-sided limits at the joint are not required"
