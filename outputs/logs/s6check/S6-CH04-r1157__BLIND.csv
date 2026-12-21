@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6511-Q02,MA-04-024,H,"determinant of a scalar multiple of an inverse: |4A^-1| = 4^2/|A|, reciprocal rule with scalar rule (MCQ)"
+2023-6513-Q11,MA-04-013,H,"singular 2x2 matrix, determinant set to zero, product of the values of x (MCQ)"
+2023-6521-Q03,MA-04-013,M,"non-singular matrix: the value of a making the determinant zero is excluded, a in R - {4} (MCQ)"
+2023-6531-Q02,MA-04-023,H,"|A| read from A adj A = 3I, then |adj A| = |A|^(n-1), sum asked (MCQ)"
+2023-6543-Q02,MA-04-018,H,"unknown vertex coordinate k from area 35 with the area determinant, both signs (MCQ)"
+2023-6551-Q05,MA-04-013,H,"order three determinant set to zero, value of alpha (MCQ)"
+2023-6551-Q37-I,MA-04-029,H,"case sub-part: unknowns defined and the situation written as AX = B, 1 mark; same line as the code"
+2023C-65BC-Q36-ii,MA-04-029,H,"case sub-part: the pair of equations written as the matrix equation AX = B, 1 mark; same line as the code"
