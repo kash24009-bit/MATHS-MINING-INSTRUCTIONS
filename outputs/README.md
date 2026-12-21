@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T06:07:19Z · batch B06.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T06:18:56Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B06-20261221-0607-21318r.json](vault/MAT-VAULT-B06-20261221-0607-21318r.json) · 21318 rows in all
+- Newest vault: [MAT-VAULT-B06-20261221-0618-21493r.json](vault/MAT-VAULT-B06-20261221-0618-21493r.json) · 21493 rows in all
 - Checks: 16/16 pass
 
-Status - batch 6 · 3654 question rows saved · years closed: none yet
+Status - batch 6 · 3707 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -19,9 +19,9 @@ Next (my work, in order)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2023 S3 2023C-65C1 ledger (origin of series 65/C, compartment)
 - Y2023 S4 siblings 65/1: 2023-6512, 2023-6513
 - Y2023 S4 siblings 65/2: 2023-6522, 2023-6523
+- Y2023 S4 siblings 65/3: 2023-6532, 2023-6533
 - 24 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -35,6 +35,7 @@ Optional (yours)
 | 2023-6531 | 65/3/1 | MAIN | 55 | 55 | 0 | 13 | 87 | 0 |
 | 2023-6541 | 65/4/1 | MAIN | 54 | 54 | 0 | 3 | 90 | 0 |
 | 2023-6551 | 65/5/1 | MAIN | 52 | 52 | 0 | 6 | 100 | 0 |
+| 2023C-65C1 | 65/C/1 | COMPT | 53 | 53 | 0 | 12 | 106 | 0 |
 | 2024-6511 | 65/1/1 | MAIN | 52 | 52 | 0 | 13 | 127 | 121 |
 | 2024-6512 | 65/1/2 | MAIN | 52 | 13 | 39 | 13 | 105 | 38 |
 | 2024-6513 | 65/1/3 | MAIN | 52 | 13 | 39 | 13 | 105 | 41 |
