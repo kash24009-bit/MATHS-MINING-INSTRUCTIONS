@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6512-Q26A,MA-09-004,H,"homogeneous in x/y with dx/dy form; x=vy substituted, separated in v and y, integrated, v replaced: general solution, same lines as the homogeneous skeleton"
+2023-6513-Q29A,MA-09-005,H,"linear dy/dx + Py = Q; I.F. 1/x^2, y times I.F. = integral of Q times I.F. by substitution, general solution with constant; no given condition"
+2023-6521-Q29B,MA-09-005,H,"rewritten in linear form, I.F. 1 + x^2, solution y(1+x^2) = integral of sqrt(x^2+4) by the standard formula; general solution, no condition"
+2023-6541-Q29B,MA-09-003,H,"variables separated (sec^2 y/tan y dy against e^x/(1-e^x) dx), both sides integrated by logs, general solution with constant; no condition"
+2023-6551-Q12,MA-09-009,H,"MCQ on sum of order and degree read from the highest derivative and its power; question printed in error, every attempt given the mark, but the concept tested is order and degree"
+2023-65B-Q10,MA-09-014,H,"MCQ choosing the general solution of separable dy/dx = e^(x-y): separate e^y dy = e^x dx and integrate; no condition, so not the particular-solution MCQ"
+2023-65B-Q29A,MA-09-011,H,"linear in standard form, I.F. sin x, integrate 4x, then constant from y = 0 at x = pi/2 and particular solution stated"
+2023C-65C2-Q04,MA-09-014,H,MCQ choosing the general solution of a separable equation: dy/(1+y^2) = -(1+log x)/x dx integrated to tan^-1 y with log terms; no condition
