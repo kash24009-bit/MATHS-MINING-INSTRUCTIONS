@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T07:55:05Z · batch B06.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T08:02:47Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B06-20261221-0755-23664r.json](vault/MAT-VAULT-B06-20261221-0755-23664r.json) · 23664 rows in all
+- Newest vault: [MAT-VAULT-B06-20261221-0802-23806r.json](vault/MAT-VAULT-B06-20261221-0802-23806r.json) · 23806 rows in all
 - Checks: 16/16 pass
 
-Status - batch 6 · 4406 question rows saved · years closed: none yet
+Status - batch 6 · 4460 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -19,9 +19,9 @@ Next (my work, in order)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2023 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2023 S4 visually-impaired papers (compared with every series): 2023-65B done (B06: 53 rows = 0 shuffle + 53 new; 0 figures, 81 formulae; check-paper PASS 38/38, 80/80; SINGLE READ (her decision 2026-10-03; the year check covers it)), 2023C-65BC
 - Y2023 S5 scheme 65/1/1 (MS 041_65-1-1 Mathematics 2022-23.pdf)
 - Y2023 S5 scheme 65/1/2 (MS 041_65-1-2 Mathematics 2022-23.pdf)
+- Y2023 S5 scheme 65/1/3 (MS 041_65-1-3 Mathematics 2022-23.pdf)
 - 24 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -46,6 +46,7 @@ Optional (yours)
 | 2023-6552 | 65/5/2 | MAIN | 53 | 14 | 39 | 7 | 103 | 0 |
 | 2023-6553 | 65/5/3 | MAIN | 52 | 14 | 38 | 6 | 101 | 0 |
 | 2023-65B | 65/B | MAIN | 53 | 53 | 0 | 0 | 81 | 0 |
+| 2023C-65BC | 65/B/C | COMPT | 54 | 54 | 0 | 0 | 84 | 0 |
 | 2023C-65C1 | 65/C/1 | COMPT | 53 | 53 | 0 | 12 | 106 | 0 |
 | 2023C-65C2 | 65/C/2 | COMPT | 53 | 12 | 41 | 12 | 108 | 0 |
 | 2023C-65C3 | 65/C/3 | COMPT | 53 | 12 | 41 | 12 | 106 | 0 |
