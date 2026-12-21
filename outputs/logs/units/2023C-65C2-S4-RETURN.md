@@ -1,0 +1,11 @@
+2023C-65C2 S4 · part files: INSTANCES 53 (41 shuffle + 12 new), FIGURES 12 (11 copied + 1 demanded F-2023C-65C2-12), FORMULAE 108 (82 copied + 26 new, EQ-083 to -108), CASES 3 (copied), BLUEPRINTS 1 (choice_rule B:23,24;C:28,29,30;D:32,33;E:36,37 from p3 item (viii) and the body).
+Located 38 of 38 questions on the images (worksheet text layer located 6); 38/38 questions, total 80/80 by the gate.
+Repeats 26 by question (Q2,3,5,6,7,8,9,12,13,14,15,16,18,19,20,23,24,27,28,29,30,32,33,36,37,38), new or variant 12 (Q1,4,10,11,17,21,22,25,26,31,34,35). Worksheet's Q3 "variant" was text-layer damage: an exact repeat of 65C1-Q08. 24 repeats added with --add-repeat; REPEATS.csv all "confirmed".
+Pages: English 1,3,...,23 read as 180 dpi bands (p2 Hindi, p7 English from the thumbnail sheet). Crops: 13 calibration crops (12 sheets), LPP figure of Q7 in three 400 dpi pieces (sheets/figL_1, figB_1, figT_1), Q38 f(x) and Q36 passage numbers at 400 dpi, three case pictures at 90 dpi.
+Calibration 12/12 (Q1 exponents and options, Q4 y^2 and option signs, Q10 point and option (b), Q11 entries 14, 8 and 16/3, Q17 (8a+7b)/5, Q21 coefficients, Q22 4x - x^3, Q25 vec(b), Q26 e^(2x), Q31 x >= 8, Q34 -8 and 35800, Q35 x - 4y + 5).
+Repeat checks: Q7 figure prints the same labels and values as F-2023C-65C1-01; the three case photos/illustration match the origin's; Q38 f(x) and Q36 numbers (250, 500, 4000, exponent 2) confirmed at 400 dpi.
+Fixed in copied rows: Section B header p11 -> p13 (Q23A/B, Q24A/B); source_page of Q36A/B-iii -> 21 and Q37B-iii -> 23. Copied givens keep the origin's figure ids, as all 208 earlier shuffle rows do. ARSET on Q19 (directions p11, same set as the origin).
+Q26's integral is identical to 2023-6541-Q28A and 2023-6542-Q30A (main exam, another series): full row noted. All new rows' maths checked in Python (keys: Q1 b, Q4 a, Q10 c, Q11 d, Q17 a; Q34 x=1000, y=2200, z=1800; Q35 area 15/2; Q31 max 275 at (8,13)). No misprint, nothing unreadable, no unsettled doubt.
+LINT 1: F-2023C-65C2-01 values 100, 150, 300 not in the text layer: each confirmed printed on the 400 dpi figure crops (figL_1, figB_1); kept.
+Card vs sources: no disagreement found.
+CHECK PASS | 2023C-65C2 | BLUEPRINTS 1, CASES 3, INSTANCES 53, FIGURES 12, FORMULAE 108 | PASS · 2023C-65C2 · 38/38 questions · total 80/80 | validate 16/16 checks pass
