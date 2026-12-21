@@ -603,3 +603,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: MAT-VAULT-B06-20261221-1220-26195r.json
+
+## 2026-12-21T12:21:02Z | checkpoint | S6-CH08-r1216 proof PASS (2023 chapter 08) blind 7 of 8; 1 disagreement ruled on scheme p17 image, fixed by S6-GFIX-2023-08
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B06-20261221-1221-26195r.json
