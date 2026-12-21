@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6512-Q25,MA-10-033,H,|a-b|=|a+b| squared and expanded by dot products gives a.b=0 and the angle 90 deg; same chain as squaring a magnitude relation to find the angle
+2023-6521-Q10,MA-10-041,H,"MCQ: projection of one vector on another, a.b/|b| with given components"
+2023-6531-Q10,MA-10-075,H,MCQ: third direction angle from the other two by l^2+m^2+n^2=1
+2023-6531-Q11,MA-10-041,M,"MCQ using the projection: zero projection means zero dot product so the angle is pi/2; alternative MA-10-037 (zero dot product test), but the stem is built on the projection"
+2023-6531-Q12,MA-10-028,M,"MCQ: median vector AD as half the sum of AB and AC; the vector is the first step of the median-length MCQ, no new idea; alternative MA-10-076 (midpoint formula) if the median code is kept to lengths only"
+2023-6551-Q24B,MA-10-004,H,"area of a parallelogram with adjacent sides given: cross product by determinant, area as its magnitude"
+2023C-65BC-Q17,MA-10-018,H,MCQ: unknown coordinate making three points collinear
+2023C-65C1-Q04,MA-10-041,H,"MCQ: projection of i^ on i^+j^+2k^, a.b/|b|"
