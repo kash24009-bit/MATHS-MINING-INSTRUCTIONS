@@ -1,5 +1,5 @@
 # YEAR REPORT 2023 (computed)
-pyqkit 2026-12-14 · 2026-12-21T13:11:11Z
+pyqkit 2026-12-14 · 2026-12-21T13:12:19Z
 
 - files: 42 · papers with rows: 20 · rows: 1076 · classified: 1076
 - scoring lines: PRINTED 1344
@@ -8,22 +8,22 @@ pyqkit 2026-12-14 · 2026-12-21T13:11:11Z
 ## Files
 | file_id | kind | exam | paper_code | status | name |
 |---|---|---|---|---|---|
-| FL-b83bab0744 | QP | MAIN | 65/B | IN-PROGRESS | 65(B) MATHEMATICS FOR VI.pdf |
-| FL-9463fcaa8b | QP | MAIN | 65/1/1 | IN-PROGRESS | 65-1-1 MATHEMATICS.pdf |
-| FL-aaabed2407 | QP | MAIN | 65/1/2 | IN-PROGRESS | 65-1-2 MATHEMATICS.pdf |
-| FL-7eabd959ff | QP | MAIN | 65/1/3 | IN-PROGRESS | 65-1-3 MATHEMATICS.pdf |
-| FL-dea765bf10 | QP | MAIN | 65/2/1 | IN-PROGRESS | 65-2-1 MATHEMATICS.pdf |
-| FL-96a7797528 | QP | MAIN | 65/2/2 | IN-PROGRESS | 65-2-2 MATHEMATICS.pdf |
-| FL-e671cc8cc2 | QP | MAIN | 65/2/3 | IN-PROGRESS | 65-2-3 MATHEMATICS.pdf |
-| FL-7ddd34f9f1 | QP | MAIN | 65/3/1 | IN-PROGRESS | 65-3-1 MATHEMATICS.pdf |
-| FL-88fe39c776 | QP | MAIN | 65/3/2 | IN-PROGRESS | 65-3-2 MATHEMATICS.pdf |
-| FL-6f007ab25e | QP | MAIN | 65/3/3 | IN-PROGRESS | 65-3-3 MATHEMATICS.pdf |
-| FL-357b6892e0 | QP | MAIN | 65/4/1 | IN-PROGRESS | 65-4-1 MATHEMATICS.pdf |
-| FL-dbaea03e85 | QP | MAIN | 65/4/2 | IN-PROGRESS | 65-4-2 MATHEMATICS.pdf |
-| FL-9fddad3666 | QP | MAIN | 65/4/3 | IN-PROGRESS | 65-4-3 MATHEMATICS.pdf |
-| FL-04492ba05b | QP | MAIN | 65/5/1 | IN-PROGRESS | 65-5-1 MATHEMATICS.pdf |
-| FL-2134a25bbf | QP | MAIN | 65/5/2 | IN-PROGRESS | 65-5-2 MATHEMATICS.pdf |
-| FL-e61395fd55 | QP | MAIN | 65/5/3 | IN-PROGRESS | 65-5-3 MATHEMATICS.pdf |
+| FL-b83bab0744 | QP | MAIN | 65/B | DONE | 65(B) MATHEMATICS FOR VI.pdf |
+| FL-9463fcaa8b | QP | MAIN | 65/1/1 | DONE | 65-1-1 MATHEMATICS.pdf |
+| FL-aaabed2407 | QP | MAIN | 65/1/2 | DONE | 65-1-2 MATHEMATICS.pdf |
+| FL-7eabd959ff | QP | MAIN | 65/1/3 | DONE | 65-1-3 MATHEMATICS.pdf |
+| FL-dea765bf10 | QP | MAIN | 65/2/1 | DONE | 65-2-1 MATHEMATICS.pdf |
+| FL-96a7797528 | QP | MAIN | 65/2/2 | DONE | 65-2-2 MATHEMATICS.pdf |
+| FL-e671cc8cc2 | QP | MAIN | 65/2/3 | DONE | 65-2-3 MATHEMATICS.pdf |
+| FL-7ddd34f9f1 | QP | MAIN | 65/3/1 | DONE | 65-3-1 MATHEMATICS.pdf |
+| FL-88fe39c776 | QP | MAIN | 65/3/2 | DONE | 65-3-2 MATHEMATICS.pdf |
+| FL-6f007ab25e | QP | MAIN | 65/3/3 | DONE | 65-3-3 MATHEMATICS.pdf |
+| FL-357b6892e0 | QP | MAIN | 65/4/1 | DONE | 65-4-1 MATHEMATICS.pdf |
+| FL-dbaea03e85 | QP | MAIN | 65/4/2 | DONE | 65-4-2 MATHEMATICS.pdf |
+| FL-9fddad3666 | QP | MAIN | 65/4/3 | DONE | 65-4-3 MATHEMATICS.pdf |
+| FL-04492ba05b | QP | MAIN | 65/5/1 | DONE | 65-5-1 MATHEMATICS.pdf |
+| FL-2134a25bbf | QP | MAIN | 65/5/2 | DONE | 65-5-2 MATHEMATICS.pdf |
+| FL-e61395fd55 | QP | MAIN | 65/5/3 | DONE | 65-5-3 MATHEMATICS.pdf |
 | FL-76c4a22544 | MS | MAIN | 65/B | DONE | MS 041_65(B) Mathematics 2022-23.pdf |
 | FL-313b981dd3 | MS | MAIN | 65/1/1 | DONE | MS 041_65-1-1 Mathematics 2022-23.pdf |
 | FL-58969ba017 | MS | MAIN | 65/1/2 | DONE | MS 041_65-1-2 Mathematics 2022-23.pdf |
@@ -46,10 +46,10 @@ pyqkit 2026-12-14 · 2026-12-21T13:11:11Z
 | FL-c22556f38b | MS | COMPT | 65/C/3 | DONE | 041-C-3 Marking Scheme.pdf |
 | FL-fa7b3b80bc | OTHER | COMPT |  | NEW | 241 Applied Math.pdf |
 | FL-fed7726ecd | OTHER | COMPT |  | NEW | 465_C Applied Mathematics.pdf |
-| FL-15d15a736e | QP | COMPT | 65/C/1 | IN-PROGRESS | 65_C_1 Mathematics.pdf |
-| FL-562fda92c8 | QP | COMPT | 65/C/2 | IN-PROGRESS | 65_C_2 Mathematics.pdf |
-| FL-3b6e0b57a2 | QP | COMPT | 65/C/3 | IN-PROGRESS | 65_C_3 Mathematics.pdf |
-| FL-1b3fa4f51a | QP | COMPT | 65/B/C | IN-PROGRESS | 65_C_B Mathematics.pdf |
+| FL-15d15a736e | QP | COMPT | 65/C/1 | DONE | 65_C_1 Mathematics.pdf |
+| FL-562fda92c8 | QP | COMPT | 65/C/2 | DONE | 65_C_2 Mathematics.pdf |
+| FL-3b6e0b57a2 | QP | COMPT | 65/C/3 | DONE | 65_C_3 Mathematics.pdf |
+| FL-1b3fa4f51a | QP | COMPT | 65/B/C | DONE | 65_C_B Mathematics.pdf |
 
 ## Chapter marks per paper
 | paper_id | chapter | mark_group | marks |
@@ -702,4 +702,12 @@ _none yet_
 - predicted 207; asked 230; predicted and asked 136
 - predicted but absent (71): MA-01-008, MA-01-009, MA-01-013, MA-01-018, MA-01-019, MA-01-021, MA-02-007, MA-02-009, MA-02-014, MA-03-007, MA-03-014, MA-03-016, MA-03-024, MA-03-030, MA-04-008, MA-04-019, MA-04-022, MA-04-025, MA-04-032, MA-05-006, MA-05-030, MA-05-033, MA-05-035, MA-05-037, MA-06-004, MA-06-006, MA-06-008, MA-06-015, MA-06-016, MA-06-021, MA-06-023, MA-06-030, MA-06-031, MA-06-032, MA-07-004, MA-07-012, MA-07-014, MA-07-017, MA-07-021, MA-07-026, MA-08-005, MA-08-006, MA-08-007, MA-08-011, MA-08-013, MA-09-012, MA-09-016, MA-09-018, MA-10-003, MA-10-011, MA-10-013, MA-10-017, MA-10-024, MA-10-025, MA-10-032, MA-10-036, MA-10-042, MA-10-045, MA-10-048, MA-10-055, MA-11-021, MA-11-029, MA-12-005, MA-12-007, MA-12-008, MA-12-009, MA-12-012, MA-13-009, MA-13-018, MA-13-030, MA-13-038
 - asked and never seen in another year (50): MA-01-010, MA-01-027, MA-01-028, MA-01-029, MA-01-030, MA-03-021, MA-03-045, MA-03-046, MA-03-047, MA-04-002, MA-04-042, MA-04-043, MA-04-045, MA-04-046, MA-04-047, MA-05-003, MA-05-012, MA-05-047, MA-05-049, MA-05-051, MA-06-041, MA-06-042, MA-06-043, MA-06-044, MA-07-009, MA-07-031, MA-07-032, MA-08-004, MA-08-017, MA-09-022, MA-10-074, MA-10-075, MA-10-077, MA-10-078, MA-10-079, MA-10-080, MA-10-082, MA-10-083, MA-10-084, MA-11-001, MA-11-036, MA-11-037, MA-11-038, MA-11-040, MA-11-042, MA-13-047, MA-13-048, MA-13-049, MA-13-050, MA-13-051
+
+## S7 derive and workbook · B06 · 2026-12-21 (computed by script from the vault; judged lines marked)
+- workbook: outputs/reports/MAT-YEAR-2023.xlsx (export-xlsx: 1076 question rows, 288 formulas, 0 errors)
+- 2023 rows by relation: origin 590, shuffle 486
+- origin and repeat rows by chapter: 01 29, 02 22, 03 38, 04 41, 05 52, 06 60, 07 79, 08 18, 09 39, 10 53, 11 63, 12 31, 13 65
+- codes asked in the most papers (20 papers of 2023, all rows with a code): MA-09-009 in 19; MA-07-016 in 18; MA-07-029 in 18; MA-06-024 in 17; MA-13-005 in 17
+- codes issued at B06: 3 ALIAS, 48 VERIFIED (ALIAS = merged into older codes at the review)
+- judged: four years are now sorted (2023 to 2026), so the leave-one-year-out prediction has three other years behind it; it is uncalibrated and shows no probability (CI§12). 2023 rows carry the -d1/-d2 split where a part asks two things (CONVENTIONS line 15).
 
