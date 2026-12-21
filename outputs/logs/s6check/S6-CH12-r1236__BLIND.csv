@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6512-Q27,MA-12-002,H,"Bounded pentagon feasible region drawn and shaded, corner points evaluated, maximum stated: graphical method on a bounded region; graph 2 + table 1 is the same lines split differently"
+2023-6521-Q17,MA-12-019,H,"MCQ: coefficients a, b of Z found from the values at the points of its maximum and minimum (4a+6b=42, 3a+2b=19)"
+2023-6522-Q29,MA-12-002,H,"Bounded quadrilateral region ABCD drawn and shaded, Z evaluated at the corner points, maximum stated: bounded graphical LPP"
+2023-6523-Q26,MA-12-002,H,"Bounded triangular region drawn and shaded, Z evaluated at three corner points, maximum stated: bounded graphical LPP"
+2023-6541-Q15,MA-12-016,H,MCQ: identify the half-plane the single inequation 3x+5y<7 defines (open half-plane containing the origin)
+2023-6551-Q34,MA-12-002,H,"5-mark bounded graphical LPP: figure and shading 3, corner values 1.5, optimum 0.5; same skeleton as the 3-mark rows with marks split finer, no extra marked idea"
+2023-65B-Q16,MA-12-016,H,"MCQ: identify the half-plane the inequation 2x+y>=5 defines (not containing the origin, with the line)"
+2023C-65C2-Q31,MA-12-002,H,"Bounded triangle ABC drawn and shaded, z at corners, maximum stated: graph 1, corners 1.5, optimum 0.5 matches the bounded graphical skeleton"
