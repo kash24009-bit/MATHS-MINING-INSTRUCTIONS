@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6512-Q33,MA-08-004,H,"region between the unit circle and the line x + y = 1: figure, intersection points, integral of upper (circle) minus lower (line), antiderivative at limits, area"
+2023-6513-Q34,MA-08-017,H,"triangle bounded by three lines: figure, vertices by solving the lines, area as integrals under the sides split at a vertex added and subtracted, value"
+2023-6541-Q33,MA-08-002,M,"standard parabola cut off by its latus rectum x = a: figure, area by symmetry as twice the integral of the upper half between 0 and a, antiderivative, area; no intersection-solving step, so not MA-08-004"
+2023-6542-Q32,MA-08-008,H,"region bounded by circle, line y = x and y-axis: integrated in y and split at the meeting point y = 2 sqrt(2), each part under its own curve, then added"
+2023-6551-Q23,MA-08-001,H,"trapezium between 2x + y = 8, the y-axis and y = 2, y = 4: area as the integral of x in y between the given limits, evaluated; sketch credited"
+2023-6551-Q29,MA-08-004,H,"region between parabola y^2 = 2x and line y = x - 4: figure, intersection points y = -2, 4, integral of right minus left, evaluated"
+2023-6552-Q29,MA-08-002,H,"minor segment of circle x^2 + y^2 = 4 cut off by x = 1: figure, area by symmetry as twice the integral of sqrt(4 - x^2) between the given lines, standard antiderivative, area"
+2023C-65C2-Q35,MA-08-017,H,"triangle bounded by three given lines: figure, vertices found, area as integrals under the sides split at a vertex added and subtracted, value"
