@@ -694,3 +694,11 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-21T12:47:30Z | checkpoint | S6-MEMBERS-2023 PASS (48 members, 3 fixed by S6-GFIX-2023-M incl. 2024 leader of G0010); Q-183 queued
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B06-20261221-1247-26702r.json
+
+## 2026-12-21T12:56:19Z | S6-REVIEW-2023-1C | OTHER | GATE PASS
+- part files: CLASSIFY 0, ERRATA 3
+- merged 0 row(s) into j/CLASSIFY.csv · now 4459
+- merged 3 row(s) into l1/ERRATA.csv · now 827
+- validate after merge: 16/16 checks pass (already failing before: V14)
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B06-20261221-1256-26705r.json
