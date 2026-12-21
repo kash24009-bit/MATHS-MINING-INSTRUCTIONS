@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6522-Q15,MA-03-022,H,Order of B from conformability: AB and AB' both defined fixes B as 3x3; MCQ.
+2023-6531-Q04,MA-03-031,H,Angle from a trigonometric matrix plus its transpose equal to a multiple of I (2cos x = sqrt3); MCQ.
+2023-6541-Q04,MA-03-021,H,"Product of a row matrix and its transpose, one row-by-column product of two given matrices; MCQ."
+2023-6542-Q01,MA-03-008,M,"Unknowns in a column matrix fixed by a product equation (multiply, then equate entries); expression in unknowns rather than one entry, near MA-03-017."
+2023-6543-Q01,MA-03-022,H,Order of B from conformability: A'B and AB' both defined; MCQ.
+2023-6551-Q03,MA-03-035,H,"Inverse from a polynomial relation A^2 - A + I = O, so A^-1 = I - A; MCQ."
+2023C-65BC-Q05,MA-03-022,H,Order of B from conformability: A'B and BA' both defined; MCQ.
+2023C-65C3-Q14,MA-03-017,H,"Two equal column matrices, corresponding entries equated and solved for z; no product to form; MCQ."
