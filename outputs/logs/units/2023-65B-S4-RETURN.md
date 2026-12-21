@@ -1,0 +1,11 @@
+Unit 2023-65B (S4, VI main paper, FL-b83bab0744, batch 6) · CHECK PASS | 2023-65B | BLUEPRINTS 1, CASES 3, INSTANCES 53, FORMULAE 81 | 38/38 questions · total 80/80 | validate 16/16 · LINT 0 warnings.
+Located 38 of 38: worksheet 23 in the text layer, Q24-Q38 located on the p15-p23 bands. English pages 3, 5 ... 23 (p15 English on its band, p1 bilingual cover); 24 bands at 180 dpi, 12 crops at 400 dpi.
+Calibration 12/12 (a_ij and -4 in Q2, Q5 determinant, Q11 exponents, Q13 -22k, Q15 lines, Q19 matrix, Q20 points, Q24(b) lines, Q25 0·5/1·5, Q32(b) sets, Q35(b) point and line, Q36 6 cm/2 cm/s and mark 2): bands stand.
+Every row origin, series=65/B; vi_paper=y; no FIGURES (none printed), no ERRATA, no UNREADABLE. ARSET on Q19 (directions p11, (c)/(d) without "but", as 2023-6511). No marks printed beside Q1-35; E marks 1,1,2,2 / 1,1,2,2 / 2,2.
+Identical to another series: Q27B (2023-6533-Q28 and 2023-6521-Q26A), Q28 (2023C-65C3-Q29). VI adaptation: none. New: all other 34 questions; of them resembling another series (noted "resembles <id> (another series)"): Q12 (2023C-65C1-Q03), Q14 (2023-6532-Q06), Q16 (2023-6541-Q15), Q27A (2023-6522-Q31, indefinite there), Q29B (2023-6511-Q28B, same equation rearranged), Q31B (2023-6541-Q31), Q35A (2023-6551-Q31, same first line).
+The worksheet's 14 "variant" verdicts were all nearest text matches of different questions; REPEATS.csv stays empty (no shuffles possible for a VI paper of its own series).
+Splits: Q32B-d1/-d2 (as 2023-6541-Q34B); linked demands one row in Q31B, Q32A, Q35B (precedents named in notes). Q31B is T-13-06, DELETED through the kit.
+Maths checked in Python for every row; no misprint; one printed wording doubt queued: Q16 option (d) calls a half plane containing its boundary "open" (draft in NOTES-DRAFT.md).
+Doubts not settled: none. Text layer drops every minus, pi, prime, != and >= on this file; all read on the bands.
+Card vs brief: the brief names three verdicts (identical / VI adaptation / new); near matches carry card D8's "resembles <id> (another series): ..." as the 2024-65B template rows do; counted under new.
+Files: /home/claude/vault/work/2023-65B__{INSTANCES,FORMULAE,CASES,BLUEPRINTS}.csv; drafts /home/claude/render/2023-65B/NOTES-DRAFT.md.
