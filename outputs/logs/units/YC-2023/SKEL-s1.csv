@@ -1,0 +1,33 @@
+instance_id,q_no,side,part,scheme_file_id,scheme_pages,why
+2023-6512-Q35B,35,B,,FL-58969ba017,13 14,scheme
+2023-6513-Q32B,32,B,,FL-fbd46ae668,13,scheme
+2023-6511-Q07,7,,,FL-313b981dd3,4,sample
+2023-6511-Q36-i,36,,i,FL-313b981dd3,15,sample
+2023-6511-Q11,11,,,FL-313b981dd3,4,sample
+2023-6511-Q38-ii,38,,ii,FL-313b981dd3,17,sample
+2023-6511-Q25,25,,,FL-313b981dd3,8,sample
+2023-6512-Q09,9,,,FL-58969ba017,4,sample
+2023-6512-Q26B,26,B,,FL-58969ba017,8,sample
+2023-6513-Q25,25,,,FL-fbd46ae668,8,sample
+2023-6513-Q21,21,,,FL-fbd46ae668,6 7,sample
+2023-6521-Q38-ii,38,,ii,FL-7c18bd2d0d,18,sample
+2023-6521-Q16,16,,,FL-7c18bd2d0d,6,sample
+2023-6521-Q22,22,,,FL-7c18bd2d0d,7,sample
+2023-6521-Q21A,21,A,,FL-7c18bd2d0d,7,sample
+2023-6521-Q36-i,36,,i,FL-7c18bd2d0d,15,sample
+2023-6521-Q35-d2,35,,d2,FL-7c18bd2d0d,14,sample
+2023-6522-Q25,25,,,FL-1afddfea2b,8,sample
+2023-6522-Q30B,30,B,,FL-1afddfea2b,11,sample
+2023-6523-Q02,2,,,FL-b5faab8c54,3,sample
+2023-6523-Q26,26,,,FL-b5faab8c54,10,sample
+2023-6531-Q31A,31,A,,FL-4c595d54dc,13,sample
+2023-6531-Q06,6,,,FL-4c595d54dc,4,sample
+2023-6531-Q34A,34,A,,FL-4c595d54dc,15,sample
+2023-6531-Q02,2,,,FL-4c595d54dc,3,sample
+2023-6531-Q14,14,,,FL-4c595d54dc,6,sample
+2023-6531-Q31B,31,B,,FL-4c595d54dc,13,sample
+2023-6532-Q15,15,,,FL-10ef528abb,6,sample
+2023-6532-Q06,6,,,FL-10ef528abb,4,sample
+2023-6533-Q04,4,,,FL-09f819b18e,3,sample
+2023-6533-Q10,10,,,FL-09f819b18e,5,sample
+2023-6511-Q33B,33,B,,FL-313b981dd3,13,sibling-printed-differently (origin re-read)

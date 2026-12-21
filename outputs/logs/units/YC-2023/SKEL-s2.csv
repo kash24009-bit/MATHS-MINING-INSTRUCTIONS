@@ -1,0 +1,62 @@
+instance_id,q_no,side,part,scheme_file_id,scheme_pages,why
+2023-6542-Q11,11,,,FL-2eadec5995,5,scheme
+2023-6542-Q15,15,,,FL-2eadec5995,6,scheme
+2023-6542-Q22A,22,A,,FL-2eadec5995,8 9,scheme
+2023-6542-Q28B,28,B,,FL-2eadec5995,13,scheme
+2023-6542-Q29A,29,A,,FL-2eadec5995,13 14,scheme
+2023-6542-Q33A,33,A,,FL-2eadec5995,18,scheme
+2023-6542-Q38-i,38,,i,FL-2eadec5995,25,scheme
+2023-6543-Q22A,22,A,,FL-0e8a98f55c,9,scheme
+2023-6543-Q23,23,,,FL-0e8a98f55c,10,scheme
+2023-6543-Q25A,25,A,,FL-0e8a98f55c,11,scheme
+2023-6543-Q31A,31,A,,FL-0e8a98f55c,16 17,scheme
+2023-6543-Q35B-d1,35,B,d1,FL-0e8a98f55c,23,scheme
+2023-6552-Q27A,27,A,,FL-e526c43cf0,11,scheme
+2023-6553-Q30A,30,A,,FL-6369961f16,14,scheme
+2023-6541-Q02,2,,,FL-0fe686e1da,3,sample
+2023-6541-Q29B,29,B,,FL-0fe686e1da,14,sample
+2023-6541-Q35B,35,B,,FL-0fe686e1da,20,sample
+2023-6541-Q10,10,,,FL-0fe686e1da,5,sample
+2023-6541-Q18,18,,,FL-0fe686e1da,7,sample
+2023-6542-Q21,21,,,FL-2eadec5995,8,sample
+2023-6542-Q05,5,,,FL-2eadec5995,4,sample
+2023-6543-Q01,1,,,FL-0e8a98f55c,3,sample
+2023-6543-Q27B,27,B,,FL-0e8a98f55c,13,sample
+2023-6551-Q03,3,,,FL-c7f410399a,3,sample
+2023-6551-Q36-I,36,,I,FL-c7f410399a,21,sample
+2023-6551-Q35B,35,B,,FL-c7f410399a,20 21,sample
+2023-6551-Q23,23,,,FL-c7f410399a,8,sample
+2023-6551-Q32B,32,B,,FL-c7f410399a,16,sample
+2023-6552-Q26-d1,26,,d1,FL-e526c43cf0,10,sample
+2023-6552-Q21,21,,,FL-e526c43cf0,7,sample
+2023-6553-Q02,2,,,FL-6369961f16,3,sample
+2023-6553-Q28B,28,B,,FL-6369961f16,13,sample
+2023-65B-Q37-ii,37,,ii,FL-76c4a22544,19,sample
+2023-65B-Q38-ii,38,,ii,FL-76c4a22544,20,sample
+2023-65B-Q28,28,,,FL-76c4a22544,12,sample
+2023-65B-Q33,33,,,FL-76c4a22544,16,sample
+2023-65B-Q21B,21,B,,FL-76c4a22544,9,sample
+2023C-65BC-Q25A,25,A,,FL-22df853e9d,7,sample
+2023C-65BC-Q36-ii,36,,ii,FL-22df853e9d,13,sample
+2023C-65BC-Q21A,21,A,,FL-22df853e9d,6,sample
+2023C-65BC-Q38-ii,38,,ii,FL-22df853e9d,15,sample
+2023C-65BC-Q06,6,,,FL-22df853e9d,3,sample
+2023C-65C1-Q06,6,,,FL-69ef54ed51,4,sample
+2023C-65C1-Q34,34,,,FL-69ef54ed51,19 20,sample
+2023C-65C1-Q16,16,,,FL-69ef54ed51,6,sample
+2023C-65C1-Q37-i,37,,i,FL-69ef54ed51,25,sample
+2023C-65C1-Q33A-d1,33,A,d1,FL-69ef54ed51,18,sample
+2023C-65C2-Q35,35,,,FL-a1ca167c28,21,sample
+2023C-65C2-Q01,1,,,FL-a1ca167c28,3,sample
+2023C-65C3-Q23,23,,,FL-c22556f38b,9,sample
+2023C-65C3-Q29,29,,,FL-c22556f38b,14,sample
+2023-6551-Q27A,27,A,,FL-c7f410399a,11,sibling-printed-differently (origin re-read)
+2023-6541-Q13,13,,,FL-0fe686e1da,6,sibling-printed-differently (origin re-read)
+2023-6541-Q17,17,,,FL-0fe686e1da,7,sibling-printed-differently (origin re-read)
+2023-6541-Q25A,25,A,,FL-0fe686e1da,10,sibling-printed-differently (origin re-read)
+2023-6541-Q27A,27,A,,FL-0fe686e1da,11 12,sibling-printed-differently (origin re-read)
+2023-6541-Q35A,35,A,,FL-0fe686e1da,20,sibling-printed-differently (origin re-read)
+2023-6541-Q38-i,38,,i,FL-0fe686e1da,24,sibling-printed-differently (origin re-read)
+2023-6541-Q21A,21,A,,FL-0fe686e1da,8,sibling-printed-differently (origin re-read)
+2023-6541-Q24,24,,,FL-0fe686e1da,9,sibling-printed-differently (origin re-read)
+2023-6541-Q34B-d1,34,B,d1,FL-0fe686e1da,19,sibling-printed-differently (origin re-read)
