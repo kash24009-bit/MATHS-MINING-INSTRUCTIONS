@@ -484,3 +484,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: MAT-VAULT-B06-20261221-1028-25533r.json
+
+## 2026-12-21T11:46:48Z | FIX-14 | OTHER | GATE PASS
+- part files: ERRATA 3
+- merged 3 row(s) into l1/ERRATA.csv · now 785
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B06-20261221-1146-25536r.json

@@ -1,0 +1,85 @@
+instance_id,marks_part,q_marks_printed,numbers,options,figure_values,note
+2023-6533-Q01,,1,pi/4 (angle between vec(a) and vec(b)) | 1 (|vec(a) x vec(b)| = 1),A) -1 | B) 1 | C) 1/sqrt(2) | D) sqrt(2),,"options printed (a)-(d); born-digital page, text layer agrees"
+2023-6533-Q04,,1,"2, -1, 0 (point) | 1 (x/1) | -1 (y - 1) | 2 | 2 (2 - z) | 2",A) (x+2)/1 = (y-1)/2 = z/2 | B) (x-2)/1 = (y-1)/2 = z/2 | C) (x+2)/1 = (y-1)/2 = z/(-2) | D) (x-2)/1 = (y+1)/2 = z/(-2),,line printed x/1 = (y-1)/2 = (2-z)/2
+2023-6533-Q05,,1,2/5 (P(X n Y') ; Y with bar) | 3/5 (P(X)),A) 2/3 | B) 2/5 | C) 1/3 | D) 1/5,,
+2023-6533-Q07,,1,,A) -sec^2(pi/4 - x) | B) sec^2(pi/4 - x) | C) log|sec(pi/4 - x)| | D) -log|sec(pi/4 - x)|,,"stem y = (cos x - sin x)/(cos x + sin x), find dy/dx; no numbers in stem"
+2023-6533-Q09,,1,,"A) x + 2y >= 4, x + y <= 3, x >= 0, y >= 0 | B) x + 2y <= 4, x + y <= 3, x >= 0, y >= 0 | C) x + 2y >= 4, x + y >= 3, x >= 0, y >= 0 | D) x + 2y >= 4, x + y >= 3, x <= 0, y <= 0","0, 1, 2, 3, 4 on x-axis; 1, 2, 3 on y-axis; line labels x+y=3 and x+2y=4","figure p7, options p7 (bottom band); Hatched (feasible) region lies above/right of both lines x+y=3 (through (0,3),(3,0)) and x+2y=4 (through (0,2),(4,0)), unbounded, in first quadrant; both lines drawn with arrowheads at both ends; axes x', x, y, y' with arrowheads; corner where the lines cross is unlabelled; 400 dpi crop read"
+2023-6533-Q14,,1,,"A) det[[x_1, y_1, 1], [x_2, y_2, 1], [x_3, y_3, 1]] = +-A | B) det[[x_1, y_1, 1], [x_2, y_2, 1], [x_3, y_3, 1]] = +-2A | C) det[[x_1, y_1, 1], [x_2, y_2, 1], [x_3, y_3, 1]] = +-A/2 | D) (det[[x_1, y_1, 1], [x_2, y_2, 1], [x_3, y_3, 1]])^2 = A^2",,"stem: vertices (x_1, y_1), (x_2, y_2), (x_3, y_3); subscripts only, no numbers; option D is the determinant squared = A^2"
+2023-6533-Q20,,1,"4, 7, 8 | 2, 3, 4 | -1, -2, 1 | 1, 2, 5 | 0 (vec(b_1).vec(b_2) = 0)","A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). | B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). | C) Assertion (A) is true and Reason (R) is false. | D) Assertion (A) is false and Reason (R) is true.",,"A-R options printed once on p11 above Q19, printed (a)-(d); Reason: lines r = vec(a_1) + lambda vec(b_1) and r = vec(a_2) + mu vec(b_2) parallel if vec(b_1).vec(b_2) = 0"
+2023-6533-Q23,,2,5x | -3 | 15y | +7 | 3 | -10z (5x - 3 = 15y + 7 = 3 - 10z),,,
+2023-6533-Q25B-d1,,2,-1/sqrt(2) | 1/sqrt(2),,,"(b) Draw the graph of f(x) = sin^-1 x, x in [-1/sqrt(2), 1/sqrt(2)]; d1 = draw graph; stem numbers repeated on d2"
+2023-6533-Q25B-d2,,2,-1/sqrt(2) | 1/sqrt(2),,,"(b) ... Also, write range of f(x); numbers from the shared stem"
+2023-6533-Q32B-d1,,5,"4, 7, 8 (A) | 2, 3, 4 (B) | -1, -2, 1 (C) | 1, 2, 5 (D)",,,find equations of all sides of parallelogram ABCD
+2023-6533-Q32B-d2,,5,"4, 7, 8 (A) | 2, 3, 4 (B) | -1, -2, 1 (C) | 1, 2, 5 (D)",,,"Also, find the coordinates of the foot of the perpendicular from A to CD; vertices from the shared stem"
+2023-6533-Q33,,5,"-1/2 | 1/2 (codomain [-1/2, 1/2]) | 1 + x^2 (f(x) = x/(1 + x^2))",,,"f : R -> [-1/2, 1/2]; check one-one and onto"
+2023-6533-Q35B,,5,"3 | 2 | 5 | -7 (A = [[3, 2], [5, -7]]) | 3x | 5y | 11 | 2x | -7y | -3",,,find A^-1 and solve the system
+2023-6533-Q36-i,1,4,"250 m^3 | 5,000 Rs per square metre | 40,000 h^2 Rs",,"none (no numbers; labels CATCHMENT, CONDUIT, TANK, RECHARGE FACILITY, STORAGE FACILITY, h, x)","Case Study 1, p19; Figure ELEMENTS OF A TYPICAL RAIN WATER HARVESTING SYSTEM: CATCHMENT arrow points down onto the roof; CONDUIT arrow points right to the pipe on the wall; TANK arrow points right to the square tank; h a vertical double-headed arrow (depth); x a double-headed arrow along a base edge; RECHARGE FACILITY arrow points left to the pit; STORAGE FACILITY arrow points up to the drum"
+2023-6533-Q36-ii,1,4,,,same as 2023-6533-Q36-i,Find dC/dx
+2023-6533-Q36A-iii,2,4,,,same as 2023-6533-Q36-i,p21; (iii)(a) value of x for which C is minimum
+2023-6533-Q36B-iii,2,4,0 (x > 0),,same as 2023-6533-Q36-i,"p21; (iii)(b) check whether C(x) is increasing, x > 0"
+2023-6533-Q37-i,1,4,"24 edges | 16 vertices | X: 1, 2, 3, 4, 5, 6, 7, 8 | P(X): p, 2p, 2p, p, 2p, p^2, 2p^2, 7p^2 + p",,"8, 1, 2, 3 (numbers on the visible rectangular faces, top to bottom)","Case Study 2, p21; Octagonal prism lying on its side; visible rectangular faces numbered 8, 1, 2, 3 from top to bottom; 300 dpi crop read"
+2023-6533-Q37-ii,1,4,6 (P(X > 6)),,same as 2023-6533-Q37-i,
+2023-6533-Q37A-iii,2,4,"3m (P(X = 3m), m natural)",,same as 2023-6533-Q37-i,
+2023-6533-Q37B-iii,2,4,,,same as 2023-6533-Q37-i,Find the mean E(X)
+2023-6533-Q38-i,2,4,-7/2 t^2 | 13/2 t | 1 | 0 (t >= 0),,2.43 m (net height) | 9 m (from net to end line),"Case Study 3, p23; h(t) = -(7/2)t^2 + (13/2)t + 1; Dashed parabolic ball path from the server at right over the net, arrowhead pointing down-left into the far court; 2.43 m vertical double-headed arrow at the net post; 9 m horizontal double-headed arrow from the net base to the right end line; 400 dpi crop read"
+2023-6533-Q38-ii,2,4,,,same as 2023-6533-Q38-i,time at which height is maximum
+2023-6533-Q25-extra,,2,3 sin^-1(1/sqrt(2)) | 2 cos^-1(sqrt(3)/2) | 0 (cos^-1(0)),,,"MISSING: printed OR side (a) of Q25 (Evaluate 3 sin^-1(1/sqrt(2)) + 2 cos^-1(sqrt(3)/2) + cos^-1(0)), p13, in no skeleton row"
+2023-6533-Q32-extra,,5,-1 (x - 1) | 2 | 3 | -3 (z - 3) | 4 | -4 (x - 4) | 5 | -1 (y - 1) | 2,,,"MISSING: printed OR side (a) of Q32 (value of b for intersecting lines (x-1)/2 = (y-b)/3 = (z-3)/4 and (x-4)/5 = (y-1)/2 = z; also point of intersection), p17, in no skeleton row"
+2023-6533-Q35-extra,,5,"A = [[1, 0, 2], [0, 2, 1], [2, 0, 3]] | A^3 - 6A^2 + 7A + 2I = O",,,"MISSING: printed OR side (a) of Q35 (show A^3 - 6A^2 + 7A + 2I = O), p19, in no skeleton row"
+2023-6531-Q01,,1,"1 | 4 | 2 | -3 | -1 | 3 (entries of A = [[1, 4, x], [z, 2, y], [-3, -1, 3]])",A) 10 | B) 6 | C) 8 | D) 0,,"options printed (a)-(d); born-digital page, text layer agrees"
+2023-6531-Q02,,1,"3, 0, 0, 0, 3, 0, 0, 0, 3 (A.(adj A) = [[3, 0, 0], [0, 3, 0], [0, 0, 3]])",A) 12 | B) 9 | C) 3 | D) 27,,find |A| + |adj A|
+2023-6531-Q05,,1,,"A) det[[x_1, y_1, 1], [x_2, y_2, 1], [x_3, y_3, 1]] = +-A | B) det[[x_1, y_1, 1], [x_2, y_2, 1], [x_3, y_3, 1]] = +-2A | C) det[[x_1, y_1, 1], [x_2, y_2, 1], [x_3, y_3, 1]] = +-A/2 | D) (det[[x_1, y_1, 1], [x_2, y_2, 1], [x_3, y_3, 1]])^2 = A^2",,"stem: vertices (x_1, y_1), (x_2, y_2), (x_3, y_3); subscripts only; option D is the determinant squared = A^2"
+2023-6531-Q07,,1,2 cos 2x | -1 | 1 | 2 sin x (int (2 cos 2x - 1)/(1 + 2 sin x) dx),A) x - 2 cos x + C | B) x + 2 cos x + C | C) -x - 2 cos x + C | D) -x + 2 cos x + C,,
+2023-6531-Q12,,1,2k^ (AB = i^ + j^ + 2k^) | 3i^ | 4k^ (AC = 3i^ - j^ + 4k^),A) 4i^ + 6k^ | B) 2i^ - 2j^ + 2k^ | C) i^ - j^ + k^ | D) 2i^ + 3k^,,"In triangle ABC, vec(AB) = i^ + j^ + 2k^, vec(AC) = 3i^ - j^ + 4k^, D mid-point of BC, find vec(AD)"
+2023-6531-Q13,,1,2i^ | 2k^ (r = i^ + j^ + k^ + p(2i^ + j^ + 2k^)) | 1 + q | 1 + q lambda | 1 + q (r = (1+q)i^ + (1+q lambda)j^ + (1+q)k^) | pi/2 (angle),A) -4 | B) 4 | C) 2 | D) -2,,value of lambda
+2023-6531-Q16,,1,,A) -sec^2(pi/4 - x) | B) sec^2(pi/4 - x) | C) log|sec(pi/4 - x)| | D) -log|sec(pi/4 - x)|,,"stem y = (cos x - sin x)/(cos x + sin x), find dy/dx; no numbers in stem"
+2023-6531-Q18,,1,,"A) x + 2y >= 4, x + y <= 3, x >= 0, y >= 0 | B) x + 2y <= 4, x + y <= 3, x >= 0, y >= 0 | C) x + 2y >= 4, x + y >= 3, x >= 0, y >= 0 | D) x + 2y >= 4, x + y >= 3, x <= 0, y <= 0","0, 1, 2, 3, 4 on x-axis; 1, 2, 3 on y-axis; line labels x+y=3 and x+2y=4","figure p11 top, options p11 bottom; Hatched (feasible) region lies above/right of both lines x+y=3 (through (0,3),(3,0)) and x+2y=4 (through (0,2),(4,0)), unbounded, in first quadrant; both lines drawn with arrowheads at both ends; axes x', x, y, y' with arrowheads; corner where the lines cross is unlabelled; 400 dpi crop read"
+2023-6531-Q20,,1,"4, 7, 8 | 2, 3, 4 | -1, -2, 1 | 1, 2, 5 | 0 (vec(b_1).vec(b_2) = 0)","A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). | B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). | C) Assertion (A) is true and Reason (R) is false. | D) Assertion (A) is false and Reason (R) is true.",,"A-R options printed on p11 (above Q19), printed (a)-(d); Q20 on p13"
+2023-6531-Q22,,2,-5 (x - 5) | +2 (y + 2) | -5 | 24/5 (z + 24/5) | 1 | 0 | 1 (x/1 = y/0 = z/1) | pi/4,,,first line (x-5)/alpha = (y+2)/(-5) = (z + 24/5)/beta; find relation between alpha and beta
+2023-6531-Q24B-d1,,2,-1/sqrt(2) | 1/sqrt(2),,,"(b) Draw the graph of f(x) = sin^-1 x, x in [-1/sqrt(2), 1/sqrt(2)]"
+2023-6531-Q24B-d2,,2,-1/sqrt(2) | 1/sqrt(2),,,"(b) ... Also, write range of f(x); numbers from the shared stem"
+2023-6531-Q29A,,3,3x (int cos x / sin 3x dx),,,
+2023-6531-Q29B,,3,x^2 | x^2 + 1 (int x^2 log(x^2 + 1) dx),,,
+2023-6531-Q34B,,5,"3 | 2 | 5 | -7 (A = [[3, 2], [5, -7]]) | 3x | 5y | 11 | 2x | -7y | -3",,,find A^-1 and solve the system
+2023-6531-Q35A-d1,,5,-1 (x - 1) | 2 | 3 | -3 (z - 3) | 4 | -4 (x - 4) | 5 | -1 (y - 1) | 2,,,"(a) value of b so that (x-1)/2 = (y-b)/3 = (z-3)/4 and (x-4)/5 = (y-1)/2 = z intersect; 'Also, find the point of intersection' is the same printed part (a)"
+2023-6531-Q35B-d1,,5,"4, 7, 8 (A) | 2, 3, 4 (B) | -1, -2, 1 (C) | 1, 2, 5 (D)",,,find equations of all sides of parallelogram ABCD
+2023-6531-Q35B-d2,,5,"4, 7, 8 (A) | 2, 3, 4 (B) | -1, -2, 1 (C) | 1, 2, 5 (D)",,,foot of perpendicular from A to CD; vertices from the shared stem
+2023-6531-Q36-i,1,4,"24 edges | 16 vertices | X: 1, 2, 3, 4, 5, 6, 7, 8 | P(X): p, 2p, 2p, p, 2p, p^2, 2p^2, 7p^2 + p",,"8, 1, 2, 3 (numbers on the visible rectangular faces, top to bottom)","Case Study 1: passage, figure and table on p19, sub-parts on p21; Octagonal prism lying on its side; visible rectangular faces numbered 8, 1, 2, 3 from top to bottom; 300 dpi crop read"
+2023-6531-Q36-ii,1,4,6 (P(X > 6)),,same as 2023-6531-Q36-i,
+2023-6531-Q36A-iii,2,4,"3m (P(X = 3m), m natural)",,same as 2023-6531-Q36-i,
+2023-6531-Q36B-iii,2,4,,,same as 2023-6531-Q36-i,Find the mean E(X)
+2023-6531-Q37-i,1,4,"250 m^3 | 5,000 Rs per square metre | 40,000 h^2 Rs",,"none (no numbers; labels CATCHMENT, CONDUIT, TANK, RECHARGE FACILITY, STORAGE FACILITY, h, x)","Case Study 2: passage p21 top, figure p21; Figure ELEMENTS OF A TYPICAL RAIN WATER HARVESTING SYSTEM: CATCHMENT arrow points down onto the roof; CONDUIT arrow points right to the pipe on the wall; TANK arrow points right to the square tank; h a vertical double-headed arrow (depth); x a double-headed arrow along a base edge; RECHARGE FACILITY arrow points left to the pit; STORAGE FACILITY arrow points up to the drum"
+2023-6531-Q37-ii,1,4,,,same as 2023-6531-Q37-i,Find dC/dx
+2023-6531-Q37A-iii,2,4,,,same as 2023-6531-Q37-i,
+2023-6531-Q37B-iii,2,4,0 (x > 0),,same as 2023-6531-Q37-i,
+2023-6531-Q38-i,2,4,-7/2 t^2 | 13/2 t | 1 | 0 (t >= 0),,2.43 m (net height) | 9 m (from net to end line),"Case Study 3, p23; Dashed parabolic ball path from the server at right over the net, arrowhead pointing down-left into the far court; 2.43 m vertical double-headed arrow at the net post; 9 m horizontal double-headed arrow from the net base to the right end line; 400 dpi crop read"
+2023-6531-Q38-ii,2,4,,,same as 2023-6531-Q38-i,
+2023-6531-Q24-extra,,2,3 sin^-1(1/sqrt(2)) | 2 cos^-1(sqrt(3)/2) | 0 (cos^-1(0)),,,"MISSING: printed OR side (a) of Q24 (Evaluate 3 sin^-1(1/sqrt(2)) + 2 cos^-1(sqrt(3)/2) + cos^-1(0)), p13, in no skeleton row"
+2023-6531-Q34-extra,,5,"A = [[1, 0, 2], [0, 2, 1], [2, 0, 3]] | A^3 - 6A^2 + 7A + 2I = O",,,"MISSING: printed OR side (a) of Q34 (show A^3 - 6A^2 + 7A + 2I = O), p17, in no skeleton row"
+2023-6532-Q03,,1,0 (lower limit) | 2 (upper limit) | 4 - x^2 (int_0^2 sqrt(4 - x^2) dx),A) 2 log 2 | B) -2 log 2 | C) pi/2 | D) pi,,"options printed (a)-(d); born-digital page, text layer agrees"
+2023-6532-Q06,,1,"1, 2, -1 (A) | 3, 4, 0 (B)","A) -2, -2, -1 | B) -2/3, -2/3, -1/3 | C) 2, 2, 1 | D) 2/3, 2/3, 1/3",,direction cosines of vec(BA)
+2023-6532-Q09,,1,"0 (P(a, b, 0)) | +1 | 2 | +2 | 3 | +3 | 4 ((x+1)/2 = (y+2)/3 = (z+3)/4)","A) (1, 2) | B) (1/2, 2/3) | C) (1/2, 1/4) | D) (0, 0)",,
+2023-6532-Q10,,1,1/2 (P(A')) | 2/3 (P(B')) | 1/4 (P(A n B)),A) 3/8 | B) 8/9 | C) 1/8 | D) 1/4,,"asks P(A'/B') (A bar over B bar), confirmed on 400 dpi crop; computed P(A' n B')/P(B') = (5/12)/(2/3) = 5/8, which matches no printed option"
+2023-6532-Q12,,1,,A) -sec^2(pi/4 - x) | B) sec^2(pi/4 - x) | C) log|sec(pi/4 - x)| | D) -log|sec(pi/4 - x)|,,"stem y = (cos x - sin x)/(cos x + sin x), find dy/dx; no numbers in stem"
+2023-6532-Q14,,1,,"A) x + 2y >= 4, x + y <= 3, x >= 0, y >= 0 | B) x + 2y <= 4, x + y <= 3, x >= 0, y >= 0 | C) x + 2y >= 4, x + y >= 3, x >= 0, y >= 0 | D) x + 2y >= 4, x + y >= 3, x <= 0, y <= 0","0, 1, 2, 3, 4 on x-axis; 1, 2, 3 on y-axis; line labels x+y=3 and x+2y=4","figure and options p9; Hatched (feasible) region lies above/right of both lines x+y=3 (through (0,3),(3,0)) and x+2y=4 (through (0,2),(4,0)), unbounded, in first quadrant; both lines drawn with arrowheads at both ends; axes x', x, y, y' with arrowheads; corner where the lines cross is unlabelled; 400 dpi crop read"
+2023-6532-Q19,,1,"4, 7, 8 | 2, 3, 4 | -1, -2, 1 | 1, 2, 5 | 0 (vec(b_1).vec(b_2) = 0)","A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). | B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). | C) Assertion (A) is true and Reason (R) is false. | D) Assertion (A) is false and Reason (R) is true.",,"A-R options printed on p11 above Q19, printed (a)-(d)"
+2023-6532-Q22B-d1,,2,-1/sqrt(2) | 1/sqrt(2),,,"(b) Draw the graph of f(x) = sin^-1 x, x in [-1/sqrt(2), 1/sqrt(2)]"
+2023-6532-Q22B-d2,,2,-1/sqrt(2) | 1/sqrt(2),,,"(b) ... Also, write range of f(x); numbers from the shared stem"
+2023-6532-Q25,,2,-1 (x - 1) | -2 | -4 (y - 4) | 3p | -3 (z - 3) | 4 | -2 (x - 2) | 4p | -5 (y - 5) | 2 | 1 (1 - z) | 7,,,lines (x-1)/(-2) = (y-4)/(3p) = (z-3)/4 and (x-2)/(4p) = (y-5)/2 = (1-z)/7 perpendicular; find p
+2023-6532-Q32B,,5,"3 | 2 | 5 | -7 (A = [[3, 2], [5, -7]]) | 3x | 5y | 11 | 2x | -7y | -3",,,p17 top; find A^-1 and solve the system
+2023-6532-Q33B-d1,,5,"4, 7, 8 (A) | 2, 3, 4 (B) | -1, -2, 1 (C) | 1, 2, 5 (D)",,,find equations of all sides of parallelogram ABCD
+2023-6532-Q33B-d2,,5,"4, 7, 8 (A) | 2, 3, 4 (B) | -1, -2, 1 (C) | 1, 2, 5 (D)",,,foot of perpendicular from A to CD; vertices from the shared stem
+2023-6532-Q34,,5,"0 | -5 (f : [0, inf) -> [-5, inf)) | 4x^2 | 4x | -5 (f(x) = 4x^2 + 4x - 5)",,,prove one-one and onto
+2023-6532-Q36-i,1,4,"250 m^3 | 5,000 Rs per square metre | 40,000 h^2 Rs",,"none (no numbers; labels CATCHMENT, CONDUIT, TANK, RECHARGE FACILITY, STORAGE FACILITY, h, x)","Case Study 1, p19; Figure ELEMENTS OF A TYPICAL RAIN WATER HARVESTING SYSTEM: CATCHMENT arrow points down onto the roof; CONDUIT arrow points right to the pipe on the wall; TANK arrow points right to the square tank; h a vertical double-headed arrow (depth); x a double-headed arrow along a base edge; RECHARGE FACILITY arrow points left to the pit; STORAGE FACILITY arrow points up to the drum"
+2023-6532-Q36-ii,1,4,,,same as 2023-6532-Q36-i,Find dC/dx
+2023-6532-Q36A-iii,2,4,,,same as 2023-6532-Q36-i,
+2023-6532-Q36B-iii,2,4,0 (x > 0),,same as 2023-6532-Q36-i,
+2023-6532-Q37-i,1,4,"24 edges | 16 vertices | X: 1, 2, 3, 4, 5, 6, 7, 8 | P(X): p, 2p, 2p, p, 2p, p^2, 2p^2, 7p^2 + p",,"8, 1, 2, 3 (numbers on the visible rectangular faces, top to bottom)","Case Study 2, p21; Octagonal prism lying on its side; visible rectangular faces numbered 8, 1, 2, 3 from top to bottom; 300 dpi crop read"
+2023-6532-Q37-ii,1,4,6 (P(X > 6)),,same as 2023-6532-Q37-i,
+2023-6532-Q37A-iii,2,4,"3m (P(X = 3m), m natural)",,same as 2023-6532-Q37-i,
+2023-6532-Q37B-iii,2,4,,,same as 2023-6532-Q37-i,Find the mean E(X)
+2023-6532-Q38-i,2,4,-7/2 t^2 | 13/2 t | 1 | 0 (t >= 0),,2.43 m (net height) | 9 m (from net to end line),"Case Study 3, p23; Dashed parabolic ball path from the server at right over the net, arrowhead pointing down-left into the far court; 2.43 m vertical double-headed arrow at the net post; 9 m horizontal double-headed arrow from the net base to the right end line; 400 dpi crop read"
+2023-6532-Q38-ii,2,4,,,same as 2023-6532-Q38-i,
+2023-6532-Q22-extra,,2,3 sin^-1(1/sqrt(2)) | 2 cos^-1(sqrt(3)/2) | 0 (cos^-1(0)),,,"MISSING: printed OR side (a) of Q22 (Evaluate 3 sin^-1(1/sqrt(2)) + 2 cos^-1(sqrt(3)/2) + cos^-1(0)), p13, in no skeleton row"
+2023-6532-Q32-extra,,5,"A = [[1, 0, 2], [0, 2, 1], [2, 0, 3]] | A^3 - 6A^2 + 7A + 2I = O",,,"MISSING: printed OR side (a) of Q32 (show A^3 - 6A^2 + 7A + 2I = O), p17, in no skeleton row"
+2023-6532-Q33-extra,,5,-1 (x - 1) | 2 | 3 | -3 (z - 3) | 4 | -4 (x - 4) | 5 | -1 (y - 1) | 2,,,"MISSING: printed OR side (a) of Q33 (value of b for intersecting lines and point of intersection), p17, in no skeleton row"

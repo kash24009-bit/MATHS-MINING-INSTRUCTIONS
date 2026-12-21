@@ -1,0 +1,146 @@
+instance_id,field,part_value,check_value,detail,resolved
+2023-6551-Q06,numbers,,2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6551-Q08,numbers,4,2 4,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6551-Q28A,numbers,1,0 1 2,"only in the checker's reading: ['0', '2']; only in the vault: -",vault right
+2023C-65C1-Q02,numbers,3 6,0 3 6,only in the checker's reading: ['0']; only in the vault: -,vault right
+2023C-65C1-Q07,options,A) +/- 3 | B) -3 | C) +/- 2 | D) 2,A) +-3 | B) -3 | C) +-2 | D) 2,"options differ at A, C",vault right
+2023C-65C1-Q09,numbers,0,0 2 3,"only in the checker's reading: ['2', '3']; only in the vault: -",vault right
+2023C-65C1-Q10,numbers,-1 1,-1 1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023C-65C1-Q24,numbers,15 4,-4 15 4,only in the checker's reading: ['-4']; only in the vault: -,vault right
+2023C-65C1-Q37-i,numbers,-7 2023 250 4000 500 65,2 250 4000 500,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023C-65C1-Q38-i,numbers,-11 0 1 10 15 2 2023 3 4 65,-4 0 1 10 15 2 3,only in the checker's reading: ['-4']; only in the vault: -,vault right
+2023C-65BC-Q12,numbers,-1 2 5,-1 1 2 5,only in the checker's reading: ['1']; only in the vault: -,vault right
+2023C-65BC-Q16,numbers,1 2 3,-3 1 2 3,only in the checker's reading: ['-3']; only in the vault: -,vault right
+2023C-65BC-Q18,numbers,1 2 3 5 6,-3 -6 1 2 3 5,"only in the checker's reading: ['-3', '-6']; only in the vault: ['6']",vault right
+2023C-65C3-Q01,numbers,2 4,-2 4,only in the checker's reading: ['-2']; only in the vault: ['2'],vault right
+2023C-65C3-Q03,options,A) +/- 3 | B) -3 | C) +/- 2 | D) 2,A) +-3 | B) -3 | C) +-2 | D) 2,"options differ at A, C",vault right
+2023C-65C3-Q10,numbers,-1 1,-1 1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023C-65C3-Q11,numbers,0,0 2 3,"only in the checker's reading: ['2', '3']; only in the vault: -",vault right
+2023C-65C3-Q17,numbers,3 6,0 3 6,only in the checker's reading: ['0']; only in the vault: -,vault right
+2023C-65C3-Q23,numbers,1 11 2 3 5,-2 1 11 3 5,only in the checker's reading: ['-2']; only in the vault: ['2'],vault right
+2023C-65C3-Q36-i,numbers,-7 2023 250 4000 500 65,2 250 4000 500,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023C-65C3-Q37-i,numbers,-11 0 1 10 15 2 2023 3 4 65,-4 0 1 10 15 2 3,only in the checker's reading: ['-4']; only in the vault: -,vault right
+2023C-65C2-Q09,numbers,-1 1,-1 1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023C-65C2-Q10,numbers,-2 1 2 3 4,-2 1 3 4,only in the checker's reading: -; only in the vault: ['2'],vault right
+2023C-65C2-Q13,numbers,3 6,0 3 6,only in the checker's reading: ['0']; only in the vault: -,vault right
+2023C-65C2-Q17,numbers,2 3,-2 2 3,only in the checker's reading: ['-2']; only in the vault: -,vault right
+2023C-65C2-Q18,numbers,0,0 2 3,"only in the checker's reading: ['2', '3']; only in the vault: -",vault right
+2023C-65C2-Q36-i,numbers,-7 2023 250 4000 500 65,2 250 4000 500,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023C-65C2-Q38-i,numbers,-11 0 1 10 15 2 2023 3 4 65,-4 0 1 10 15 2 3,only in the checker's reading: ['-4']; only in the vault: -,vault right
+2023-6533-Q23,numbers,10 15 3 5 7,-10 -3 10 15 3 5 7,"only in the checker's reading: ['-10', '-3']; only in the vault: -",vault right
+2023-6533-Q35B,numbers,-3 -7 11 2 3 5 7,-3 -7 11 2 3 5,only in the checker's reading: -; only in the vault: ['7'],vault right
+2023-6533-Q37-i,numbers,1 2 2023 3 4 5 6 6531 7 8,1 16 2 24 3 4 5 6 7 8,"only in the checker's reading: ['16', '24']; only in the vault: -",vault right
+2023-6533-Q38-i,numbers,0 1 12 13 2 2023 6531 7,-7 0 1 13 2,only in the checker's reading: ['-7']; only in the vault: -,vault right
+2023-6531-Q07,numbers,1 2,-1 1 2,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2023-6531-Q34B,numbers,-3 -7 11 2 3 5 7,-3 -7 11 2 3 5,only in the checker's reading: -; only in the vault: ['7'],vault right
+2023-6531-Q35A-d1,numbers,1 2 3 4 5,-1 -3 -4 1 2 3 4 5,"only in the checker's reading: ['-1', '-3', '-4']; only in the vault: -",vault right
+2023-6531-Q36-i,numbers,1 2 2023 3 4 5 6 6531 7 8,1 16 2 24 3 4 5 6 7 8,"only in the checker's reading: ['16', '24']; only in the vault: -",vault right
+2023-6531-Q38-i,numbers,0 1 12 13 2 2023 6531 7,-7 0 1 13 2,only in the checker's reading: ['-7']; only in the vault: -,vault right
+2023-6513-Q05,numbers,-1 0 1 3 4,-1 -4 0 1 2 3 4,"only in the checker's reading: ['-4', '2']; only in the vault: -",vault right
+2023-6513-Q05,options,A) +/- sqrt(7) | B) 0 | C) +/- 5 | D) 25,A) ± sqrt(7) | B) 0 | C) ± 5 | D) 25,"options differ at A, C",vault right
+2023-6513-Q10,numbers,3,-3 2,"only in the checker's reading: ['-3', '2']; only in the vault: ['3']",vault right
+2023-6513-Q11,numbers,1 2 3,-1 1 2 3,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2023-6513-Q15,numbers,6,0 2 6,"only in the checker's reading: ['0', '2']; only in the vault: -",vault right
+2023-6513-Q17,numbers,-4 2 26 6,-4 -6 2 26,only in the checker's reading: ['-6']; only in the vault: ['6'],vault right
+2023-6513-Q20,numbers,-1 0 1 2 3,-1 -3 0 1 2 3,only in the checker's reading: ['-3']; only in the vault: -,vault right
+2023-6513-Q24B,numbers,-3 1 2 3 4 5 7 8,-1 -2 -3 1 2 4 5 7 8,"only in the checker's reading: ['-1', '-2']; only in the vault: ['3']",vault right
+2023-6513-Q28,numbers,4 9,2 4 9,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6513-Q38-i,numbers,-1 0 1 15 2023 3 6511 9,-1 -3 0 1 3 9,only in the checker's reading: ['-3']; only in the vault: -,vault right
+2023-6532-Q03,numbers,4,0 2 4,"only in the checker's reading: ['0', '2']; only in the vault: -",vault right
+2023-6532-Q25,numbers,-2 1 2 3 4 5 7,-1 -2 -3 -4 -5 1 2 3 4 5 7,"only in the checker's reading: ['-1', '-3', '-4', '-5']; only in the vault: -",vault right
+2023-6532-Q32B,numbers,-3 -7 11 2 3 5 7,-3 -7 11 2 3 5,only in the checker's reading: -; only in the vault: ['7'],vault right
+2023-6532-Q37-i,numbers,1 2 2023 3 4 5 6 6531 7 8,1 16 2 24 3 4 5 6 7 8,"only in the checker's reading: ['16', '24']; only in the vault: -",vault right
+2023-6532-Q38-i,numbers,0 1 12 13 2 2023 6531 7,-7 0 1 13 2,only in the checker's reading: ['-7']; only in the vault: -,vault right
+2023-6511-Q01,numbers,3,-3 2,"only in the checker's reading: ['-3', '2']; only in the vault: ['3']",vault right
+2023-6511-Q06,numbers,6,0 2 6,"only in the checker's reading: ['0', '2']; only in the vault: -",vault right
+2023-6511-Q07,numbers,,2 3,"only in the checker's reading: ['2', '3']; only in the vault: -",vault right
+2023-6511-Q08,numbers,-4 2 26 6,-4 -6 2 26,only in the checker's reading: ['-6']; only in the vault: ['6'],vault right
+2023-6511-Q11,numbers,1 12 2 3,-1 1 12 2 3,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2023-6511-Q14,numbers,-1 0 1 3 4,-1 -4 0 1 2 3 4,"only in the checker's reading: ['-4', '2']; only in the vault: -",vault right
+2023-6511-Q14,options,A) +/- sqrt(7) | B) 0 | C) +/- 5 | D) 25,A) ± sqrt(7) | B) 0 | C) ± 5 | D) 25,"options differ at A, C",vault right
+2023-6511-Q20,numbers,-1 0 1 2 3,-1 -3 0 1 2 3,only in the checker's reading: ['-3']; only in the vault: -,vault right
+2023-6511-Q23B,numbers,-3 1 2 3 4 5 7 8,-1 -2 -3 1 2 4 5 7 8,"only in the checker's reading: ['-1', '-2']; only in the vault: ['3']",vault right
+2023-6511-Q38-i,numbers,-1 0 1 15 2023 3 6511 9,-1 -3 0 1 3 9,only in the checker's reading: ['-3']; only in the vault: -,vault right
+2023-6522-Q36-i,numbers,0.09 0.17 0.22 0.24 1 2 2023 4 6522,1 12 17 22 24 4 9,"only in the checker's reading: ['12', '17', '22', '24', '9']; only in the vault: -",vault right
+2023-6522-Q38-i,numbers,1 10 2 2000 2001 2002 2003 2023 25 3 5 6522,-2 -5 1 2 2000 2001 2002 2003 25 3 5,"only in the checker's reading: ['-2', '-5']; only in the vault: -",vault right
+2023-6543-Q04,numbers,1 2 4 5 9,0 2 3 6,"only in the checker's reading: ['0', '3', '6']; only in the vault: ['1', '4', '5', '9']",vault right
+2023-6543-Q04,options,"A) x = 1, y = 2 | B) x = 2, y = 1 | C) x = 1, y = -1 | D) x = 3, y = 2",A) 6 | B) 5 | C) 3 | D) 2,"options differ at A, B, C, D",vault right
+2023-6543-Q07,options,A) q | B) |q| | C) |q| + |r| | D) sqrt(p^2 + r^2),"A) [[a^2 + b^2, 0], [0, a^2 + b^2]] | B) [[(a + b)^2, 0], [(a + b)^2, 0]] | C) [[a^2 + b^2, 0], [a^2 + b^2, 0]] | D) [[a, 0], [0, b]]","options differ at A, B, C, D, E, F, G, H",vault right
+2023-6543-Q36-i,numbers,0.35 0.65 0.8,0.35 0.65 0.8 4,only in the checker's reading: ['4']; only in the vault: -,vault right
+2023-6512-Q02,numbers,6,0 2 6,"only in the checker's reading: ['0', '2']; only in the vault: -",vault right
+2023-6512-Q04,numbers,-4 2 26 6,-4 -6 2 26,only in the checker's reading: ['-6']; only in the vault: ['6'],vault right
+2023-6512-Q09,numbers,0 3 5,-5 0 2 3,"only in the checker's reading: ['-5', '2']; only in the vault: ['5']",vault right
+2023-6512-Q10,numbers,-1 0 1 3 4,-1 -4 0 1 2 3 4,"only in the checker's reading: ['-4', '2']; only in the vault: -",vault right
+2023-6512-Q10,options,A) +/- sqrt(7) | B) 0 | C) +/- 5 | D) 25,A) ± sqrt(7) | B) 0 | C) ± 5 | D) 25,"options differ at A, C",vault right
+2023-6512-Q15,numbers,3,-3 2,"only in the checker's reading: ['-3', '2']; only in the vault: ['3']",vault right
+2023-6512-Q19,numbers,-1 0 1 2 3,-1 -3 0 1 2 3,only in the checker's reading: ['-3']; only in the vault: -,vault right
+2023-6512-Q21B,numbers,-3 1 2 3 4 5 7 8,-1 -2 -3 1 2 4 5 7 8,"only in the checker's reading: ['-1', '-2']; only in the vault: ['3']",vault right
+2023-6512-Q33,numbers,1,1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6512-Q38-i,numbers,-1 0 1 15 2023 3 6511 9,-1 -3 0 1 3 9,only in the checker's reading: ['-3']; only in the vault: -,vault right
+2023-65B-Q09,numbers,4,3 4,only in the checker's reading: ['3']; only in the vault: -,vault right
+2023-65B-Q13,numbers,0 2 22 6,-22 0 2 6,only in the checker's reading: ['-22']; only in the vault: ['22'],vault right
+2023-65B-Q14,numbers,2 3,-2 -3 2,"only in the checker's reading: ['-2', '-3']; only in the vault: ['3']",vault right
+2023-65B-Q21B,numbers,,3,only in the checker's reading: ['3']; only in the vault: -,vault right
+2023-65B-Q22,numbers,-1,-1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-65B-Q33,numbers,-5 12 2 3 4 5 7,-5 12 2 3 4 7,only in the checker's reading: -; only in the vault: ['5'],vault right
+2023-65B-Q35A,numbers,-2 2 3 4 5 6 8,-2 -3 -4 -5 2 3 6 8,"only in the checker's reading: ['-3', '-4', '-5']; only in the vault: ['4', '5']",vault right
+2023-6521-Q14,numbers,1,1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6521-Q37-i,numbers,0.09 0.17 0.22 0.24 1 2023 4 6521 7,1 12 17 22 24 4 9,"only in the checker's reading: ['12', '17', '22', '24', '9']; only in the vault: -",vault right
+2023-6523-Q02,numbers,12 2 3 4 5 6,-3 -6 12 2 4 5,"only in the checker's reading: ['-3', '-6']; only in the vault: ['3', '6']",vault right
+2023-6523-Q36-i,numbers,0.09 0.17 0.22 0.24 1 2 2023 4 6523,1 12 17 22 24 4 9,"only in the checker's reading: ['12', '17', '22', '24', '9']; only in the vault: -",vault right
+2023-6523-Q38-i,numbers,1 10 2 2000 2001 2002 2003 2023 25 3 5 6523,-2 -5 1 2 2000 2001 2002 2003 25 3 5,"only in the checker's reading: ['-2', '-5']; only in the vault: -",vault right
+2023-6521-Q30A-d2,marks_part,,3,marks differ,vault right
+2023-6521-Q21B-d2,marks_part,,2,marks differ,vault right
+2023-6521-Q30A-d1,marks_part,,3,marks differ,vault right
+2023-6521-Q35-d1,marks_part,,5,marks differ,vault right
+2023-6521-Q10,numbers,2 3,-2 2 3,only in the checker's reading: ['-2']; only in the vault: -,vault right
+2023-6521-Q21B-d1,marks_part,,2,marks differ,vault right
+2023-6521-Q31,numbers,0 10 120 2 5 60,-2 0 10 120 2 5 60,only in the checker's reading: ['-2']; only in the vault: -,vault right
+2023-6521-Q38-i,numbers,1 11 2 2000 2001 2002 2003 2023 25 3 5 6521,-2 -5 1 2 2000 2001 2002 2003 25 3 5,"only in the checker's reading: ['-2', '-5']; only in the vault: -",vault right
+2023-6523-Q04,numbers,2,0 2,only in the checker's reading: ['0']; only in the vault: -,vault right
+2023-6523-Q27A,numbers,2 4 5,-4 -5 2 4 5,"only in the checker's reading: ['-4', '-5']; only in the vault: -",vault right
+2023-6523-Q32-d1,marks_part,,5,marks differ,vault right
+2023-6523-Q22B-d1,marks_part,,2,marks differ,vault right
+2023-6523-Q05,numbers,1,1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6523-Q32-d2,marks_part,,5,marks differ,vault right
+2023-6551-Q24B,numbers,2 3 7,-7 2 3,only in the checker's reading: ['-7']; only in the vault: ['7'],vault right
+2023-6551-Q12,numbers,,3,only in the checker's reading: ['3']; only in the vault: -,vault right
+2023-6551-Q33,numbers,2,0 2,only in the checker's reading: ['0']; only in the vault: -,vault right
+2023-6551-Q27B,numbers,1,1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6551-Q22B,numbers,0 1,0 1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6551-Q28B,numbers,1,1 2 4,"only in the checker's reading: ['2', '4']; only in the vault: -",vault right
+2023-6551-Q31,numbers,12 2 3 4 5 6,-4 -5 12 2 3 4 6,"only in the checker's reading: ['-4', '-5']; only in the vault: ['5']",vault right
+2023-6551-Q03,numbers,,2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6551-Q36-I,numbers,2023 3 6551,1 2 28,"only in the checker's reading: ['1', '2', '28']; only in the vault: -",vault right
+2023-6551-Q25,numbers,-1 1 14 2 25 35 5 7,-1 -25 -7 1 14 2 25 35 5 7,"only in the checker's reading: ['-25', '-7']; only in the vault: -",vault right
+2023-6551-Q11,numbers,-1 2,-1 1 2,only in the checker's reading: ['1']; only in the vault: -,vault right
+2023-6551-Q30A,numbers,0 1 2 3 4 5,-1 0 1 2 3 4 5,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2023-6551-Q04,options,A) +/-1 | B) -1 | C) 1 | D) 2,A) +-1 | B) -1 | C) 1 | D) 2,options differ at A,vault right
+2023-6552-Q11,numbers,2 4,0 2 4,only in the checker's reading: ['0']; only in the vault: -,vault right
+2023-6552-Q28B,numbers,2,2 3 5,"only in the checker's reading: ['3', '5']; only in the vault: -",vault right
+2023-6552-Q29,numbers,1 4,1 2 4,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6552-Q32,numbers,1,0 1,only in the checker's reading: ['0']; only in the vault: -,vault right
+2023-6552-Q25,numbers,2 3 5 6 7,-5 -6 1 2 3 5 6 7,"only in the checker's reading: ['-5', '-6', '1']; only in the vault: -",vault right
+2023-6552-Q27B,numbers,1,1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6552-Q23A,numbers,1,1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6552-Q19,numbers,10 3,10 2 3 8,"only in the checker's reading: ['2', '8']; only in the vault: -",vault right
+2023-6552-Q22B,numbers,2 3 7,-7 2 3,only in the checker's reading: ['-7']; only in the vault: ['7'],vault right
+2023-6552-Q31A,numbers,0 1 2 3 4 5,-1 0 1 2 3 4 5,only in the checker's reading: ['-1']; only in the vault: -,vault right
+2023-6552-Q30,numbers,12 2 3 4 5 6,-4 -5 1 12 2 3 4 5 6,"only in the checker's reading: ['-4', '-5', '1']; only in the vault: -",vault right
+2023-6553-Q12,numbers,1 3 4,1 2 3 4,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6553-Q28A,numbers,-5 15 29 3 5 7 8,-15 -29 -5 15 29 3 5 7 8,"only in the checker's reading: ['-15', '-29']; only in the vault: -",vault right
+2023-6553-Q21B,numbers,,2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6553-Q26,numbers,1,1 2 3,"only in the checker's reading: ['2', '3']; only in the vault: -",vault right
+2023-6553-Q31A,numbers,1,0 1 2,"only in the checker's reading: ['0', '2']; only in the vault: -",vault right
+2023-6553-Q30B,numbers,1,1 2,only in the checker's reading: ['2']; only in the vault: -,vault right
+2023-6553-Q31B,numbers,1,-1 1 2 4,"only in the checker's reading: ['-1', '2', '4']; only in the vault: -",vault right
+2023-6553-Q25B,numbers,2 3 7,-7 2 3,only in the checker's reading: ['-7']; only in the vault: ['7'],vault right
+2023-6553-Q19,numbers,10 3,10 2 3 8,"only in the checker's reading: ['2', '8']; only in the vault: -",vault right
+2023-6553-Q29,numbers,12 2 3 4 5 6,-4 -5 1 12 2 3 4 5 6,"only in the checker's reading: ['-4', '-5', '1']; only in the vault: -",vault right
+2023-6553-Q18,numbers,2 3 6,-2 3 6,only in the checker's reading: ['-2']; only in the vault: ['2'],vault right
+2023-6542-Q11,step_marks,0,,scoring-line marks differ,vault right
+2023-6543-Q35B-d1,step_marks,2,2 | 1 | 1 | 1,scoring-line marks differ,vault right
+2023-6552-Q26-d1,step_marks,1 | 0.5,1 | 0.5 | 1 | 0.5,scoring-line marks differ,vault right
+2023-6552-Q26-d1,numbers,-4 1 16 2 3 4 48 5 7 9,0 16 3,results the checker read that are in no scoring line: ['0'],vault right
+2023C-65C1-Q33A-d1,step_marks,1 | 1 | 1 | 1,1 | 1 | 1 | 1 | 1,scoring-line marks differ,vault right
+2023-6541-Q34B-d1,step_marks,1 | 1,1 | 1 | 1 | 1 | 1,scoring-line marks differ,vault right

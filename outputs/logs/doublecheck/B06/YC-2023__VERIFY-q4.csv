@@ -1,0 +1,61 @@
+instance_id,marks_part,q_marks_printed,numbers,options,figure_values,note
+2023-6541-Q01,,1,"x[[1],[2]] | y[[2],[5]] | [[4],[9]]","A) x = 1, y = 2 | B) x = 2, y = 1 | C) x = 1, y = -1 | D) x = 3, y = 2",,options printed (a)-(d); marks from Section A header (1 mark each)
+2023-6541-Q03,,1,A^2 = A | (I + A)^2 | 3A,A) I | B) A | C) 2A | D) 3 I,,marks from Section A header
+2023-6541-Q06,,1,,"A) continuous and differentiable everywhere. | B) continuous and differentiable nowhere. | C) continuous everywhere, but differentiable everywhere except at x = 0. | D) continuous everywhere, but differentiable nowhere.",,stem f(x) = |x| has no number; marks from Section A header
+2023-6541-Q13,,1,vec(a).vec(b) >= 0,A) 0 < theta < pi/2 | B) 0 <= theta <= pi/2 | C) 0 < theta < pi | D) 0 <= theta <= pi,,marks from Section A header
+2023-6541-Q14,,1,,A) q | B) |q| | C) |q| + |r| | D) sqrt(p^2 + r^2),,"stem: point (p, q, r), no number; marks from Section A header"
+2023-6541-Q16,,1,2x + y <= 10 | x + 2y >= 8,"A) (-2, 4) | B) (3, 2) | C) (-5, 6) | D) (4, 2)",,marks from Section A header
+2023-6541-Q21B,,2,cos^-1[cos(-7pi/3)],,,marks from Section B header (2 marks each); no marks printed beside the part
+2023-6541-Q23,,2,f(x) = 5 + sin 2x,,,marks from Section B header
+2023-6541-Q25A,,2,"(2, 1, 3) | (x - 1)/1 = (y - 2)/2 = (z - 3)/3 | x/(-3) = y/2 = z/5",,,marks from Section B header
+2023-6541-Q27B,,3,int_(-2)^2 | x^2/(1 + 5^x),,,marks from Section C header (3 marks each); limits -2 (lower) and 2 (upper)
+2023-6541-Q30,,3,"z = -3x + 4y | x + 2y <= 8 | 3x + 2y <= 12 | x, y >= 0",,,Minimise; marks from Section C header
+2023-6541-Q32,,5,"A = [[1, -1, 2], [0, 2, -3], [3, -2, 4]] | x - y + 2z = 1 | 2y - 3z = 1 | 3x - 2y + 4z = 3",,,marks from Section D header (5 marks each)
+2023-6541-Q34B-d1,,5,R - {-4/3} | f(x) = 4x/(3x + 4),,,d1 = show f is one-one; shared stem numbers; marks from Section D header
+2023-6541-Q34B-d2,,5,R - {-4/3} | f(x) = 4x/(3x + 4),,,d2 = check whether f is onto; shared stem numbers; marks from Section D header
+2023-6541-Q35A,,5,(x - 1)/3 = (y + 1)/2 = (z - 1)/5 | (x + 2)/4 = (y - 1)/3 = (z + 1)/(-2),,,marks from Section D header
+2023-6541-Q35B,,5,2x = 3y = -z | 6x = -y = -4z,,,marks from Section D header
+2023-6541-Q36B-iii,2,4,f'(2) | f'(-1),,,case study; passage numbers belong to the first sub-part row; marks 2 printed beside (iii)(b); case total 4 from Section E header
+2023-6541-Q37B-iii,2,4,,,,"no number in this sub-part text (all workers present given completed on time); passage numbers 4, 0.65, 0.35, 0.80 belong to the first sub-part row; case total 4 from Section E header"
+2023-6541-Q38-i,2,4,200 metres,,none printed,"case passage: rectangular garden, brick wall on one side, wire fencing on other three, 200 metres of fencing wire; sub-part text has 'x' metres and 'y' metres, no number; figure is a photograph of a brick wall and a wire fence with no printed value, label or direction"
+2023-6541-Q38-ii,2,4,,,same as 2023-6541-Q38-i,"no number in sub-part text; figure is the same photograph, no printed values"
+2023-6543-Q02,,1,"(2, -6) | (5, 4) | (k, 4) | 35 sq units","A) 12 | B) -2 | C) -12, -2 | D) 12, -2",,options printed (a)-(d); marks from Section A header
+2023-6543-Q04,,1,f(x) = 2|x| + 3|sin x| + 6 | x = 0,A) 6 | B) 5 | C) 3 | D) 2,,right hand derivative at x = 0; marks from Section A header
+2023-6543-Q07,,1,"[[a, b], [-b, a]][[a, -b], [b, a]]","A) [[a^2 + b^2, 0], [0, a^2 + b^2]] | B) [[(a + b)^2, 0], [(a + b)^2, 0]] | C) [[a^2 + b^2, 0], [a^2 + b^2, 0]] | D) [[a, 0], [0, b]]",,"stem matrices hold no digit, only letters and signs; marks from Section A header"
+2023-6543-Q14,,1,2x + y <= 10 | x + 2y >= 8,"A) (-2, 4) | B) (3, 2) | C) (-5, 6) | D) (4, 2)",,marks from Section A header
+2023-6543-Q22B,,2,cos^-1[cos(-7pi/3)],,,marks from Section B header
+2023-6543-Q25A,,2,"(2, 1, 3) | (x - 1)/1 = (y - 2)/2 = (z - 3)/3 | x/(-3) = y/2 = z/5",,,marks from Section B header
+2023-6543-Q27A,,3,int_(1/3)^1 | (x - x^3)^(1/3)/x^4,,,"lower limit 1/3, upper limit 1; marks from Section C header"
+2023-6543-Q28,,3,"z = 5x + 3y | 3x + 5y <= 15 | 5x + 2y <= 10 | x, y >= 0",,,Maximise; marks from Section C header
+2023-6543-Q31B,,3,int_(-2)^2 | x^2/(1 + 5^x),,,marks from Section C header
+2023-6543-Q32A,,5,"(2, -1, 5) | (x - 11)/10 = (y + 2)/(-4) = (z + 8)/(-11)",,,image of the point in the line; marks from Section D header
+2023-6543-Q32B,,5,"(x + 2)/2 = (y - 1)/1 = z/4 | (1, -1, 2) | 5 units",,,area of triangle ABC; marks from Section D header
+2023-6543-Q33,,5,"A = [[1, -1, 2], [0, 2, -3], [3, -2, 4]] | x - y + 2z = 1 | 2y - 3z = 1 | 3x - 2y + 4z = 3",,,marks from Section D header
+2023-6543-Q35B-d1,,5,R - {-4/3} | f(x) = 4x/(3x + 4),,,d1 = show one-one; shared stem numbers; marks from Section D header
+2023-6543-Q35B-d2,,5,R - {-4/3} | f(x) = 4x/(3x + 4),,,d2 = check onto; shared stem numbers; marks from Section D header
+2023-6543-Q36-i,1,4,4 flats | 0.65 | 0.35 | 0.80,,,"case passage numbers on this first sub-part row (printed 0·65, 0·35, 0·80 with a raised decimal point); E_1, E_2 are labels; sub-part (i) text has no number; case total 4 from Section E header"
+2023-6543-Q36-ii,1,4,,,,no number in this sub-part text
+2023-6543-Q36A-iii,2,4,,,,(iii)(a) many workers not present given completed on time; no number
+2023-6543-Q36B-iii,2,4,,,,(iii)(b) all workers present given completed on time; no number
+2023-6543-Q37A-iii,2,4,x = 1,,,(iii)(a) check differentiability at x = 1; case passage (piecewise f) belongs to the first sub-part row; printed on p23 (passage on p21)
+2023-6543-Q37B-iii,2,4,f'(2) | f'(-1),,,(iii)(b) printed 'Find the f'(2) and f'(-1).' (with 'the'); p23
+2023-6543-Q38-i,2,4,200 metres,,none printed,"case passage: brick wall on one side, wire fencing on three sides, 200 metres of fencing wire; sub-part has 'x' metres and 'y' metres, no number; figure is a photograph of a brick wall and a wire fence with no printed value, label or direction"
+2023-6543-Q38-ii,2,4,,,same as 2023-6543-Q38-i,no number in sub-part text
+2023-6542-Q03,,1,"x[[1],[2]] | y[[2],[5]] | [[4],[9]]","A) x = 1, y = 2 | B) x = 2, y = 1 | C) x = 1, y = -1 | D) x = 3, y = 2",,options printed (a)-(d); marks from Section A header
+2023-6542-Q05,,1,"det[[2, 7, 1], [1, 1, 1], [10, 8, 1]]",A) 47 | B) -79 | C) 49 | D) -51,,marks from Section A header
+2023-6542-Q14,,1,,A) q | B) |q| | C) |q| + |r| | D) sqrt(p^2 + r^2),,"stem: point (p, q, r), no number; marks from Section A header"
+2023-6542-Q16,,1,P(A) = 0.4 | P(B) = 0.8 | P(B/A) = 0.6,A) 0.24 | B) 0.3 | C) 0.48 | D) 0.96,,decimals printed with a raised point (0·4); asks P(A U B); marks from Section A header
+2023-6542-Q17,,1,2x + y <= 10 | x + 2y >= 8,"A) (-2, 4) | B) (3, 2) | C) (-5, 6) | D) (4, 2)",,marks from Section A header
+2023-6542-Q22A,,2,"(2, 1, 3) | (x - 1)/1 = (y - 2)/2 = (z - 3)/3 | x/(-3) = y/2 = z/5",,,marks 2 from general instruction (iv) (Section B header on p11 not rendered)
+2023-6542-Q23B,,2,cos^-1[cos(-7pi/3)],,,marks 2 from general instruction (iv)
+2023-6542-Q25,,2,vec(a) = 4i^ - j^ + k^ | vec(b) = 2i^ - 2j^ + k^,,,unit vector along vec(a) x vec(b); marks 2 from general instruction (iv)
+2023-6542-Q29B,,3,int_(-2)^2 | x^2/(1 + 5^x),,,marks from Section C header (p13)
+2023-6542-Q31,,3,z = -3x - 5y | -2x + y <= 4 | x + y >= 3 | x - 2y <= 2 | x >= 0 | y >= 0,,,Maximise; marks from Section C header
+2023-6542-Q33A,,5,(x - 1)/3 = (y + 1)/2 = (z - 1)/5 | (x + 2)/4 = (y - 1)/3 = (z + 1)/(-2),,,marks from Section D header (p17)
+2023-6542-Q33B,,5,2x = 3y = -z | 6x = -y = -4z,,,marks from Section D header
+2023-6542-Q34B-d1,,5,R - {-4/3} | f(x) = 4x/(3x + 4),,,d1 = show one-one; shared stem numbers; marks from Section D header
+2023-6542-Q34B-d2,,5,R - {-4/3} | f(x) = 4x/(3x + 4),,,d2 = check onto; shared stem numbers; marks from Section D header
+2023-6542-Q35,,5,"A = [[1, -1, 2], [0, 2, -3], [3, -2, 4]] | x - y + 2z = 1 | 2y - 3z = 1 | 3x - 2y + 4z = 3",,,marks from Section D header
+2023-6542-Q37B-iii,2,4,f'(2) | f'(-1),,,(iii)(b) printed 'Find f'(2) and f'(-1).'; case passage numbers belong to the first sub-part row; case total 4 from Section E header (not rendered) and general instruction (vii)
+2023-6542-Q38-i,2,4,200 metres,,none printed,"case passage: brick wall on one side, wire fencing on three sides, 200 metres of fencing wire; sub-part has 'x' metres and 'y' metres, no number; figure is a photograph of a brick wall and a wire fence with no printed value, label or direction"
+2023-6542-Q38-ii,2,4,,,same as 2023-6542-Q38-i,no number in sub-part text
