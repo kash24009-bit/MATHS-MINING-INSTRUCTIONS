@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T11:48:26Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T05:03:32Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-1148-20310r.json](vault/MAT-VAULT-B05-20261214-1148-20310r.json) · 20310 rows in all
+- Newest vault: [MAT-VAULT-B06-20261221-0503-20310r.json](vault/MAT-VAULT-B06-20261221-0503-20310r.json) · 20310 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 3384 question rows saved · years closed: none yet
+Status - batch 6 · 3384 question rows saved · years closed: none yet
 
 Done
 - 2027: 1 file(s) fully mined
@@ -108,3 +108,4 @@ Optional (yours)
 - [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
 - [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
 - [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)
+- [GATE-LOG-B06.md](logs/GATE-LOG-B06.md)
