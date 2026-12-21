@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6511-Q06,MA-07-019,H,definite integral of sec^2(x - pi/6) evaluated directly by the antiderivative tan between limits; MCQ value of a definite integral
+2023-6521-Q05,MA-07-015,H,f(x) from its derivative ax + b with f(0) = 0 fixing the constant; MCQ
+2023-6521-Q26A,MA-07-029,H,"int_0^(pi/4) log(1 + tan x): replace x by sum of limits minus x, add the two forms, evaluate log 2 integral; same skeleton"
+2023-6523-Q04,MA-07-020,M,k found by rewriting int_0^(2pi) cos^2 x as a multiple of int_0^(pi/2) cos^2 x via the 0 to 2a / periodicity property; MCQ; could also be computed directly (MA-07-019)
+2023-6533-Q28,MA-07-029,H,"same integral int_0^(pi/4) log(1 + tan x) by f(a - x) property, add forms, (pi/8) log 2; same skeleton"
+2023-6541-Q08,MA-07-016,H,"e^(5 log x) simplified by log laws to x^5, then standard power integral; MCQ"
+2023-6541-Q26,MA-07-022,H,"partial fractions with repeated linear factor (x + 1)^2 and (x + 2), constants found, parts integrated incl. squared term as a power; 3 marks is the same lines split coarser"
+2023C-65BC-Q27,MA-07-006,H,"e^x times [1/(x - 2)^3 - 3/(x - 2)^4] = e^x (f + f'), result e^x/(x - 2)^3 + C"
