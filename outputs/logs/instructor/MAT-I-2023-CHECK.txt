@@ -1,0 +1,23 @@
+# Mining Instructor run, 4 board years (2023-2026), B06, 2026-12-21T13:13:39Z
+GATE PASS (PREVIEW): Mathematics (041), 4459 classified rows, board years 2023, 2024, 2025, 2026
+PASS 1 the vault is unchanged since analyse
+PASS 2 every output reproduces byte for byte from the vault
+PASS 3 every pattern appears exactly once in the tiers
+PASS 4 no DRAFT, ALIAS or SPLIT code is tiered or mapped
+PASS 5 no deleted or under-check topic is in Keep
+PASS 6 every Return has its reason
+PASS 7 Return held at most 5% of the backtest marks (2%)
+PASS 8 the 2027 map's sections add up to the blueprint (80 marks)
+PASS 9 every file that shows a chance names its calibration
+PASS 10 every number in INSTRUCTOR-NOTES.md is copied from one line of the tool's files
+PASS 11 trust is claimed only where every baseline is beaten
+CHECK PASS
+
+# check_teacher.py
+PASS fingerprints in TEACHER-RUN.json match the files and inputs on disk (mismatches 0)
+PASS INSTRUCTOR-RUN.json unchanged by the teacher build
+PASS size caps met (chapter file under 25600 bytes, overview under 10240) (over cap 0)
+PASS the Instructor's years per pattern match the recount (mismatches 0)
+PASS every pattern line says 'asked in N of 4 years and in M of 82 papers' as recounted (pattern lines 491, patterns 491, errors 0)
+PASS every proof row is coded to its pattern, written as '2024 · 65/1/1 · Q23' (wrongly coded 0, badly written 0)
+TEACHER PROOF PASS
