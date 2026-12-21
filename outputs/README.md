@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T09:30:20Z · batch B06.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T09:36:35Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B06-20261221-0930-24787r.json](vault/MAT-VAULT-B06-20261221-0930-24787r.json) · 24787 rows in all
+- Newest vault: [MAT-VAULT-B06-20261221-0936-24930r.json](vault/MAT-VAULT-B06-20261221-0936-24930r.json) · 24930 rows in all
 - Checks: 16/16 pass
 
 Status - batch 6 · 4460 question rows saved · years closed: none yet
@@ -12,18 +12,18 @@ Done
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
 - 2024: 19 file(s) fully mined
-- 2023: 12 file(s) fully mined
+- 2023: 13 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2023 S5 scheme 65/5/1 (MS 041_65-5-1 Mathematics 2022-23.pdf)
 - Y2023 S5 scheme 65/5/2 (MS 041_65-5-2 Mathematics 2022-23.pdf)
 - Y2023 S5 scheme 65/5/3 (MS 041_65-5-3 Mathematics 2022-23.pdf)
 - Y2023 S5 scheme 65/B (MS 041_65(B) Mathematics 2022-23.pdf)
-- 12 received file(s) waiting to be mined.
+- Y2023 S5 scheme 65/B/C (041  Blind Marking Scheme_.pdf)
+- 11 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -43,7 +43,7 @@ Optional (yours)
 | 2023-6541 | 65/4/1 | MAIN | 54 | 54 | 0 | 3 | 124 | 114 |
 | 2023-6542 | 65/4/2 | MAIN | 54 | 12 | 42 | 3 | 102 | 45 |
 | 2023-6543 | 65/4/3 | MAIN | 54 | 15 | 39 | 3 | 105 | 51 |
-| 2023-6551 | 65/5/1 | MAIN | 52 | 52 | 0 | 6 | 100 | 0 |
+| 2023-6551 | 65/5/1 | MAIN | 52 | 52 | 0 | 6 | 128 | 114 |
 | 2023-6552 | 65/5/2 | MAIN | 53 | 14 | 39 | 7 | 103 | 0 |
 | 2023-6553 | 65/5/3 | MAIN | 52 | 14 | 38 | 6 | 101 | 0 |
 | 2023-65B | 65/B | MAIN | 53 | 53 | 0 | 0 | 81 | 0 |
