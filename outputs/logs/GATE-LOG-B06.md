@@ -34,3 +34,16 @@ Every line below was written by mat_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: MAT-VAULT-B06-20261221-0527-20665r.json
+
+## 2026-12-21T05:37:27Z | 2023-6521 | S3 | GATE PASS
+- part files: BLUEPRINTS 1, CASES 3, INSTANCES 55, FIGURES 12, FORMULAE 110
+- merged 1 row(s) into l1/BLUEPRINTS.csv · now 65
+- merged 3 row(s) into l1/CASES.csv · now 195
+- merged 55 row(s) into l1/INSTANCES.csv · now 3493
+- merged 12 row(s) into l1/FIGURES.csv · now 665
+- merged 110 row(s) into l1/FORMULAE.csv · now 7463
+- check-paper: PASS · 2023-6521 · 38/38 questions · total 80/80
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: MAT-VAULT-B06-20261221-0537-20846r.json
