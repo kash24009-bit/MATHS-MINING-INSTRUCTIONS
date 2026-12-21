@@ -1,0 +1,74 @@
+instance_id,marks_part,q_marks_printed,numbers,options,figure_values,note
+2023C-65C1-Q02,,1,pi/6 (upper limit) | 0 (lower limit) | 3x,A) -sqrt(3)/2 | B) -1/3 | C) sqrt(3)/2 | D) 1/3,,
+2023C-65C1-Q03,,1,,A) 2pi/3 | B) 5pi/6 | C) pi/3 | D) pi/6,,no number printed in the stem
+2023C-65C1-Q06,,1,2 | -4 | 5 | 3 (x + 3) | 3 | 4 (4 - y) | 2 | 8 (z + 8) | 6,A) vec(r) = (-2i^ + 4j^ - 5k^) + lambda(3i^ + 2j^ + 6k^) | B) vec(r) = (2i^ - 4j^ + 5k^) + lambda(3i^ - 2j^ + 6k^) | C) vec(r) = (2i^ - 4j^ + 5k^) + lambda(3i^ + 2j^ + 6k^) | D) vec(r) = (-2i^ + 4j^ - 5k^) + lambda(3i^ - 2j^ - 6k^),,"point (2, -4, 5); line (x + 3)/3 = (4 - y)/2 = (z + 8)/6"
+2023C-65C1-Q07,,1,2x | -3 | 5 | 10 | 1 | -3 | 2,A) +-3 | B) -3 | C) +-2 | D) 2,,"det[[2x, -3], [5, x]] and det[[10, 1], [-3, 2]]"
+2023C-65C1-Q08,,1,4 | 3 | 2 | 2 | -1 | 0 | 1 | 2 | 3,A) 5 | B) -5 | C) -11 | D) 11,,"matrix [[4, 3, 2], [2, -1, 0], [1, 2, 3]]; second row, third column in words"
+2023C-65C1-Q09,,1,2 (d^2y/dx^2) | 2 (power) | 3 (power of dy/dx) | x^4 | 0,A) 1 | B) 2 | C) -1 | D) 0,,(d^2y/dx^2)^2 + (dy/dx)^3 + x^4 = 0
+2023C-65C1-Q10,,1,1 | -1 | -1 | 1 | 2 (A^2),A) 1 | B) -2 | C) 2 | D) -1,,"A = [[1, -1], [-1, 1]]; A^2 = kA"
+2023C-65C1-Q12,,1,3x^2,A) 1/x | B) 1/x^2 | C) 2/x | D) -1/x,,(3x^2 + y) dx/dy = x
+2023C-65C1-Q15,,1,3 | 2 | 1 | -1 | 4 | 1 | 2 | 3,"A) [[1, 0], [0, 1]] | B) [[0, -1], [1, 1]] | C) [[1, 1], [1, -1]] | D) [[1, -1], [1, -1]]",,"X [[3, 2], [1, -1]] = [[4, 1], [2, 3]]"
+2023C-65C1-Q17,,1,,A) y^2 d^2y/dx^2 - x dy/dx + y = 0 | B) y^2 d^2y/dx^2 + x dy/dx + y = 0 | C) y^2 d^2y/dx^2 + x dy/dx - y = 0 | D) y^2 d^2y/dx^2 - x dy/dx - y = 0,,"x = a cos theta + b sin theta, y = a sin theta - b cos theta; no digits in stem"
+2023C-65C1-Q18,,1,"O(0, 0) | A(250, 0) | B(200, 50) | C(0, 175) | 2a (Z = 2ax + by) | A(250, 0) | B(200, 50)",A) 2a = b | B) 2a = 3b | C) a = b | D) a = 2b,"y-axis ticks 50 | 100 | 150 | 200 | 250; x-axis ticks 50 | 100 | 150 | 200 | 250 | 300; labels O | (0,175) C | B(200,50) | (250,0) A","graph: hatched (shaded) region OABC in the first quadrant, bounded by the axes, the line through C(0,175) and B(200,50) (continuing below the x-axis past 250), and the steeper line through (0,250) on the y-axis, B(200,50) and A(250,0); region lies below/left of both lines; 400 dpi crop read"
+2023C-65C1-Q19,,1,sqrt(3) | pi/6 | -1 | 1,"A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). | B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A). | C) Assertion (A) is true, but Reason (R) is false. | D) Assertion (A) is false, but Reason (R) is true.",,"A: principal value of cot^-1(sqrt(3)) is pi/6; R: domain of cot^-1 x is R - {-1, 1}"
+2023C-65C1-Q21,,2,,,,no number printed (non-zero in words)
+2023C-65C1-Q24,,2,x^4 | -4x^3 | 4x^2 | 15,,,f(x) = x^4 - 4x^3 + 4x^2 + 15
+2023C-65C1-Q27B,,3,1 (1 + x^2) | x^2 | 2xy | 1 (numerator) | 1 (1 + x^2) | x^2 | 0 (y = 0) | 1 (x = 1),,,"(1 + x^2) dy/dx + 2xy = 1/(1 + x^2), given y = 0 when x = 1"
+2023C-65C1-Q36-i,1,4,10 students | 16 | 17 | 15 | 14 | 19 | 17 | 16 | 19 | 16 | 15 years,,,case passage on this row; figure is a photograph with no printed values
+2023C-65C1-Q36-ii,1,4,,,,no number printed; photo figure has no values
+2023C-65C1-Q36A-iii,2,4,,,,
+2023C-65C1-Q36B-iii,2,4,15 years,,,
+2023C-65C1-Q37-i,1,4,250 cubic metres | 500 rupees per square metre | 4000 rupees | 2 (exponent of depth),,,case passage on this row: cost for the whole pool is Rs 4000 (depth)^2; figure is a photograph with no printed values
+2023C-65C1-Q37-ii,1,4,,,,
+2023C-65C1-Q37A-iii,2,4,,,,second derivative in words
+2023C-65C1-Q37B-iii,2,4,,,,first derivative in words; printed on page 23
+2023C-65C1-Q38-i,2,4,1/3 (x^3) | x^3 | -4x^2 | 15x | 2 | 0 (0 <= x) | 10 (x <= 10),,,"case passage on this row: f(x) = (1/3)x^3 - 4x^2 + 15x + 2, 0 <= x <= 10; figure is a drawing of plant growth with no printed values"
+2023C-65C1-Q38-ii,2,4,,,,"Q38 has only parts (i) and (ii), 2 marks each"
+2023C-65C1-Q27-extra,,,,,,"MISSING: Q27 side (a) is printed on page 15 (dy/dx = xy/(x^2 + y^2), y = 1 when x = 0) and is absent from every skeleton row for Q27"
+2023C-65C3-Q01,,1,-2y | 4x^2,A) x^2 | B) -1/x^2 | C) 1/x^2 | D) -x^2,,x dy/dx - 2y = 4x^2
+2023C-65C3-Q02,,1,3 | 2 | 1 | -1 | 4 | 1 | 2 | 3,"A) [[1, 0], [0, 1]] | B) [[0, -1], [1, 1]] | C) [[1, 1], [1, -1]] | D) [[1, -1], [1, -1]]",,"X [[3, 2], [1, -1]] = [[4, 1], [2, 3]]"
+2023C-65C3-Q03,,1,2x | -3 | 5 | 10 | 1 | -3 | 2,A) +-3 | B) -3 | C) +-2 | D) 2,,"det[[2x, -3], [5, x]] and det[[10, 1], [-3, 2]]"
+2023C-65C3-Q04,,1,"O(0, 0) | A(250, 0) | B(200, 50) | C(0, 175) | 2a (Z = 2ax + by) | A(250, 0) | B(200, 50)",A) 2a = b | B) 2a = 3b | C) a = b | D) a = 2b,"y-axis ticks 50 | 100 | 150 | 200 | 250; x-axis ticks 50 | 100 | 150 | 200 | 250 | 300; labels O | (0,175) C | B(200,50) | (250,0) A","graph: hatched (shaded) region OABC in the first quadrant, bounded by the axes, the line through C(0,175) and B(200,50) (continuing below the x-axis past 250), and the steeper line through (0,250) on the y-axis, B(200,50) and A(250,0); region lies below/left of both lines; 400 dpi crop read; figure starts on the lower half of page 5 top band and ends at the top of the bottom band"
+2023C-65C3-Q05,,1,1 (x + 1) | 1 | 4 (4 - y) | -1 | 5 (z - 5) | 2 | 3 (x + 3) | -3 | 2 (y - 2) | 5 | 5 (z + 5) | 4,A) cos^-1(2/3) | B) cos^-1(1/sqrt(3)) | C) pi/2 | D) pi/4,,lines (x + 1)/1 = (4 - y)/(-1) = (z - 5)/2 and (x + 3)/(-3) = (y - 2)/5 = (z + 5)/4; signs confirmed on a 300 dpi crop (text layer drops the minus signs)
+2023C-65C3-Q10,,1,1 | -1 | -1 | 1 | 2 (A^2),A) 1 | B) -2 | C) 2 | D) -1,,"A = [[1, -1], [-1, 1]]; A^2 = kA"
+2023C-65C3-Q11,,1,2 (d^2y/dx^2) | 2 (power) | 3 (power of dy/dx) | x^4 | 0,A) 1 | B) 2 | C) -1 | D) 0,,(d^2y/dx^2)^2 + (dy/dx)^3 + x^4 = 0
+2023C-65C3-Q14,,1,2z (y + 2z) | 3 | 2 | -1,A) 1 | B) 2 | C) -1 | D) -2,,"[[x + y + z], [x + z], [y + 2z]] = [[3], [2], [-1]]"
+2023C-65C3-Q17,,1,pi/6 (upper limit) | 0 (lower limit) | 3x,A) -sqrt(3)/2 | B) -1/3 | C) sqrt(3)/2 | D) 1/3,,
+2023C-65C3-Q20,,1,sqrt(3) | pi/6 | -1 | 1,"A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). | B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A). | C) Assertion (A) is true, but Reason (R) is false. | D) Assertion (A) is false, but Reason (R) is true.",,"A: principal value of cot^-1(sqrt(3)) is pi/6; R: domain of cot^-1 x is R - {-1, 1}"
+2023C-65C3-Q23,,2,3ax | 1 (x > 1) | 11 | 1 (x = 1) | 5ax | -2b | 1 (x < 1) | 1 (x = 1),,,f(x) = 3ax + b if x > 1; 11 if x = 1; 5ax - 2b if x < 1; continuous at x = 1
+2023C-65C3-Q24,,2,x^3 | 1 | x^3 | 0 (x != 0),,,"f(x) = x^3 + 1/x^3, x != 0"
+2023C-65C3-Q32,,5,-1 | 2 | 1 | 5 | 3 | 4,,,"vertices (-1, 2), (1, 5) and (3, 4)"
+2023C-65C3-Q36-i,1,4,250 cubic metres | 500 rupees per square metre | 4000 rupees | 2 (exponent of depth),,,case passage on this row: cost for the whole pool is Rs 4000 (depth)^2; figure is a photograph with no printed values
+2023C-65C3-Q36-ii,1,4,,,,
+2023C-65C3-Q36A-iii,2,4,,,,second derivative in words; printed on page 21
+2023C-65C3-Q36B-iii,2,4,,,,first derivative in words; printed on page 21
+2023C-65C3-Q37-i,2,4,1/3 (x^3) | x^3 | -4x^2 | 15x | 2 | 0 (0 <= x) | 10 (x <= 10),,,"case passage on this row: f(x) = (1/3)x^3 - 4x^2 + 15x + 2, 0 <= x <= 10; figure is a drawing of plant growth with no printed values"
+2023C-65C3-Q37-ii,2,4,,,,"Q37 has only parts (i) and (ii), 2 marks each"
+2023C-65C3-Q38-i,1,4,10 students | 16 | 17 | 15 | 14 | 19 | 17 | 16 | 19 | 16 | 15 years,,,case passage on this row; figure is a photograph with no printed values
+2023C-65C3-Q38-ii,1,4,,,,
+2023C-65C3-Q38A-iii,2,4,,,,
+2023C-65C3-Q38B-iii,2,4,15 years,,,
+2023C-65C2-Q01,,1,1 (1 - x^2) | x^2 | 2x | 1 (1 - x^2) | x^2,A) -1/4 | B) 1/2 | C) 2 | D) -1/2,,derivative of tan^-1(x/sqrt(1 - x^2)) with respect to sin^-1(2x sqrt(1 - x^2))
+2023C-65C2-Q02,,1,3 | 2 | 1 | -1 | 4 | 1 | 2 | 3,"A) [[1, 0], [0, 1]] | B) [[0, -1], [1, 1]] | C) [[1, 1], [1, -1]] | D) [[1, -1], [1, -1]]",,"X [[3, 2], [1, -1]] = [[4, 1], [2, 3]]"
+2023C-65C2-Q03,,1,4 | 3 | 2 | 2 | -1 | 0 | 1 | 2 | 3,A) 5 | B) -5 | C) -11 | D) 11,,"matrix [[4, 3, 2], [2, -1, 0], [1, 2, 3]]; second row, third column in words"
+2023C-65C2-Q04,,1,1 (1 + y^2) | y^2 | 1 (1 + log x) | 0,A) tan^-1 y + log|x| + (log|x|)^2/2 = C | B) tan^-1 y - log|x| + (log|x|)^2/2 = C | C) tan^-1 y - log|x| - (log|x|)^2/2 = C | D) tan^-1 y + log|x| - (log|x|)^2/2 = C,,(1 + y^2)(1 + log x) dx + x dy = 0; option signs confirmed on a 300 dpi crop (text layer drops the minus signs)
+2023C-65C2-Q07,,1,"O(0, 0) | A(250, 0) | B(200, 50) | C(0, 175) | 2a (Z = 2ax + by) | A(250, 0) | B(200, 50)",A) 2a = b | B) 2a = 3b | C) a = b | D) a = 2b,"y-axis ticks 50 | 100 | 150 | 200 | 250; x-axis ticks 50 | 100 | 150 | 200 | 250 | 300; labels O | (0,175) C | B(200,50) | (250,0) A","graph: hatched (shaded) region OABC in the first quadrant, bounded by the axes, the line through C(0,175) and B(200,50) (continuing below the x-axis past 250), and the steeper line through (0,250) on the y-axis, B(200,50) and A(250,0); region lies below/left of both lines; 400 dpi crop read"
+2023C-65C2-Q09,,1,1 | -1 | -1 | 1 | 2 (A^2),A) 1 | B) -2 | C) 2 | D) -1,,"A = [[1, -1], [-1, 1]]; A^2 = kA"
+2023C-65C2-Q10,,1,1 | -2 | 3 | 3 (3i^) | -2 (-2j^) | 4 (4k^),A) vec(r) = (-i^ + 2j^ + 3k^) + lambda(3i^ - 2j^ + 4k^) | B) vec(r) = (-3i^ + 2j^ - 4k^) + lambda(i^ - 2j^ + 3k^) | C) vec(r) = (i^ - 2j^ + 3k^) + lambda(3i^ - 2j^ + 4k^) | D) vec(r) = (3i^ - 2j^ + 4k^) + lambda(i^ - 2j^ + 3k^),,"point (1, -2, 3); parallel to 3i^ - 2j^ + 4k^; option signs confirmed on a 300 dpi crop"
+2023C-65C2-Q11,,1,"3 | 2 | 1 | 1 (column [x, 1]) | 14 | 8",A) 16/3 | B) -3 | C) -4 | D) 4,,"[[3, 2], [1, x]] [[x], [1]] = [[14], [8]]"
+2023C-65C2-Q13,,1,pi/6 (upper limit) | 0 (lower limit) | 3x,A) -sqrt(3)/2 | B) -1/3 | C) sqrt(3)/2 | D) 1/3,,
+2023C-65C2-Q17,,1,-2 (vec(a) - 2vec(b)) | 2 (2vec(a) + vec(b)) | 3 | 2 (ratio 3 : 2),A) 4vec(a) + 7vec(b) | B) (8vec(a) + 7vec(b))/5 | C) 4vec(a) - 7vec(b) | D) vec(a) + 4vec(b),,"P = vec(a) - 2vec(b), Q = 2vec(a) + vec(b); divides PQ externally in ratio 3 : 2"
+2023C-65C2-Q18,,1,2 (d^2y/dx^2) | 2 (power) | 3 (power of dy/dx) | x^4 | 0,A) 1 | B) 2 | C) -1 | D) 0,,(d^2y/dx^2)^2 + (dy/dx)^3 + x^4 = 0
+2023C-65C2-Q19,,1,sqrt(3) | pi/6 | -1 | 1,"A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). | B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A). | C) Assertion (A) is true, but Reason (R) is false. | D) Assertion (A) is false, but Reason (R) is true.",,"A: principal value of cot^-1(sqrt(3)) is pi/6; R: domain of cot^-1 x is R - {-1, 1}"
+2023C-65C2-Q31,,3,10x | 15y | 3x | 2y | 50 | 4y | 20 | 8 | 0,,,"Maximise z = 10x + 15y subject to 3x + 2y <= 50, x + 4y >= 20, x >= 8, y >= 0; no figure printed"
+2023C-65C2-Q34,,5,1 | 1 | 1 | 6 | 7 | 8 | 6 | 7 | -8 | 5000 | 6x | 7y | 8z | 35800 | 6x | 7y | -8z | 7000,,,"A = [[1, 1, 1], [6, 7, 8], [6, 7, -8]]; x + y + z = 5000; 6x + 7y + 8z = 35800; 6x + 7y - 8z = 7000"
+2023C-65C2-Q36-i,1,4,250 cubic metres | 500 rupees per square metre | 4000 rupees | 2 (exponent of depth),,,case passage on this row: cost for the whole pool is Rs 4000 (depth)^2; figure is a photograph with no printed values
+2023C-65C2-Q36-ii,1,4,,,,
+2023C-65C2-Q36A-iii,2,4,,,,second derivative in words; printed on page 21
+2023C-65C2-Q36B-iii,2,4,,,,first derivative in words; printed on page 21
+2023C-65C2-Q37-i,1,4,10 students | 16 | 17 | 15 | 14 | 19 | 17 | 16 | 19 | 16 | 15 years,,,case passage on this row; figure is a photograph with no printed values
+2023C-65C2-Q37-ii,1,4,,,,
+2023C-65C2-Q37A-iii,2,4,,,,
+2023C-65C2-Q37B-iii,2,4,15 years,,,printed on page 23
+2023C-65C2-Q38-i,2,4,1/3 (x^3) | x^3 | -4x^2 | 15x | 2 | 0 (0 <= x) | 10 (x <= 10),,,"case passage on this row: f(x) = (1/3)x^3 - 4x^2 + 15x + 2, 0 <= x <= 10; figure is a drawing of plant growth with no printed values"
+2023C-65C2-Q38-ii,2,4,,,,"Q38 has only parts (i) and (ii), 2 marks each"

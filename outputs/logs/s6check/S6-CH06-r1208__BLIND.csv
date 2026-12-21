@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6512-Q23,MA-06-002,H,"derivative x/(2+x)^2, critical point 0, sign in each sub-interval and intervals of decrease and increase stated: the interval-finding skeleton"
+2023-6521-Q36-ii,MA-06-025,H,"differentiates the case's volume function V(r), already in one variable from (i): derivative line only (1)"
+2023-6531-Q23,MA-06-003,M,"no critical points or sub-intervals: derivative, its sign shown positive with the reason (a>0, squares), conclusion increasing on the domain; same 1+1/2+1/2 lines as showing monotonic on an interval (asked as 'find whether', over the whole domain)"
+2023-6531-Q37-i,MA-06-024,H,"cost formula written, then the capacity condition x^2h=250 used to remove h, giving C as a function of x (1/2+1/2)"
+2023-6531-Q37-ii,MA-06-025,H,differentiates the case's cost function C(x) formed in (i): derivative line only (1)
+2023-6551-Q32A,MA-06-001,M,"variables named, explicit formula h=(sqrt3/2)x linking median and side, differentiated with the chain rule to carry the given rate dh/dt to dx/dt=4 cm/s; no implicit relation through both variables or instant values, so not MA-06-012 (closest alternative)"
+2023-65B-Q37A-iii,MA-06-026,H,"S already formed and differentiated in (ii): dS/dx=0 gives critical points, minima shown, nearest position stated: find where a case's function is least"
+2023C-65BC-Q10,MA-06-016,M,"MCQ: dV/dr=4pi r^2 from the sphere's volume formula evaluated at r=3 (36pi cm^3/cm); a rate of change from a formula, though with respect to r rather than through a given time rate"

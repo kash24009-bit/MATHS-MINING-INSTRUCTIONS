@@ -1,90 +1,91 @@
 family,chapter,years,n_years,eligible_years,chance,patterns,keep,in_last_year,in_2027_sample_paper
-FAM-01-01 Equivalence relations,01,2024 2025 2026,3,3,1.00,10,5,1,1
-FAM-01-02 Types of functions,01,2024 2025 2026,3,3,1.00,10,7,1,1
-FAM-02-02 Domain and range,02,2024 2025 2026,3,3,1.00,5,5,1,1
-FAM-03-02 Matrix operations,03,2024 2025 2026,3,3,1.00,9,7,1,1
-FAM-03-03 Symmetric and skew symmetric,03,2024 2025 2026,3,3,1.00,5,4,1,1
-FAM-03-04 Matrix equations,03,2024 2025 2026,3,3,1.00,7,4,1,0
-FAM-04-04 Adjoint and inverse,04,2024 2025 2026,3,3,1.00,16,9,1,1
-FAM-04-05 Systems of equations,04,2024 2025 2026,3,3,1.00,9,5,1,1
-FAM-05-01 Continuity,05,2024 2025 2026,3,3,1.00,8,7,1,0
-FAM-05-02 Differentiability,05,2024 2025 2026,3,3,1.00,9,3,1,1
-FAM-05-05 Implicit differentiation,05,2024 2025 2026,3,3,1.00,6,3,1,1
-FAM-05-07 Logarithmic differentiation,05,2024 2025 2026,3,3,1.00,3,2,1,1
-FAM-05-09 Second order derivatives,05,2024 2025 2026,3,3,1.00,6,5,1,1
-FAM-06-01 Rate of change,06,2024 2025 2026,3,3,1.00,11,7,1,1
-FAM-06-02 Increasing and decreasing,06,2024 2025 2026,3,3,1.00,8,7,1,1
-FAM-06-05 Optimisation problems,06,2024 2025 2026,3,3,1.00,8,7,1,1
-FAM-07-04 Partial fractions,07,2024 2025 2026,3,3,1.00,5,5,1,0
-FAM-07-05 Integration by parts,07,2024 2025 2026,3,3,1.00,5,5,1,0
-FAM-07-06 Special forms,07,2024 2025 2026,3,3,1.00,4,4,1,1
-FAM-07-08 Properties of definite integrals,07,2024 2025 2026,3,3,1.00,6,4,1,1
-FAM-08-01 Area under curves,08,2024 2025 2026,3,3,1.00,8,5,1,1
-FAM-09-04 Homogeneous equations,09,2024 2025 2026,3,3,1.00,4,3,1,1
-FAM-09-05 Linear equations,09,2024 2025 2026,3,3,1.00,4,4,1,1
-FAM-10-01 Magnitude and direction,10,2024 2025 2026,3,3,1.00,6,6,1,1
-FAM-10-03 Dot product,10,2024 2025 2026,3,3,1.00,14,6,1,0
-FAM-10-04 Cross product,10,2024 2025 2026,3,3,1.00,14,6,1,1
-FAM-10-06 Addition of vectors,10,2024 2025 2026,3,3,1.00,10,6,1,1
-FAM-11-01 Direction cosines,11,2024 2025 2026,3,3,1.00,7,4,1,1
-FAM-11-02 Equation of a line,11,2024 2025 2026,3,3,1.00,7,6,1,1
-FAM-11-04 Shortest distance,11,2024 2025 2026,3,3,1.00,3,3,1,1
-FAM-11-06 Foot of perpendicular,11,2024 2025 2026,3,3,1.00,4,3,1,1
-FAM-12-02 Graphical method,12,2024 2025 2026,3,3,1.00,6,6,1,1
-FAM-13-01 Conditional probability,13,2024 2025 2026,3,3,1.00,11,9,1,1
-FAM-13-03 Independent events,13,2024 2025 2026,3,3,1.00,12,7,1,1
-FAM-13-04 Total probability,13,2024 2025 2026,3,3,1.00,2,2,1,1
-FAM-13-05 Bayes' theorem,13,2024 2025 2026,3,3,1.00,1,1,1,1
-FAM-02-01 Principal values,02,2024 2025 2026,3,3,0.89,3,2,1,1
-FAM-02-03 Graphs,02,2024 2025 2026,3,3,0.89,3,1,1,1
-FAM-03-01 Types and order,03,2024 2025 2026,3,3,0.89,8,6,1,0
-FAM-03-05 Properties of multiplication,03,2024 2025 2026,3,3,0.89,3,3,1,0
-FAM-04-01 Evaluating determinants,04,2024 2025 2026,3,3,0.89,5,4,1,0
-FAM-05-03 Chain rule,05,2024 2025 2026,3,3,0.89,3,2,1,0
-FAM-05-04 Inverse trigonometric derivatives,05,2024 2025 2026,3,3,0.89,5,4,1,1
-FAM-05-08 Parametric differentiation,05,2024 2025 2026,3,3,0.89,4,3,1,0
-FAM-06-03 Local extrema,06,2024 2025 2026,3,3,0.89,9,5,1,1
-FAM-06-04 Absolute extrema,06,2024 2025 2026,3,3,0.89,2,2,1,0
-FAM-07-01 Standard integrals,07,2024 2025 2026,3,3,0.89,1,1,1,0
-FAM-07-02 Substitution,07,2024 2025 2026,3,3,0.89,2,2,1,1
-FAM-07-07 Definite integrals,07,2024 2025 2026,3,3,0.89,2,1,1,0
-FAM-08-02 Areas split into parts at a crossing or corner,08,2024 2025 2026,3,3,0.89,4,3,1,0
-FAM-09-01 Order and degree,09,2024 2025 2026,3,3,0.89,2,1,1,1
-FAM-09-03 Variable separable,09,2024 2025 2026,3,3,0.89,4,4,1,0
-FAM-10-07 Collinearity,10,2024 2025 2026,3,3,0.89,6,5,1,0
-FAM-10-08 Area by cross product,10,2024 2025 2026,3,3,0.89,6,4,1,0
-FAM-10-09 Squared magnitudes,10,2024 2025 2026,3,3,0.89,6,4,1,0
-FAM-11-03 Angle between lines,11,2024 2025 2026,3,3,0.89,7,6,1,1
-FAM-11-05 Intersecting lines,11,2024 2025 2026,3,3,0.89,5,3,1,0
-FAM-12-01 Formulation,12,2024 2025 2026,3,3,0.89,2,2,1,0
-FAM-12-04 Feasible regions,12,2024 2025 2026,3,3,0.89,3,2,1,0
-FAM-12-06 Corner point theorem,12,2024 2025 2026,3,3,0.89,4,3,1,0
-FAM-13-06 Probability distributions,13,2024 2025 2026,3,3,0.89,8,0,1,0
-FAM-02-04 Reducing to the principal branch,02,2024 2025 2026,3,3,0.67,3,2,1,0
-FAM-02-05 Simplest form and identities,02,2024 2025 2026,3,3,0.67,2,1,1,0
-FAM-03-06 Invertible matrices,03,2024 2025 2026,3,3,0.67,5,2,1,0
-FAM-03-07 Matrix applications,03,2024 2025 2026,3,3,0.67,2,2,1,0
-FAM-03-08 Transpose of a matrix,03,2024 2025 2026,3,3,0.67,3,3,1,0
-FAM-04-02 Area of a triangle,04,2024 2025 2026,3,3,0.67,3,3,1,0
-FAM-04-06 Determinants of products and scalar multiples,04,2024 2025 2026,3,3,0.67,2,1,1,0
-FAM-07-09 Antiderivative with a given value,07,2024 2025 2026,3,3,0.67,2,1,1,0
-FAM-10-10 Projection,10,2024 2025 2026,3,3,0.67,4,3,1,0
-FAM-12-05 Conditions on the objective function,12,2024 2025 2026,3,3,0.67,2,2,1,1
-FAM-01-03 Counting relations and functions,01,2025 2026,2,3,0.56,3,1,1,0
-"FAM-01-04 Elements, domain and range of a relation",01,2025 2026,2,3,0.56,2,2,1,0
-FAM-04-07 Determinant of a skew symmetric matrix,04,2025 2026,2,3,0.56,2,1,1,0
-FAM-09-07 Applications,09,2024 2025,2,3,0.56,2,1,0,0
-FAM-10-02 Section formula,10,2024 2025,2,3,0.56,4,1,0,0
-FAM-11-07 Position of lines,11,2025 2026,2,3,0.56,2,0,1,1
-FAM-12-03 Unbounded regions,12,2025 2026,2,3,0.56,2,1,1,0
-FAM-13-02 Multiplication theorem,13,2025 2026,2,3,0.56,2,1,1,0
-FAM-13-08 Mean of a random variable,13,2024 2025,2,3,0.56,5,0,0,0
-FAM-13-09 Addition rule of probability,13,2025 2026,2,3,0.56,3,0,1,0
-FAM-01-05 Algebra of functions,01,2025,1,3,0.38,1,0,0,0
-FAM-02-06 Trigonometric values of inverse values,02,2024 2025,2,3,0.38,2,0,0,0
-FAM-04-03 Minors and cofactors,04,2024 2025,2,3,0.38,2,0,0,0
-FAM-05-06 Exponential and logarithmic,05,2025,1,3,0.38,2,0,0,0
-FAM-06-06 Greatest slope of a curve,06,2025,1,3,0.38,2,0,0,0
-FAM-07-03 Trigonometric integrals,07,2024 2025,2,3,0.38,1,0,0,0
-FAM-08-03 Curves and lines set up before an area,08,2026,1,3,0.38,3,0,1,0
-FAM-09-02 Solutions,09,2024,1,3,0.38,2,0,0,1
+FAM-01-01 Equivalence relations,01,2023 2024 2025 2026,4,4,1.00,10,5,1,1
+FAM-01-02 Types of functions,01,2023 2024 2025 2026,4,4,1.00,10,7,1,1
+FAM-02-01 Principal values,02,2023 2024 2025 2026,4,4,1.00,3,3,1,1
+FAM-02-02 Domain and range,02,2023 2024 2025 2026,4,4,1.00,5,4,1,1
+FAM-03-01 Types and order,03,2023 2024 2025 2026,4,4,1.00,8,6,1,0
+FAM-03-02 Matrix operations,03,2023 2024 2025 2026,4,4,1.00,10,6,1,1
+FAM-03-03 Symmetric and skew symmetric,03,2023 2024 2025 2026,4,4,1.00,6,4,1,1
+FAM-03-04 Matrix equations,03,2023 2024 2025 2026,4,4,1.00,8,7,1,0
+FAM-04-01 Evaluating determinants,04,2023 2024 2025 2026,4,4,1.00,6,2,1,0
+FAM-04-04 Adjoint and inverse,04,2023 2024 2025 2026,4,4,1.00,18,8,1,1
+FAM-04-05 Systems of equations,04,2023 2024 2025 2026,4,4,1.00,10,5,1,1
+FAM-05-01 Continuity,05,2023 2024 2025 2026,4,4,1.00,9,7,1,0
+FAM-05-02 Differentiability,05,2023 2024 2025 2026,4,4,1.00,10,4,1,1
+FAM-05-05 Implicit differentiation,05,2023 2024 2025 2026,4,4,1.00,6,4,1,1
+FAM-05-07 Logarithmic differentiation,05,2023 2024 2025 2026,4,4,1.00,4,3,1,1
+FAM-05-08 Parametric differentiation,05,2023 2024 2025 2026,4,4,1.00,4,3,1,0
+FAM-05-09 Second order derivatives,05,2023 2024 2025 2026,4,4,1.00,6,4,1,1
+FAM-06-01 Rate of change,06,2023 2024 2025 2026,4,4,1.00,13,6,1,1
+FAM-06-02 Increasing and decreasing,06,2023 2024 2025 2026,4,4,1.00,8,6,1,1
+FAM-06-05 Optimisation problems,06,2023 2024 2025 2026,4,4,1.00,9,7,1,1
+FAM-07-01 Standard integrals,07,2023 2024 2025 2026,4,4,1.00,1,1,1,0
+FAM-07-04 Partial fractions,07,2023 2024 2025 2026,4,4,1.00,5,5,1,0
+FAM-07-05 Integration by parts,07,2023 2024 2025 2026,4,4,1.00,6,5,1,0
+FAM-07-06 Special forms,07,2023 2024 2025 2026,4,4,1.00,4,4,1,1
+FAM-07-08 Properties of definite integrals,07,2023 2024 2025 2026,4,4,1.00,7,4,1,1
+FAM-08-01 Area under curves,08,2023 2024 2025 2026,4,4,1.00,8,6,1,1
+FAM-08-02 Areas split into parts at a crossing or corner,08,2023 2024 2025 2026,4,4,1.00,5,4,1,0
+FAM-09-01 Order and degree,09,2023 2024 2025 2026,4,4,1.00,2,1,1,1
+FAM-09-03 Variable separable,09,2023 2024 2025 2026,4,4,1.00,5,4,1,0
+FAM-09-04 Homogeneous equations,09,2023 2024 2025 2026,4,4,1.00,5,3,1,1
+FAM-09-05 Linear equations,09,2023 2024 2025 2026,4,4,1.00,4,4,1,1
+FAM-10-01 Magnitude and direction,10,2023 2024 2025 2026,4,4,1.00,8,6,1,1
+FAM-10-03 Dot product,10,2023 2024 2025 2026,4,4,1.00,16,6,1,0
+FAM-10-04 Cross product,10,2023 2024 2025 2026,4,4,1.00,18,6,1,1
+FAM-11-01 Direction cosines,11,2023 2024 2025 2026,4,4,1.00,10,4,1,1
+FAM-11-02 Equation of a line,11,2023 2024 2025 2026,4,4,1.00,9,6,1,1
+FAM-11-04 Shortest distance,11,2023 2024 2025 2026,4,4,1.00,3,3,1,1
+FAM-11-06 Foot of perpendicular,11,2023 2024 2025 2026,4,4,1.00,4,3,1,1
+FAM-12-02 Graphical method,12,2023 2024 2025 2026,4,4,1.00,6,6,1,1
+FAM-13-01 Conditional probability,13,2023 2024 2025 2026,4,4,1.00,12,9,1,1
+FAM-13-03 Independent events,13,2023 2024 2025 2026,4,4,1.00,15,8,1,1
+FAM-13-04 Total probability,13,2023 2024 2025 2026,4,4,1.00,2,2,1,1
+FAM-13-05 Bayes' theorem,13,2023 2024 2025 2026,4,4,1.00,1,1,1,1
+FAM-13-06 Probability distributions,13,2023 2024 2025 2026,4,4,1.00,8,0,1,0
+FAM-02-03 Graphs,02,2023 2024 2025 2026,4,4,0.94,3,2,1,1
+FAM-02-04 Reducing to the principal branch,02,2023 2024 2025 2026,4,4,0.94,3,2,1,0
+FAM-03-05 Properties of multiplication,03,2023 2024 2025 2026,4,4,0.94,3,2,1,0
+FAM-03-06 Invertible matrices,03,2023 2024 2025 2026,4,4,0.94,5,2,1,0
+FAM-04-02 Area of a triangle,04,2023 2024 2025 2026,4,4,0.94,5,4,1,0
+FAM-05-04 Inverse trigonometric derivatives,05,2023 2024 2025 2026,4,4,0.94,5,5,1,1
+FAM-06-04 Absolute extrema,06,2023 2024 2025 2026,4,4,0.94,3,2,1,0
+FAM-10-08 Area by cross product,10,2023 2024 2025 2026,4,4,0.94,6,2,1,0
+FAM-10-10 Projection,10,2023 2024 2025 2026,4,4,0.94,6,2,1,0
+FAM-02-05 Simplest form and identities,02,2023 2024 2025 2026,4,4,0.89,2,1,1,0
+FAM-03-08 Transpose of a matrix,03,2023 2024 2025 2026,4,4,0.89,3,2,1,0
+FAM-04-06 Determinants of products and scalar multiples,04,2023 2024 2025 2026,4,4,0.89,2,1,1,0
+FAM-05-03 Chain rule,05,2023 2024 2025 2026,4,4,0.89,3,2,1,0
+FAM-06-03 Local extrema,06,2023 2024 2025 2026,4,4,0.89,9,6,1,1
+FAM-07-02 Substitution,07,2023 2024 2025 2026,4,4,0.89,2,2,1,1
+FAM-07-07 Definite integrals,07,2023 2024 2025 2026,4,4,0.89,3,1,1,0
+FAM-07-09 Antiderivative with a given value,07,2023 2024 2025 2026,4,4,0.89,2,2,1,0
+FAM-10-06 Addition of vectors,10,2023 2024 2025 2026,4,4,0.89,12,5,1,1
+FAM-10-07 Collinearity,10,2023 2024 2025 2026,4,4,0.89,6,3,1,0
+FAM-10-09 Squared magnitudes,10,2023 2024 2025 2026,4,4,0.89,6,4,1,0
+FAM-11-03 Angle between lines,11,2023 2024 2025 2026,4,4,0.89,7,5,1,1
+FAM-11-05 Intersecting lines,11,2023 2024 2025 2026,4,4,0.89,5,4,1,0
+FAM-12-04 Feasible regions,12,2023 2024 2025 2026,4,4,0.89,3,2,1,0
+FAM-12-05 Conditions on the objective function,12,2023 2024 2025 2026,4,4,0.89,2,2,1,1
+FAM-01-05 Algebra of functions,01,2025,1,4,0.59,1,0,0,0
+FAM-02-06 Trigonometric values of inverse values,02,2024 2025,2,4,0.59,2,0,0,0
+FAM-05-06 Exponential and logarithmic,05,2025,1,4,0.59,2,0,0,0
+FAM-05-10 Constants of a given curve,05,2023,1,4,0.59,1,0,0,0
+FAM-06-06 Greatest slope of a curve,06,2025,1,4,0.59,2,0,0,0
+FAM-08-03 Curves and lines set up before an area,08,2026,1,4,0.59,3,0,1,0
+FAM-09-02 Solutions,09,2023 2024,2,4,0.59,2,0,0,1
+FAM-09-07 Applications,09,2024 2025,2,4,0.59,2,1,0,0
+FAM-13-02 Multiplication theorem,13,2025 2026,2,4,0.59,2,0,1,0
+FAM-01-03 Counting relations and functions,01,2023 2025 2026,3,4,0.53,5,2,1,0
+"FAM-01-04 Elements, domain and range of a relation",01,2023 2025 2026,3,4,0.53,4,2,1,0
+FAM-03-07 Matrix applications,03,2024 2025 2026,3,4,0.53,2,2,1,0
+FAM-04-03 Minors and cofactors,04,2023 2024 2025,3,4,0.53,3,1,0,0
+FAM-04-07 Determinant of a skew symmetric matrix,04,2023 2025 2026,3,4,0.53,2,2,1,0
+FAM-07-03 Trigonometric integrals,07,2023 2024 2025,3,4,0.53,1,1,0,0
+FAM-10-02 Section formula,10,2023 2024 2025,3,4,0.53,4,3,0,0
+FAM-11-07 Position of lines,11,2023 2025 2026,3,4,0.53,3,0,1,1
+FAM-12-01 Formulation,12,2024 2025 2026,3,4,0.53,2,1,1,0
+FAM-12-03 Unbounded regions,12,2023 2025 2026,3,4,0.53,2,1,1,0
+FAM-12-06 Corner point theorem,12,2024 2025 2026,3,4,0.53,4,2,1,0
+FAM-13-08 Mean of a random variable,13,2023 2024 2025,3,4,0.53,5,0,0,0
+FAM-13-09 Addition rule of probability,13,2023 2025 2026,3,4,0.53,4,1,1,0

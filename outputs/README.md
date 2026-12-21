@@ -1,24 +1,25 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-14T11:48:26Z · batch B05.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T13:15:36Z · batch B06.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B05-20261214-1148-20310r.json](vault/MAT-VAULT-B05-20261214-1148-20310r.json) · 20310 rows in all
+- Newest vault: [MAT-VAULT-B06-20261221-1315-26732r.json](vault/MAT-VAULT-B06-20261221-1315-26732r.json) · 26732 rows in all
 - Checks: 16/16 pass
 
-Status - batch 5 · 3384 question rows saved · years closed: none yet
+Status - batch 6 · 4460 question rows saved · years closed: 2023
 
 Done
 - 2027: 1 file(s) fully mined
 - 2026: 20 file(s) fully mined
 - 2025: 23 file(s) fully mined
 - 2024: 19 file(s) fully mined
+- 2023: 40 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 2 received file(s) waiting to be mined.
+- 4 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -26,6 +27,26 @@ Optional (yours)
 ## Papers in the vault
 | paper | code | exam | rows | new | shuffles | figures | formulae | scoring lines |
 |---|---|---|---|---|---|---|---|---|
+| 2023-6511 | 65/1/1 | MAIN | 54 | 54 | 0 | 16 | 142 | 124 |
+| 2023-6512 | 65/1/2 | MAIN | 54 | 13 | 41 | 16 | 116 | 38 |
+| 2023-6513 | 65/1/3 | MAIN | 54 | 13 | 41 | 16 | 115 | 35 |
+| 2023-6521 | 65/2/1 | MAIN | 55 | 55 | 0 | 12 | 145 | 113 |
+| 2023-6522 | 65/2/2 | MAIN | 55 | 16 | 39 | 12 | 119 | 37 |
+| 2023-6523 | 65/2/3 | MAIN | 54 | 15 | 39 | 12 | 117 | 31 |
+| 2023-6531 | 65/3/1 | MAIN | 55 | 55 | 0 | 13 | 122 | 128 |
+| 2023-6532 | 65/3/2 | MAIN | 55 | 12 | 43 | 13 | 96 | 24 |
+| 2023-6533 | 65/3/3 | MAIN | 55 | 12 | 43 | 13 | 95 | 22 |
+| 2023-6541 | 65/4/1 | MAIN | 54 | 54 | 0 | 3 | 124 | 114 |
+| 2023-6542 | 65/4/2 | MAIN | 54 | 12 | 42 | 3 | 102 | 45 |
+| 2023-6543 | 65/4/3 | MAIN | 54 | 15 | 39 | 3 | 105 | 51 |
+| 2023-6551 | 65/5/1 | MAIN | 52 | 52 | 0 | 6 | 128 | 114 |
+| 2023-6552 | 65/5/2 | MAIN | 53 | 14 | 39 | 7 | 110 | 35 |
+| 2023-6553 | 65/5/3 | MAIN | 52 | 14 | 38 | 6 | 108 | 36 |
+| 2023-65B | 65/B | MAIN | 53 | 53 | 0 | 0 | 114 | 115 |
+| 2023C-65BC | 65/B/C | COMPT | 54 | 54 | 0 | 0 | 118 | 98 |
+| 2023C-65C1 | 65/C/1 | COMPT | 53 | 53 | 0 | 12 | 139 | 122 |
+| 2023C-65C2 | 65/C/2 | COMPT | 53 | 12 | 41 | 12 | 115 | 31 |
+| 2023C-65C3 | 65/C/3 | COMPT | 53 | 12 | 41 | 12 | 113 | 31 |
 | 2024-6511 | 65/1/1 | MAIN | 52 | 52 | 0 | 13 | 127 | 121 |
 | 2024-6512 | 65/1/2 | MAIN | 52 | 13 | 39 | 13 | 105 | 38 |
 | 2024-6513 | 65/1/3 | MAIN | 52 | 13 | 39 | 13 | 105 | 41 |
@@ -91,10 +112,15 @@ Optional (yours)
 | SQP2627-041 |  | SQP | 60 | 60 | 0 | 15 | 151 | 140 |
 
 ## Reports
+- [MAT-FINAL-CHECK-2023.txt](reports/MAT-FINAL-CHECK-2023.txt)
 - [MAT-S6-VERIFICATION.md](reports/MAT-S6-VERIFICATION.md)
+- [MAT-YEAR-2023-REPORT.md](reports/MAT-YEAR-2023-REPORT.md)
+- [MAT-YEAR-2023.xlsx](reports/MAT-YEAR-2023.xlsx)
 - [MAT-YEAR-2024.xlsx](reports/MAT-YEAR-2024.xlsx)
 - [MAT-YEAR-2025.xlsx](reports/MAT-YEAR-2025.xlsx)
 - [MAT-YEAR-2026.xlsx](reports/MAT-YEAR-2026.xlsx)
+- [MAT-YEAR-CLOSE-2023.md](reports/MAT-YEAR-CLOSE-2023.md)
+- [MAT-YEARCHECK-2023.md](reports/MAT-YEARCHECK-2023.md)
 - [MAT-YEARCHECK-2024.md](reports/MAT-YEARCHECK-2024.md)
 - [MAT-YEARCHECK-2025-2025-6563.md](reports/MAT-YEARCHECK-2025-2025-6563.md)
 - [MAT-YEARCHECK-2025.md](reports/MAT-YEARCHECK-2025.md)
@@ -108,3 +134,4 @@ Optional (yours)
 - [GATE-LOG-B03.md](logs/GATE-LOG-B03.md)
 - [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
 - [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)
+- [GATE-LOG-B06.md](logs/GATE-LOG-B06.md)

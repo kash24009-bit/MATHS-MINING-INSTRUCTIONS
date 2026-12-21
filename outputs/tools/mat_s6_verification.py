@@ -23,6 +23,19 @@ WHAT_2024 = {"S6-FOLLOW-2024": "group follow (members copy the leader)", "S6-GFI
              "S6-GFIX-09B": "applies the member check's fixes", "S6-REVIEW-2024-1": "review, chapters 01-05",
              "S6-REVIEW-2024-2": "review, chapters 06-10", "S6-REVIEW-2024-2B": "widens MA-09-018's name after the merge",
              "S6-REVIEW-2024-3": "review, chapters 11-13", "S6-REVIEW-2024-3B": "widens MA-13-013's name after the merge"}
+ORDER_2023 = ["S6-FOLLOW-2023", "S6-CH01-r1148", "S6-CH02-r1152", "S6-CH03-r1154", "S6-CH04-r1157", "S6-CH05-r1201", "S6-GFIX-2023-05",
+              "S6-CH06-r1208", "S6-CH07-r1213", "S6-CH08-r1216", "S6-GFIX-2023-08", "S6-CH09-r1221", "S6-GFIX-2023-09", "S6-CH10-r1224",
+              "S6-CH11-r1229", "S6-GFIX-2023-11", "S6-CH12-r1236", "S6-CH13-r1239", "S6-MEMBERS-2023", "S6-GFIX-2023-M",
+              "S6-REVIEW-2023-1", "S6-REVIEW-2023-1C", "S6-REVIEW-2023-2", "S6-REVIEW-2023-2B", "S6-REVIEW-2023-2C",
+              "S6-REVIEW-2023-3", "S6-REVIEW-2023-3B"]
+WHAT_2023 = {"S6-FOLLOW-2023": "group follow (repeats copy the earlier leader)",
+             "S6-GFIX-2023-05": "applies chapter 05's blind ruling (new MA-05-051)", "S6-GFIX-2023-08": "applies chapter 08's blind ruling",
+             "S6-GFIX-2023-09": "re-decides group member 2023-6511-Q28A", "S6-GFIX-2023-11": "applies chapter 11's blind ruling (new MA-11-042)",
+             "S6-MEMBERS-2023": "member check, every repeat group", "S6-GFIX-2023-M": "applies the member check's fixes",
+             "S6-REVIEW-2023-1": "review, chapters 01-05", "S6-REVIEW-2023-1C": "the merge 050 -> 011 as a re-code",
+             "S6-REVIEW-2023-2": "review, chapters 06-10", "S6-REVIEW-2023-2B": "widens MA-10-060 after the merge",
+             "S6-REVIEW-2023-2C": "two re-codes (Q-183, 2024C-65S2-Q14)", "S6-REVIEW-2023-3": "review, chapters 11-13",
+             "S6-REVIEW-2023-3B": "widens MA-11-006 after the merge"}
 WHAT = {"S6-B0-PILOT": "step B: the 58 rows sorted at Batch 0", "S6-FOLLOW-2025": "group follow (members copy the leader)",
         "S6-GFIX-09": "re-decided the chapter 09 members", "S6-MEMBERS-01-10": "member check, chapters 01-10",
         "S6-MEMBERS-11-13": "member check, chapters 11-13", "S6-REVIEW-1": "review, chapters 01-05",
@@ -109,11 +122,13 @@ def main():
     total = total_row("Totals", len(ORDER), tot)
     rows24, tot24 = build(ORDER_2024, WHAT_2024, errata)
     total24 = total_row("Totals 2024", len(ORDER_2024), tot24)
-    both = {k: tot[k] + tot24[k] for k in tot}
-    total_all = total_row("Totals, all sorted years", len(ORDER) + len(ORDER_2024), both)
+    rows23, tot23 = build(ORDER_2023, WHAT_2023, errata)
+    total23 = total_row("Totals 2023", len(ORDER_2023), tot23)
+    both = {k: tot[k] + tot24[k] + tot23[k] for k in tot}
+    total_all = total_row("Totals, all sorted years", len(ORDER) + len(ORDER_2024) + len(ORDER_2023), both)
     cov = subprocess.run([sys.executable, "/mnt/project/mat_s6.py", "coverage"], capture_output=True, text=True, cwd="/home/claude").stdout.rstrip()
     fc = subprocess.run([sys.executable, os.path.join(R, "tools", "mat_final_check.py")], capture_output=True, text=True).stdout.strip()
-    out = ["# MAT-S6-VERIFICATION · Mathematics (041) · S6 pattern sorting, batches B04 (12 and 14 Dec 2026) and B05 (2024, 14 Dec 2026)", "",
+    out = ["# MAT-S6-VERIFICATION · Mathematics (041) · S6 pattern sorting, batches B04 (12 and 14 Dec 2026) B05 (2024, 14 Dec 2026) and B06 (2023, 21 Dec 2026)", "",
            "Written by outputs/tools/mat_s6_verification.py from the proof files in outputs/logs/s6check and the committed part files. "
            "Each sorted unit got the per-unit check of her plan (step C): the tool and gate checks, coverage, a blind 10% sample "
            "(at least 8; all rows when 8 or fewer) with the fixed seed 20261212, every disagreement ruled by MAT-10's pattern test.", "",
@@ -126,7 +141,12 @@ def main():
            "Same columns and the same per-unit check. S6-FOLLOW-2024's rows were written by script from their leader or origin; "
            "its proof checks each one against the member check or the origin's code now.", "",
            "| unit | what | sheet rows | decided | CLASSIFY rows | sample | agreement | disagreements | fixes | ERRATA | members / mismatches | checks |",
-           "|---|---|---|---|---|---|---|---|---|---|---|---|"] + rows24 + [total24, total_all, "",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|"] + rows24 + [total24, "",
+           "## The 2023 units, batch B06 (21 Dec 2026)", "",
+           "Same columns and the same per-unit check (MAT-2023-PROMPT.md step C). Each chapter unit's blind 10% sample is in its proof; "
+           "every disagreement was ruled on a page-image crop (copies in outputs/logs/crops-2023/) and written by an S6-GFIX unit.", "",
+           "| unit | what | sheet rows | decided | CLASSIFY rows | sample | agreement | disagreements | fixes | ERRATA | members / mismatches | checks |",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|"] + rows23 + [total23, total_all, "",
            "Notes",
            "- The S6-B0-PILOT row is step B (the 58 classify rows already in the vault, checked before any new sorting).",
            "- The S6-FOLLOW-2025 rows were group members given their leader's code; S6-GFIX-09 re-decided them (blind-checked) and the member check confirmed them (its proof lists each row).",
@@ -135,6 +155,9 @@ def main():
            "- 2024: S6-GFIX-04 re-decided the row the chapter 04 reader found on a wrong code (its own blind check is in its proof); "
            "S6-GFIX-13 applied chapter 13's FIX ruling; S6-GFIX-09B applied the mismatches of S6-MEMBERS-2024; the B units only widen a "
            "merged code's name. The 2024 proofs of the units without a sheet are written by s6_extra_proof_2024.py.",
+           "- 2023: the GFIX units apply the three blind rulings (chapters 05, 08, 11), one group member the chapter 09 reader found, and the three "
+           "members S6-MEMBERS-2023 found WRONG (G0010's 2024 leader moved with its identical 2023 repeat); the B and C units widen a kept code or re-code "
+           "rows after a review merge. The 2023 proofs of the units without a sheet are written by s6_extra_proof_2023.py.",
            "- The totals add each unit's own column, so rows re-decided by S6-FOLLOW-2025, S6-GFIX-09 and S6-REVIEW-3 count again. The rows of the vault, each sorted once, are the coverage below.",
            "", "Coverage (mat_s6.py coverage):", "", "```", cov, "```",
            "", "## The final proof check (mat_final_check.py)", "", "```", fc, "```", ""]
@@ -142,6 +165,7 @@ def main():
     open(path, "w", encoding="utf-8").write("\n".join(out))
     print(total)
     print(total24)
+    print(total23)
     print(total_all)
     print(fc.splitlines()[-1])
 

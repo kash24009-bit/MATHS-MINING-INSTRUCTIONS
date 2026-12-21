@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6513-Q25,MA-05-010,H,"x and y given in parameter t: dx/dt and dy/dt (chain rule on a^(inverse trig) inside the parameter derivatives), dy/dx as their ratio = -y/x; the stated relation follows with no mark of its own, so the parametric skeleton scores it in full"
+2023-6521-Q25B,MA-05-044,H,"piecewise f differentiable at the meeting point x = 1: continuity gives a + b = 1, LHD = RHD gives a = 3, then b = -2; exactly the continuity-then-equal-derivatives skeleton for two constants"
+2023-6541-Q07,MA-05-027,H,MCQ: derivative of sin^2(x^3) by the chain rule layer by layer; no working marked
+2023-6541-Q22,MA-05-007,H,"(x^2 + y^2)^2 = xy: both sides differentiated in x (1), dy/dx collected (1/2) and solved (1/2); the implicit-derivative skeleton"
+2023-6541-Q36-i,MA-05-004,M,"case sub-part coded by its own demand: the right-hand derivative at x = 1 from its limit, the modulus piece rewritten (|h - 2| = 2 - h); this is one line of the check-differentiability skeleton with no new idea; M because the sub-part asks only the RHD and no conclusion, and MA-05-026 (differentiate the piece on its interval) is the alternative if one-sided limits at the joint are not required"
+2023-6551-Q22B,MA-05-018,H,"limit of sin^2(lambda x)/x^2 at 0 by the standard sin u/u limit = lambda^2 (1), equated to f(0) = 1 (1/2), lambda = +/-1 (1/2); evaluate the limit at the separately defined point and equate"
+2023C-65BC-Q08,MA-05-020,H,"MCQ: pieces kx + 1 and cos x meet at x = pi; joining them gives k pi + 1 = -1, k = -2/pi; a constant that joins pieces continuously, not a factorised or standard limit (MA-05-019)"
+2023C-65C1-Q14,MA-05-048,H,"MCQ: (cos x)^y = (cos y)^x, powers in both x and y, logarithms of both sides then implicit differentiation for dy/dx"

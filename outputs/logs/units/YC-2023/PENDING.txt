@@ -1,0 +1,5 @@
+- FIX pending: EQ-2023-6511-108, EQ-2023-6512-050, EQ-2023-6513-048 write -15x expanding (x+9)(x+1)(x-3); correct -21x (65/1/3 scheme p18). Also YC must sample 2023-6511-Q33B lines (65/1/2 and 65/1/3 print its marks one line higher).
+- Settled by schemes, close at YC: Q-141 (65/2/1 p7 special award), Q-147 (65/3/2 Q10 special award), Q-140-reading 6531-Q37-i confirmed.
+- Q-142 settled by 65/4/1 scheme (P(E/E_1) reading, 13/29).
+- YC-S5 must include the origin rows whose shuffles were printed differently (65/1/1 Q33B; 65/4/1 origins of 6542 Q11,Q15,Q22A,Q28B,Q29A,Q33A,Q38-i and 6543 Q22A,Q23,Q25A,Q31A,Q35B-d1): both sibling readers may point to an origin misreading.
+- YC-S5 also: 2023-6551-Q27A lines (65/5/2 and 65/5/3 both put the first 1 beside dU/dx).

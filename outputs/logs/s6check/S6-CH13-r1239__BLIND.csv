@@ -1,0 +1,9 @@
+instance_id,code,confidence,reason
+2023-6511-Q36-ii,MA-13-047,H,"Venn regions added with P(C) and the outside region, set equal to one, unknown y solved (1); same chain as the Venn-diagram unknown pattern"
+2023-6521-Q12,MA-13-008,H,"MCQ: given sum 9 (4 outcomes), count those with a 4 among them (2), conditional probability 1/2 from equally likely outcomes"
+2023-6522-Q08,MA-13-023,M,"MCQ: write both conditional probabilities by definition, cancel P(A n B) to get a relation between P(A) and P(B) (here P(A) = 2P(B)), then use the given sum; same idea as the equal-conditional-probabilities pattern with a factor 2. Not MA-13-048: the unknown is P(B), not a conditional probability"
+2023-6541-Q37-ii,MA-13-004,H,"theorem of total probability: P(E1)P(E/E1) + P(E2)P(E/E2) evaluated; events and P(E2) come from the passage and part (i), so this part carries only the sum line (1)"
+2023-6542-Q27,MA-13-006,M,"values of X 0,1,2 (1/2); probability of each value (1 1/2); mean as sum of xP(x) (1): exactly the distribution-and-mean skeleton. The probabilities need the repeated-trial products with arrangements (as MA-13-031), but MA-13-031 does not mark a mean, so the mean line would be an extra marked result there"
+2023-6551-Q35B,MA-13-006,H,"prize values listed (1); probability of each and the table (3); mean as sum of X P(X) (1): the distribution-and-mean skeleton, marks split differently"
+2023C-65BC-Q38-ii,MA-13-005,H,"Bayes' theorem: P(A1)P(G/A1) over the total probability of germination found in part (i), evaluated to 18/49 (2)"
+2023C-65C1-Q05,MA-13-008,H,"MCQ: given elder child a girl (GB, GG), count both girls (GG): conditional probability 1/2 from equally likely outcomes"
