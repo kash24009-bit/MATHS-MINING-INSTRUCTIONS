@@ -1,0 +1,6 @@
+## notes
+- T2-2022-6542 (65/4/2, sibling of 65/4/1): 14 questions, 40 marks, 20 rows: 16 shuffles of T2-2022-6541 rows and 4 new rows (T2-2022-6542-Q06, -Q07, -Q10, -Q12); OR in Q3, Q8, Q9, Q11, a mark printed beside each side; Q2 prints (a) and (b) with no choice and one 2 for both, as in 65/4/1. 7 pages, with a text layer that drops the same signs as 65/4/1.
+- What set 2 changes: a ball from one of two bags (T2-2022-6542-Q06, T-13-04) for three balls from one bag (T2-2022-6541-Q01), the region y^2 <= x <= y (T2-2022-6542-Q07) for x^2 <= y <= x + 2 (T2-2022-6541-Q07), the ratio of |vec(a) + vec(b)| to |vec(a) - vec(b)| equal to cot(alpha/2) (T2-2022-6542-Q10) for the equally inclined vector (T2-2022-6541-Q09), and int_0^pi x/(9 sin^2 x + 16 cos^2 x) dx (T2-2022-6542-Q12) for T2-2022-6541-Q13. The case Q14 and its figure are the same; the deleted topics are the origin's (T2-2022-6542-Q01, -Q02-a, -Q02-b, -Q13).
+- The same content in other papers: T2-2022-6542-Q12 has the denominator form of 2025-6541-Q34B with x in the numerator; -Q10 belongs with the half-angle results of T2-2022-6551-Q08B and 2025-6551-Q30B, and does not print that the vectors are non-zero or alpha != 0.
+
+## qqueue
