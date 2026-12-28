@@ -1,0 +1,39 @@
+code_a,code_b,row_pairs,ruling,reason
+MA-08-001,MA-08-002,129,move?,"T2-2022C-65B6-Q12B (002; no scheme) is y^2 = 4x cut by ordinates: 2 int_1^4 2 sqrt(x) dx, a power antiderivative, the chain of 2026C-6571-Q33A (001: 2 int_0^2 sqrt(y) dy) and of A_2 in 2024-6521-Q35 (001, kept by ruling in S6-CH08-r1059). Same chain on 002: 2023-6541-Q33 and shuffle 2023-6543-Q34 (2 int_0^a 2 sqrt(ax) dx). Move these three to 001, or all such parabola rows to 002. The codes stay two: power integral between limits / root of a^2 - x^2 with its sin^-1 antiderivative"
+MA-08-001,MA-08-004,103,different,"one function integrated to an axis between given limits / meeting points solved first, then upper minus lower between them"
+MA-08-001,MA-08-005,60,different,"one integral, region on one side of the axis / axis crossing found, two integrals, the part below taken positive"
+MA-08-001,MA-08-007,28,different,"one integral of a given function / modulus opened on each side of its corner, two integrals added"
+MA-08-001,MA-08-008,29,different,"one integral under one curve / meeting point found and the area split there, each part under its own curve"
+MA-08-001,MA-08-009,12,different,"limits known, area asked / area known, integral in the unknown constant set equal to it and solved"
+MA-08-001,MA-08-017,23,different,"one integral between given lines / vertices or side equations found, integrals under three sides added and subtracted"
+MA-08-001,MA-08-018,6,different,"one integral of a single function / modulus opened at its corner, line minus modulus integrated in two parts"
+MA-08-002,MA-08-004,166,different,"one closed curve or its part, a multiple by symmetry, no meeting point needed / curve and line meet, upper minus lower between the meeting points"
+MA-08-002,MA-08-005,88,different,"symmetry multiple with the antiderivative of sqrt(a^2 - x^2) / split at the axis crossing, the part below taken positive"
+MA-08-002,MA-08-007,34,different,"y solved from the curve's equation, one integral / modulus opened at its corner, two linear integrals added"
+MA-08-002,MA-08-008,31,different,"one curve bounds the whole region / boundary changes at a meeting point, area split there and added"
+MA-08-002,MA-08-009,9,different,"curve known, area asked / area known, integral in the unknown constant equated and solved"
+MA-08-002,MA-08-017,34,different,"y from a standard curve, one integral / three side lines and vertices, integrals added and subtracted"
+MA-08-002,MA-08-018,7,different,"y from a standard curve, one integral / modulus opened at its corner, line minus modulus in two integrals"
+MA-08-004,MA-08-005,70,different,"upper minus lower between two meeting points / line or curve against the x-axis, split at its crossing, the part below taken positive"
+MA-08-004,MA-08-007,28,different,"meeting points solved, upper minus lower / modulus opened at its corner, two integrals down to the x-axis added"
+MA-08-004,MA-08-008,39,different,"upper minus lower over one interval (2023-6521-Q34: arc minus line, 0 to 1, to the y-axis) / sum split at the meeting point (T2-2022-6513-Q13B: line to 1, then arc, to the x-axis)"
+MA-08-004,MA-08-009,14,different,"both boundaries known, area asked / area given, integral in the unknown (m or a) equated and solved"
+MA-08-004,MA-08-017,22,different,"one curve and one line, two meeting points, one difference / three lines, three vertices, integrals split at a vertex"
+MA-08-004,MA-08-018,9,different,"one difference between the meeting points / modulus opened at its corner, so two differences added"
+MA-08-005,MA-08-007,18,different,"split where the graph crosses the axis, the part below made positive / split at the modulus corner, both parts above the axis"
+MA-08-005,MA-08-008,25,different,"one line or curve split at its axis crossing with a sign change / two boundaries split where they meet, no sign change"
+MA-08-005,MA-08-009,11,different,"split at the axis crossing, area asked / area given, unknown constant solved from the equated integral"
+MA-08-005,MA-08-017,16,different,"one line against the x-axis between ordinates, sign change at its crossing / three side lines, vertices solved, integrals added and subtracted"
+MA-08-005,MA-08-018,6,different,"split at the axis crossing with a sign change / modulus opened at its corner, line minus modulus in two parts"
+MA-08-006,MA-08-011,18,,
+MA-08-006,MA-08-013,1,,
+MA-08-007,MA-08-008,7,different,"one modulus function opened on each side of its corner / two separate curves, their meeting point solved, area split there"
+MA-08-007,MA-08-009,3,different,"modulus opened, area asked / area given, unknown constant solved from the equated integral"
+MA-08-007,MA-08-017,5,,
+MA-08-008,MA-08-009,5,different,"meeting point numeric, area asked / same split set up in m, then equated to the given area and solved for m (2023-6531-Q33)"
+MA-08-008,MA-08-017,5,,
+MA-08-008,MA-08-018,2,different,"each part under its own curve down to the x-axis / modulus opened, each part is the line minus the modulus"
+MA-08-009,MA-08-017,1,different,"area given, unknown slope solved / three side lines known, vertices solved, area asked"
+MA-08-011,MA-08-012,1,,
+MA-08-011,MA-08-013,7,,
+MA-08-017,MA-08-018,1,different,"three given lines, vertices solved, integrals under the sides / modulus opened into two arms, line minus modulus on each side of the corner"

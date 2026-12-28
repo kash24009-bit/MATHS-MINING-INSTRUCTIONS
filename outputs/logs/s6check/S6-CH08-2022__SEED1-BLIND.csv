@@ -1,0 +1,9 @@
+instance_id,code,reason
+T2-2022-6513-Q13A,MA-08-001,"One integral of x^2 between given ordinates, curve wholly above the axis; no split, no meeting point."
+T2-2022-6513-Q13B,MA-08-008,"Line and arc meet at x = 1; area split there, each part under its own curve, then added."
+T2-2022-6533-Q13,MA-08-001,"One integral of sqrt(x) between the given lines, wholly above the axis; no split, no meeting point."
+T2-2022-6541-Q07,MA-08-004,"Parabola and line: intersections -1, 2, then one integral of line minus curve between them."
+T2-2022-6542-Q07,MA-08-004,"Curve y^2 = x and line y = x: intersections 0, 1, one integral of upper minus lower."
+T2-2022-6543-Q07,MA-08-009,"Intersections 0, m; area integral in m set equal to 32/3 and solved for the constant."
+T2-2022-65B5-Q12B,MA-08-004,"Parabola and line: intersections 0, 1, area as line integral minus parabola integral."
+T2-2022C-65B6-Q12A,MA-08-002,"Ellipse part between ordinates: y from the equation, symmetry about x-axis, standard square-root antiderivative at limits."
