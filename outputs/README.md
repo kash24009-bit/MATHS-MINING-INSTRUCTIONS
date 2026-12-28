@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T09:12:06Z · batch B07.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T09:17:51Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B07-20261228-0912-28687r.json](vault/MAT-VAULT-B07-20261228-0912-28687r.json) · 28687 rows in all
+- Newest vault: [MAT-VAULT-B07-20261228-0917-28725r.json](vault/MAT-VAULT-B07-20261228-0917-28725r.json) · 28725 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 4846 question rows saved · years closed: 2023
@@ -13,18 +13,18 @@ Done
 - 2025: 23 file(s) fully mined
 - 2024: 19 file(s) fully mined
 - 2023: 40 file(s) fully mined
-- 2022: 7 file(s) fully mined
+- 2022: 8 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 S5 scheme 65/3/2 (041_65_3_2_Mathematics.pdf)
 - Y2022 S5 scheme 65/3/3 (041_65_3_3_Mathematics.pdf)
 - Y2022 S5 scheme 65/4/1 (041_65-4-1_Mathematics.pdf)
 - Y2022 S5 scheme 65/4/2 (041_65-4-2_Mathematics.pdf)
-- 17 received file(s) waiting to be mined.
+- Y2022 S5 scheme 65/4/3 (041_65-4-3_Mathematics.pdf)
+- 16 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -122,7 +122,7 @@ Optional (yours)
 | T2-2022-6522 | 65/2/2 | T2 | 19 | 4 | 15 | 2 | 50 | 28 |
 | T2-2022-6523 | 65/2/3 | T2 | 19 | 5 | 14 | 2 | 48 | 26 |
 | T2-2022-6531 | 65/3/1 | T2 | 20 | 20 | 0 | 2 | 65 | 71 |
-| T2-2022-6532 | 65/3/2 | T2 | 19 | 5 | 14 | 2 | 43 | 0 |
+| T2-2022-6532 | 65/3/2 | T2 | 19 | 5 | 14 | 2 | 50 | 30 |
 | T2-2022-6533 | 65/3/3 | T2 | 20 | 4 | 16 | 2 | 44 | 0 |
 | T2-2022-6541 | 65/4/1 | T2 | 20 | 20 | 0 | 2 | 46 | 0 |
 | T2-2022-6542 | 65/4/2 | T2 | 20 | 4 | 16 | 2 | 46 | 0 |

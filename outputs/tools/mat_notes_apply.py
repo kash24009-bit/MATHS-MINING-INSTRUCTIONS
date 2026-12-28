@@ -16,7 +16,10 @@ for line in open(a.draft, encoding='utf-8'):
     if s.strip().lower().startswith('## qqueue'): sec = 'q'; continue
     if s.startswith('## '): sec = None; continue
     if sec == 'n' and s.startswith('- '): notes.append(s)
-    if sec == 'q' and s.startswith('- ') and '|' in s: qq.append([x.strip() for x in s[2:].split('|')])
+    if sec == 'q' and s.startswith('- ') and '|' in s:
+        # B07 fix: a queue text may itself print "|" (|x|, P(A|B)): the first " | " ends the kind, the last one starts the short text
+        kind, _, rest = s[2:].partition('|'); text, sep, short = rest.rpartition(' | ')
+        qq.append([kind.strip(), text.strip(), short.strip()] if sep else [kind.strip(), rest.strip()])
 if notes:
     p = f'{V}/notes/Y{a.year}.md'; os.makedirs(os.path.dirname(p), exist_ok=True)
     # the port: a new year's first note starts its file
