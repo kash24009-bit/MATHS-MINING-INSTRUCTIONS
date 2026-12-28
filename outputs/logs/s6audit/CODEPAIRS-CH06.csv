@@ -1,17 +1,17 @@
 code_a,code_b,row_pairs,ruling,reason
-MA-06-001,MA-06-012,2,,
-MA-06-002,MA-06-019,13,,
-MA-06-002,MA-06-026,2,,
-MA-06-006,MA-06-026,1,,
-MA-06-006,MA-06-039,4,,
-MA-06-006,MA-06-043,6,,
-MA-06-009,MA-06-021,1,,
-MA-06-012,MA-06-026,1,,
-MA-06-016,MA-06-017,5,,
-MA-06-019,MA-06-026,2,,
-MA-06-020,MA-06-030,1,,
-MA-06-023,MA-06-024,1,,
-MA-06-024,MA-06-026,1,,
-MA-06-025,MA-06-033,1,,
-MA-06-026,MA-06-028,1,,
-MA-06-039,MA-06-043,1,,
+MA-06-001,MA-06-012,2,different,"001 has one changing variable, so one chain rule step gives the unknown rate (dS/dt = 8 pi r dr/dt); 012 has two, radius and height, and needs the product rule or implicit differentiation with both rates."
+MA-06-002,MA-06-019,13,different,002 solves f'(x) = 0 for x and reads the sign in each sub-interval; 019 has a constant in f and finds its values from the bounds of f'(x) on the whole domain.
+MA-06-002,MA-06-026,2,different,002 gives the intervals where the derivative is positive or negative; 026 stops at the zero of the derivative and tests it by the second derivative for a maximum or minimum.
+MA-06-006,MA-06-026,1,different,006 compares the function's values at the critical points and at both ends of a closed interval; 026 has no end points and proves the maximum by the sign of the second derivative.
+MA-06-006,MA-06-039,4,different,"006 compares values at critical points and end points, with no test of each point; 039 has no interval and classifies each critical point by the second derivative (f''(-1) < 0, f''(1) > 0)."
+MA-06-006,MA-06-043,6,different,"006 differentiates, solves for critical points and compares values; 043 carries -1 <= sin 2x <= 1 to the function, with no derivative and no interval."
+MA-06-009,MA-06-021,1,different,"009 picks the interval of increase or decrease from the zeros and sign of the derivative; 021 picks the statement on the nature of a function on all of R, extrema among the options."
+MA-06-012,MA-06-026,1,different,"012 differentiates V = pi r^2 h in time with two given rates; 026 differentiates V(r), puts it equal to zero and tests the radius for a maximum: a rate against a greatest value."
+MA-06-016,MA-06-017,5,different,"016 evaluates a derivative at a given size; 017 sets one rate equal to a multiple of another and solves for the size, then the surface area: value of the rate against the place where a ratio holds."
+MA-06-019,MA-06-026,2,different,019 finds a constant from the bounds of the derivative so that its sign never changes; 026 finds the x where the derivative is zero and tests it for a maximum or minimum.
+MA-06-020,MA-06-030,1,different,"020 finds the least constant that keeps 2x + a positive on (3, 4); 030 compares the function's values at critical and end points: a constant in the function against a value of the function."
+MA-06-023,MA-06-024,1,different,"023 writes only the linking equation (2x + y = 300); 024 goes on to the quantity's formula and removes a variable: 2023-6541-Q38-i pays the relation (1) and then A(x) = xy in x alone (1), a step 023 has not."
+MA-06-024,MA-06-026,1,different,"024 writes the volume in r alone, with no calculus; 026 differentiates that function, puts it equal to zero and tests for the maximum."
+MA-06-025,MA-06-033,1,different,025 differentiates the case's function (R'(x) = 2000 - 4x); 033 puts V = 40 into the function itself and does arithmetic.
+MA-06-026,MA-06-028,1,different,"026 makes the case's own function greatest, from its first derivative; 028 makes the slope greatest, so it first differentiates the curve (1) and then the slope (1/2), one derivative further on."
+MA-06-039,MA-06-043,1,different,"039 solves f'(x) = 0 and classifies by the second derivative; 043 uses the bounds of the sine alone, with no derivative."

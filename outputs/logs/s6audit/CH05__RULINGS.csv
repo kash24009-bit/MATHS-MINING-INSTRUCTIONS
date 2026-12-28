@@ -1,0 +1,211 @@
+kind,codes,rows,ruling,reason
+member,MA-05-011 MA-05-040,2025-6521-Q29A,move,"The scheme never writes y_2 on its own: it clears y_1 to (x + 1)y_1 = 1 - 1/x (1), differentiates that equation, (x + 1)y_2 + y_1 = 1/x^2 (1), and rearranges to the relation (1), line for line 040 (2024-6523-Q28A: xy' = 2 log x, so xy'' + y' = 2/x, then the relation); see CHANGES n 1."
+member,MA-05-009,2024-6542-Q26 2025-6551-Q34B,split,"x^y + y^x = a^b and y^x + x^y + x^x = a^b: dy/dx stands inside du/dx and dv/dx, the derivatives add up to zero and dy/dx is collected in a marked line (1); 009's other 12 rows give y in terms of x, and 037 takes the logarithm of the whole equation, which a sum does not allow; see CHANGES n 2."
+member,MA-05-029 MA-05-027,2023-65B-Q06,move,"The outer function is a secant and tan^-1 x is the inner layer: sec u tan u times 1/(1 + x^2) at x = 1, the chain of 2024-6523-Q28B, sin(tan^-1 e^x) at x = 0, which is on 005, the written code of 027; 029 holds an inverse function of x or of a simple function; see CHANGES n 3."
+member,MA-05-042 MA-05-002,2024-6531-Q26B,merge,"Limits equated with the value at one point, two constants solved: the chain of 2023C-65C3-Q23 on 002; the modulus forms are printed with no mark of their own; see CHANGES n 4."
+member,MA-05-004,2025-65B-Q22A,keep,"Printed lines: f'(x) = (1/3)(x - 1)^(-2/3) (1), f'(1) not defined (1). The unknown is 004's, and 004's limit (h^(1/3)/h, no finite value) earns the same two marks as in 2025-6521-Q25B, so no new idea; only the skeleton cell must name the rule (CHANGES n 6)."
+member,MA-05-003,2023-6531-Q38-i,keep,"A polynomial is continuous everywhere (2): the fact 003 uses when it looks only where a denominator is zero, so a student of 003 has it; a row asking less, and the code's cells already name it."
+member,MA-05-018,2024-6551-Q22A,keep,"x sin(1/x): limit found (1 1/2), equal to f(0), conclusion (1/2), the three steps of 018; the way the limit is worked (common factor, sin h/h, bounded factor) already varies inside 018 and 019; the skeleton cell must name the bounded factor (CHANGES n 12)."
+member,MA-05-018,2026-6541-Q22A,keep,"cos x/(pi/2 - x) at pi/2: limit 1 (1), value 1 (1/2), conclusion (1/2), the lines of 2025-6541-Q27A with the value given."
+member,MA-05-005,2024-6521-Q26B,keep,"|x| written as the root of x^2 (1), then the chain rule on that root (1 1/2) and x/|x| (1/2): the larger mark is the chain rule; the rewriting line goes into the skeleton cell (CHANGES n 7)."
+member,MA-05-005,2024-6521-Q22B,keep,"cosec(cot^-1 x) = sqrt(1 + x^2) (1/2), then the chain rule on the root (1) and the stated result (1/2); it is a function of an inverse function, not 006's inverse function of a reducible expression."
+member,MA-05-005,2024-6511-Q36-ii,keep,"theta = tan^-1(5/x) differentiated in one line (1) by the chain rule; nothing is reduced by a substitution, which is what 006 pays for."
+member,MA-05-005,2025-6551-Q23A,keep,"sin x/sqrt(cos x): quotient rule with the chain rule on the root (1 1/2), simplified (1/2); 008 rests on the derivative of a^x, which is absent here."
+member,MA-05-026,2024-6521-Q22A,keep,"|tan 2x| = -tan 2x near pi/3 (1), differentiated (1/2), value (1/2): the branch that holds is chosen and differentiated; 001 and 004 also hold modulus rows beside given pieces; the mark goes into the skeleton cell (CHANGES n 16)."
+member,MA-05-007,2023-6543-Q21,keep,"The same equation as 2026-6541-Q28A, xy = e^(x - y), whose scheme prints both ways, direct and by logarithms, for full marks; no power with a variable exponent forces logarithms as on 037."
+member,MA-05-007,2025C-65S1-Q22,keep,"e^y (x + 1) = 1 is solved as y = -log(x + 1) (1/2) and differentiated (1); differentiating the equation directly gives -e^y in the same steps, with no squaring or factorising as on 032."
+member,MA-05-007,2026-6551-Q33A,keep,"Both sides differentiated by the product and chain rules (2 + 2), then the stated relation (1): 007's lines at 5 marks."
+member,MA-05-037,2024-6531-Q22A 2024-6541-Q22B 2024C-65S2-Q27B,keep,"Logarithms are taken first (inside the 1), and y = x/log x or x/(1 + log x) is then differentiated by the quotient rule; x = e^(x/y) is also 2025-6521-Q25A, done implicitly on the same code; the other finish goes into the skeleton cell (CHANGES n 21)."
+member,MA-05-009,2025C-65S1-Q33A,keep,"Three chain-rule terms (1 each) and cos(x^x) (1 1/2): the only idea beyond the chain rule is the derivative of x^x, so 005 does not earn it and 009, whose rows add ordinary terms to a power, does."
+member,MA-05-009,2025-6573-Q28,keep,"log(x^x + cosec^2 x): x^x differentiated as e^(x log x) (1 1/2), the way the sample paper's scheme accepts for 009; the outer logarithm is an ordinary layer."
+member,MA-05-035,2026-6551-Q22A,keep,x^x and x log x each differentiated (1/2 + 1/2) and divided (1/2): 035's ratio; the logarithm only serves one of the two derivatives.
+member,MA-05-040,2023C-65BC-Q23,keep,"y' = y(1 + log x) (1) is differentiated again as a relation and 1 + log x replaced by y'/y (1): 040's chain; logarithms only supply the first derivative, and no line of 009 is marked apart."
+member,MA-05-038,2023C-65C1-Q17,keep,"The four options are relations in y, y' and y''; x^2 + y^2 = a^2 + b^2 removes the parameter, so 039's d/dt(dy/dx) . dt/dx at a value is not forced; ruled the same way at S6-REVIEW-2023-1."
+member,MA-05-023,2023-6543-Q03,keep,"The slope of 2|x| + 3|sin x| just right of 0 is the half-step every 023 row takes before it compares the two sides; no new idea, only the asks cell is false for it (CHANGES n 15)."
+member,MA-05-021,2024-6511-Q03,keep,"The one break, at x = 0, settles all four statements; it is found from limit against value, as in the other 021 rows, with no modulus or step function as on 023."
+member,MA-05-027,2024C-65S1-Q05,keep,"y = f(1/x): f'(1/x) times -1/x^2, one outer and one inner layer; the outer derivative is given instead of known."
+member,MA-05-027,2023-6531-Q16,keep,"(cos x - sin x)/(cos x + sin x) is tan(pi/4 - x), an outer tangent on a linear layer; no inverse function, so not 030."
+member,MA-05-012,SQP2627-041-Q08,keep,"Values equal and slopes equal at x = 1, tried on four triplets: the two conditions of 2023-6531-Q15 with more letters."
+member,MA-05-025,2025-6571-Q09,keep,"Only the sign of -16x^7 at 1/2 and -1/2 is needed; the note in the queue (Q-087) concerns its topic tag, not its code."
+identical,MA-05-033,2024-6511-Q27A 2024-6551-Q26B,keep,"One question, sqrt(1 - x^2) + sqrt(1 - y^2) = a(x - y), printed in two series at 3 marks and scored by the same substitution x = sin A, y = sin B; both on 033."
+identical,MA-05-023,2023-6521-Q15 2023-6513-Q04,keep,"f(x) = x|x| against f(x) = |x| - x: two functions that look alike once the signs are dropped, so not one question, but the same demand, continuity and differentiability at x = 0 from the two one-sided slopes; both on 023."
+used-once,MA-05-008,2025-6571-Q23A,keep,"The derivative of 5^x is 5^x log 5, a formula no row of 005 uses, inside a product rule (1) and a simplified result (1); 009 needs a variable base as well as a variable exponent."
+used-once,MA-05-013,SQP2627-041-Q10,keep,"An inequality, 4x^3 > x^4, is solved by signs after one power-rule step; no other code asks for a set of x from a function and its derivative."
+used-once,MA-05-015,SQP2627-041-Q22,keep,dy/dx = 0 is given and y is the unknown (1 of 2 marks); 007 and 043 stop at dy/dx.
+used-once,MA-05-022,2025C-65S1-Q20,keep,"The only assertion-reason item on differentiability, [x] not differentiable at 2 because it breaks there; 017 rests on limits and continuity alone."
+used-once,MA-05-024,2025-6521-Q14,keep,"The inclusion of one set of functions in the other, chosen from four diagrams; no function is given, so no computing code earns it."
+used-once,MA-05-025,2025-6571-Q09,keep,Even and odd powers compared at 1/2 and -1/2 for f and f'; 027 finds one derivative and never sets two values against each other.
+used-once,MA-05-032,2025-6521-Q29B,keep,"Squaring (1/2), the factor x - y (1) and its rejection (1/2) are marked before any derivative; no other code has them."
+used-once,MA-05-034,2025-6543-Q04,keep,"The base 2x cancels and leaves the constant 1/2, so the derivative is 0; the new idea is the change of base, absent from 027 and 047."
+used-once,MA-05-041,2026C-6571-Q22B,keep,"2y^3 + y = 2x differentiated twice, with dy/dx put back into the second derivative (1/2); 011 starts from an explicit function and 040 from a cleared first derivative with a relation to reach."
+used-once,MA-05-042,2024-6531-Q26B,merge,"Into 002: limits equated with the value at one point (1), two constants (1/2 + 1/2), as in 2023C-65C3-Q23 on 002; the first line (1) finds the two limits, and its modulus forms carry no mark of their own; 001 and 004 already hold modulus rows beside given pieces; see CHANGES n 4."
+used-once,MA-05-045,2024-6553-Q07,keep,A 2 by 2 determinant is expanded to -x^2 - p sin x before it is differentiated; no other row of the chapter starts from a determinant.
+used-once,MA-05-048,2023C-65C1-Q14,keep,"(cos x)^y = (cos y)^x: logarithms of both sides, then dy/dx collected; 047 differentiates an explicit y and 031 needs no logarithm. It is the one-mark form of 037."
+used-once,MA-05-049,2023-6511-Q38-i,keep,"The point (0, -1) put into the curve gives a = 1/27 (1 + 1); no limit, no derivative and no join, so 002 and 044 do not earn it."
+look-alike,MA-05-001 MA-05-004,,different,001 compares two limits with the value; 004 compares two limits of a difference quotient. |x - 5| passes the first and fails the second.
+look-alike,MA-05-002 MA-05-044,,different,"002 equates limits only; 044 also equates the left and right derivatives at the join, which fixes the second constant (2024-6552-Q27: 1 + 1/2)."
+look-alike,MA-05-011 MA-05-041,,different,"011 differentiates an explicit function twice; 041 differentiates an equation in x and y, so dy/dx comes back in the second step and is replaced (1/2)."
+look-alike,MA-05-014 MA-05-029,,different,014 reduces both inverse expressions to multiples of one angle and takes a ratio; 029 uses one standard derivative.
+look-alike,MA-05-014 MA-05-036,,different,014 needs an identity such as 2x^2 - 1 = cos 2A before differentiating; 036 divides two ordinary derivatives with nothing to reduce.
+look-alike,MA-05-017 MA-05-022,,different,017 judges a limit against a value; 022 judges a derivative at a point from the break in [x].
+look-alike,MA-05-028 MA-05-035,,different,028 pays the substitution and the reduction of each inverse expression (up to 2 and 1 1/2); 035 pays only the two derivatives and their ratio.
+look-alike,MA-05-031 MA-05-038,,different,031 finds the first derivative from an equation in x and y; 038 needs a second derivative of a given function.
+look-alike,MA-05-031 MA-05-045,,different,031 collects dy/dx from both sides of an equation; 045 expands a determinant and solves f'(0) = 1 for a constant.
+look-alike,MA-05-038 MA-05-039,,different,"038 differentiates y twice in x; 039 differentiates dy/dx in t and multiplies by dt/dx, a step 038 never needs."
+look-alike,MA-05-038 MA-05-045,,different,038 needs a second derivative; 045 needs one derivative of an expanded determinant and a constant from it.
+look-alike,MA-05-039 MA-05-046,,different,046 stops at (dy/dt)/(dx/dt); 039 differentiates that ratio in t again and multiplies by dt/dx.
+close-wording,MA-05-002 MA-05-018,2 row pairs (PAIRS-CH05.csv),different,002 reads each piece's limit by putting the point in and equates them; 018 must work out a 0/0 limit by factorising or sin h/h before it has anything to equate.
+close-wording,MA-05-002 MA-05-042,1 row pairs (PAIRS-CH05.csv),merge,"2024-6531-Q26B: '-1 + a = 1 + b = a + b' (1), 'a = 1, b = -1' (1/2 + 1/2), against 2023C-65C3-Q23 on 002: '(3ax + b) = (5ax - 2b) = 11' (1), '3a + b = 11 and 5a - 2b = 11' (1/2), 'a = 3, b = 2' (1/2): limits equated with the value at one point, two constants; the modulus forms carry no mark of their own. 042 goes into 002 (CHANGES n 4)."
+close-wording,MA-05-002 MA-05-044,1 row pairs (PAIRS-CH05.csv),different,"002 equates limits only; 044 also equates the left and right derivatives at the join, and that second law fixes the second constant."
+close-wording,MA-05-004 MA-05-005,1 row pairs (PAIRS-CH05.csv),different,"004 finds two one-sided limits of a difference quotient and compares them; 005 differentiates one formula by the chain rule, with no point to test."
+close-wording,MA-05-004 MA-05-007,1 row pairs (PAIRS-CH05.csv),different,004 compares left and right derivatives at a point; 007 differentiates an equation in x and y and collects dy/dx.
+close-wording,MA-05-004 MA-05-018,1 row pairs (PAIRS-CH05.csv),different,004 takes the limit of (f(a + h) - f(a))/h on each side; 018 takes the limit of f itself and sets it equal to f(a).
+close-wording,MA-05-004 MA-05-040,2 row pairs (PAIRS-CH05.csv),different,004 compares two one-sided derivatives at a point; 040 differentiates a cleared first derivative again to reach a second order relation.
+close-wording,MA-05-005 MA-05-006,4 row pairs (PAIRS-CH05.csv),different,005 differentiates the layers as they stand; 006 is paid for the substitution or identity that removes the inverse function first (1 1/2 to 4).
+close-wording,MA-05-005 MA-05-007,12 row pairs (PAIRS-CH05.csv),different,"005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+close-wording,MA-05-005 MA-05-008,2 row pairs (PAIRS-CH05.csv),different,"005 multiplies derivatives of layers; 008 needs the derivative of 5^x, 5^x log 5, inside a product of two functions of x."
+close-wording,MA-05-005 MA-05-009,5 row pairs (PAIRS-CH05.csv),different,"005 meets constant powers and constant bases; 009 has x in both base and exponent, so a logarithm is taken before anything is differentiated."
+close-wording,MA-05-005 MA-05-010,9 row pairs (PAIRS-CH05.csv),different,005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+close-wording,MA-05-005 MA-05-011,7 row pairs (PAIRS-CH05.csv),different,005 stops at the first derivative; 011 differentiates again and puts both into a relation or a value.
+close-wording,MA-05-005 MA-05-015,1 row pairs (PAIRS-CH05.csv),different,005 finds dy/dx of an explicit function; 015 is given dy/dx = 0 in an implicit equation and proves the values of y.
+close-wording,MA-05-005 MA-05-016,4 row pairs (PAIRS-CH05.csv),different,005 is one derivative in x; 016 differentiates a parametric dy/dx again in t and multiplies by dt/dx.
+close-wording,MA-05-005 MA-05-026,4 row pairs (PAIRS-CH05.csv),different,"005 has one formula everywhere; 026 must first choose the piece, or the sign of a modulus, that holds at the point."
+close-wording,MA-05-005 MA-05-028,5 row pairs (PAIRS-CH05.csv),different,005 differentiates one function in x; 028 reduces two inverse expressions by a substitution and divides their derivatives.
+close-wording,MA-05-005 MA-05-032,4 row pairs (PAIRS-CH05.csv),different,"005 differentiates an explicit function; 032 is paid for squaring, factorising and rejecting x = y before y is explicit."
+close-wording,MA-05-005 MA-05-033,10 row pairs (PAIRS-CH05.csv),different,"005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+close-wording,MA-05-005 MA-05-035,3 row pairs (PAIRS-CH05.csv),different,"005 differentiates with respect to x; 035 differentiates two functions and divides, to get the derivative of one in the other."
+close-wording,MA-05-005 MA-05-037,9 row pairs (PAIRS-CH05.csv),different,005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+close-wording,MA-05-005 MA-05-040,18 row pairs (PAIRS-CH05.csv),different,005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+close-wording,MA-05-006 MA-05-007,9 row pairs (PAIRS-CH05.csv),different,006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+close-wording,MA-05-006 MA-05-008,1 row pairs (PAIRS-CH05.csv),different,006 reduces an inverse trigonometric expression by x = sin t or tan t; 008 uses the product rule with the derivative of 5^x.
+close-wording,MA-05-006 MA-05-009,7 row pairs (PAIRS-CH05.csv),different,006 substitutes to remove an inverse function; 009 takes the logarithm of a function raised to a function.
+close-wording,MA-05-006 MA-05-010,16 row pairs (PAIRS-CH05.csv),different,006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+close-wording,MA-05-006 MA-05-016,7 row pairs (PAIRS-CH05.csv),different,006 reduces and differentiates once; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+close-wording,MA-05-006 MA-05-028,4 row pairs (PAIRS-CH05.csv),different,006 ends when one reduced expression is differentiated; 028 needs a second expression in the same variable and the ratio of the two derivatives (1/2 to 1).
+close-wording,MA-05-006 MA-05-035,1 row pairs (PAIRS-CH05.csv),different,"006 reduces an inverse expression by an identity; 035 divides two ordinary derivatives, with nothing to reduce."
+close-wording,MA-05-006 MA-05-037,9 row pairs (PAIRS-CH05.csv),different,006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+close-wording,MA-05-006 MA-05-040,2 row pairs (PAIRS-CH05.csv),different,006 is a first derivative after a substitution; 040 clears a first derivative and differentiates it again.
+close-wording,MA-05-007 MA-05-009,12 row pairs (PAIRS-CH05.csv),different,"007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+close-wording,MA-05-007 MA-05-010,16 row pairs (PAIRS-CH05.csv),different,007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+close-wording,MA-05-007 MA-05-011,7 row pairs (PAIRS-CH05.csv),different,007 collects a first derivative from an equation; 011 differentiates an explicit function twice.
+close-wording,MA-05-007 MA-05-016,2 row pairs (PAIRS-CH05.csv),different,007 collects dy/dx from an equation in x and y; 016 differentiates a parametric dy/dx in t and multiplies by dt/dx.
+close-wording,MA-05-007 MA-05-026,5 row pairs (PAIRS-CH05.csv),different,007 collects dy/dx from an equation; 026 picks the piece that holds and differentiates it by rule.
+close-wording,MA-05-007 MA-05-032,2 row pairs (PAIRS-CH05.csv),different,"007 differentiates the equation as it stands and collects dy/dx; 032 must square, factorise and reject x = y (2 of 3 marks) before it differentiates an explicit y."
+close-wording,MA-05-007 MA-05-033,6 row pairs (PAIRS-CH05.csv),different,007 differentiates term by term; 033 changes both variables to angles and uses sum to product formulas (1 1/2 to 3 1/2 marks) before any derivative.
+close-wording,MA-05-007 MA-05-037,20 row pairs (PAIRS-CH05.csv),different,"007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+close-wording,MA-05-007 MA-05-040,16 row pairs (PAIRS-CH05.csv),different,007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+close-wording,MA-05-007 MA-05-041,1 row pairs (PAIRS-CH05.csv),different,007 stops at dy/dx; 041 differentiates it again and puts dy/dx back in (1/2 + 1/2).
+close-wording,MA-05-007 MA-05-043,4 row pairs (PAIRS-CH05.csv),different,"007 differentiates in x and collects dy/dx; 043 writes x as a function of y, finds dx/dy by the quotient rule and inverts it."
+close-wording,MA-05-007 MA-05-049,1 row pairs (PAIRS-CH05.csv),different,"007 differentiates an equation; 049 puts a point into a curve and solves for a constant, with no derivative."
+close-wording,MA-05-008 MA-05-009,1 row pairs (PAIRS-CH05.csv),different,"008 has a constant base and a constant exponent in 5^x and x^5, so the standard rules serve; 009 has x in both places and needs a logarithm."
+close-wording,MA-05-008 MA-05-028,1 row pairs (PAIRS-CH05.csv),different,008 is a product rule with the derivative of 5^x; 028 reduces two inverse expressions and divides their derivatives.
+close-wording,MA-05-008 MA-05-035,2 row pairs (PAIRS-CH05.csv),different,008 differentiates one product with respect to x; 035 differentiates two functions and divides.
+close-wording,MA-05-009 MA-05-010,19 row pairs (PAIRS-CH05.csv),different,009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+close-wording,MA-05-009 MA-05-011,2 row pairs (PAIRS-CH05.csv),different,009 is a first derivative through a logarithm; 011 is a second derivative of a function the ordinary rules handle.
+close-wording,MA-05-009 MA-05-016,3 row pairs (PAIRS-CH05.csv),different,009 takes the logarithm of a variable power; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+close-wording,MA-05-009 MA-05-026,2 row pairs (PAIRS-CH05.csv),different,009 takes the logarithm of a variable power; 026 picks a piece or a modulus branch and differentiates it by rule.
+close-wording,MA-05-009 MA-05-028,1 row pairs (PAIRS-CH05.csv),different,009 takes the logarithm of a variable power; 028 reduces two inverse expressions by one substitution and divides.
+close-wording,MA-05-009 MA-05-035,1 row pairs (PAIRS-CH05.csv),different,"009 differentiates powers and adds the terms; 035 divides two derivatives, and in 2026-6551-Q22A the x^x is only one of the two functions."
+close-wording,MA-05-009 MA-05-037,16 row pairs (PAIRS-CH05.csv),different,009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+close-wording,MA-05-009 MA-05-040,3 row pairs (PAIRS-CH05.csv),different,"009 ends at the first derivative of a variable power; 040 differentiates a first derivative relation again, as in 2023C-65BC-Q23."
+close-wording,MA-05-010 MA-05-011,6 row pairs (PAIRS-CH05.csv),different,"010 divides two parameter derivatives, once; 011 differentiates an explicit function twice."
+close-wording,MA-05-010 MA-05-015,1 row pairs (PAIRS-CH05.csv),different,010 divides dy/dt by dx/dt; 015 sets an implicit dy/dx equal to zero and proves the values of y.
+close-wording,MA-05-010 MA-05-016,34 row pairs (PAIRS-CH05.csv),different,010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+close-wording,MA-05-010 MA-05-026,6 row pairs (PAIRS-CH05.csv),different,010 divides dy/dt by dx/dt; 026 picks the piece that holds and differentiates it.
+close-wording,MA-05-010 MA-05-037,23 row pairs (PAIRS-CH05.csv),different,010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+close-wording,MA-05-010 MA-05-040,11 row pairs (PAIRS-CH05.csv),different,"010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+close-wording,MA-05-010 MA-05-043,3 row pairs (PAIRS-CH05.csv),different,"010 differentiates x and y in a parameter; 043 has no parameter, writes x in terms of y and inverts dx/dy."
+close-wording,MA-05-011 MA-05-015,2 row pairs (PAIRS-CH05.csv),different,011 differentiates an explicit function twice; 015 uses dy/dx = 0 in an implicit equation to find y.
+close-wording,MA-05-011 MA-05-016,6 row pairs (PAIRS-CH05.csv),different,011 differentiates y twice in x; 016 differentiates dy/dx in t and must multiply by dt/dx.
+close-wording,MA-05-011 MA-05-018,1 row pairs (PAIRS-CH05.csv),different,011 differentiates twice and compares with a relation to read k; 018 evaluates a limit and equates it to the value to read k.
+close-wording,MA-05-011 MA-05-026,4 row pairs (PAIRS-CH05.csv),different,011 needs a second derivative of one formula; 026 needs a first derivative of the piece that holds.
+close-wording,MA-05-011 MA-05-032,1 row pairs (PAIRS-CH05.csv),different,"011 differentiates an explicit function twice; 032 squares and factorises an equation in x and y to make y explicit, then differentiates once."
+close-wording,MA-05-011 MA-05-033,2 row pairs (PAIRS-CH05.csv),different,011 differentiates an explicit function twice; 033 uses sine substitutions and sum to product formulas for a first derivative.
+close-wording,MA-05-011 MA-05-037,4 row pairs (PAIRS-CH05.csv),different,011 differentiates an explicit function twice; 037 takes logarithms of an equation in x and y for a first derivative.
+close-wording,MA-05-011 MA-05-040,11 row pairs (PAIRS-CH05.csv),different,"011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two."
+close-wording,MA-05-011 MA-05-043,5 row pairs (PAIRS-CH05.csv),different,011 differentiates an explicit function twice; 043 inverts dx/dy to reach a first derivative.
+close-wording,MA-05-011 MA-05-049,1 row pairs (PAIRS-CH05.csv),different,011 differentiates twice; 049 puts a point into the curve and solves for a constant.
+close-wording,MA-05-012 MA-05-013,1 row pairs (PAIRS-CH05.csv),different,012 equates values and slopes at a join to find constants; 013 solves an inequality between x^4 and its derivative.
+close-wording,MA-05-012 MA-05-019,3 row pairs (PAIRS-CH05.csv),different,012 needs equal one-sided derivatives as well as continuity; 019 needs one limit equal to the value.
+close-wording,MA-05-012 MA-05-020,2 row pairs (PAIRS-CH05.csv),different,"012 needs equal slopes at the join, which decides k in 2023-6531-Q15 where every k gives continuity; 020 equates the pieces' values only."
+close-wording,MA-05-012 MA-05-023,1 row pairs (PAIRS-CH05.csv),different,012 solves for a constant from the two slopes; 023 has no unknown and judges a modulus or step function.
+close-wording,MA-05-013 MA-05-020,1 row pairs (PAIRS-CH05.csv),different,013 solves 4x^3 > x^4 by signs; 020 equates two pieces at a join.
+close-wording,MA-05-014 MA-05-029,1 row pairs (PAIRS-CH05.csv),different,014 reduces two inverse expressions by a double angle and takes a ratio; 029 uses one standard derivative.
+close-wording,MA-05-014 MA-05-030,3 row pairs (PAIRS-CH05.csv),different,014 needs two reduced expressions and the ratio of their derivatives; 030 reduces one and differentiates it in x.
+close-wording,MA-05-014 MA-05-036,9 row pairs (PAIRS-CH05.csv),different,014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+close-wording,MA-05-015 MA-05-016,2 row pairs (PAIRS-CH05.csv),different,015 finds y from dy/dx = 0 in an implicit equation; 016 finds a parametric second derivative.
+close-wording,MA-05-015 MA-05-032,1 row pairs (PAIRS-CH05.csv),different,015 is given dy/dx = 0 and proves y; 032 proves dy/dx after squaring and factorising.
+close-wording,MA-05-015 MA-05-033,1 row pairs (PAIRS-CH05.csv),different,015 is given dy/dx = 0 and proves y; 033 proves dy/dx after sine substitutions and sum to product formulas.
+close-wording,MA-05-015 MA-05-037,1 row pairs (PAIRS-CH05.csv),different,015 is given dy/dx = 0 and proves y; 037 takes logarithms of both sides and proves dy/dx.
+close-wording,MA-05-015 MA-05-040,2 row pairs (PAIRS-CH05.csv),different,015 is given dy/dx = 0 and proves y; 040 differentiates a cleared first derivative again to a second order relation.
+close-wording,MA-05-015 MA-05-043,2 row pairs (PAIRS-CH05.csv),different,"015 also passes through dx/dy, but its paid end (1) sets dy/dx to zero and solves for y; 043 ends at the stated dy/dx."
+close-wording,MA-05-016 MA-05-037,3 row pairs (PAIRS-CH05.csv),different,016 differentiates a parametric ratio again and multiplies by dt/dx; 037 takes logarithms of an equation in x and y for a first derivative.
+close-wording,MA-05-016 MA-05-040,5 row pairs (PAIRS-CH05.csv),different,"016 works out d/dt(dy/dx) . dt/dx and stops at it; 040 clears dy/dx of its denominator and differentiates the product, never finding the second derivative alone."
+close-wording,MA-05-016 MA-05-043,2 row pairs (PAIRS-CH05.csv),different,016 is a second derivative in a parameter; 043 is a first derivative found as the reciprocal of dx/dy.
+close-wording,MA-05-018 MA-05-042,2 row pairs (PAIRS-CH05.csv),different,"018 must evaluate a 0/0 limit by factorising or sin h/h; 042's limits are constants once the modulus is opened, so equating them is all that is left, which is 002's chain."
+close-wording,MA-05-018 MA-05-049,1 row pairs (PAIRS-CH05.csv),different,018 evaluates a limit to find a constant; 049 puts a point into a polynomial.
+close-wording,MA-05-019 MA-05-020,16 row pairs (PAIRS-CH05.csv),different,"019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+close-wording,MA-05-019 MA-05-027,3 row pairs (PAIRS-CH05.csv),different,019 evaluates a limit and equates it to the value; 027 differentiates layer by layer.
+close-wording,MA-05-019 MA-05-031,5 row pairs (PAIRS-CH05.csv),different,019 evaluates a limit and equates it to the value; 031 differentiates an equation in x and y and collects dy/dx.
+close-wording,MA-05-019 MA-05-045,2 row pairs (PAIRS-CH05.csv),different,019 finds a constant from a limit; 045 finds one from the derivative of an expanded determinant.
+close-wording,MA-05-020 MA-05-047,1 row pairs (PAIRS-CH05.csv),different,020 equates two pieces at a join; 047 differentiates x^x by logarithms.
+close-wording,MA-05-021 MA-05-023,13 row pairs (PAIRS-CH05.csv),different,"021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+close-wording,MA-05-023 MA-05-025,2 row pairs (PAIRS-CH05.csv),different,023 compares slopes from the two sides of one point; 025 compares f and f' of a power function at two opposite points.
+close-wording,MA-05-023 MA-05-029,3 row pairs (PAIRS-CH05.csv),different,023 judges whether a derivative exists at a corner; 029 writes the standard derivative of an inverse function.
+close-wording,MA-05-023 MA-05-031,5 row pairs (PAIRS-CH05.csv),different,023 judges whether a derivative exists at a corner; 031 collects dy/dx from an equation in x and y.
+close-wording,MA-05-023 MA-05-038,1 row pairs (PAIRS-CH05.csv),different,023 judges whether a first derivative exists at a corner; 038 finds a second derivative or a relation in it.
+close-wording,MA-05-023 MA-05-039,1 row pairs (PAIRS-CH05.csv),different,023 judges whether a first derivative exists at a corner; 039 works out a parametric second derivative.
+close-wording,MA-05-023 MA-05-046,1 row pairs (PAIRS-CH05.csv),different,023 judges whether a derivative exists at a corner; 046 divides dy/dt by dx/dt.
+close-wording,MA-05-023 MA-05-047,1 row pairs (PAIRS-CH05.csv),different,023 judges whether a derivative exists at a corner; 047 differentiates x^x by logarithms.
+close-wording,MA-05-026 MA-05-037,1 row pairs (PAIRS-CH05.csv),different,026 picks the piece that holds and differentiates it; 037 takes logarithms of an equation in x and y.
+close-wording,MA-05-026 MA-05-049,2 row pairs (PAIRS-CH05.csv),different,"026 differentiates the piece that holds at a point; 049 puts a point into the curve for a constant, with no derivative."
+close-wording,MA-05-027 MA-05-029,13 row pairs (PAIRS-CH05.csv),different,"027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two."
+close-wording,MA-05-027 MA-05-030,9 row pairs (PAIRS-CH05.csv),different,027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+close-wording,MA-05-027 MA-05-031,13 row pairs (PAIRS-CH05.csv),different,"027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+close-wording,MA-05-027 MA-05-034,3 row pairs (PAIRS-CH05.csv),different,027 differentiates a natural logarithm of an inner function; 034 changes a base that holds x and finds the function is constant.
+close-wording,MA-05-027 MA-05-036,4 row pairs (PAIRS-CH05.csv),different,027 differentiates with respect to x; 036 divides two derivatives to get one function in another.
+close-wording,MA-05-027 MA-05-038,17 row pairs (PAIRS-CH05.csv),different,027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+close-wording,MA-05-027 MA-05-039,1 row pairs (PAIRS-CH05.csv),different,027 is a first derivative through layers; 039 is a second derivative in a parameter with the factor dt/dx.
+close-wording,MA-05-027 MA-05-046,2 row pairs (PAIRS-CH05.csv),different,027 has one formula in x; 046 has x and y in a parameter and takes the ratio of derivatives.
+close-wording,MA-05-027 MA-05-047,3 row pairs (PAIRS-CH05.csv),different,027 has constant powers; 047 has x in base and exponent and needs a logarithm.
+close-wording,MA-05-027 MA-05-048,2 row pairs (PAIRS-CH05.csv),different,027 has an explicit y; 048 takes logarithms of both sides of (cos x)^y = (cos y)^x and collects dy/dx.
+close-wording,MA-05-028 MA-05-035,1 row pairs (PAIRS-CH05.csv),different,"028 is paid mostly for the substitution and the reductions (2 of 3 marks in 2026, 3 1/2 of 5 in 2025); 035 has nothing to reduce and is paid for two derivatives and the ratio."
+close-wording,MA-05-029 MA-05-030,6 row pairs (PAIRS-CH05.csv),different,"029 uses the standard derivative at once; 030 must first turn the expression into the inverse function of a sine, cosine or tangent of an angle."
+close-wording,MA-05-029 MA-05-031,18 row pairs (PAIRS-CH05.csv),different,"029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+close-wording,MA-05-029 MA-05-036,4 row pairs (PAIRS-CH05.csv),different,029 differentiates with respect to x; 036 divides two derivatives.
+close-wording,MA-05-029 MA-05-038,9 row pairs (PAIRS-CH05.csv),different,029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+close-wording,MA-05-029 MA-05-039,3 row pairs (PAIRS-CH05.csv),different,029 is one standard first derivative; 039 is a parametric second derivative with dt/dx.
+close-wording,MA-05-029 MA-05-046,3 row pairs (PAIRS-CH05.csv),different,029 is one standard derivative; 046 divides dy/dt by dx/dt.
+close-wording,MA-05-029 MA-05-047,3 row pairs (PAIRS-CH05.csv),different,029 is one standard derivative; 047 takes the logarithm of x^x.
+close-wording,MA-05-029 MA-05-048,3 row pairs (PAIRS-CH05.csv),different,029 is one standard derivative; 048 takes logarithms of an equation in x and y and collects dy/dx.
+close-wording,MA-05-030 MA-05-031,5 row pairs (PAIRS-CH05.csv),different,030 reduces an inverse expression by an identity; 031 differentiates an equation in x and y and collects dy/dx.
+close-wording,MA-05-030 MA-05-036,4 row pairs (PAIRS-CH05.csv),different,030 reduces one inverse expression and differentiates in x; 036 divides two ordinary derivatives.
+close-wording,MA-05-030 MA-05-038,8 row pairs (PAIRS-CH05.csv),different,030 reduces an inverse expression and differentiates once; 038 needs a second derivative.
+close-wording,MA-05-030 MA-05-039,2 row pairs (PAIRS-CH05.csv),different,030 reduces an inverse expression and differentiates once; 039 is a parametric second derivative.
+close-wording,MA-05-030 MA-05-046,1 row pairs (PAIRS-CH05.csv),different,030 reduces an inverse expression by an identity; 046 divides dy/dt by dx/dt.
+close-wording,MA-05-030 MA-05-048,1 row pairs (PAIRS-CH05.csv),different,030 reduces an inverse expression by an identity; 048 takes logarithms of an equation in x and y.
+close-wording,MA-05-031 MA-05-034,2 row pairs (PAIRS-CH05.csv),different,031 collects dy/dx from an equation; 034 simplifies a logarithm with base 2x to a constant.
+close-wording,MA-05-031 MA-05-038,9 row pairs (PAIRS-CH05.csv),different,031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+close-wording,MA-05-031 MA-05-039,4 row pairs (PAIRS-CH05.csv),different,031 finds a first derivative from an equation; 039 finds a parametric second derivative.
+close-wording,MA-05-031 MA-05-046,6 row pairs (PAIRS-CH05.csv),different,031 has one equation in x and y; 046 has two in a parameter and divides their derivatives.
+close-wording,MA-05-031 MA-05-047,7 row pairs (PAIRS-CH05.csv),different,031 differentiates an equation in x and y directly; 047 takes the logarithm of an explicit x^x.
+close-wording,MA-05-031 MA-05-048,3 row pairs (PAIRS-CH05.csv),different,031 has no variable exponent and needs no logarithm; 048 must take logarithms of both sides before it collects dy/dx.
+close-wording,MA-05-032 MA-05-033,3 row pairs (PAIRS-CH05.csv),different,"032 squares, factorises and rejects x = y to make y explicit; 033 puts sines for x and y and uses sum to product formulas, and never makes y explicit."
+close-wording,MA-05-032 MA-05-037,2 row pairs (PAIRS-CH05.csv),different,032 squares and factorises an equation with roots; 037 takes logarithms of an equation with powers.
+close-wording,MA-05-032 MA-05-040,5 row pairs (PAIRS-CH05.csv),different,032 ends at a first derivative after factorising; 040 differentiates a cleared first derivative again.
+close-wording,MA-05-033 MA-05-037,10 row pairs (PAIRS-CH05.csv),different,033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+close-wording,MA-05-033 MA-05-040,15 row pairs (PAIRS-CH05.csv),different,033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+close-wording,MA-05-033 MA-05-043,2 row pairs (PAIRS-CH05.csv),different,033 changes both variables to angles; 043 solves for x in terms of y and inverts dx/dy.
+close-wording,MA-05-034 MA-05-047,1 row pairs (PAIRS-CH05.csv),different,034 simplifies a logarithm with base 2x to a constant; 047 takes a logarithm of x^x to differentiate it.
+close-wording,MA-05-036 MA-05-047,2 row pairs (PAIRS-CH05.csv),different,036 divides derivatives of two exponentials with constant bases; 047 has x in base and exponent and takes a logarithm.
+close-wording,MA-05-037 MA-05-040,23 row pairs (PAIRS-CH05.csv),different,037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+close-wording,MA-05-037 MA-05-043,4 row pairs (PAIRS-CH05.csv),different,"037 takes logarithms of an equation with powers and differentiates in x; 043 has no power, writes x as a quotient in y and inverts dx/dy."
+close-wording,MA-05-038 MA-05-039,3 row pairs (PAIRS-CH05.csv),different,038 differentiates y twice in x or uses a relation without the parameter; 039 needs d/dt(dy/dx) . dt/dx at a value of t.
+close-wording,MA-05-038 MA-05-046,3 row pairs (PAIRS-CH05.csv),different,038 needs a second derivative; 046 stops at (dy/dt)/(dx/dt).
+close-wording,MA-05-038 MA-05-047,2 row pairs (PAIRS-CH05.csv),different,038 needs a second derivative by ordinary rules; 047 is a first derivative of x^x by logarithms.
+close-wording,MA-05-038 MA-05-048,2 row pairs (PAIRS-CH05.csv),different,038 needs a second derivative of a given function; 048 takes logarithms of an equation in x and y for a first derivative.
+close-wording,MA-05-039 MA-05-046,3 row pairs (PAIRS-CH05.csv),different,039 differentiates the ratio again in t and multiplies by dt/dx; 046 stops at the ratio.
+close-wording,MA-05-040 MA-05-043,8 row pairs (PAIRS-CH05.csv),different,040 differentiates a cleared first derivative again; 043 inverts dx/dy for a first derivative.
+close-wording,MA-05-046 MA-05-047,2 row pairs (PAIRS-CH05.csv),different,046 divides dy/dt by dx/dt; 047 takes the logarithm of x^x.
+close-wording,MA-05-046 MA-05-048,1 row pairs (PAIRS-CH05.csv),different,046 divides dy/dt by dx/dt; 048 takes logarithms of an equation in x and y and collects dy/dx.
+close-wording,MA-05-047 MA-05-048,1 row pairs (PAIRS-CH05.csv),different,"047 has an explicit y, so its logarithm gives dy/dx at once; 048 has y in an exponent and inside a cosine and must collect dy/dx from both sides."

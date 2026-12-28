@@ -1,0 +1,96 @@
+kind,codes,rows,ruling,reason
+member,MA-04-005 MA-04-030,2024-6531-Q38A-iii 2024C-65S1-Q38-ii,move,"No inverse is given or found in an earlier part: the matrix form (1/2), the inverse found and X = A^-1 B multiplied out (1), the values stated (1/2) are 030's own two-unknown lines (2025-6571-Q27A: 1, 1 1/2, 1/2). 005 was kept apart in 2026 only as 'use of a given inverse'; see CHANGES n 1."
+member,MA-04-029,2024C-65S1-Q38-i 2023C-65BC-Q36-i,split,"Both marks pay for the equations themselves (x - y = 50 and x - 2y = 0; 8x + 4y = 200 and 5x + 10y = 275) and no matrix is written; 029's one scoring line is AX = B, which 2023C-65BC-Q36-ii marks as a separate sub-part; see CHANGES n 2."
+member,MA-04-014,2025C-65S1-Q03,split,"Expanding leaves cos 75 cos 15 - sin 75 sin 15, which has no value until the compound angle formula (or the complement of 75) is used; no other row of 014 needs a formula beyond the expansion; see CHANGES n 3."
+member,MA-04-005,SQP2627-041-Q38-ii,keep,"|A| and adj A are already found in part (i); the marks are for (1/|A|) adj A times B (1) and the prices stated (1), so it is the use of a found inverse, short of 030's determinant and adjoint lines."
+member,MA-04-030,2024-6521-Q34A,keep,"The unknowns stand as 1/x, 1/y, 1/z, but the printed lines are 030's six lines with their marks (AX = B, |A|, adjoint, inverse, X, values); turning the reciprocals over sits in the last value line and has no mark of its own (3.2 points 3 and 4)."
+member,MA-04-030,2026C-6571-Q30B 2025-6571-Q27A,keep,"Two lines and their common point: matrix form, inverse, X = A^-1 B, point; the same method with a matrix of order two, only shorter; the skeleton prints this case."
+member,MA-04-030,2024-6511-Q32A 2024-6551-Q32A,keep,"The equations were compared with A entry by entry: the coefficient matrix is A itself, so no transpose step as in 031."
+member,MA-04-031,2024-6543-Q34 2023-6531-Q34B,keep,"The coefficient rows are the columns of A (the second even of order two), and the scheme writes X = (A^-1)^T B: 031's transpose step."
+member,MA-04-032,2025C-65S3-Q33,keep,"The equations are printed in another order, but once reordered their coefficient matrix is B itself and B^-1 is read from BA = 6I; no transpose as in 047."
+member,MA-04-039,2024-6522-Q33A,keep,"The determinant of (AB)^-1 adds a half mark, but it is one more determinant of a matrix already found, and the rest is line for line 2023-6511-Q33A; the skeleton says it as if always asked, see CHANGES n 4."
+member,MA-04-022,2024-6531-Q38-ii,keep,"One line, one mark: the determinant is not zero, therefore the conclusion; 'consistent' in place of 'the inverse exists' is the same test on |A|, since X = A^-1 B then gives the solution. 006 solves for an unknown coefficient. The name leaves it out, see CHANGES n 5."
+member,MA-04-004,2025-6561-Q36A-iii 2023-6551-Q37A-III,keep,"Adjoint over determinant; the first adds the formula X = A^-1 B in words only, the second marks the adjoint on its own (1 + 1); both are in the skeleton."
+member,MA-04-029,2023C-65BC-Q36-ii 2024-6531-Q38-i 2023-6551-Q37-I,keep,"The mark is for the matrix equation AX = B in each, whether the equations were asked before it or not."
+member,MA-04-013,2026-6511-Q05,keep,"The determinant is 2 sin x cos x and must equal 1; putting the four angles in settles it (1/2 + 1/2 at pi/4), as in every row of 013, so no double angle formula is needed, unlike 2025C-65S1-Q03 on 014."
+member,MA-04-013,2024-6553-Q02 2023-6521-Q03,keep,"Invertible or non-singular: the determinant is set to zero, solved, and that value left out; the same equation as the singular rows, read the other way."
+member,MA-04-013,2026-6521-Q06 2025-6542-Q07 2023-6513-Q11,keep,The determinant gives a quadratic in the unknown and its sum or product of roots is asked; the equation from the determinant is 013's method.
+member,MA-04-014,2024-6521-Q03 2024-6511-Q12 2023-6541-Q05,keep,"Letters in the entries, but the answer is only the expanded value (4abc, 2, 0) with ordinary algebra; no equation is solved as in 013 and no new formula is used."
+member,MA-04-014,2025-6551-Q06,keep,"A diagonal matrix given by its rule: the determinant is the product 1 x 5 x (-2), a plain evaluation."
+member,MA-04-015,2025C-65BS-Q02,keep,"|A^3| = |A|^3 gives |A| = 7 first (the product rule repeated); solving x^2 - 9 = 7 is the last step, and 013 has no rule for a power."
+member,MA-04-015,2025-6541-Q07 2025C-65S3-Q04 2023-6521-Q04 2025-6553-Q03,keep,"Product rule with |mI| = m^3, or |kA| = k^n |A| read for the scalar or the relation: the two rules of 015 and nothing else."
+member,MA-04-015,2024-6552-Q02,keep,"|5A'| = 25 |A'| = 25 |A|: the scalar rule, with the determinant unchanged by the transpose."
+member,MA-04-010,2024-6551-Q03 2023-6511-Q03,keep,"|adj A| = |A|^2 read backwards for |A|, both signs; the transpose in the first leaves the determinant as it is."
+member,MA-04-010,2025-6511-Q06 SQP2627-041-Q05,keep,"The adjoint rule |adj M| = |M|^(n-1) is needed in both, beside the scalar rule (4^2) or the product rule (|P||Q|); 015 never meets an adjoint."
+member,MA-04-023,2024-6541-Q04 2024C-65S1-Q01 2025C-65S1-Q06,keep,"A(adj A) = |A| I used forwards: |A| worked out (or 1 for the identity), then |A|^3 or the matrix itself; the other rows read |A| from the same relation."
+member,MA-04-023,2026-6531-Q06 2026-6532-Q17 2026-6533-Q10 2025C-65BS-Q06 2023-6531-Q02,keep,"|A| is read from the scalar matrix A(adj A) before anything else can start; the reciprocal, scalar or adjoint rule after it is a finishing step; 024, 015 and 010 never start from A(adj A)."
+member,MA-04-024,2023-6512-Q16 2025-6543-Q07 2024C-65S3-Q01,keep,"|A^-1| = 1/|A| is the deciding rule in each: with (1/2)^3, with the product rule, or after working out |A|."
+member,MA-04-026,2024-6541-Q02,keep,"The given inverse has a factor 1/7, but the matrix is still got by swapping, changing signs and dividing by the determinant."
+identical,MA-04-004,2026-6541-Q37A-iii 2023-6551-Q37A-III,keep,"Both are the case sub-part 'Find A^-1' for the coefficient matrix of part (i), adjoint over determinant for 2 marks; same code."
+identical,MA-04-043,2023-6551-Q37-II 2023C-65BC-Q36A-iii,keep,"Both are the case sub-part 'Find |A|' for the coefficient matrix of the situation, the determinant expanded to its value; same code."
+used-once,MA-04-001,2026-6511-Q33B,keep,"After the determinant is set to zero, sin 3x and cos 2x are turned into a cubic in sin x, factorised, and roots kept in [0, pi/2], each with its own mark; 017 and 042 expand but solve no equation."
+used-once,MA-04-002,2023-6552-Q26-d1,keep,"Half the determinant of the three vertices, evaluated: the only written area code; 020 sets that determinant to zero for a line, and 018 is multiple choice."
+used-once,MA-04-006,2025-6542-Q21,keep,"An unknown coefficient is found by excluding the value that makes the determinant zero (1 + 1); 022 has only numbers and draws a conclusion, 013 is multiple choice."
+used-once,MA-04-007,2026-65B-Q32B,keep,"Both sides of (AB)^-1 = B^-1 A^-1 worked out and compared, three inverses in all; 039 uses the law as known and inverts one matrix."
+used-once,MA-04-009,SQP2627-041-Q38-i,keep,"Matrix equation (1) and determinant with adjoint (1) in one part; 029 stops at the matrix equation and 044 at the adjoint, so neither earns both marks."
+used-once,MA-04-016,2025-6541-Q21,keep,"|-6AB| = (-6)^3 |A||B| written as a marked line (1), then the value (1): the only written code of the scalar and product rules; 015 is multiple choice (3.4)."
+used-once,MA-04-017,2026-6521-Q32B,keep,The letter expansion is set to zero and divided by xyz to prove a relation (1 + 1); 001 solves for an angle and 042 only shows the angle drops out.
+used-once,MA-04-027,2026-6531-Q34B,keep,"S is written with letters, RS multiplied out and entries equated into four equations (1 1/2); 040 multiplies by an inverse on the right and then inverts the answer as well."
+used-once,MA-04-028,2025-6541-Q32,keep,The law (kA)^-1 = (1/k) A^-1 is proved from a product equal to I (1) before it is used; 004 and 039 have no proof line.
+used-once,MA-04-033,2025-6513-Q11,keep,Chooses the true statement on |A| and (adj A)B for a consistent system; no other multiple-choice code uses the (adj A)B test.
+used-once,MA-04-034,2024-6511-Q19,keep,"The determinant is 2 + 2 cos^2 theta and its range comes from the bound on cosine; 011, the other assertion-reason code, rests on a skew symmetric determinant being zero."
+used-once,MA-04-036,2024-6531-Q03,keep,"adj A = A for order two gives a = d, b = c = 0 by comparing entries; 023 uses A(adj A) = |A| I and 026 divides by a determinant."
+used-once,MA-04-037,2024-6531-Q18,keep,Reciprocal of each diagonal entry of a matrix of order three; 026's swap and change of signs works only for order two. The same pattern in chapter 03 (MA-03-037) is open as Q-139.
+used-once,MA-04-038,2024-6551-Q04,keep,"One entry is found from a row times a column of A A^-1 = I, with no inverse worked out; 026 inverts a whole matrix."
+used-once,MA-04-040,2024C-65S1-Q26A,keep,"The given product is multiplied by the inverse on its right side (1/2 + 1 + 1/2), then the answer is inverted (1); 027 equates entries and never inverts its answer."
+used-once,MA-04-041,2024-6521-Q34B,keep,A' A^-1 formed with cot x entries and turned into cos 2x and sin 2x by identities (1 1/2); 004 and 007 need no transpose and no identity.
+used-once,MA-04-042,2023-6553-Q26,keep,"The expansion is simplified with sin^2 + cos^2 = 1 to -x^3, free of the angle (1 1/2); 017 has letters only and goes on to a relation, 001 solves for the angle."
+used-once,MA-04-044,2023C-65BC-Q36B-iii,keep,"The adjoint alone for 2 marks; 004 goes on to divide by the determinant, a step 044 does not teach, and 043 finds the determinant."
+used-once,MA-04-046,2023-65B-Q05,keep,"The minor M_23 = 13 has no sign factor; 021's cofactor needs (-1)^(i+j), and the signed value -13 is offered as a wrong option."
+look-alike,MA-04-009 MA-04-029,,different,"009 marks |A| and adj A as well (1), beyond the matrix equation that is all 029 pays for (3.2 point 4)."
+look-alike,MA-04-010 MA-04-015,,different,"010 rests on |adj A| = |A|^(n-1); 015 on |kA| = k^n |A| and |AB| = |A||B|, where no adjoint appears."
+look-alike,MA-04-010 MA-04-024,,different,"|adj A| = |A|^(n-1), a power that depends on the order, against |A^-1| = 1/|A|, a reciprocal."
+look-alike,MA-04-021 MA-04-046,,different,"021 is the signed cofactor, 046 the unsigned minor; each paper offers the other sign as a wrong option."
+look-alike,MA-04-024 MA-04-037,,different,"024 finds a number, 1/|A|, by a determinant rule; 037 finds a matrix, the reciprocals of the diagonal entries."
+look-alike,MA-04-043 MA-04-044,,different,"The determinant, one number, against the adjoint, a transposed matrix of cofactors: two operations, set as the two sides of one choice in 2023C-65BC-Q36."
+close-wording,MA-04-004 MA-04-039,2 row pairs (PAIRS-CH04.csv),different,004 inverts one matrix; 039 also needs the reversal law (AB)^-1 = B^-1 A^-1 (1/2 to 1) and a product in reverse order (1).
+close-wording,MA-04-004 MA-04-043,3 row pairs (PAIRS-CH04.csv),different,"043 stops at the determinant, one number; 004 is marked for the adjoint divided by it."
+close-wording,MA-04-004 MA-04-044,2 row pairs (PAIRS-CH04.csv),different,"044 stops at the adjoint; 004 must also divide by the determinant (1 in 2023-6551-Q37A-III), so mastering 044 does not earn 004."
+close-wording,MA-04-010 MA-04-013,9 row pairs (PAIRS-CH04.csv),different,"010 applies |adj A| = |A|^(n-1); 013 expands a determinant with a letter in it and solves an equation, no adjoint."
+close-wording,MA-04-010 MA-04-014,1 row pairs (PAIRS-CH04.csv),different,010 applies |adj A| = |A|^(n-1) once the determinant is known; 014 ends when the determinant is evaluated.
+close-wording,MA-04-010 MA-04-015,9 row pairs (PAIRS-CH04.csv),different,"010 rests on |adj A| = |A|^(n-1); 015 on |kA| = k^n |A| and |AB| = |A||B|, with no adjoint in any row."
+close-wording,MA-04-010 MA-04-023,14 row pairs (PAIRS-CH04.csv),different,010 starts from |A| or |adj A| and uses the power rule; 023 starts from the product A(adj A) = |A| I and reads |A| from it.
+close-wording,MA-04-010 MA-04-024,7 row pairs (PAIRS-CH04.csv),different,"|adj A| = |A|^(n-1), a power that depends on the order, against |A^-1| = 1/|A|, a reciprocal."
+close-wording,MA-04-010 MA-04-036,3 row pairs (PAIRS-CH04.csv),different,010 is a determinant rule; 036 writes the adjoint of a matrix of order two and compares entries.
+close-wording,MA-04-013 MA-04-014,40 row pairs (PAIRS-CH04.csv),different,"013 sets the determinant equal to a value and solves for a letter; 014 only evaluates it (k in 2024-6521-Q03 is the number in the value 4abc, no equation)."
+close-wording,MA-04-013 MA-04-015,10 row pairs (PAIRS-CH04.csv),different,013 expands and solves for a letter among the entries; 015 uses |kA| = k^n |A| and |AB| = |A||B| without expanding for a letter (k in 2025C-65S3-Q04 is 3^2).
+close-wording,MA-04-013 MA-04-023,49 row pairs (PAIRS-CH04.csv),different,"013 expands a determinant with a letter and solves; 023 reads |A| from A(adj A) = |A| I, no equation in an entry."
+close-wording,MA-04-013 MA-04-024,17 row pairs (PAIRS-CH04.csv),different,"013 expands a determinant with a letter and solves; 024 uses |A^-1| = 1/|A|, no unknown entry."
+close-wording,MA-04-013 MA-04-025,1 row pairs (PAIRS-CH04.csv),different,013 finds the value that makes a determinant zero and leaves it out; 025 judges four general laws on adjoint and inverse.
+close-wording,MA-04-013 MA-04-038,2 row pairs (PAIRS-CH04.csv),different,013's equation comes from expanding a determinant; 038's from one row times one column of A A^-1 = I.
+close-wording,MA-04-014 MA-04-015,2 row pairs (PAIRS-CH04.csv),different,"014 evaluates given determinants by expansion; 015 uses the rules for a scalar multiple, a product and a power."
+close-wording,MA-04-014 MA-04-023,8 row pairs (PAIRS-CH04.csv),different,014 evaluates a given determinant; 023 uses A(adj A) = |A| I.
+close-wording,MA-04-014 MA-04-024,5 row pairs (PAIRS-CH04.csv),different,014 ends at the determinant; 024 takes its reciprocal by |A^-1| = 1/|A|.
+close-wording,MA-04-014 MA-04-037,1 row pairs (PAIRS-CH04.csv),different,"014 gives a number, the determinant; 037 gives a matrix, the inverse with the reciprocal diagonal entries."
+close-wording,MA-04-015 MA-04-019,2 row pairs (PAIRS-CH04.csv),different,015's k comes from |3A| = 3^2 |A|; 019's from the area determinant of three points set to zero.
+close-wording,MA-04-015 MA-04-023,8 row pairs (PAIRS-CH04.csv),different,015 uses |kA| = k^n |A| and |AB| = |A||B|; 023 must first read |A| from A(adj A) = |A| I.
+close-wording,MA-04-015 MA-04-024,7 row pairs (PAIRS-CH04.csv),different,015 has no inverse; 024 turns on |A^-1| = 1/|A| before the scalar or product rule. MN = mI in 2025-6541-Q07 is the product rule alone.
+close-wording,MA-04-015 MA-04-035,1 row pairs (PAIRS-CH04.csv),different,015 is |kA| = k^n |A|; 035 is that one row times the cofactors of another row adds to zero.
+close-wording,MA-04-015 MA-04-037,1 row pairs (PAIRS-CH04.csv),different,015 uses |A^3| = |A|^3; 037 writes the inverse of a diagonal matrix.
+close-wording,MA-04-018 MA-04-045,1 row pairs (PAIRS-CH04.csv),different,"018 puts numbers in, sets the area equal to a value and solves for a coordinate with both signs; 045 is the relation determinant = +/- 2 x area in letters, nothing solved."
+close-wording,MA-04-021 MA-04-035,1 row pairs (PAIRS-CH04.csv),different,"021 works out one signed cofactor; 035 is a sum over a row with the cofactors of another row, zero without working any out."
+close-wording,MA-04-022 MA-04-039,1 row pairs (PAIRS-CH04.csv),different,"022 stops at |A| not zero, so the inverse exists (1); 039 goes on to the adjoint, the inverse and the reversal law."
+close-wording,MA-04-023 MA-04-024,10 row pairs (PAIRS-CH04.csv),different,023 reads |A| from A(adj A) = |A| I; 024 is given |A| or works it out and uses |A^-1| = 1/|A| (the reciprocal in 2026-6531-Q06 comes after 023's step).
+close-wording,MA-04-023 MA-04-036,1 row pairs (PAIRS-CH04.csv),different,023 uses A(adj A) = |A| I; 036 compares the entries of adj A and A for order two.
+close-wording,MA-04-024 MA-04-026,1 row pairs (PAIRS-CH04.csv),different,"024 gives a number by |A^-1| = 1/|A| and k^n; 026 gives the whole inverse matrix by swap, signs and division."
+close-wording,MA-04-024 MA-04-036,1 row pairs (PAIRS-CH04.csv),different,024 is a determinant rule for an inverse; 036 compares the entries of adj A and A.
+close-wording,MA-04-024 MA-04-038,1 row pairs (PAIRS-CH04.csv),different,024 is a determinant rule for an inverse; 038 finds one entry from A A^-1 = I.
+close-wording,MA-04-026 MA-04-037,2 row pairs (PAIRS-CH04.csv),different,"026 swaps the diagonal, changes two signs and divides, a rule for order two only; 037 takes reciprocals of the diagonal entries of a matrix of order three."
+close-wording,MA-04-030 MA-04-031,65 row pairs (PAIRS-CH04.csv),different,"In 030 the system's coefficient matrix is A and X = A^-1 B; in 031 it is the transpose, seen and written for 1/2, and X = (A^-1)^T B for 1/2 to 1. Every row's equations were compared with its A."
+close-wording,MA-04-030 MA-04-032,50 row pairs (PAIRS-CH04.csv),different,"030 finds the inverse by determinant and adjoint; 032 multiplies two given matrices to kI (2 to 2 1/2) and reads the inverse off, with no adjoint."
+close-wording,MA-04-030 MA-04-047,22 row pairs (PAIRS-CH04.csv),different,030 finds the inverse by determinant and adjoint and uses A itself; 047 reads it from AB = I and uses its transpose.
+close-wording,MA-04-031 MA-04-032,21 row pairs (PAIRS-CH04.csv),different,031 finds the inverse by adjoint and then transposes it; 032 reads it from a product equal to kI and never transposes.
+close-wording,MA-04-031 MA-04-047,10 row pairs (PAIRS-CH04.csv),different,"Both transpose the inverse, but 031 finds it by determinant and adjoint (2 1/2 to 3 marks), 047 from the product AB = I (2 marks), no adjoint."
+close-wording,MA-04-032 MA-04-047,10 row pairs (PAIRS-CH04.csv),different,"Both read the inverse from a product; 047 also sees the coefficient matrix as the transpose (1/2) and uses (B^-1)^T = A^T (1), a step no row of 032 has."
+close-wording,MA-04-039 MA-04-043,2 row pairs (PAIRS-CH04.csv),different,043 is one determinant; 039 is an inverse by adjoint and a product in reverse order.
+close-wording,MA-04-043 MA-04-044,1 row pairs (PAIRS-CH04.csv),different,"The determinant, one number, against the adjoint, a transposed matrix of cofactors."
