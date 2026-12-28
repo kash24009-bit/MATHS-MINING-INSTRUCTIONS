@@ -1,0 +1,32 @@
+instance_id,code,method,nearest_other_code,why_not
+T2-2022-6541-Q04B,MA-10-013,equal components x; magnitude gives x = +-5; both vectors,MA-10-001,scales a given direction; here only equal inclination is given
+T2-2022-6511-Q02,MA-10-029,diagonals as sum and difference of sides; their lengths,MA-10-010,"goes from diagonals to sides, the other way"
+T2-2022-6522-Q10,MA-10-086,"AB, AC; proportional components give b; lengths give the ratio",MA-10-017,stops at the unknown; the ratio carries half the marks
+T2-2022-6531-Q09A-d1,MA-10-029,one diagonal as sum of sides; divide by its length,MA-10-088,adds the area from the diagonals; the area is separate here
+T2-2022-6513-Q06,MA-10-039,(a+b).(a-b) = 0; squared magnitudes equal; y^2 = 9; both values,MA-10-040,sets a dot product with a unit sum vector to a value
+T2-2022-6521-Q03,MA-10-033,square equal magnitudes; expand; a.b = 0; angle pi/2,MA-10-084,gets the angle from a cross product magnitude
+T2-2022-6531-Q03,MA-10-067,b + c; dot product with a over |a|,MA-10-080,there the projection is given and an unknown asked
+T2-2022-6531-Q09B,MA-10-039,(a + lambda b).c = 0; expand; solve for lambda,MA-10-080,"sets a projection, not a zero dot product"
+T2-2022-6532-Q07B,MA-10-035,square the zero sum; expand; substitute 9 + 25 + 16,MA-10-033,ends in an angle; here a sum of dot products
+T2-2022-6543-Q08,MA-10-080,projection formula = 2 sqrt(6); expand; linear equation in lambda,MA-10-039,zero dot product only; no magnitude in the denominator
+T2-2022C-6561-Q05,MA-10-035,square the zero sum of unit vectors; 3 + 2(sum) = 0,MA-10-033,ends in an angle; here a sum of dot products
+T2-2022C-65B6-Q05,MA-10-039,(a+b).(a-b) = 0; equal squared magnitudes; lambda (no scheme),MA-10-040,sets a dot product with a unit sum vector to a value
+T2-2022-6541-Q09,MA-10-045,combination has length 3m; cosines 2/3 with a and c; angle,MA-10-033,squares a relation; no equal inclination to prove
+T2-2022-6542-Q10,MA-10-046,squares of sum and difference expanded; half angle formulas; root,MA-10-068,no half angle; starts from perpendicularity
+T2-2022-6551-Q08A,MA-10-087,square equal magnitudes; cancel; factor as (a + 2b).a = 0,MA-10-068,"goes from perpendicularity to magnitudes, the other way"
+T2-2022-6551-Q08B,MA-10-046,expand |a-b|^2 = 2 - 2cos theta; half angle formula; root,MA-10-044,proves an inequality; no half angle
+T2-2022-6511-Q07B,MA-10-088,diagonals from sides; unit vectors; area half their cross product,MA-10-029,stops at unit vectors; no area mark
+T2-2022-6521-Q07,MA-10-089,add and subtract diagonals for sides; area half cross product,MA-10-049,finds the area only; the sides carry two marks here
+T2-2022-6523-Q10,MA-10-090,"c = (x, y, z); dot and cross equations; solve",MA-10-053,c is not a multiple of a known cross product
+T2-2022-6531-Q09A-d2,MA-10-004,cross product of the sides; its magnitude,MA-10-088,area there comes from the diagonals
+T2-2022-6541-Q04A,MA-10-012,identity gives |a|^2|b|^2 = 400; |a| = 4,MA-10-056,finds an angle first; here no angle is needed
+T2-2022-6551-Q04,MA-10-090,"b = (x, y, z); dot and cross equations; solve; |b|",MA-10-012,uses the identity; the printed lines solve for components
+T2-2022-6552-Q09A,MA-10-005,"unit vector along a x b, +-k; dot product with c",MA-10-053,"scalar fixed by unit length, not by a dot product"
+T2-2022-6552-Q09B,MA-10-091,|(a+3b) x (3a+b)| expanded = 8|a x b| = 8 sin 30,MA-10-056,"sides are a, b themselves; nothing to expand"
+T2-2022-65B5-Q03,MA-10-056,cos theta from the dot product; |a||b| sin theta,MA-10-012,"printed lines go through the angle, not the identity"
+T2-2022-65B5-Q09,MA-10-004,"AB, AC; cross product; half its magnitude",MA-10-049,"starts from diagonals, not vertices"
+T2-2022C-6561-Q02,MA-10-005,"form a+b = 3j, b-c = 3k; cross product 9i",MA-10-053,no dot product condition fixes the length
+T2-2022C-65B6-Q09-i,MA-10-005,cross product by the determinant (no scheme),MA-10-085,goes on to check perpendicularity
+T2-2022-6511-Q07A,MA-10-092,expand (a-2d) x (2b-c); relations make it zero; parallel,MA-10-058,"equal products and case elimination, not a zero expansion"
+T2-2022-6532-Q07A,MA-10-058,"b-c perpendicular and parallel to a; both impossible, so b = c",MA-10-092,"concludes parallel vectors, not equal ones"
+T2-2022C-65B6-Q09-ii,MA-10-093,dot product of a with b x c found first (no scheme),MA-10-083,dot product of two cross products with unit vectors
