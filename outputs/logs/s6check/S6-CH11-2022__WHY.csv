@@ -1,0 +1,40 @@
+instance_id,code,method,nearest_other_code,why_not
+T2-2022-6541-Q10A,MA-11-043,cosines of two angles; squares add to one; third angle and cosines,MA-11-030,"goes on to a line's equation through a point, marked"
+T2-2022-6551-Q05,MA-11-039,squares of direction cosines add to one; double angle formula; sum,MA-11-015,"MCQ code; finds an unknown cosine, not a sum"
+T2-2022-6553-Q01,MA-11-001,standard form; direction ratios; divide by the magnitude,MA-11-013,MCQ code of the same skill
+T2-2022-65B5-Q04,MA-11-001,standard form; direction ratios; divide by the magnitude,MA-11-013,MCQ code of the same skill
+T2-2022C-65B6-Q06,MA-11-001,regroup by the parameter; direction ratios; divide by the magnitude,MA-11-017,MCQ code; stops at the parametric form or a point
+T2-2022-6511-Q14-ii,MA-11-005,general point of one line put in the other; parameter; point,MA-11-021,goes on to a line through the meeting point
+T2-2022-6512-Q10,MA-11-020,general point; distance set to 5; quadratic; both points,MA-11-018,"condition on coordinates, not a distance"
+T2-2022-6521-Q06,MA-11-044,line through two points; z put in; y found,MA-11-002,stops at the equation; the coordinate carries half the marks
+T2-2022-6551-Q14-b,MA-11-005,general points equated; both parameters; meeting point,MA-11-033,has to form the two lines first
+T2-2022-6552-Q01,MA-11-002,direction from the join of two points; vector equation,MA-11-009,direction there by a cross product of two lines
+T2-2022C-65B6-Q10A,MA-11-044,line through two points; x and y give the ratio; lambda,MA-11-002,stops at the equations; lambda is an extra demand
+T2-2022-6541-Q10B,MA-11-005,"join; cross product of directions; scalar product zero, so not skew",MA-11-007,scores by ratios and general points; 2025 65/6/1 Q25 has this chain
+T2-2022-6521-Q10B,MA-11-011,parallel lines; join cross direction over its magnitude,MA-11-004,needs two different directions
+T2-2022-6533-Q07,MA-11-004,join; cross product; scalar product over its magnitude,MA-11-011,formula for parallel lines only
+T2-2022-6551-Q14-a,MA-11-004,"join; cross product; shortest distance formula, value 0",MA-11-005,asks whether they meet; here the distance is asked
+T2-2022-65B5-Q10A,MA-11-004,regroup lines; join; cross product; shortest distance formula,MA-11-011,formula for parallel lines only
+T2-2022C-6561-Q10A,MA-11-011,join cross common direction over its magnitude,MA-11-004,needs two different directions
+T2-2022C-65B6-Q10B,MA-11-004,join; cross product; shortest distance formula (no scheme),MA-11-011,formula for parallel lines only
+T2-2022-6511-Q14-i,MA-11-005,"determinant of the join and two directions zero, so coplanar",MA-11-007,"classifies by ratios and general points, no determinant"
+T2-2022-6511-Q06,MA-11-050,point to plane distance set to the value; modulus; both lambda,MA-11-046,no unknown; first finds the plane from three points
+T2-2022-6511-Q08,MA-11-047,family of planes; point put in; lambda; plane,MA-11-048,"lambda there from a distance, a quadratic with two planes"
+T2-2022-6513-Q08,MA-11-052,general point; plane by intercepts; substitute; parameter; point,MA-11-051,plane given there; here it must be found
+T2-2022-6521-Q10A,MA-11-046,determinant plane through three points; expand; distance from origin,MA-11-045,stops at the equation; the distance has its own mark
+T2-2022-6521-Q11,MA-11-053,general point put in the plane; meeting point; distance formula,MA-11-051,stops at the point; forms the line from two points
+T2-2022-6523-Q13,MA-11-051,line through two points; general point; y = 0; point,MA-11-018,line given there; here it is formed for a mark
+T2-2022-6531-Q04,MA-11-050,point to plane distance set to the value; modulus; both lambda,MA-11-046,no unknown; first finds the plane from three points
+T2-2022-6531-Q13,MA-11-053,general point put in the plane; meeting point; distance formula,MA-11-051,stops at the point; forms the line from two points
+T2-2022-6541-Q03,MA-11-049,join of point and foot as normal; plane through the foot,MA-11-055,"goes from the plane to the foot, the converse"
+T2-2022-6541-Q11,MA-11-048,family of planes; origin distance 1; quadratic; both planes,MA-11-047,"lambda there from a point, a linear equation"
+T2-2022-6551-Q09,MA-11-047,family of planes; point put in; lambda; plane,MA-11-048,"lambda there from a distance, a quadratic with two planes"
+T2-2022-6553-Q10,MA-11-054,parallel line through the point; meets the plane; distance,MA-11-053,line given there; here the parallel line is written first
+T2-2022-65B5-Q10B,MA-11-046,determinant plane through three points; expand; distance of P,MA-11-045,stops at the equation; the distance has its own mark
+T2-2022-65B5-Q13,MA-11-051,line through two points; general point; plane; parameter; point,MA-11-018,"line given there; condition on coordinates, no plane"
+T2-2022C-6561-Q09,MA-11-045,determinant plane through three points; expand,MA-11-046,adds the distance formula with its own mark
+T2-2022C-6561-Q10B,MA-11-051,line through two points; general point; y = 0; point,MA-11-018,line given there; here it is formed for a mark
+T2-2022C-6562-Q08,MA-11-055,line along the normal; general point in the plane; foot,MA-11-006,"foot on a line, by a zero sum of products"
+T2-2022C-6563-Q07,MA-11-053,general point put in the plane; meeting point; distance formula,MA-11-051,stops at the point; forms the line from two points
+T2-2022C-65B6-Q13,MA-11-046,plane through three points; distance from origin (no scheme),MA-11-045,stops at the equation; the distance is asked too
+T2-2022-6531-Q10,MA-11-005,"standard form; determinant of the join and directions zero, coplanar",MA-11-007,"classifies by ratios and general points, no determinant"
