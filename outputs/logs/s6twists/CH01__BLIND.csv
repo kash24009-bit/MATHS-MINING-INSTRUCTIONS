@@ -1,0 +1,14 @@
+instance_id,twist,reason
+2023-6551-Q36A-III,straight,case prints B and R in set notation; the usual check whether R is an equivalence relation
+2025C-65BS-Q32,proof-asked,"""Show that R is an equivalence relation"": result printed, where the name checks whether it is"
+2023C-65BC-Q32A,proof-asked,"""Show that R is neither reflexive, nor symmetric nor transitive"": verdict printed, where the name decides it"
+2025-6561-Q28A-d2,extra-step,"equation given in symbols; after the three properties, ""Hence, state whether it is an equivalence relation"""
+2026-65B-Q36B-iii,straight,case prints B and R_1 in symbols; only the three properties are asked
+2024-6541-Q33A,straight,rational function with its sets given; show one-one and onto is the pattern itself
+2025-65B-Q38A-iii,straight,"f : N -> N, f(x) = x^2 printed in symbols; one-one and onto checked as usual"
+2026-6511-Q32B,straight,rational function with domain and codomain given; show one-one and onto as usual
+2025-6541-Q26B-iii,straight,relation given by x + y = 6 on listed sets; domain and range asked
+2026C-6571-Q26A-d1,straight,relation given by x + 2y = 25 on N; domain and range asked
+2025C-65S1-Q19,straight,assertion that x^3 is one-one with a reason; the usual A-R form
+2024-6533-Q08,straight,"f(x) = x^3 - 1 on Z given; choose one-one, onto, both or neither"
+2024-6531-Q32,straight,"prove equivalence relation and write the class [2], both in the pattern's name"

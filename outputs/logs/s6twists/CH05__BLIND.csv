@@ -1,0 +1,24 @@
+instance_id,twist,reason
+2024-6551-Q22B,straight,|x - 5| at x = 5; left and right derivatives compared
+2025-6521-Q25B,straight,two-piece function at the joining point; left and right derivatives compared as usual
+2025-65B-Q22A,proof-asked,"""Show that ... is not differentiable at x = 1"": verdict printed, where the name checks it"
+2026C-6573-Q27,proof-asked,"dy/dx is printed and to be shown, where the name finds the derivative"
+2025C-65BS-Q33A,straight,"inverse tangent simplified by x^2 = cos theta, then differentiated, the usual method"
+2023-6543-Q21,proof-asked,"dy/dx = y(x - 1)/(x(y + 1)) is printed and to be shown, where the name finds it"
+2025-6512-Q32B,straight,"x^(tan x) by logarithms plus another term differentiated, as in the usual form"
+2026-6521-Q22,straight,dy/dx from parametric equations at t = pi/4; most of the pattern asks a value
+2026-6532-Q24,straight,dy/dx from parametric equations at t = -2; most of the pattern asks a value
+2024-6551-Q27,extra-step,"second derivative found, then its value at theta = pi/4 with a mark of its own"
+2025C-65BS-Q22A,straight,"limit at pi/2 equated to the given value 3 to find k, as usual"
+2023-6512-Q09,condition-changed,"left limit is 0 whatever k, right limit 1: no value of k exists"
+2025-6511-Q05,straight,sum of two moduli; continuity and differentiability at the two corners asked
+2024-6521-Q22A,disguised,|tan 2x| is not printed in pieces: it must first be rewritten as -tan 2x near pi/3
+2023-65B-Q06,straight,composite function differentiated at x = 1; most of the pattern asks a value
+2026-6532-Q01,straight,"tan^-1 x = y; derivative asked, written in y as in the sister questions"
+2026-6551-Q08,straight,"identity reduces the inverse cosine to a linear function, then differentiated"
+2025-6551-Q34A,straight,one function of t differentiated with respect to another as a ratio
+2024-6531-Q14,straight,"2^x with respect to 3^x, the ratio of derivatives"
+2024-6532-Q02,straight,"5^x with respect to e^x, the ratio of derivatives"
+2023-6551-Q08,straight,explicit function of t; second derivative asked in terms of x
+2023C-65C1-Q17,combined,x and y come in a parameter: the parametric derivative rule is needed to reach the relation
+2024-6523-Q28A,straight,y = (log x)^2; proving the second order relation is the pattern itself

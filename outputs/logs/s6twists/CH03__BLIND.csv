@@ -1,0 +1,17 @@
+instance_id,twist,reason
+2026-6541-Q37B-iii,data-form,"A is not printed: it comes from the box story's three equations, then A^2 + 7I"
+2023-6553-Q02,straight,A = A^T with entries x and y; the relation from equating entries is asked
+2026-65B-Q02,straight,order 2 x 3 with entries 1 or 2; number of matrices asked
+2024-6511-Q05,straight,two equal matrices give x + y and xy; an expression in the unknowns asked
+2026-6541-Q02,straight,element rule |i - 3j|/2 given; transpose asked as in the sister questions
+2025-6551-Q03,straight,2 x 3 and 3 x 2 matrices given; which products are defined
+2025-6543-Q21,straight,"A given with A^2 = kA; the scalar k asked, which is the pattern's name"
+2025-6573-Q22,straight,"A given with A^2 = 6A + K I; the scalar K asked, which is the pattern's name"
+2023-6521-Q01,straight,matrix printed and its power A^2023 asked; other numbers only
+2025-6523-Q04,straight,AB^T - BA^T to be named symmetric or skew symmetric by transposing
+2023C-65BC-Q02,straight,skew symmetric matrix with entries in k; k asked from opposite entries
+2024-6523-Q05,straight,A + A' = 2 sqrt(3) I with tan x on the diagonal; angle asked
+2025-6521-Q10,straight,expression in AB and BA to simplify; the four friends' answers are just the option list
+2025-65B-Q05,straight,(A - B)^2 to expand keeping the order of the products
+2026-6531-Q02,straight,"A^2 = 4A + 3I given; coefficients of A^-1 = xA + yI asked, as usual"
+2024-65B-Q04,straight,product equation with X on the right; X asked

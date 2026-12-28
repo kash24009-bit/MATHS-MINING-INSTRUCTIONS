@@ -1,0 +1,13 @@
+instance_id,twist,reason
+2023-6531-Q30,straight,Objective and constraints printed; minimum asked graphically on a bounded triangle
+2023-6551-Q34,straight,Objective and constraints printed; maximum asked graphically on a bounded region
+2024-6512-Q28,straight,Objective and constraints printed; maximum asked graphically on a bounded region
+2025-6551-Q29,condition-changed,"Two corners tie at 600, so every point of a segment is the answer, not one point"
+2024-6521-Q37-i,straight,Graph with its boundary line equations printed; all constraints of the region asked
+2025-6522-Q28,extra-step,"No line equation printed; boundary lines found first from corner points, with their own 1 1/2 marks"
+SQP2627-041-Q25,straight,Graph with labelled boundary lines given; all constraints asked
+2025-65B-Q30,straight,Corner points and Z = ax + by given; condition for maximum at two points asked
+2025C-65BS-Q30,straight,Corner points and z = ax + by given; condition for maximum at two points asked
+2026-6521-Q16,straight,"Name of the function to be maximised or minimised asked, plain recall"
+2024-6531-Q17,straight,Shaded region with labelled lines given; matching group of constraints chosen
+2025C-65S1-Q12,straight,"Minimum at two corner points given; relation between a and b asked, which the pattern names"

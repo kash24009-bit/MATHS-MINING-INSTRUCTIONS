@@ -1,0 +1,10 @@
+instance_id,twist,reason
+2025-6552-Q32,straight,"y = sqrt(x) to x = 4 above the x-axis, sketch and area: the usual figure and integral"
+2023C-65BC-Q33,straight,"whole ellipse given in standard form, area by integration: usual form"
+T2-2022C-65B6-Q12A,straight,"part of an ellipse between two ordinates, area by integration: usual form"
+T2-2022-6541-Q07,straight,"region between a parabola and a line as a set, area asked: usual form"
+T2-2022-6542-Q07,straight,"region between y^2 = x and y = x as a set, area asked: usual form"
+2025-6551-Q13,straight,"y = x|x| from -2 to 2, part below the axis counted positive: usual form"
+2026-6551-Q12,straight,"ant's path printed as y = 2x - 4 in symbols, area below the axis asked: usual"
+2024-6551-Q13,straight,"y^2 = 4x and the x-axis from 0 to 1, area asked: usual form"
+2025-6561-Q17,straight,"y^2 = x from 0 to 1, area doubled by symmetry: usual form"

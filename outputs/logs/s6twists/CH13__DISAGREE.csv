@@ -1,0 +1,5 @@
+instance_id,map_twist,blind_twist,blind_reason
+2024-6511-Q11,straight,condition-changed,"Equal conditionals are of A and its complement given B, not of A and B swapped"
+2025-6542-Q29A,straight,data-form,No probabilities given; both must be built from a coin-then-die experiment described in words
+2025-6563-Q18,disguised,straight,"Three absence probabilities given; cancelled means at least one absent, by the complement product"
+2026-6551-Q31A-ii,extra-step,straight,"Same listed die events; conditional probabilities of an intersection and a union, still by counting"

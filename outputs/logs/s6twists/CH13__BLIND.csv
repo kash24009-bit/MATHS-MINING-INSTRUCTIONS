@@ -1,0 +1,27 @@
+instance_id,twist,reason
+2026-6551-Q31A-i,straight,Die events listed as sets; two conditional probabilities asked by counting
+2026-6551-Q31A-ii,straight,"Same listed die events; conditional probabilities of an intersection and a union, still by counting"
+SQP2627-041-Q35-i,straight,Shares and false-alert rates of four watches given; total probability asked
+T2-2022-65B5-Q14-a,straight,Disease rate and test rates given; probability of a positive result asked
+2024C-65S1-Q31,straight,Two groups and their A-grade rates given; probability of a cause asked by Bayes
+T2-2022-6553-Q13,straight,Two boxes and a red ball drawn given; probability of box-II asked by Bayes
+2025-6542-Q29A,data-form,No probabilities given; both must be built from a coin-then-die experiment described in words
+2025-6543-Q29B-ii,straight,Percentages for each event and both given; conditional probability asked by its definition
+2026-6511-Q37A-ii,straight,Prize and ticket counts given in the case; probability of winning at least an amount asked
+2024-6541-Q38A-iii,straight,Three independent selection probabilities given; exactly one selected asked
+2025C-65BS-Q38-ii,straight,Three independent hitting rates given; at least one hit asked by the complement
+2026-6531-Q31-i,straight,Success rate of three independent surgeries given; exactly one success asked
+2026-65B-Q38-ii,straight,Two bags with counts given; one red and one black ball asked as two added products
+T2-2022-6531-Q06B,straight,"Two independent hitting probabilities given; target hit means at least one, by the complement"
+2024-6511-Q11,condition-changed,"Equal conditionals are of A and its complement given B, not of A and B swapped"
+2025-6563-Q18,straight,"Three absence probabilities given; cancelled means at least one absent, by the complement product"
+2023-6543-Q17,combined,"After P(F) from the union, P(E/F) - P(F/E) needs the conditional-probability rule for independent events"
+2023-6533-Q05,reversed,A product probability P(X and not Y) is given; the event's own probability P(Y) is asked
+2023-65B-Q18,straight,Four statements printed; the condition for independence chosen
+T2-2022-6521-Q14-a,straight,Unbiased coin tossed twice; probability distribution of number of tails asked
+2023-6511-Q30A-iii,straight,Distribution given with k already found; mean asked as sum of value times probability
+2024-6531-Q36-ii,straight,Distribution printed as a rule in k; k asked from the total of one
+T2-2022C-6561-Q14-a,straight,Table of face probabilities given; unknown K asked from the total of one
+2023-6531-Q36-ii,straight,Distribution given with p found; P(X > 6) asked by adding two values
+2026-6511-Q37-i,straight,"Lottery case given; possible winning amounts listed, the usual form"
+2024-6541-Q17,extra-step,"k found from the total of one, then P(X = 2) = 2k is asked"
