@@ -689,3 +689,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: MAT-VAULT-B07-20261228-1456-29978r.json
+
+## 2026-12-28T14:56:55Z | S8-FILES-2024 | OTHER | GATE PASS
+- part files: ERRATA 19
+- merged 19 row(s) into l1/ERRATA.csv · now 1301
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B07-20261228-1456-29997r.json
