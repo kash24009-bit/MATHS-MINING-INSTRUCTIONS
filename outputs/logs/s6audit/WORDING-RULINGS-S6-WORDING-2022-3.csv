@@ -1,0 +1,69 @@
+chapter,n,code,cell,verdict,reason
+10,2,MA-10-040,name+asks_you_to+skeleton+traps,refuse,"Falls with the second ruling (10 n 1 refused): 040 and 080 stay two codes, so the present cells of 040 are true for its one row."
+10,own,MA-10-040,note,amend,"Says in a few words what keeps it apart from 080, as the second ruling settled."
+10,own,MA-10-080,note,amend,"Says in a few words what keeps it apart from 040, as the second ruling settled."
+10,own,MA-10-080,traps,amend,The scheme line of 2023-6541-Q24 carries a (sic): p = 1/4 comes in by squaring; the present cell reads as if both values were right.
+10,3,MA-10-001,name+asks_you_to+skeleton+traps,amend,"Present cells false for the four rows; as proposed, but the unit vector is a step of the scaled rows too, not only ""when asked"", and shares one line with the scaling in two of them."
+10,4,MA-10-002,asks_you_to+skeleton,accept,"One row is given the ratio and pays 1 for a ratio of lengths, one solves a vector relation with no section formula; true for all five origins."
+10,5,MA-10-003,asks_you_to+skeleton,accept,"One row asks all three angles of a triangle, one forms a vector first, one has a zero dot product and no inverse cosine; true for all four origins."
+10,6,MA-10-004,skeleton,accept,One row finds a side by the triangle law and one pays 1 for the whole; true for all eight origins.
+10,7,MA-10-005,skeleton+traps,accept,"The cross product alone carries the whole 2 marks in 2024-65B-Q37B-iii, and the slip of 2024C-65S3-Q30 is printed; true for all origins."
+10,8,MA-10-032,asks_you_to+skeleton,accept,2024-65B-Q37-i asks the direction ratios of one vector and pays 1; true for both origins.
+10,9,MA-10-053,skeleton,accept,"One of the two origins carries 3 marks, where the 2-mark split would plan the answer a whole mark short."
+10,10,MA-10-006,asks_you_to+skeleton,accept,2023-6523-Q21 finds only the two equal sides and makes no check that a triangle forms; true for both origins.
+10,11,MA-10-009,name+asks_you_to,accept,"2026C-65B7-Q09 asks the three direction cosines, no angle; true for both origins."
+10,12,MA-10-011,asks_you_to,accept,2025-65B-Q15 asks how many such unit vectors there are; true for all five origins.
+10,13,MA-10-014,name+asks_you_to,accept,Two of the three rows state no magnitude and ask direction cosines or one component; true for all three origins.
+10,14,MA-10-020,name+asks_you_to,accept,"2023-6551-Q13 asks the condition itself, nothing unknown; true for all six origins."
+10,15,MA-10-023,name+asks_you_to,accept,2023-6543-Q16 asks the ratio and no other coordinate; true for both origins.
+10,16,MA-10-024,name+asks_you_to,accept,2024-6511-Q15 gives both end points and asks the vector; true for both origins.
+10,17,MA-10-028,name+asks_you_to,accept,"2023-6531-Q12 asks the vector, not its length; true for both origins."
+10,18,MA-10-036,name+asks_you_to,accept,"2024-65B-Q13 asks a sum of dot products, no magnitude; true for all four origins."
+10,19,MA-10-041,asks_you_to,accept,"One row asks the angle from a zero projection, one the ratio of two projections; true for all ten origins."
+10,20,MA-10-043,name+asks_you_to,accept,"2023-6541-Q13 asks the angles for a dot product that is not negative, no unknown; true for both origins."
+10,21,MA-10-054,asks_you_to,accept,One row is given the sine and one asks it; true for all nine origins.
+10,22,MA-10-077,asks_you_to+name,amend,"Present cells false for 2023C-65C1-Q16 (a sum of diagonals); the proposed sentence reads as if the side of the triangle row were a side of a parallelogram, and the name has the same fault as the cell."
+10,23,MA-10-051,traps,accept,The slip is printed in the only row of the code.
+10,24,MA-10-056,skeleton,accept,"In two of the three rows the angle, or its sine, has no mark of its own; true for all three origins."
+11,6,MA-11-005,name+asks_you_to+skeleton,amend,"Second ruling 11 n 1 accepted; present cells false for the two rows. ""Shortest distance test"" kept, as the scalar triple product is a topic marked VERIFY-DEL; the lines written first in vector or standard form, or their direction ratios, carry up to 2 marks in three rows (2026-6531-Q35A, 2025-6563-Q35, T2-2022-6531-Q10) and are added."
+11,7,MA-11-004,skeleton+asks_you_to,amend,"Second ruling 11 n 1 accepted, so the 3 marks leave the cell. As proposed, but the scalar product also has 1 mark in SQP2627-041-Q36A-iii and 1/2 with no word on skew lines in three rows, and 2023-6541-Q35A pays all 5 marks inside the distance; that row asks that the lines do not meet, not that they are skew."
+11,8,MA-11-006,skeleton,amend,"Second ruling 11 n 2 accepted, so the last clause goes; the rest gives the split of the 3-mark sample question only, while thirteen of the 15 origins left carry other splits, up to 1 or 2 marks a line."
+11,own,MA-11-006,asks_you_to,amend,"Six origins ask the foot alone, so ""then the length ... or the equation"" is not true of them."
+11,9,MA-11-011,name+asks_you_to+skeleton,amend,"Second ruling 11 n 2 accepted; name and sentence as proposed. In the skeleton showing the lines parallel carries 2 marks in 2025C-65BS-Q35A and 2026-6513-Q32, and the distance 2 in 2025C-65S1-Q35A and 2024-6541-Q35A."
+11,10,MA-11-003,asks_you_to+name,amend,"Present cells false for 2023-6531-Q22 (angle given, relation found); the name has the same fault, so ""or use"" is added."
+11,own,MA-11-003,skeleton,amend,"The cell gives the part-question of the sample paper only (1/2 + 1); nine of the other ten origins carry 2 marks and one 5, and 2023-6531-Q22 squares the formula."
+11,11,MA-11-013,name+asks_you_to,accept,Four rows ask direction ratios and one the angle with an axis; true for all nine origins.
+11,12,MA-11-015,asks_you_to+name,amend,"11 n 5 (split) was refused, so 2024-6531-Q09 stays: it asks the relation between the angles that is not true. 2023-6551-Q15 has no unknown, so the name is widened too."
+11,13,MA-11-019,skeleton+asks_you_to,amend,"Length line as proposed; the image step carries up to 2 1/2 (2025-6571-Q35B-d1), and 2024-6511-Q35 gives the image and asks the point, so the sentence is false for it."
+11,14,MA-11-021,asks_you_to+skeleton,amend,Sentence as proposed; the skeleton leaves out 2 marks in each of the same two rows (the lines written from their points first; a second meeting point and the direction ratios of the join).
+11,15,MA-11-022,asks_you_to+name,amend,"Present cells false for 2023-6511-Q23B, which checks two lines with nothing unknown; the name has the same fault."
+11,16,MA-11-023,asks_you_to+name,amend,"Present cells false for 2024-6542-Q14, which asks a vector perpendicular to a line; the name has the same fault."
+11,17,MA-11-026,asks_you_to,accept,"Second ruling 11 n 3 accepted; one row asks the equation, the gained one direction cosines from two axes; true for all three origins."
+11,18,MA-11-028,asks_you_to+skeleton,accept,In 2023-6531-Q35A-d1 the lines meet and no distance is given; true for both origins.
+11,19,MA-11-017,name+asks_you_to,accept,Only two of the twelve origins left are in parametric form; true for all twelve.
+11,own,MA-11-017,traps,amend,"The scheme of 2023-6533-Q04 prints beside its key an equation that is not that of the option, which ""No trap printed"" hides."
+11,20,MA-11-036,asks_you_to,accept,"The reason gives a zero dot product as the condition for parallel lines, which is false (key c); true for the one origin."
+11,21,MA-11-037,asks_you_to,accept,The reason of 2023-65B-Q20 is the point and direction form; true for all three origins.
+11,own,MA-11-037,traps,amend,"The scheme of 2023-65B-Q20 prints two keys, which ""No trap printed"" alone hides."
+12,4,MA-12-002,skeleton,accept,"The present cell is the split of the sample paper only, and in three rows the optimum is at every point of a segment; true for all origins."
+12,5,MA-12-003,skeleton,accept,"Second ruling 12 n 1 accepted, so the two case rows count too; true for all seven origins."
+12,6,MA-12-004,skeleton,accept,"Five of the eleven origins pay other marks, two end at a whole segment and one makes no test; true for all eleven."
+12,7,MA-12-005,skeleton,amend,"12 n 2 (split) was refused, so the line on the equations is added; 2025-6543-Q31 gives it no mark of its own and pays 2 for the constraints and 1 for the axes. True for all four origins."
+12,8,MA-12-008,skeleton,accept,Three of the five origins split the marks otherwise; true for all five.
+12,9,MA-12-010,name,accept,"2025-6511-Q16 asks whether a bounded region gives a maximum, a minimum or both; true for all four origins."
+12,10,MA-12-012,asks_you_to,accept,The reason of 2024-6541-Q20 is another fact on corner points and does not explain the claim; true for both origins.
+12,11,MA-12-017,asks_you_to,accept,In two of the three rows the options hold the trivial constraints too; true for all three origins.
+12,12,MA-12-018,asks_you_to+traps,amend,Three rows ask the maximum less the minimum and one scheme prints a note in place of a key; checked against the eight origins left after the split; the trap in the form of the other notes.
+13,2,MA-13-031,name+asks_you_to+skeleton,refuse,"Falls with the second ruling (13 n 1 refused): the four rows stay on 006, so ""repeated trials"" is true for every row of 031."
+13,3,MA-13-006,name+asks_you_to+skeleton,refuse,"Falls with the second ruling (13 n 1 refused): rows with and without the mean stay together, so ""where asked"" is needed."
+13,5,MA-13-014,name+asks_you_to+skeleton,accept,"Second ruling 13 n 4 accepted, so the two 2-mark ticket rows count too; true for all nine origins."
+13,7,MA-13-013,asks_you_to+skeleton+traps,amend,"Two rows add two conditional probabilities, one at 2 marks; second ruling 13 n 6 accepted, so the note on 2025-6541-Q36-i (Q-054, open) is added, worded as a note since the point is not settled."
+13,9,MA-13-011,name+skeleton,accept,Second ruling 13 n 8 accepted: the gained row is given no probabilities and pays 1 for each of the two; true for all seven origins.
+13,11,MA-13-015,name+asks_you_to+skeleton,accept,"2023-6511-Q36B-iii adds regions of a Venn diagram, no addition rule; true for all four origins."
+13,12,MA-13-018,name+asks_you_to+skeleton,accept,"Five rows are one product, no sum of cases and no one-minus; true for all origins."
+13,13,MA-13-001,skeleton,accept,"The present cell gives the 3-mark split only and six of the nine origins left carry 2 marks; 13 n 8 was accepted, so the ""if refused"" clause is not needed."
+13,own,MA-13-001,traps,amend,"The scheme line of 2023C-65C1-Q36B-iii carries a (sic): it counts the ages, not the students, and its value 2/3 is wrong."
+13,14,MA-13-035,skeleton,accept,Two rows pay 1 + 1 and two pay one line; true for all seven origins.
+13,15,MA-13-005,skeleton,accept,"Three rows ask all causes but one, one of them with no Bayes line; the added clause is true for them and the rest of the cell stands."
+13,own,MA-13-021,name+asks_you_to,amend,"Lost 2025-6571-Q17, the only row with one complement; in all four origins left both events are complements."
+13,own,MA-13-021,traps,amend,"The scheme of 2023-6532-Q10 prints no key and gives the mark for every attempt, which ""No trap printed"" alone hides."
