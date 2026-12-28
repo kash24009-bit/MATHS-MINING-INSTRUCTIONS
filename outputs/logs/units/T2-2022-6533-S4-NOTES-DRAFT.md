@@ -1,0 +1,6 @@
+## notes
+- T2-2022-6533 (65/3/3, sibling of 65/3/1 and 65/3/2): 14 questions, 40 marks, 20 rows: 16 shuffles of T2-2022-6531 rows and 4 new rows (T2-2022-6533-Q03, -Q07, -Q10, -Q13); nothing repeats the five new rows of T2-2022-6532; OR in Q6, Q8, Q9, Q12, the alternatives without printed letters, marks printed once per question, beside the first, as in 65/3/1. No text layer.
+- What set 3 changes: dy/dx = (3e^(2x) + 3e^(4x))/(e^x + e^(-x)) (T2-2022-6533-Q03) for e^(dy/dx) = x^2 (T2-2022-6531-Q02), int_(-pi/2)^(pi/2) (sin |x| + cos |x|) dx (T2-2022-6533-Q10) for T2-2022-6531-Q07, the shortest distance between two skew lines (T2-2022-6533-Q07, T-11-04 IN) for the coplanar lines of T2-2022-6531-Q10 (DELETED), and the parabola y^2 = x between x = 1/4 and x = 1 (T2-2022-6533-Q13) for the parabola and line (T2-2022-6531-Q11). The case Q14 and its photograph are the same; the deleted topics are the origin's (T2-2022-6533-Q01, -Q04, -Q11).
+- The same content in other papers: T2-2022-6533-Q10 is the integrand of 2026-6521-Q27B with the lower limit -pi/2 for -pi/6; -Q07 has one line of 2024-65B-Q35A and the direction 7, -6, 1 for 2, -6, 1 in the other; -Q13 has the form of T2-2022C-6561-Q07B with other limits.
+
+## qqueue
