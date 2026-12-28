@@ -1,0 +1,6 @@
+## notes
+- T2-2022-6543 (65/4/3, sibling of 65/4/1 and 65/4/2): 14 questions, 40 marks, 20 rows: 16 shuffles of T2-2022-6541 rows and 4 new rows (T2-2022-6543-Q03, -Q07, -Q08, -Q11); nothing repeats the four new rows of T2-2022-6542; OR in Q1, Q9, Q10, Q13, a mark printed beside each side; Q4 prints (a) and (b) with no choice and one 2 for both, as Q2 in 65/4/1. 7 pages, with a text layer that drops the same signs as 65/4/1, and lambda.
+- What set 3 changes: three friends in a photograph (T2-2022-6543-Q03, T-13-01) for three balls from one bag (T2-2022-6541-Q01), the slope m from the area 32/3 between y = mx and x^2 = y (T2-2022-6543-Q07) for the region x^2 <= y <= x + 2 (T2-2022-6541-Q07), lambda from the projection of vec(c) + lambda vec(b) on vec(a) (T2-2022-6543-Q08) for the equally inclined vector (T2-2022-6541-Q09), and int_(-3)^3 x^4/(1 + e^x) dx (T2-2022-6543-Q11) for T2-2022-6541-Q13. The case Q14 and its figure are the same; the deleted topics are the origin's (T2-2022-6543-Q04-a, -Q04-b, -Q05, -Q12).
+- The same content in other papers: T2-2022-6543-Q11 is 2023-6541-Q27B with x^4, e^x and 3 for x^2, 5^x and 2, 4 marks for 3; -Q03 has the set-up of 2026-6521-Q31B, and does not print that the order is random; -Q07 has the form of T2-2022-6521-Q13B, with the slope of the line unknown.
+
+## qqueue
