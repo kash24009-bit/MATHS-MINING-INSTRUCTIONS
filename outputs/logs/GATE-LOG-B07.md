@@ -574,3 +574,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-28T11:42:43Z | checkpoint | S6 S6-CH13-2022 proof and pairs
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B07-20261228-1142-29679r.json
+
+## 2026-12-28T11:46:13Z | TR-T2-2022C-65B6 | OTHER | GATE PASS
+- part files: STEP-AWARDS 62
+- merged 62 row(s) into l1/STEP-AWARDS.csv · now 6300
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B07-20261228-1146-29741r.json
