@@ -1,0 +1,116 @@
+code,shape,given,asked,twist,instance_ids
+MA-13-001,Three people standing in a line,Three people in a random line; one position given,The probability of another person's position,straight,2026-6521-Q31B T2-2022-6543-Q03
+MA-13-001,"Die, events printed as sets",A die; events A and C printed as sets,P(A|C) and P(C|A),straight,2026-6551-Q31A-i
+MA-13-001,"Intersection and union, given C","A die; events A, B and C printed as sets",P(A n B | C) and P(A U B | C),extra-step,2026-6551-Q31A-ii
+MA-13-001,"Pair of dice, sum known","Two dice; the sum is 7, or is even",The probability that a named number is on at least one die,straight,T2-2022-6521-Q04 T2-2022-6531-Q06A
+MA-13-001,"Three coins, at least one head",Three coins; at least one head has come up,The probability of three heads,straight,T2-2022-65B5-Q05
+MA-13-001,"One pick, value above a bound",A case: ten cards or ten ages; the one picked is above a bound,"The probability that it is even, or prime",straight,2023-65B-Q38-ii 2023C-65C1-Q36B-iii
+MA-13-002,Both draws of the same named kind,A bag or numbered cards; two drawn without replacement,The probability that both are of one named kind,straight,2026C-6571-Q25A 2025C-65BS-Q31A-i T2-2022C-6561-Q03
+MA-13-002,Two colours in a fixed order,3 black and 7 red balls; two drawn without replacement,"P(first black, second red)",straight,2025C-65BS-Q31A-ii
+MA-13-002,"Both cards alike, two cases added",A pack of 52; two cards drawn without replacement,"P(both of the same colour), red or black",extra-step,T2-2022C-65B6-Q03
+MA-13-003,Two simple events of one experiment,"One card drawn, or a coin and a die tossed; two events",Whether the two events are independent,straight,2024-65B-Q31A 2023-6523-Q31B
+MA-13-003,Two cards with replacement,"Cards 1 to 6, two drawn with replacement; events on sum and first card","P(A and B), and whether A and B are independent",straight,2026-6551-Q31B
+MA-13-003,"Three coins, two pairs of events","Three coins; events A, B and C in words","Which pair, (A, C) or (B, C), is independent",straight,2026C-65B7-Q35B
+MA-13-004,Three or four sources with percentages,Chances of three or four sources; the event's chance in each,The probability of the event,straight,SQP2627-041-Q35-i 2026-6551-Q37-ii 2025-6511-Q38-i 2025-6521-Q37A-i 2025-6561-Q38-i 2024-6511-Q37-i
+MA-13-004,Two groups with their chances,The chances of two groups; the event's chance in each,The probability of the event,straight,2025-6511-Q30B 2025-6541-Q36-ii 2025C-65S1-Q38-i 2024-6521-Q38A-iii 2024-6551-Q38A-iii 2023-6541-Q37-ii T2-2022-65B5-Q14-a T2-2022C-65B6-Q14-a
+MA-13-004,Groups given by numbers or ratio,Three groups by numbers or a ratio; the event's chance in each,The probability of the event,straight,2025-6551-Q38-i 2025-6571-Q38-i 2025-65B-Q37-i 2023C-65BC-Q38-i T2-2022-6531-Q14-a
+MA-13-004,Bag or box chosen first,Contents of two or three bags; how one is chosen,The probability of drawing red,straight,2026-6511-Q31A 2026-6541-Q38-i T2-2022-6542-Q06
+MA-13-004,"One ball transferred, then one drawn",Contents of two bags; one ball moved from first to second,The probability of a colour drawn from the second bag,straight,2026-65B-Q38A-iii 2026-65B-Q38B-iii 2025-6563-Q31 T2-2022C-6561-Q04
+MA-13-004,"Two balls transferred, then one drawn",Contents of two bags; two balls moved from first to second,The probability of red from the second bag,combined,2024-6552-Q31
+MA-13-004,"Team by chance, then two students",Chances of two competitions; girls and boys in each one's team,"P(one girl and one boy), when two are chosen",combined,2026-6541-Q31
+MA-13-004,Opposite of the printed event,Shares of three car makers; the electric percentage of each,The probability of a petrol car,extra-step,2025-6521-Q37B-i
+MA-13-005,"Three or four sources, one asked",Chances of three or four sources; the event's chance in each; it happened,The probability of one named source,straight,SQP2627-041-Q35-ii 2026-6551-Q37B-iii 2025-6511-Q38-ii 2025-6521-Q37-ii 2025-6561-Q38-ii 2024-6511-Q37-ii 2023-6521-Q37A-iii T2-2022-6552-Q13
+MA-13-005,"Two groups, one asked",The chances of two groups; the event's chance in each; it happened,The probability of one of the two groups,straight,2026-6531-Q37A-iii 2025-6541-Q36A-iii 2025-6541-Q36B-iii 2025C-65S1-Q38-ii 2024-6521-Q38B-iii 2024-6551-Q38B-iii 2024C-65S1-Q31 2023-6541-Q37A-iii 2023-6541-Q37B-iii T2-2022-65B5-Q14-b T2-2022C-65B6-Q14-b
+MA-13-005,Groups given by numbers or ratio,Groups by numbers or a ratio; the event's chance in each; it happened,The probability of one named group,straight,2026-6521-Q36A-iii 2025-6551-Q38-ii 2024-6531-Q31 2023C-65BC-Q38-ii T2-2022-6531-Q14-b
+MA-13-005,Opposite of the printed event happened,Groups; an event's chance in each; the event did not happen,The probability of one named group,extra-step,2026-6521-Q36B-iii 2026-6531-Q37B-iii 2026-6551-Q37A-iii 2026C-6571-Q38-i 2025-6571-Q38-ii T2-2022-6551-Q11
+MA-13-005,"Two sources together, or not one",Three sources; the event's chance in each; it happened,"P(either of two sources), or P(not a named one)",extra-step,2026C-6571-Q38-ii 2025-6521-Q37-iii 2025-65B-Q37-ii
+MA-13-005,Which box it came from,Contents of two or three boxes; how one is chosen; the colour drawn,The probability of one named box,straight,2026-6541-Q38-ii 2023C-65C1-Q28A T2-2022-6553-Q13
+MA-13-005,Fair coin and biased coin,A fair coin and one biased 1 : 3; one tossed shows head,The probability that it is the biased coin,straight,2023-6531-Q31B
+MA-13-005,Knows the answer or guesses,"P(knows), P(guesses), P(correct | guesses); the answer is correct",The probability that the student knows it,straight,2023-6551-Q35A
+MA-13-005,Someone who sometimes lies reports,"How often a person speaks truth; the report: two heads, or a doublet",The probability that it really occurred,straight,2023-65B-Q31A T2-2022-6512-Q12
+MA-13-005,"Lost card, one card drawn",One card of 52 lost; one drawn from the rest is a king,The probability that the lost card is a king,straight,2024-6541-Q31A
+MA-13-005,"Lost card, two cards drawn","One card of 52 lost; two drawn are both spades, or both aces",The probability that the lost card is of that kind,combined,2026C-65B7-Q35A T2-2022-6511-Q12
+MA-13-006,"Count with replacement, distribution and mean",Marbles or bulbs; two drawn one by one with replacement,"The distribution of the count, and its mean",straight,2024-6553-Q31 2023-6541-Q31
+MA-13-006,Only the mean of a count,A die thrown or a coin tossed twice; the die once biased,"Only the mean of the count of sixes, 2s or tails",straight,2025-6521-Q30A 2023-6542-Q27 2023C-65BC-Q31B
+MA-13-006,Count in draws without replacement,How many of each kind; two drawn without replacement,"The distribution of the count, once its mean too",straight,2023-65B-Q31B 2023C-65C1-Q28B T2-2022-6511-Q05 T2-2022-65B5-Q06
+MA-13-006,Biased by a ratio in words,A die or coin; one result two or three times as likely,"The distribution of a count, and its mean",extra-step,2025-6562-Q31 2024-6541-Q31B
+MA-13-006,Difference on two dice,A pair of dice; X is the absolute difference,The distribution of X,straight,2024-6521-Q30 2023-6531-Q31A
+MA-13-006,Greater of two numbers,First six even natural numbers; two selected without replacement,The distribution of the greater one,straight,2023-6523-Q31A
+MA-13-006,Heads minus tails,A coin tossed twice; X is heads minus tails,"The distribution of X, and its mean",straight,2025-6541-Q29B
+MA-13-006,"One pick, X is its value","Blocks, tickets or ages; how many carry each value; one picked","The mean of the value, twice with its distribution",straight,2025-6571-Q25A 2023-6551-Q35B 2023C-65C1-Q36A-iii
+MA-13-008,"Pair of dice, sum known",Two throws of a die; what the sum is,The probability that one of the numbers is 4,straight,SQP2627-041-Q17 2023-6521-Q12
+MA-13-008,Children of a family,Two or three children; one fact about boys or girls,The probability of a named boy-girl result,straight,2026-65B-Q18 2023C-65C1-Q05
+MA-13-008,"Die, events printed as sets",A die; events E and F printed as sets,P(E|F),straight,2023C-65C3-Q06
+MA-13-009,"Same chance, three days running",The chance of rain on a day; days independent,The probability of rain on three days in a row,straight,SQP2627-041-Q16
+MA-13-009,Two experiments done together,Two dice; or a die or coin with a card,The probability that both named results come,straight,2026-65B-Q17 2026C-65B7-Q17 2025-6571-Q18
+MA-13-011,"Coin first, then coin or die","A coin; head: toss again, tail: throw a die; at least one tail",The probability that the die shows more than 3,straight,2025-6542-Q29A
+MA-13-011,"Survey, both and one given",A survey: percentages of two groups and of both,P(bicycle | public transport),straight,2025-6543-Q29B-ii
+MA-13-011,"One conditional given, the other asked","P(A), P(B) and P(A|B), in symbols or a story",P(B|A),straight,2025-6551-Q31A-ii T2-2022-6511-Q04
+MA-13-011,"Independent events, given a complement",Three independent selections with their chances,P(one selected | another not selected),combined,2024-6541-Q38-ii
+MA-13-011,Venn diagram of three events,A Venn diagram with the probability of each region,P(C|B),data-form,2023-6511-Q36A-iii
+MA-13-011,Table of a biased die,A table of the six faces' probabilities; an even face turned up,The probability that it is 2 or 4,data-form,T2-2022C-6561-Q14-b
+MA-13-013,One minus the printed chance,A case that prints the event's chance in each group,The opposite chance in one named group,straight,2026-6521-Q36-ii 2026-6531-Q37-ii 2026-6551-Q37-i 2025-6541-Q36-i 2023-6521-Q37-ii
+MA-13-013,Read straight from the case,A case that prints the event's chance in each group,"The chance in one named group, or in each group",straight,2024-6551-Q38-ii 2023-6521-Q37-i
+MA-13-013,Two conditionals added,A crash case: survival chances after a crash and with no crash,P(A|E_1) + P(A|E_2),extra-step,2024-6521-Q38-ii
+MA-13-013,Two groups taken as one condition,Chances of a left-handed child for four equally likely parent pairs,P(left-handed child | exactly one parent left-handed),extra-step,2023-6521-Q37B-iii
+MA-13-014,The other group by subtraction,"The share, chance or count of one of two groups","The probability of the other group, once of both",straight,2026-6521-Q36-i 2026-6531-Q37-i 2024-6521-Q38-i 2024-6551-Q38-i 2023-6541-Q37-i
+MA-13-014,"Prizes on 1,00,000 tickets","How many prizes of each amount; 1,00,000 tickets, one bought","P(at least Rs 2,00,000), or P(no prize)",straight,2026-6511-Q37A-ii 2026-6511-Q37B-ii
+MA-13-014,Count the items that fit,"Ten numbered cards, or ten students' ages; one picked","The probability of a number above 4, or a composite age",straight,2023-65B-Q38-i 2023C-65C1-Q36-i
+MA-13-015,Only one of the two,A survey: percentages of two groups and of both,P(only public transport),straight,2025-6543-Q29B-i
+MA-13-015,Neither of the two,A survey: percentages of two groups and of both,P(neither of the two),straight,2025-6543-Q29B-iii
+MA-13-015,"Either one, from village counts","Total, workers outside, women; percentage of women who work outside",P(a woman or a person working outside),straight,2025-6571-Q25B
+MA-13-015,A or B but not C,A Venn diagram with the probability of each region,P(A or B but not C),data-form,2023-6511-Q36B-iii
+MA-13-018,At least one of them,"Chances of independent tries, or a fair coin's three tosses",The probability of at least one success,straight,2025C-65BS-Q38-ii 2024-6541-Q38-i T2-2022-6521-Q05 T2-2022-6521-Q14-b T2-2022-6531-Q06B
+MA-13-018,Exactly one of them,Chances of two or three independent events,The probability that exactly one happens,straight,2026-6511-Q37-iii 2026-6531-Q31-i 2025-6561-Q31-ii 2024-6541-Q38A-iii 2024-65B-Q38A-iii T2-2022-6541-Q14-a
+MA-13-018,Exactly two of three,Chances of three independent events,The probability that exactly two happen,straight,2025C-65BS-Q38-i 2024-6541-Q38B-iii 2024-65B-Q38B-iii
+MA-13-018,All of them,Chances of two or three independent events,The probability that all happen,straight,2025-6561-Q31-i 2024-65B-Q38-ii T2-2022-6541-Q14-b
+MA-13-018,None of the three,Chances of three independent events,The probability that none happens,straight,2024-65B-Q38-i
+MA-13-018,At most one or two,Chances of three or four independent events,"P(at most one of four), or P(at most two of three)",straight,2026-6531-Q31-ii 2025C-65S1-Q31A
+MA-13-018,One ball from each bag,Contents of two bags; one ball drawn from each,"P(both red), P(one of each colour), or P(both the same colour)",straight,2026-65B-Q38-i 2026-65B-Q38-ii T2-2022-6551-Q06B
+MA-13-018,Hit three times as likely,P(hit) is three times P(miss); two shots fired,"P(target is hit), or P(at least one shot misses)",extra-step,2026-6521-Q31A-i 2026-6521-Q31A-ii
+MA-13-020,"Two dice, events by a rule","Two dice; A: x + y = 9, B: x not 3",Whether A and B are independent or mutually exclusive,straight,2025-6521-Q30B
+MA-13-020,"Union of complements given, independence asked","P(A), P(B) and P(not A or not B)",Whether A and B are independent,straight,2023C-65BC-Q31A-ii T2-2022-6551-Q06A
+MA-13-020,"Union of complements given, exclusiveness asked","P(A), P(B) and P(not A or not B)",Whether A and B are mutually exclusive,straight,2023C-65BC-Q31A-i
+MA-13-021,"The formula itself, in letters","Two events in letters, no numbers",The expression equal to P(A'|B'),straight,2026-6521-Q18 2025-6521-Q07
+MA-13-021,"Numbers given, value asked",P of each event or of each complement; P(A n B),The value of P(A'|B'),straight,2025-6513-Q07 2023-6532-Q10
+MA-13-022,Union from one conditional,"P(A), P(B) and one conditional probability",P(A U B),straight,2026-6551-Q18 2026C-6573-Q18 2026C-65B7-Q18 2023-6542-Q16
+MA-13-022,"Union given, find P(A)","P(B), P(A|B) and P(A U B)",P(A),reversed,2026C-6572-Q18 2025-6573-Q17
+MA-13-022,"Union given, find a conditional","P(A), P(B) and P(A U B)","P(B|A), or P(A|B) + P(B|A)",reversed,2025C-65BS-Q18 2024-6531-Q11
+MA-13-022,Neither event asked,"P(A), P(B) and P(A|B)",P(A' n B'),extra-step,2025-6572-Q17
+MA-13-023,The two conditionals are equal,P(A|B) = P(B|A),What follows about A and B,straight,2026-65B-Q16 2024-6551-Q18
+MA-13-023,"A and A' equal, given B",P(A|B) = P(A'|B),The true statement,straight,2024-6511-Q11
+MA-13-023,One conditional twice the other,P(A|B) = 2 P(B|A) and P(A) + P(B),The value of P(B),condition-changed,2023-6522-Q08
+MA-13-025,"Die, formula printed with the union",A die result; a reason that prints P(A U B)/P(B),Judge the claim and the formula,straight,2026-6511-Q19
+MA-13-025,"Two coins, formula printed right",A two-coin result; a reason that prints P(E n F)/P(E),Judge the claim and the formula,straight,2023-6551-Q19
+MA-13-026,"Separate chances, at least one","Chances of A, B and C, each different",The probability of at least one,straight,2026-6542-Q18 2026-6543-Q18 2025-6562-Q18 2024-65B-Q18
+MA-13-026,"Same trial repeated, at least one",A marble or pen put back three times; or coins tossed,"The probability of at least one red, or one head",straight,2026-6541-Q18 2026C-65B7-Q16 2025-6561-Q18 2023-6551-Q18
+MA-13-026,None of the two,The chances of two selections,The probability that none is selected,straight,2025-65B-Q18
+MA-13-026,Meeting held only if all come,The chance that each of three members is absent,The probability that the meeting is cancelled,disguised,2025-6563-Q18
+MA-13-027,Other probability asked,A and B independent; P(A) and P(A U B),P(B),straight,2026C-6571-Q18
+MA-13-027,Difference of the two conditionals,E and F independent; P(E) and P(E U F),P(E|F) - P(F|E),combined,2026-6531-Q18 2023-6543-Q17
+MA-13-028,Choose among four statements,Four statements on independent events,"The false one, or the condition for independence",straight,2026C-6571-Q17 2023-65B-Q18
+MA-13-028,Conditional with one complement,Two independent events; P(A) and P(B),"A conditional with one complement, P(A|B') or P(B'|A)",straight,2025-6511-Q07 2023-6552-Q18
+MA-13-028,"Product given, probability asked","X, Y independent; P(X) and P(X n Y')",P(Y),reversed,2023-6533-Q05
+MA-13-030,Conditional equal to the unconditional,A: P(A|B) = P(A); R: the product rule,"Judge both, for independent events",straight,2026-65B-Q20
+MA-13-030,Zero intersection called independent,"A: P(A n B) = 0 makes A, B independent; R: the meaning",Judge both,straight,2025-6541-Q19
+MA-13-030,"Product with one complement, numbers","A: P(A and not B) = 0.12 from 0.3, 0.6; R: the product rule","Judge both, for independent events",straight,2023C-65BC-Q20
+MA-13-031,Draws put back each time,"Contents of a bag, box or pack; two or three draws, with replacement",The distribution of the count of one kind,straight,2025-6551-Q31B-i 2025C-65BS-Q31B 2023-6521-Q30A-d1 T2-2022-6531-Q05 T2-2022C-65B6-Q04
+MA-13-031,Doublets in three throws,A pair of dice thrown three times,The distribution of the number of doublets,straight,2025-65B-Q31A 2024-65B-Q31B
+MA-13-031,Two equally likely results,"Three children, or two tosses of a fair coin","The distribution of the number of boys, or tails",straight,2025-6541-Q29A T2-2022-6521-Q14-a
+MA-13-032,Table in one unknown,"A table with probabilities in p or k, found in an earlier part",The mean of X,straight,2025-6511-Q30A-ii 2025-6543-Q29A-iii 2023-6511-Q30A-iii 2023-6531-Q36B-iii
+MA-13-032,Probabilities given by a rule,"P(X = x) = kx^2 or 2kx, by the value of x",The mean number of hours,straight,2024-6531-Q36A-iii
+MA-13-032,Count found in the same question,Two or three draws with replacement; the distribution made first,The mean of the count,straight,2025-6551-Q31B-ii 2023-6521-Q30A-d2
+MA-13-033,Every entry in the letter,A table with every probability a multiple of one letter,The value of the letter,straight,2025-6511-Q30A-i 2025-6543-Q29A-i 2023-6511-Q30A-i T2-2022-6541-Q02-a
+MA-13-033,Probabilities given by a rule,"P(X = x) = kx^2 or 2kx, by the value of x",The value of k,straight,2024-6531-Q36-ii
+MA-13-033,Numbers and the letter mixed,A table with some numbers and one or two entries in the letter,The value of the letter,straight,2024C-65S1-Q37-i T2-2022C-6561-Q14-a
+MA-13-033,Entries in p and p^2,A table with entries in p and p^2,"The value of p, from a quadratic",straight,2023-6531-Q36-i
+MA-13-035,Above or from a value,A distribution as a table,P(X > a) or P(X >= a),straight,2025-6542-Q29B-ii 2025-6543-Q29A-ii 2024C-65S1-Q37-ii 2023-6531-Q36-ii
+MA-13-035,Between two values,"A distribution in k, as a table or a rule",The probability that X lies between two values,straight,2024-6531-Q36B-iii 2023-6511-Q30A-ii
+MA-13-035,X a multiple of 3,A distribution in p for X = 1 to 8,"P(X = 3m), m a natural number",disguised,2023-6531-Q36A-iii
+MA-13-036,Amounts or ages in a case,"A case: the prizes of a jackpot, or ten students' ages",Every value that X can take,straight,2026-6511-Q37-i 2023C-65C1-Q36-ii
+MA-13-038,The unknown itself,A table with entries in p and one number,The value of p,straight,2025-6522-Q11
+MA-13-038,Probability of one value,A table with entries in k and two numbers,"P(X = 2), which is 2k",extra-step,2024-6541-Q17
+MA-13-048,Probability of both given,"P(A n B), and P(A) or P(A')",P(B|A),straight,2023-6531-Q14 2023-6551-Q17
+MA-13-048,Only A but not B given,P(A) and P(A - B),P(B|A),straight,2023-6523-Q03
+MA-13-048,"One conditional given, the other asked","P(A), P(B) and P(A|B)",P(B|A),straight,2023-6511-Q12
+MA-13-048,Complement of the first event,"P(A), P(B) and P(A n B)",P(A'|B),extra-step,2025-6571-Q17
