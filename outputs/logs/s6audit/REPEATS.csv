@@ -1,0 +1,24 @@
+group,chapter,times,rows,code_sets,same,stem
+1,02,2,2025-6562-Q03 2025-6563-Q03,MA-02-007 | MA-02-007,yes,The graph shown below depicts : [figure]
+2,02,2,2025-6571-Q01 2025-6573-Q01,MA-02-007 | MA-02-007,yes,The given graph illustrates : [figure]
+3,02,3,2026-6541-Q01 2026-6542-Q01 2026-6543-Q01,MA-02-007 | MA-02-007 | MA-02-007,yes,The following graph represents : [figure]
+4,04,2,2023-6551-Q37-II 2023C-65BC-Q36A-iii,MA-04-043 | MA-04-043,yes,(II) Find |A|.
+5,04,2,2026-6541-Q37A-iii 2023-6551-Q37A-III,MA-04-004 | MA-04-004,yes,(iii) (a) Find A^-1.
+6,05,2,2024-6511-Q27A 2024-6551-Q26B,MA-05-033 | MA-05-033,yes,"(a) If sqrt(1 - x^2) + sqrt(1 - y^2) = a (x - y), prove that dy/dx = sqrt((1 - y^2)/(1 - x^2))."
+7,07,2,2023-6533-Q28 2023-65B-Q27B,MA-07-029 | MA-07-029,yes,Evaluate : int_0^(pi/4) log (1 + tan x) dx
+8,07,2,2023C-65C3-Q29 2023-65B-Q28,MA-07-023 | MA-07-023,yes,Find : int x/((x^2 + 1) (x - 1)) dx
+9,07,2,2024-6511-Q33B 2023-6551-Q33,MA-07-027 | MA-07-027,yes,(b) Evaluate : int_0^(pi/2) sin 2x tan^-1 (sin x) dx
+10,07,2,2025-6541-Q28 2023-65B-Q27A,MA-07-006 | MA-07-006,yes,Evaluate : int_(pi/2)^pi e^x ((1 - sin x)/(1 - cos x)) dx
+11,07,2,2025-6561-Q32B T2-2022-6522-Q13,MA-07-029 | MA-07-029,yes,(b) Evaluate : int_0^(pi/2) x/(sin x + cos x) dx
+12,07,2,2025-6571-Q32B 2023C-65BC-Q29,MA-07-029 | MA-07-029,yes,(b) Evaluate : int_0^pi (x tan x)/(sec x + tan x) dx
+13,07,2,2025C-65S1-Q27B 2025-6572-Q32B,MA-07-029 | MA-07-029,yes,(b) Evaluate : int_0^pi (x sin x)/(1 + cos^2 x) dx
+14,07,2,2026-6541-Q32A 2025-6572-Q32A,MA-07-023 | MA-07-023,yes,(a) Find : int x/((x - 1)(x^2 + 4)) dx
+15,07,2,2026-65B-Q08 2025-6552-Q11,MA-07-016 | MA-07-016,yes,int (cos 2x)/(sin^2 x cos^2 x) dx is equal to :
+16,07,3,2026-65B-Q27B 2023-6543-Q26 2023C-65BC-Q28A,MA-07-023 | MA-07-023 | MA-07-023,yes,(b) Find : int 2/((1 - x)(1 + x^2)) dx
+17,07,3,2026C-65B7-Q28A 2023-6541-Q28A 2023C-65C2-Q26,MA-07-007 | MA-07-007 | MA-07-007,yes,(a) Find : int e^x/sqrt(5 - 4e^x - e^(2x)) dx
+18,07,3,2026C-65B7-Q28B 2024-6511-Q28A 2023-6513-Q28,MA-07-024 | MA-07-024 | MA-07-024,yes,(b) Find : int x^2/((x^2 + 4)(x^2 + 9)) dx
+19,07,2,2026C-65B7-Q29 2024-6511-Q28B,MA-07-028 | MA-07-028,yes,Evaluate : int_1^3 (|x - 1| + |x - 2| + |x - 3|) dx
+20,09,2,2026-6532-Q27B 2025C-65S2-Q28B,MA-09-011 | MA-09-011,yes,"(b) Find the particular solution of the differential equation dy/dx - 3y cot x = sin 2x, given that y = 2 when x = pi/2."
+21,10,2,2026-6531-Q14 2024-6521-Q08,MA-10-042 | MA-10-042,yes,"For any two vectors vec(a) and vec(b), which of the following statements is always true ?"
+22,13,3,2024-6531-Q36-ii 2024C-65S1-Q37-i 2023-6511-Q30A-i,MA-13-033 | MA-13-033 | MA-13-033,yes,(ii) Find the value of k.
+23,13,2,2025-65B-Q31A 2024-65B-Q31B,MA-13-031 | MA-13-031,yes,(a) Find the probability distribution of the number of doublets in three throws of a pair of dice.

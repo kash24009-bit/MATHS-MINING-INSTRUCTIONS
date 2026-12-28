@@ -118,8 +118,8 @@ def codepairs(cc, year=None):
         o = old.get(k, {})
         rows.append({"code_a": k[0], "code_b": k[1], "row_pairs": len(g.get(k, [])), "ruling": o.get("ruling", ""), "reason": o.get("reason", "")})
         L = [x for x in g.get(k, []) if yr(x)]
-        if L and not o.get("ruling"):
-            md.append(f"## {k[0]} · {k[1]} · {len(g[k])} row pairs")
+        if L and o.get("ruling", "") in ("", "move?", "merge?"):
+            md.append(f"## {k[0]} · {k[1]} · {len(g[k])} row pairs" + (f" · RAISED {o['ruling']}: {o['reason']}" if o.get("ruling") else ""))
             for c in k:
                 md.append(f"- {c} [{reg[c]['status']}] {reg[c]['name']} · skeleton: {reg[c]['skeleton']}")
             for x in sorted(L, key=lambda x: -float(x["overlap"]))[:4]:
