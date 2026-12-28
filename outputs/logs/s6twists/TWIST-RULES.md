@@ -12,3 +12,9 @@ Go down this list and take the FIRST that is true:
 9. **straight**: none of the above: the usual form with other numbers, letters or functions, however long the working is. Several statements to choose among, an MCQ option list or a different function are straight.
 10. **other**: a real change that none of these names; say it in the shape's words.
 A question is judged on its own pattern: what is usual there is straight. Most questions are straight, and that is a finding too.
+
+Clarified after chapters 01 to 06 (28 Dec 2026):
+- The usual form is the pattern's NAME. A clause of the "asks you to" line with "where asked", "or", "and, if asked" names a variation the board has used: it is still labelled (a value at a point where the name only differentiates = extra-step; "show that" where the name finds = proof-asked; the output given where the name finds it = reversed). Only when most of the pattern's questions carry that clause is it usual, and then it is straight.
+- "Which statement is not true / incorrect" among printed statements is straight; find-the-error needs a mistake in given working, or one person's claim to judge as wrong.
+- data-form: the rule, function or matrix must be built from words, a story, a table or a figure. A case that prints the function or the sets in symbols is straight.
+- A second formula of the same chapter inside one marked chain is combined only when it carries its own mark, or, in an MCQ, when the key cannot be reached without a rule the pattern's name does not hold.

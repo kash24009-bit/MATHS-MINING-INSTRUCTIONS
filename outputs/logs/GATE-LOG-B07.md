@@ -648,3 +648,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-28T14:02:14Z | checkpoint | Twist map: chapters 01 to 06
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B07-20261228-1402-29915r.json
+
+## 2026-12-28T14:23:59Z | checkpoint | Twist map: chapters 07 to 10 and 12
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B07-20261228-1423-29915r.json

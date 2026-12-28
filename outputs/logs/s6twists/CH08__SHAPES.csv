@@ -1,0 +1,44 @@
+code,shape,given,asked,twist,instance_ids
+MA-08-001,Curve or line over the x-axis,"A parabola, root curve or y = mx; its x-limits; the x-axis",The area above the x-axis between them,straight,2025-6552-Q32 2024-65B-Q34 2023-6553-Q27 T2-2022-6513-Q13A T2-2022-6533-Q13 T2-2022C-6561-Q07B
+MA-08-001,Curve or line against the y-axis,A parabola or slanting line; one or two horizontal lines; the y-axis,The area between the curve or line and the y-axis,straight,2025-6551-Q32 2024C-65S1-Q33B 2023-6551-Q23
+MA-08-001,Upright parabola cut by a horizontal line,y = x^2 and the line y = 2; no axis named,The area of both halves together,straight,2026C-6571-Q33A
+MA-08-001,Parabola and its latus rectum,"y^2 = 4ax and ""its latus rectum""; x = a is not printed","The area closed by the two, in terms of a",straight,2023-6541-Q33
+MA-08-001,Sideways parabola between two vertical lines,"y^2 = 4x, ordinates x = 1 and x = 4; no axis named",The area of both halves together,straight,T2-2022C-65B6-Q12B
+MA-08-001,"Two areas, find their ratio","y^2 = 4x; one region to x = 1, one to x = 4",The ratio of the two areas,extra-step,2024-6521-Q35
+MA-08-001,"Triangular park, only the corners given",A case and figure with the corners of a triangle; no line equation printed,"The area of one part, by integration",data-form,2026-6531-Q38A-iii 2026-6531-Q38B-iii
+MA-08-002,Whole circle or ellipse in a case,A case with one curve inside another; the equation of the one needed,The whole area inside that circle or ellipse,straight,2026-6511-Q38A-iii 2026-6511-Q38B-iii 2026-6521-Q37A-iii
+MA-08-002,Whole ellipse from its equation,"The equation of an ellipse, mostly not in standard form",The whole area inside it,straight,2026-6551-Q34 2026-6552-Q34 2024-6551-Q33 2023C-65BC-Q33
+MA-08-002,Half an ellipse on the x-axis,x^2/9 + y^2/4 = 1 and the x-axis,The area of the half between them,straight,2025-6541-Q24
+MA-08-002,Minor segment cut by a line,"A circle and a vertical line, x = half the radius",The area of the minor segment,straight,2026-6553-Q34 2023-6552-Q29
+MA-08-002,"Middle strip, above and below the axis",A circle or ellipse and the lines x = -k and x = k,"The area between the two lines, both halves",straight,2026C-6571-Q33B 2026C-65B7-Q34 2025-6563-Q33 2025C-65BS-Q34 2024-6511-Q34 2024-6531-Q34
+MA-08-002,Strip of the upper half only,"A semicircle or ellipse, two lines x = number, and the x-axis",The area above the x-axis between the lines,straight,2024-6533-Q35 2024-6541-Q32B 2024C-65S1-Q33A
+MA-08-002,Strip from the centre to x = 2,An ellipse and the ordinates x = 0 and x = 2,"The area between them, both halves",straight,T2-2022-65B5-Q12A T2-2022C-65B6-Q12A
+MA-08-004,"Circle or ellipse and chord, as inequalities","A set {(x, y)}: inside a circle, semicircle or ellipse, beyond a line",The area of the region the set describes,straight,SQP2627-041-Q34A 2023-6512-Q33 T2-2022-6511-Q11A T2-2022C-6561-Q07A
+MA-08-004,"Circle or ellipse and chord, smaller region",The equations of a circle or ellipse and of a line cutting it,The area of the smaller region,straight,2023-6523-Q35 T2-2022-6521-Q13A
+MA-08-004,"Arc, slanting line and the y-axis","y = sqrt(4 - x^2), y = sqrt(3) x and the y-axis, first quadrant",The area of the region they close,straight,2023-6521-Q34
+MA-08-004,"Parabola and line, both equations given",The equations of a parabola and of a line cutting it twice,The area between them,straight,SQP2627-041-Q34B T2-2022-6531-Q11
+MA-08-004,"Parabola and line, as inequalities","A set {(x, y)}: a parabola on one side, a line on the other",The area of the region the set describes,straight,2023-6551-Q29 T2-2022-6541-Q07 T2-2022-6542-Q07 T2-2022-65B5-Q12B
+MA-08-004,"Root curve, line and the x-axis","y = sqrt(x), the line x = 2y + 3 and the x-axis",The area of the region the three close,straight,2023-65B-Q34
+MA-08-005,Slanting line crossing the axis,"A line, the x-axis and two x-limits on either side of its crossing","The total area, both parts positive",straight,2026-6543-Q33 2026-65B-Q34 2025-6521-Q32 2024-6532-Q33 T2-2022-6511-Q11B
+MA-08-005,"x times |x|, equal parts each side","y = x|x|, the x-axis, x = -2 and x = 2","The total area, both parts positive",straight,2026-6542-Q33 2024-6541-Q32A
+MA-08-005,Curve wholly below the axis,"y = -x^2, y = 0, x = -3 and x = 2","A rough figure and the area, as a positive number",straight,2025-6562-Q33
+MA-08-006,"x times |x|, equal parts each side","y = x|x|, the x-axis, x = -k and x = k","The total area, both parts positive",straight,2026-6511-Q10 2025-6551-Q13
+MA-08-006,Ant on a line below the axis,A story with y = 2x - 4 printed; both axes; x = 1,The area closed by them,straight,2026-6551-Q12
+MA-08-007,Modulus graph touching the x-axis,The modulus of x plus or minus a number; x-limits around its corner,The area under the graph,straight,2026-6541-Q33 2025-6511-Q31
+MA-08-007,Modulus graph lifted by a number,"y = a number + |x + 1|, y = 0 and two x-limits",A rough sketch and the area under the graph,straight,2025-6553-Q32 2025-6561-Q33
+MA-08-008,"Circle, line and the x-axis",A circle or semicircle and a line through the origin; the x-axis,The area of the first-quadrant sector next to the x-axis,straight,T2-2022-6513-Q13B T2-2022-6532-Q12
+MA-08-008,"Circle, line and the y-axis","x^2 + y^2 = 16, y = x and the y-axis, first quadrant",The area of the sector next to the y-axis,straight,2023-6542-Q32
+MA-08-008,"Table top and scratch, in words",A round table of radius 8 cm; a scratch through its centre at pi/4,"The area closed by the x-axis, the scratch and the edge",data-form,2025-6571-Q33
+MA-08-008,"Parabola, line and the x-axis","x^2 = y, y = x + 2 and the x-axis",The area of the region the three close,straight,2023-6511-Q35
+MA-08-008,"Below both graphs, as inequalities",A set: y from 0 up to both x^2 and x; x to 3,The area of the region the set describes,straight,2025C-65S1-Q34
+MA-08-009,Region halved by a line,x = y^2 and x = 4; x = a halves the region,The value of a,straight,2025-65B-Q34
+MA-08-009,"Line and circle, slope unknown","Area pi/2 between y = mx, x^2 + y^2 = 4 and the x-axis",The value of m,straight,2023-6531-Q33
+MA-08-009,"Line and parabola, slope unknown",Area 32/3 between y = mx and x^2 = y,The positive value of m,straight,T2-2022-6543-Q07
+MA-08-009,"Parabola and line, both hold a","Area 256/3 between y^2 = 4ax and x = 4a, a > 0",The value of a,straight,T2-2022-6521-Q13B
+MA-08-011,Line or root curve over the x-axis,A line or one half of a parabola; two x-limits; the x-axis,The area between them,straight,2026-6541-Q11 2025-6541-Q17 2025-65B-Q13 2024-6551-Q13 2024C-65S1-Q13
+MA-08-011,Line or curve against the y-axis,"y = x, y = sqrt(x) or x = y^2; two y-limits; the y-axis",The area between them,straight,2025C-65S2-Q08 2025C-65S3-Q09 2024-6553-Q13
+MA-08-011,"Parabola closed by a line, both halves",A parabola cut straight across by a line; no axis named,The area of both halves together,straight,2025-6561-Q17 2025C-65S1-Q08 2024-6552-Q13
+MA-08-013,"Parabola and horizontal line, no figure",y = x^2 and the line y = 16; no figure,"The integral for the area, both halves",straight,2026-6521-Q10
+MA-08-013,Shaded cap of a circle,"A figure: circle x^2 + y^2 = 9, shaded above y = 1",The integral for the shaded area,straight,2026-6531-Q12
+MA-08-013,Shaded half parabola on the x-axis,"A figure and y^2 = x, x = 4 and the x-axis",The integral for the shaded area,straight,2025-6511-Q17
+MA-08-013,Shaded region beside the y-axis,"A figure and y = x^2, 0 <= x <= 2 and the y-axis",The integral for the shaded area,straight,2025-6521-Q15
