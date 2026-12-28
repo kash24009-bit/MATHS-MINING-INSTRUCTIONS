@@ -1,0 +1,7 @@
+# Scan brief · 65/5/2 and 65/5/3 (true scans) · read after the paper and sibling briefs
+- The page is one 1700 x 2338 px image at 200 ppi, no text layer, broken strokes. Never render above 200 dpi (card A9, F3): read each page as tiles at 200 dpi, 8-bit grayscale (`python3 /home/claude/pyqkit.py render --vault /home/claude/vault <fid> <p> --dpi 200 --region x0,y0,x1,y1 --out <own folder>`), one or two questions per tile. If a small sign stays unclear, enlarge the pixels of that same crop (Pillow, 3x); that shows no new detail, so say so.
+- Every bar over a letter, minus sign, power, limit of integration, vector arrow, hat, prime and overbar gets a deliberate second look, and every formula is compared with the same formula on the Hindi page (2, 4 or 6) as a second image.
+- The origin 65/5/1 (T2-2022-6551) is also a scan (206 ppi strips). Pixel comparison between two scans is unreliable: compare the two crops side by side by eye, symbol by symbol, before you call a question a repeat. When a symbol differs between the two scans, look at both Hindi pages too; a real difference makes a full row, and a doubt about the ORIGIN's row is reported with both crop paths (never changed by you).
+- First row's note: "true scan, 200 ppi, no text layer: no digit cross-check".
+- Work every question in Python: an answer that does not come out clean is a sign to look again.
+- Any symbol you cannot settle: UNK and an UNREADABLE row, never a guess.
