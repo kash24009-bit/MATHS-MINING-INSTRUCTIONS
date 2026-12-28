@@ -1,0 +1,9 @@
+instance_id,code,reason
+T2-2022-6513-Q09,MA-09-004,"right side a function of y/x: y = vx, separate v and x, integrate, put v = y/x back; general solution, no condition"
+T2-2022-6521-Q09,MA-09-011,"linear form dy/dx - y/x = 3x, I.F. = 1/x, y times I.F. integrated, C from y(1) = 1, particular solution stated"
+T2-2022-6523-Q09,MA-09-004,"dy/dx written as a function of y/x, y = vx, (e^v + 1)/(e^v + v) dv = -dx/x integrated by log, v = y/x put back; general solution"
+T2-2022-6531-Q02,MA-09-003,"exponential undone by log, dy = 2 log x dx separates at once, both sides integrated to the general solution with C"
+T2-2022-6541-Q12A,MA-09-011,"linear form dy/dx + y/x = -1/(x(1 + x^2)), I.F. = x, xy = -tan^-1 x + C, C from y(1) = 0, particular solution stated"
+T2-2022-65B5-Q02,MA-09-003,"variables separate at once, (3 + log x)/x dx and dy/(4 + y^2) integrated to the general solution with C"
+T2-2022-65B5-Q08B,MA-09-011,"linear form dy/dx - y/x = 2x, I.F. = 1/x, y/x = 2x + C, C from y(1) = 2, particular solution stated"
+T2-2022C-65B6-Q08A,MA-09-010,"dy/dx = y/x - cos^2(y/x) homogeneous: y = vx, sec^2 v dv = -dx/x, tan(y/x) = -log|x| + C, then C from y(1) = pi/4 (no scheme lines in the vault; chain from the stem)"

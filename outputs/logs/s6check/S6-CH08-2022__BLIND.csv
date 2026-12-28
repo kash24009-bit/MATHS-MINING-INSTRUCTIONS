@@ -1,0 +1,9 @@
+instance_id,code,reason
+T2-2022-6513-Q13B,MA-08-008,"line and circle meet at x = 1; area under the line 0 to 1 plus area under the arc 1 to 2: upper boundary changes at the meeting point, two integrals added"
+T2-2022-6521-Q13B,MA-08-009,"area cut from y^2 = 4ax by x = 4a written as 2 int sqrt(4ax) = 64a^2/3, set equal to 256/3 and solved for the unknown a"
+T2-2022-6532-Q12,MA-08-008,"circle and line meet at x = sqrt(3); area under the line 0 to sqrt(3) plus area under the arc sqrt(3) to 2: split at the meeting point, two integrals added"
+T2-2022-6541-Q07,MA-08-004,"parabola and line meet at x = -1, 2; one integral of line minus parabola between them"
+T2-2022-6542-Q07,MA-08-004,"parabola y^2 = x and line y = x meet at x = 0, 1; one integral of upper minus lower between them"
+T2-2022-6543-Q07,MA-08-009,"meeting points 0 and m, int_0^m (mx - x^2) dx = m^3/6 set equal to 32/3 and solved for the unknown m"
+T2-2022-65B5-Q12A,MA-08-002,"part of a standard ellipse between x = 0 and x = 2: y as a function of x, twice the integral by symmetry about the x-axis, sqrt(a^2 - x^2) antiderivative at the limits"
+T2-2022C-6561-Q07A,MA-08-004,"circle and line meet at (3, 0) and (0, 3); integral of the arc minus integral of the line between the same limits"
