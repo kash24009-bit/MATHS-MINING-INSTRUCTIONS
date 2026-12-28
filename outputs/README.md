@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T14:55:17Z · batch B07.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T14:56:29Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B07-20261228-1455-29915r.json](vault/MAT-VAULT-B07-20261228-1455-29915r.json) · 29915 rows in all
+- Newest vault: [MAT-VAULT-B07-20261228-1456-29935r.json](vault/MAT-VAULT-B07-20261228-1456-29935r.json) · 29935 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 4846 question rows saved · years closed: 2023
@@ -13,7 +13,7 @@ Done
 - 2025: 23 file(s) fully mined
 - 2024: 19 file(s) fully mined
 - 2023: 40 file(s) fully mined
-- 2022: 19 file(s) fully mined
+- 2022: 39 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)

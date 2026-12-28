@@ -668,3 +668,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-28T14:55:15Z | checkpoint | Map and teacher edition rebuilt for 2022 to 2026; 42 of 42 four-year patterns unchanged; audit closed
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B07-20261228-1455-29915r.json
+
+## 2026-12-28T14:56:28Z | S8-FILES-2022 | OTHER | GATE PASS
+- part files: ERRATA 20
+- merged 20 row(s) into l1/ERRATA.csv · now 1239
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B07-20261228-1456-29935r.json
