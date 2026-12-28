@@ -1,6 +1,6 @@
 code_a,code_b,row_pairs,ruling,reason
 MA-05-002,MA-05-018,2,different,002 reads each piece's limit by putting the point in and equates them; 018 must work out a 0/0 limit by factorising or sin h/h before it has anything to equate.
-MA-05-002,MA-05-042,1,merge,"2024-6531-Q26B: '-1 + a = 1 + b = a + b' (1), 'a = 1, b = -1' (1/2 + 1/2), against 2023C-65C3-Q23 on 002: '(3ax + b) = (5ax - 2b) = 11' (1), '3a + b = 11 and 5a - 2b = 11' (1/2), 'a = 3, b = 2' (1/2): limits equated with the value at one point, two constants; the modulus forms carry no mark of their own. 042 goes into 002 (CHANGES n 4)."
+MA-05-002,MA-05-042,1,merge,"2024-6531-Q26B: '-1 + a = 1 + b = a + b' (1), 'a = 1, b = -1' (1/2 + 1/2), against 2023C-65C3-Q23 on 002: '(3ax + b) = (5ax - 2b) = 11' (1), '3a + b = 11 and 5a - 2b = 11' (1/2), 'a = 3, b = 2' (1/2): limits equated with the value at one point, two constants; the modulus forms carry no mark of their own. 042 goes into 002 (CHANGES n 4); second reader agreed"
 MA-05-002,MA-05-044,1,different,"002 equates limits only; 044 also equates the left and right derivatives at the join, and that second law fixes the second constant."
 MA-05-004,MA-05-005,1,different,"004 finds two one-sided limits of a difference quotient and compares them; 005 differentiates one formula by the chain rule, with no point to test."
 MA-05-004,MA-05-007,1,different,004 compares left and right derivatives at a point; 007 differentiates an equation in x and y and collects dy/dx.
@@ -67,7 +67,7 @@ MA-05-011,MA-05-026,4,different,011 needs a second derivative of one formula; 02
 MA-05-011,MA-05-032,1,different,"011 differentiates an explicit function twice; 032 squares and factorises an equation in x and y to make y explicit, then differentiates once."
 MA-05-011,MA-05-033,2,different,011 differentiates an explicit function twice; 033 uses sine substitutions and sum to product formulas for a first derivative.
 MA-05-011,MA-05-037,4,different,011 differentiates an explicit function twice; 037 takes logarithms of an equation in x and y for a first derivative.
-MA-05-011,MA-05-040,11,different,"011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two."
+MA-05-011,MA-05-040,11,different,"011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two; second reader agreed"
 MA-05-011,MA-05-043,5,different,011 differentiates an explicit function twice; 043 inverts dx/dy to reach a first derivative.
 MA-05-011,MA-05-049,1,different,011 differentiates twice; 049 puts a point into the curve and solves for a constant.
 MA-05-012,MA-05-013,1,different,012 equates values and slopes at a join to find constants; 013 solves an inequality between x^4 and its derivative.
@@ -104,7 +104,7 @@ MA-05-023,MA-05-046,1,different,023 judges whether a derivative exists at a corn
 MA-05-023,MA-05-047,1,different,023 judges whether a derivative exists at a corner; 047 differentiates x^x by logarithms.
 MA-05-026,MA-05-037,1,different,026 picks the piece that holds and differentiates it; 037 takes logarithms of an equation in x and y.
 MA-05-026,MA-05-049,2,different,"026 differentiates the piece that holds at a point; 049 puts a point into the curve for a constant, with no derivative."
-MA-05-027,MA-05-029,13,different,"027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two."
+MA-05-027,MA-05-029,13,different,"027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
 MA-05-027,MA-05-030,9,different,027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
 MA-05-027,MA-05-031,13,different,"027 has y alone; 031 has y on both sides, so dy/dx must be collected."
 MA-05-027,MA-05-034,3,different,027 differentiates a natural logarithm of an inner function; 034 changes a base that holds x and finds the function is constant.

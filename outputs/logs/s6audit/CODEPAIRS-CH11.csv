@@ -15,7 +15,7 @@ MA-11-003,MA-11-005,4,different,"cos theta from the direction ratios alone / gen
 MA-11-003,MA-11-011,23,different,cos theta from the scalar product of the directions / join crossed with the common direction over its modulus
 MA-11-003,MA-11-022,1,different,"003 computes the full cosine, scalar product over magnitudes; 022 only sets the scalar product to zero and solves for the unknown."
 MA-11-003,MA-11-028,2,different,"003: angle from the directions alone; 028: distance formula with a cross product set equal to a value, solved for p."
-MA-11-004,MA-11-005,6,move,"The codes stay two: 004 divides by |b_1 x b_2| for a distance, 005 tests the meeting or finds the point. 2023C-65BC-Q35A goes from 004 to 005: a_2 - a_1 (1), b_1 x b_2 (1), scalar product = 1 != 0 (2), 'Lines are not intersecting' (1), no distance; T2-2022-6541-Q10B on 005 prints the same lines, 1/2, 1 1/2, scalar product 0 (1/2), verdict (1/2) (CHANGES n 1)."
+MA-11-004,MA-11-005,6,different,"Two methods: 004 divides by |b_1 x b_2| for a distance; 005 tests whether the lines meet, or finds the point. Moved: 2023C-65BC-Q35A from 004 to 005, a_2 - a_1 (1), b_1 x b_2 (1), scalar product = 1 != 0 (2), 'Lines are not intersecting' (1), no distance; T2-2022-6541-Q10B on 005 prints the same lines, 1/2, 1 1/2, scalar product 0 (1/2), verdict (1/2); second reader agreed"
 MA-11-004,MA-11-006,1,different,004: distance of two skew lines by the cross product of their directions; 006: foot of a perpendicular on one line by a zero sum of products.
 MA-11-004,MA-11-009,1,different,"Both cross the two directions; 004 then dots it with the join over its modulus, 009 takes it as the direction of a line through a given point."
 MA-11-004,MA-11-010,2,different,004 needs the fixed points and the cross product; 010 only compares the two direction vectors for a common multiple.
@@ -67,7 +67,7 @@ MA-11-013,MA-11-026,1,different,013 reads ratios off one equation; 026 finds a d
 MA-11-013,MA-11-042,5,different,"013 puts a given equation in standard form; 042 has no equation, only the axis's own direction."
 MA-11-014,MA-11-023,2,different,014: ratios proportional; 023: scalar product zero.
 MA-11-014,MA-11-026,2,different,014: an unknown ratio from proportion; 026: a whole direction perpendicular to two given ones.
-MA-11-015,MA-11-026,1,move,"The codes stay two: squares of the cosines adding to one, against a direction perpendicular to two lines. 2023-6512-Q07 goes from 015 to 026: perpendicular to the x-axis and the z-axis, the given of 2024C-65S3-Q17, with the same answer, the y-axis direction (CHANGES n 3)."
+MA-11-015,MA-11-026,1,different,"Two methods: 015 uses the squares of the direction cosines adding to one; 026 finds a direction perpendicular to two lines. Moved: 2023-6512-Q07 from 015 to 026, perpendicular to the x-axis and the z-axis, the given of 2024C-65S3-Q17, with the same answer, the y-axis direction; second reader agreed"
 MA-11-017,MA-11-026,4,different,"017: direction stated, a parallel line, an axis or two points; 026: direction perpendicular to two lines must be found first."
 MA-11-019,MA-11-020,1,different,"019: parameter from perpendicularity, linear, then the mid-point; 020: parameter from a given distance, a quadratic."
 MA-11-019,MA-11-055,1,different,"perpendicularity to a line gives the foot, then mid-point gives the image / line along the plane's normal met with the plane gives the foot"

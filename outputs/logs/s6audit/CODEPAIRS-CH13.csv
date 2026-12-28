@@ -20,7 +20,7 @@ MA-13-005,MA-13-018,2,different,"reverse probability of the box given the red ba
 MA-13-005,MA-13-031,1,different,Bayes' ratio for one cause / distribution of a count in repeated independent draws
 MA-13-005,MA-13-035,6,different,Bayes' ratio / entries of a distribution table added or taken from one
 MA-13-005,MA-13-052,1,different,"cause sought from the later result, total probability in the denominator / later draws sought from the known first draw, denominator is P(first red) alone, no partition"
-MA-13-006,MA-13-031,4,different,"mean marked too, or the draws not independent trials / independent repeated trials, distribution alone: 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay in 006; the paired 031 rows have replacement and no mean in their demand"
+MA-13-006,MA-13-031,4,different,"Two methods: 006 lists the values and finds each probability from counted outcomes or draws, with the mean where asked; 031 is a count in repeated independent trials, products over the trials with the number of arrangements, distribution alone. 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay on 006; the paired 031 rows have replacement and no mean in their demand. No row moves; second reader refused n 1 of the chapter's changes: the six rows of 006 without a mean count pairs or draw without replacement, so they are not 031's either"
 MA-13-006,MA-13-032,2,different,"distribution built, values and probabilities marked (1/2 + 1 1/2) / mean alone from the finished distribution (2023-6521-Q30A-d2, its one line is the sum of x P(x))"
 MA-13-006,MA-13-034,1,different,"table built from the students' ages, then the mean / table and mean given, an unknown value of X solved from E(X) = 2.94 (1 + 1)"
 MA-13-006,MA-13-035,1,different,"table built from the experiment and its mean / one probability from a table already given, 1 - P(X = 1)"
@@ -34,7 +34,7 @@ MA-13-011,MA-13-043,1,different,"events not independent, definition of condition
 MA-13-012,MA-13-013,1,different,"P(neither) by the union, over P(not B) (1 + 1/2 + 1/2) / one minus a conditional probability already in the case (1)"
 MA-13-013,MA-13-035,9,different,"conditional probability read from the case / probabilities of the stated values of X added, or one minus the excluded; only 'Find P(...)' is shared"
 MA-13-014,MA-13-018,1,different,"one group's share, 20/50, one line / 1 - (4/5)(2/3)(3/4), product of independent events"
-MA-13-014,MA-13-037,1,merge,"037 into 014. 2026-6511-Q37A-ii '3/100000' and -Q37B-ii '1 - 6/100000' (2 each) are the favourable count over the total, or one minus, as 2023C-65C1-Q36-i '6/10' (1), 2026-6521-Q36-i '20/50' (1) and 2023-6541-Q37-i '1 - 0.65' (1) on 014; tickets are context and the marks do not decide (CHANGES n 4)."
+MA-13-014,MA-13-037,1,merge,"037 into 014. 2026-6511-Q37A-ii '3/100000' and -Q37B-ii '1 - 6/100000' (2 each) are the favourable count over the total, or one minus, as 2023C-65C1-Q36-i '6/10' (1), 2026-6521-Q36-i '20/50' (1) and 2023-6541-Q37-i '1 - 0.65' (1) on 014; tickets are context and the marks do not decide (CHANGES n 4); second reader agreed"
 MA-13-018,MA-13-031,1,different,"one probability, cases of independent draws added / every value of a count with its probability, table marked"
 MA-13-018,MA-13-052,1,different,"independent draws from two boxes, products added / dependent draws from one bag with the first given, ratio of P(both) to P(first)"
 MA-13-020,MA-13-043,1,different,"independence tested, product compared with the intersection / independence given and used, addition rule solved for P(F), then one minus the intersection"
@@ -44,7 +44,7 @@ MA-13-021,MA-13-023,9,different,"value or formula of P(A'/B') / a relation, P(A)
 MA-13-021,MA-13-024,1,different,"conditional probability with a complement, a ratio / P(A') + P(B') = 2 - (union + intersection), no ratio"
 MA-13-021,MA-13-027,5,different,"no independence, complement of the union over P(B') / independence with the addition rule solved for the unknown"
 MA-13-021,MA-13-028,7,different,"events not independent, P(A'/B') = (1 - union)/P(B') / independent, so P(E/F') = P(E) with nothing to divide"
-MA-13-021,MA-13-048,5,move,"The codes stay two: complement of the union over P(B') / definition with at most one difference first. 2025-6571-Q17 goes from 021 to 048: (5/7 - 4/7)/(5/7) = 1/5, key (D), uses no union, and is the difference step of 2023-6523-Q03 on 048 (CHANGES n 10)."
+MA-13-021,MA-13-048,5,different,"Two methods: 021 needs the complement of the union over P(B'); 048 uses the definition with at most one difference first. Moved: 2025-6571-Q17 from 021 to 048, (5/7 - 4/7)/(5/7) = 1/5, key (D), no union used, the difference step of 2023-6523-Q03 on 048; second reader agreed"
 MA-13-022,MA-13-023,6,different,two formulas used for a number from given probabilities / ratio of the two conditional probabilities turned into a relation of P(A) and P(B)
 MA-13-022,MA-13-024,5,different,"definition of conditional probability needed as well as the addition rule / addition rule alone, with complements"
 MA-13-022,MA-13-027,4,different,"P(both) from a conditional probability / P(both) = P(E)P(F) from independence, one equation in the unknown"

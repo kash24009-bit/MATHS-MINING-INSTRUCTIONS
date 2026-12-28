@@ -1,9 +1,9 @@
 code_a,code_b,row_pairs,ruling,reason
 MA-07-002,MA-07-003,90,different,"odd power peeled off and cos x = t / no t: identity (3x formula, angle written as difference, product to sum) carries the first mark"
-MA-07-002,MA-07-004,50,move,"2024-6541-Q25 (004) to 002: x^3(1 - 1/x^2), t = 1 - 1/x^2, (1/2) int dt/t, no partial fractions, as T2-2022-6523-Q06B (002). The codes stay two: a substitution to a power or 1/t / partial fractions with constants"
+MA-07-002,MA-07-004,50,different,"Two methods: 002 substitutes and ends on a power, a sine or 1/t; 004 splits into partial fractions, finds the constants and ends on logarithms. Moved: 2024-6541-Q25 from 004 to 002, x^3(1 - 1/x^2), t = 1 - 1/x^2, (1/2) int dt/t, no partial fractions, as T2-2022-6523-Q06B on 002; second reader agreed"
 MA-07-002,MA-07-005,71,different,"t takes the integrand to a power or log form / product needs by parts; 2025-6523-Q22 uses t = x^2 only to reach int t e^t, by parts carries it"
 MA-07-002,MA-07-006,136,different,t turns it into 1/t or a power / e^x with f + f' spotted (2023-6552-Q28B and log x = t rows still end on f + f')
-MA-07-002,MA-07-007,226,move,"2023-6521-Q28, 2023-6531-Q28, 2025-6542-Q34A, SQP2627-041-Q21A and T2-2022-6512-Q09A (002) to 007: their last marked integrals are 1/(t^2 - 1), 1/sqrt(4 - t^2), 1/(1 + t^2), 1/(t^2 + 1) and 1/(t^2 - 3^2). The codes stay two: ends on a power, a sine or 1/t / ends on a special integral of a quadratic or its root"
+MA-07-002,MA-07-007,226,different,"Two methods: 002 substitutes and ends on a power, a sine or 1/t; 007 ends on a special integral of a quadratic or its root, with or without a square to complete. Moved: 2023-6521-Q28, 2023-6531-Q28, 2025-6542-Q34A, SQP2627-041-Q21A and T2-2022-6512-Q09A from 002 to 007, their last marked integrals being 1/(t^2 - 1), 1/sqrt(4 - t^2), 1/(1 + t^2), 1/(t^2 + 1) and 1/(t^2 - 3^2); second reader agreed"
 MA-07-002,MA-07-008,96,different,x^3 + x splits into two separate substitutions / numerator fitted to A(derivative) + B and the square completed
 MA-07-002,MA-07-009,11,different,"one substitution gives a power, sine or 1/t integral / surd denominator rationalised to powers, then limits"
 MA-07-002,MA-07-010,57,different,limits carried through a substitution / f even stated and doubled; 2025-6542-Q34A is ruled at block 002-007
@@ -11,7 +11,7 @@ MA-07-002,MA-07-021,19,different,"one substitution gives a power, sine or 1/t in
 MA-07-002,MA-07-022,55,different,"one substitution gives a power, sine or 1/t integral / repeated factor: partial fractions with a squared-factor term, integrated as a power"
 MA-07-002,MA-07-023,133,different,"x^3(1 + 4/x^2) taken out, t gives 1/t, no fractions in the scheme (T2-2022-6523-Q06B) / A, B, C found, logs and tan^-1"
 MA-07-002,MA-07-024,88,different,"t with its differential gives 1/t / x^2 = t without a differential, only to find A and B, then tan^-1 in x"
-MA-07-002,MA-07-025,133,move,"2023-6531-Q29A (025) to 002: sin x = t, z = 3/t^2 - 4, int dz/z, no partial-fractions line. The codes stay two: substitution alone / substitution, then partial fractions with constants"
+MA-07-002,MA-07-025,133,different,"Two methods: 002 is substitution alone, once or twice; 025 substitutes and then splits into partial fractions with constants. Moved: 2023-6531-Q29A from 025 to 002, sin x = t, z = 3/t^2 - 4, int dz/z, no partial-fractions line; second reader agreed"
 MA-07-002,MA-07-026,19,different,"one substitution gives a power, sine or 1/t integral / half-angle split, one part by parts, the leftover integrals cancel"
 MA-07-002,MA-07-027,49,different,t alone finishes it / after t an inverse trig function is left and needs by parts
 MA-07-002,MA-07-028,110,different,"one substitution gives a power, sine or 1/t integral / interval split where the modulus changes sign, each piece integrated"
@@ -114,7 +114,7 @@ MA-07-010,MA-07-025,21,different,"symmetry of the interval / sin x or e^x = t, t
 MA-07-010,MA-07-026,6,different,"even/odd (or 0 to 2a) symmetry halves or kills the integral / half-angle split, one part by parts, the leftover integrals cancel"
 MA-07-010,MA-07-027,15,different,"symmetry of the interval / t, then by parts; the 010 row 2026C-6573-Q32 is ruled at block 010-029"
 MA-07-010,MA-07-028,145,different,"symmetric limits: f even, doubled, |x| = x, one integral / sign change inside or limits not symmetric: split and integrate each piece"
-MA-07-010,MA-07-029,191,move,"2026C-6573-Q32 (010) to 029: 4 of 5 marks are x to pi - x, the forms added, cos x = t, tan^-1, as 2025-6572-Q32B; its even step is on 029 already in 2023-6532-Q31. The codes stay two: even, odd or 0 to 2a symmetry / replace by the sum of limits less x and add"
+MA-07-010,MA-07-029,191,different,"Two methods: 010 uses even, odd or 0 to 2a symmetry; 029 replaces x by the sum of the limits less x and adds the two forms. Moved: 2026C-6573-Q32 from 010 to 029, 4 of 5 marks being x to pi - x, the forms added, cos x = t, tan^-1, as 2025-6572-Q32B; its even step is on 029 already in 2023-6532-Q31; second reader agreed"
 MA-07-010,MA-07-033,16,different,"f(-x) tested, odd part 0, even part doubled / x to a + b - x once turns a root or power of (a - x) into powers of x"
 MA-07-012,MA-07-015,1,different,t = 1/x and the coefficient of 2^(1/x) read off / a power function integrated and its constant fixed by a given value of f
 MA-07-012,MA-07-016,66,different,"a new variable with its differential (x^2, sqrt(x), log x, x^4 + 1) / the integrand itself simplified by an identity or a law of logarithms, no new variable; 2024C-65S2-Q11 uses e^(3 log x) = x^3 only to reach x^4 + 1 = t"
@@ -132,7 +132,7 @@ MA-07-017,MA-07-019,42,different,"which special function results (sin^-1, tan^-1
 MA-07-017,MA-07-020,61,different,"a special formula applied / a property used, no formula; 2023-6551-Q11 is ruled at block 019-020"
 MA-07-018,MA-07-019,33,different,"a product's derivative recognised / an antiderivative put between limits; the one definite row of 018, 2025-6513-Q03, still turns on e^x[1/(1 + x) - 1/(1 + x)^2]"
 MA-07-018,MA-07-020,60,different,"a product's derivative recognised / odd, even or sum-of-limits property, no antiderivative"
-MA-07-019,MA-07-020,162,move,"2023-6551-Q11 (020) to 019: x - 2 is negative on [-1, 1], the integrand is -1, the value -2, no property needed. The codes stay two: an antiderivative between limits / a property (odd, even, 0 to 2a, a + b - x) that saves or replaces the integration"
+MA-07-019,MA-07-020,162,different,"Two methods: 019 finds an antiderivative and puts in the limits, or an unknown from the value; 020 uses a property of definite integrals or the sign of a modulus between the limits to save the integration. No row moves; second reader refused 2023-6551-Q11 to 019: |x - 2|/(x - 2) stands beside |x|/x (2025-6511-Q03) and the other modulus rows of 020, and 019 holds none"
 MA-07-021,MA-07-022,10,different,"root of a quotient rationalised to a quadratic root / rational function with a repeated factor, partial fractions"
 MA-07-021,MA-07-023,26,different,"root of a quotient rationalised to linear over sqrt(quadratic), then split / partial fractions A/linear + (Bx + C)/quadratic, logs and tan^-1"
 MA-07-021,MA-07-024,15,different,"root of a quotient rationalised to linear over sqrt(quadratic), then split / x^2 = t for the fractions only, back to x, tan^-1 of each part"

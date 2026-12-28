@@ -1,5 +1,5 @@
 code_a,code_b,row_pairs,ruling,reason
-MA-08-001,MA-08-002,129,move,"2023-6541-Q33 and T2-2022C-65B6-Q12B (002) to 001: 2 int_0^a 2 sqrt(ax) dx and 2 int_1^4 2 sqrt(x) dx end on x^(3/2), the lines of 2026C-6571-Q33A and of A_2 in 2024-6521-Q35 (001). The codes stay two: power antiderivative between limits / root of a^2 - x^2 with its sin^-1 antiderivative"
+MA-08-001,MA-08-002,129,different,"Two methods: 001 integrates a power between limits, doubled where the region is symmetrical; 002 integrates the root of a^2 - x^2 with its sin^-1 antiderivative (circle, ellipse). Moved: 2023-6541-Q33 and T2-2022C-65B6-Q12B from 002 to 001, 2 int_0^a 2 sqrt(ax) dx and 2 int_1^4 2 sqrt(x) dx ending on x^(3/2), the lines of 2026C-6571-Q33A and of A_2 in 2024-6521-Q35 on 001; second reader agreed"
 MA-08-001,MA-08-004,103,different,"one function integrated to an axis between given limits / meeting points solved first, then upper minus lower between them"
 MA-08-001,MA-08-005,60,different,"one integral, region on one side of the axis / axis crossing found, two integrals, the part below taken positive"
 MA-08-001,MA-08-007,28,different,"one integral of a given function / modulus opened on each side of its corner, two integrals added"
