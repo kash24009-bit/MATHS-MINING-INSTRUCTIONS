@@ -4,3 +4,10 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-28T06:47:49Z | checkpoint | MAT-2022-PROMPT.md saved; her decisions 2026-12-28 in CONVENTIONS
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B07-20261228-0647-26732r.json
+
+## 2026-12-28T06:57:11Z | S1-2022 | OTHER | GATE PASS
+- part files: ERRATA 168
+- merged 168 row(s) into l1/ERRATA.csv · now 1022
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: MAT-VAULT-B07-20261228-0657-26940r.json
