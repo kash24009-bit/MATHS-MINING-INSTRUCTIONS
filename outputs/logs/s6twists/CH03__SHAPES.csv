@@ -1,0 +1,88 @@
+code,shape,given,asked,twist,instance_ids
+MA-03-003,Split a 2 x 2 matrix,A 2 x 2 matrix of numbers,The matrix as a symmetric plus a skew symmetric matrix,straight,2026C-6571-Q30A 2023C-65BC-Q22
+MA-03-004,Compute a three-term polynomial in A,A 3 x 3 matrix A of numbers,A^2 with a multiple of A and a multiple of I,straight,2026-6541-Q27 2026-6542-Q27 2026-6543-Q27
+MA-03-004,"Polynomial printed as zero, show it",A 2 x 2 matrix and A^2 - 4A + 7I = 0,Show that the equation holds,straight,2025-6571-Q22
+MA-03-004,A comes from a case,A case whose equations give the 3 x 3 coefficient matrix A,"A^2 with one more term, a multiple of I or A",data-form,2026-6541-Q37B-iii 2025-6561-Q36B-iii 2023-6551-Q37B-III
+MA-03-007,"Numbers times rates, total for each",Numbers of each item for two parties; the rate for each item,"The total profit or cost of each party, or of one",straight,2026C-65B7-Q36A-iii 2026C-65B7-Q36B-iii 2025C-65BS-Q36A-iii 2025C-65BS-Q36B-iii
+MA-03-007,"Two days' sales, then the profit","Books sold on two days, selling prices, cost price of all books",Total sale in two days by matrices; then the profit,extra-step,2025-6571-Q27B
+MA-03-007,"Rates interchanged, numbers not given","Two scholarship amounts, 50 students in all, the total monthly cost",Monthly cost if the two amounts are interchanged,combined,2024-6531-Q38B-iii
+MA-03-008,"Product is zero, linear in x",A product of matrices with x in one entry equals zero,The value of x,straight,SQP2627-041-Q06 2024-6541-Q05
+MA-03-008,"Product is zero, quadratic in x","Row times column equals zero, with x in both",The value of x,straight,2025C-65S2-Q02 2025C-65S3-Q03
+MA-03-008,"Products on both sides, find x","Row times column on each side, x on both sides",The value of x,straight,2024-6551-Q05
+MA-03-008,"Matrix times column, x in both","A matrix times a column, x in both, equals a number column",The value of x,straight,2023C-65C2-Q11
+MA-03-008,Triangular matrix times column of three unknowns,"A triangular matrix of 1s times column x, y, z; the result",The value of 2x + y - z,straight,2023-6542-Q01
+MA-03-008,"Product is I, find one entry",Printed matrices with AB = I; one entry of B is lambda,The value of lambda,straight,2024-6543-Q05
+MA-03-010,"Symmetric matrix, value of an expression",A 3 x 3 symmetric matrix with unknown entries,The value of an expression in the unknowns,straight,SQP2627-041-Q04 2026-6521-Q03 2025-6521-Q04 2023-6531-Q01
+MA-03-010,"A = A^T, relation between x and y",A 2 x 2 matrix with off-diagonal entries x and y; A = A^T,Which relation between x and y holds,straight,2023-6553-Q02
+MA-03-011,Numbers for two parties as a matrix,A case giving numbers of each item for two dealers or two villages,The matrix of these numbers,straight,2026C-65B7-Q36-i 2026C-65B7-Q36-ii 2025C-65BS-Q36-ii
+MA-03-011,Rates as a one-row matrix,A case giving the cost of each of three kinds of contact,"The matrix of costs, one row or one column",straight,2025C-65BS-Q36-i
+MA-03-012,Claimed type of a printed matrix,Claim: a printed matrix is scalar or skew symmetric; reason: the definition,"Judge the claim, the reason, and whether it explains",straight,2025-6521-Q19 2023-65B-Q19
+MA-03-012,Claim about all scalar matrices,Claim: every scalar matrix is diagonal; reason: a statement on diagonal matrices,"Judge the claim, the reason, and whether it explains",straight,2024-6531-Q19
+MA-03-014,Entry condition that defines the type,The type named: diagonal or identity; entries written a_ij or b_ij,The condition on the entries for i = j or i != j,straight,2026-6553-Q02 2024-6531-Q01
+MA-03-014,What a scalar matrix must be,"A 3 x 3 scalar matrix, no numbers",Which other type it must also be,straight,2026-6513-Q06
+MA-03-014,"Sum of entries given, find product",The sum of all elements of a 3 x 3 scalar matrix,The product of all its elements,extra-step,2024-6521-Q01
+MA-03-015,"Diagonal matrix, 'diagonal' not among options",A 3 x 3 diagonal matrix with unequal diagonal entries,The type of the matrix,straight,2025-6561-Q02 2025-6571-Q04 2025C-65S3-Q02
+MA-03-015,Zero diagonal and opposite entries,A 3 x 3 matrix with zero diagonal and opposite entries of opposite sign,The type of the matrix,straight,2025-6541-Q10 2025-6562-Q02
+MA-03-015,"Near miss, only a square matrix",A 3 x 3 matrix that just fails to be skew symmetric,The type of the matrix,straight,2026C-65B7-Q03 2025-6563-Q02
+MA-03-016,Each entry has two choices,The order of the matrix and the two values an entry can take,The number of possible matrices,straight,2026-65B-Q02 2025-6571-Q03
+MA-03-017,"Scalar matrix or 6I, value of expression","A 3 x 3 matrix with unknown entries, said to be scalar or 6I",The value of an expression in the unknowns,straight,2025-6511-Q13 2025-65B-Q03 2024-6541-Q01
+MA-03-017,Trig matrix equal to the identity,A 2 x 2 matrix in cos x and sin x that equals I,The angle x,straight,2024-65B-Q01
+MA-03-017,"Two equal matrices, find x - y",Two equal 2 x 2 matrices with entries in x and y,The value of x - y,straight,2025-6513-Q06 2025-6571-Q07
+MA-03-017,Entries give x + y and xy,Two equal 2 x 2 matrices whose entries give x + y and xy,The value of 24/x + 24/y,straight,2024-6511-Q05
+MA-03-017,"Multiples of matrices added, then equated",Number or letter multiples of matrices added to equal a given matrix,"x and y, or the value of 2x - y",straight,2023-6541-Q01 2023-65B-Q03
+MA-03-017,Column of sums in three unknowns,"A column with sums of x, y, z equals a column of numbers",The value of z,straight,2023C-65C3-Q14
+MA-03-018,"Rule for a 2 x 2, find transpose",A rule for a_ij in i and j; order 2 x 2,The transpose A',straight,2026-6541-Q02 2026-6542-Q02 2026-6543-Q02
+MA-03-018,"Rule given, which statement holds",A rule for a_ij in i and j; order 3,"Which statement about the entries is true, or is false",straight,2025-6512-Q13 2024-6521-Q12
+MA-03-018,"Rule given, find one entry",A rule for a_ij in i and j; order 3 x 3,The element a_31,straight,2023-65B-Q02
+MA-03-019,Product of two matrices,A 3 x 2 matrix and a 2 x 3 matrix,Their product,straight,2026C-65B7-Q21A
+MA-03-019,"Product of three matrices, 1 x 1 answer","A row, a 3 x 3 matrix and a column",The product ABC,straight,2025-6562-Q26
+MA-03-021,One named element of AB,"Two printed matrices A, 2 x 3, and B, 3 x 2","One element of AB, C_12",straight,2026C-6571-Q09
+MA-03-021,Product of matrices in letters,Two 2 x 2 matrices with entries a and b,Their product,straight,2023-6541-Q02
+MA-03-021,"Transpose first, then multiply",One or two printed matrices; the product has A' or B' in it,The product AA' or B'A',combined,2023-6532-Q15 2023-6541-Q04
+MA-03-022,"Product printed, order of missing factor","A matrix equation with one factor unknown, the rest printed",The order of the unknown matrix,straight,2026-6531-Q04 2026-6532-Q15 2026-6533-Q08
+MA-03-022,Order of a printed product,Two or three printed matrices multiplied together,The order of the product,straight,2026C-65B7-Q02 2025-65B-Q04
+MA-03-022,"Printed matrices, which products are defined",Two or three printed matrices,Which of the products are defined,straight,2025-6511-Q09 2025-6551-Q03
+MA-03-022,Two products with a transpose defined,"Order of A; two products defined, at least one with A' or B'",The order of B,combined,2025-6512-Q09 2025-6561-Q01 2023-6522-Q15 2023-6543-Q01 2023C-65BC-Q05
+MA-03-022,Order of a product of transposes,A of order 1 x 3 and B of order 3 x 1,The order of A'B',combined,2024-6513-Q06
+MA-03-022,"Product is diagonal, order of first factor",PQ is a diagonal matrix; the order of Q,The order of P,combined,2024-6552-Q05
+MA-03-022,"Orders of X and XY, count elements",The orders of X and of XY,The number of elements in Y,extra-step,2024C-65S1-Q03
+MA-03-023,"Sum is zero, find missing matrix",A printed sum with one unknown matrix equals the zero matrix,The unknown matrix,straight,2026-6551-Q04 2023-6511-Q04
+MA-03-024,Two unknown numbers a and b,A 2 x 2 matrix with A^2 + aA + bI = O,The numbers a and b,straight,2026-65B-Q21A
+MA-03-024,One unknown number k,A 2 x 2 matrix; A^2 = kA or A^2 = 6A + KI,The value of k,straight,2025-6543-Q21 2025-6573-Q22
+MA-03-025,"Letter entries, square equals I","A 2 x 2 matrix in p, q, r with A^2 = I","The relation between p, q and r",straight,2026-6551-Q01
+MA-03-025,"Square equals another matrix, find x","Two 2 x 2 matrices, one the square of the other; x in one",The value of x,straight,2024-6553-Q05 2023-6551-Q04
+MA-03-025,"Rotation matrix squared, find k","F(x), a 3 x 3 matrix in cos x, sin x; [F(x)]^2 = F(kx)",The value of k,straight,2024-6521-Q17
+MA-03-026,"Scalar matrix, find A^3",The 3 x 3 scalar matrix with 5 on the diagonal,A^3,straight,2025-6551-Q01
+MA-03-026,"Square is zero, high powers vanish",A 2 x 2 matrix whose square works out to zero,"A^2023, or the endless sum I - A + A^2 - A^3 + ...",straight,2024-6541-Q03 2023-6521-Q01
+MA-03-026,"Entries by a rule, then square",A 2 x 2 matrix given only by a rule for a_ij,"A^2, or A + A^2",combined,2025C-65S1-Q01 2024-6551-Q06 2023-6552-Q04
+MA-03-027,"A^2 = A, simplify the expression","A^2 = A; a square or cube, then a multiple of A subtracted",The simplest form,straight,2026-6551-Q02 2023-6541-Q03
+MA-03-027,"A^2 = A, coefficient in the answer",A^2 = A and (I - A)^3 = xA + I,The value of x,straight,2026-6531-Q05
+MA-03-027,AB = A and BA = B,Two square matrices with AB = A and BA = B,A^2 + B^2 in terms of A and B,straight,2025-6541-Q02
+MA-03-028,Which expression is skew symmetric,"A and B both symmetric, or both skew symmetric; four expressions",Which expression is skew symmetric,straight,2026-6511-Q06 2026-6512-Q17
+MA-03-028,"Types known, type of one expression",The type of A or of both A and B; one expression,The type of the expression,straight,2026-6513-Q10 2026-6531-Q03 2026-6552-Q02 2025-6561-Q04 2024-6531-Q12
+MA-03-028,"Any square matrices, type of a difference",Any square matrices; the difference A - A' or AB' - BA',The type of the difference,straight,2025-6523-Q04 2024-6532-Q07
+MA-03-028,"A + A' symmetric, choose the consequence","Any square matrix A, with A + A' symmetric",Which statement on A - A' or A is true,straight,2026-6553-Q01
+MA-03-028,"Four claims, find the untrue one","Any square matrix A; four claims on A + A', A - A', AA'",Which claim is not true,find-the-error,2026C-6571-Q02
+MA-03-028,Both symmetric and skew symmetric,A matrix that is symmetric and skew symmetric at once,Which type of matrix it is,straight,2025-6521-Q08 2025-6552-Q08
+MA-03-028,Condition for AB to be symmetric,A and B skew symmetric; AB symmetric,The condition on AB and BA,straight,2023-6531-Q03
+MA-03-029,"Skew matrix, value of an expression",A 3 x 3 skew symmetric matrix with three unknown entries,The value of an expression in the unknowns,straight,2025C-65BS-Q04 2024-6551-Q02
+MA-03-029,"Skew matrix, find the unknowns themselves",A 3 x 3 skew symmetric matrix with one or two unknowns,The value of each unknown,straight,2024-65B-Q02 2023C-65BC-Q02
+MA-03-030,"Numbered properties, pick the true ones","Four numbered transpose rules, some true",Which of the rules are true,straight,2026-6511-Q03
+MA-03-030,"Four rules, pick the wrong one",Four transpose rules as the options,Which rule is not correct,straight,2025-6553-Q08
+MA-03-031,sin or cos on the diagonal,"Trig matrix, sin x or cos x on the diagonal; A + A' known",The angle,straight,2026-6521-Q04 2026-6522-Q15 2026-6552-Q01 2026C-6571-Q01 2023-6531-Q04 2023C-65BC-Q04
+MA-03-031,Double angle on the diagonal,A with cos 2alpha on its diagonal; A + A' = I,The angle alpha,straight,2026-65B-Q03
+MA-03-031,tan x on the diagonal,A with tan x on its diagonal; A + A' a multiple of I,The angle x,straight,2026-6523-Q08 2024-6523-Q05
+MA-03-034,Expand a product or a square,"Square matrices A, B; (A + B)(A - B) or (A - B)^2",The expansion,straight,2025-6552-Q03 2025-65B-Q05
+MA-03-034,"Equation in A and B, find condition","An equation in squares of A and B, said to hold",What must then be true of A and B,straight,2025-6521-Q17 2024-6511-Q18 2023-6533-Q10
+MA-03-034,"Numbered statements, which always hold",Four numbered statements on products of square matrices A and B,Which of them are always true,straight,2026-6521-Q02
+MA-03-034,"Four friends' answers, who is right",4AB + 3(AB + BA) - 4BA and four friends' answers,Which friend simplified it correctly,find-the-error,2025-6521-Q10
+MA-03-035,Inverse in form xA + yI,"An equation in A^2, A and I; A^-1 = xA + yI",The value of x + y,straight,2026-6531-Q02 2023-6511-Q01
+MA-03-035,"Relation given, choose the inverse","An equation in the square of a matrix, with I",The inverse,straight,2025C-65S1-Q04 2023-6551-Q03
+MA-03-036,Inverse of 3A,"A square matrix A, no entries",(3A)^-1 in terms of A^-1,straight,2026-6521-Q05
+MA-03-036,Inverse of A given through B,A^-1 = (1/4) B,The inverse of 4A in terms of B,straight,2024C-65S1-Q02
+MA-03-041,Count the scalar matrices,"Order 3, each entry -1, 0 or 1",The number of scalar matrices,straight,2024-6522-Q06
+MA-03-041,Count the symmetric matrices,"Order 3 x 3, each entry 1 or -1",The number of symmetric matrices,straight,2023-6523-Q10
+MA-03-042,"Equation with kA, find k",A 2 x 2 matrix and an equation with A^2 and kA,The value of k,straight,2024-6542-Q05 2024-6543-Q04 2023C-65C1-Q10
+MA-03-042,Equation printed as a factored product,A 2 x 2 matrix; (3I + 4A)(3I - 4A) = x^2 I,The value or values of x,disguised,2023-6511-Q14
+MA-03-043,Unknown matrix on the right,Two printed 2 x 2 matrices with B = AX,The matrix X,straight,2024-65B-Q04
+MA-03-043,Unknown matrix on the left,Two printed 2 x 2 matrices with XA = B,The matrix X,straight,2023C-65C1-Q15

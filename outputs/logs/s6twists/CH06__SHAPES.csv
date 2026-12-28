@@ -1,0 +1,115 @@
+code,shape,given,asked,twist,instance_ids
+MA-06-001,"Side or radius growing, find area's rate",A side or radius growing at a given rate; the instant,"The rate at which its area, surface area or volume increases",straight,2026C-65B7-Q22 2025-6511-Q26 2023-65B-Q25 2023-65B-Q36A-iii 2023-65B-Q36B-iii 2023-6523-Q23
+MA-06-001,"Leaking cylinder, find the height's rate",A cylinder of fixed radius losing water at a given rate,The rate at which the water's height decreases,straight,2025-6543-Q25
+MA-06-001,"Two lengths tied, one length's rate asked",A cone's volume rate or rectangle's area rate; its two lengths tied,The rate at which one of the two lengths changes,straight,2026-6511-Q22 2026-6541-Q36-ii 2025-6512-Q28 2024-6552-Q23 2023-6511-Q37-ii 2023-6511-Q37B-iii
+MA-06-001,"Cone's volume rate, find a surface's rate",A case: liquid enters or leaves a cone at a given volume rate,"The rate of the liquid's top surface, or of the wet surface",straight,2026-6541-Q36A-iii 2026-6541-Q36B-iii 2023-6511-Q37A-iii
+MA-06-001,"One measure's rate given, find another's","A sphere, cube or circle; the rate of one measure; the instant","The rate of another measure: volume, surface area or circumference",straight,2026-65B-Q22A 2025-6551-Q22 2024-6541-Q24 2024-6551-Q23 2024-6553-Q23
+MA-06-001,"Median's rate given, find the side's",An equilateral triangle whose median grows at a given rate,The rate at which its side increases,straight,2023-6551-Q32A
+MA-06-001,"Moving car, rate of the angle",A camera 5 m high; a car's speed and its distance,The rate of change of the angle of elevation,straight,2024-6511-Q36A-iii
+MA-06-001,"Angle's rate given, find car's speed",A camera 5 m high; the angle's rate and the car's distance,The speed of the car,straight,2024-6511-Q36B-iii
+MA-06-001,Area gained per metre of height,dA/dh for a drone's circle of vision; dr/dt; the radius,The rate at which the drone's height increases,straight,SQP2627-041-Q27
+MA-06-002,"Polynomial, find the intervals",A polynomial in x,"The intervals where it is increasing, decreasing, or both",straight,2026-65B-Q22B 2026C-65B7-Q27A 2025-65B-Q26-a 2025-65B-Q26-b 2025C-65BS-Q26-a 2025C-65BS-Q26-b 2025C-65S1-Q33B-i 2025C-65S1-Q33B-ii 2025C-65S3-Q26-i 2025C-65S3-Q26-ii 2024-6541-Q23 2024-65B-Q23-a 2024-65B-Q23-b 2023-6542-Q21 2023C-65C1-Q24 2023C-65C2-Q21
+MA-06-002,Term in x plus its reciprocal,"x + 1/x, x/3 + 3/x or x^3 + 1/x^3, x not 0","The intervals where it is increasing, or decreasing",straight,2026-6543-Q23 2026-6553-Q23 2025-6563-Q23 2023C-65C3-Q24
+MA-06-002,Fractional powers of x,f(x) = 5x^(3/2) - 3x^(5/2),"The intervals where it is increasing, or decreasing",straight,2026-6552-Q23 2025-6511-Q24-i 2025-6511-Q24-ii
+MA-06-002,Log or exponential with x,"A log or exponential multiplied, divided or combined with terms in x","The intervals where it is increasing, decreasing, or both",straight,2026-6532-Q25 2026-6533-Q23 2026-6542-Q23 2024-6531-Q27A 2023-6512-Q23
+MA-06-002,x to the power x,"f(x) = x^x, x > 0; its derivative needs logarithms first",The values of x where it is increasing,combined,2026-6541-Q23
+MA-06-002,Trig function on a printed interval,"A function with sin, cos or tan, and an interval","The sub-intervals where it is increasing, decreasing, or both",straight,2026-6531-Q22 2025-6521-Q38-i 2025-6553-Q26 2023C-65BC-Q26-a 2023C-65BC-Q26-b
+MA-06-002,Trig sum inside an inverse or log,"cot^-1, tan^-1 or log of sin x and cos x added or subtracted",The sub-intervals where it is increasing and decreasing,straight,2026-6521-Q33A 2026-6522-Q35A 2026-6523-Q32A
+MA-06-002,"Revenue from a case, find the intervals",A case on fees and subscribers; R(x) is not printed,"The sub-intervals of (0, 5000) where R(x) increases and decreases",data-form,2026-6511-Q36B-iii
+MA-06-002,"Cost from a case, increasing or not",A case on a tank's size and prices; C(x) is not printed,Whether C(x) is increasing for x > 0,data-form,2023-6531-Q37B-iii
+MA-06-003,"Linear over linear, whole domain",A linear over linear function or 2/x - 5; the excluded x,The values of x for which it is increasing or decreasing,straight,2026-6551-Q23 2025-6561-Q23 2025-6562-Q23
+MA-06-003,"Trig function, show on an interval","A function of sin x and cos x, and an interval","Show that it is increasing, or decreasing, on that interval",straight,2025-6552-Q26 2024-6542-Q23 2024-6543-Q23 2023-6511-Q25
+MA-06-003,"x + 1/x, show from 1 onwards","f(x) = x + 1/x, x >= 1",Show that f is an increasing function,straight,2025-6541-Q22B
+MA-06-003,Show increasing over the whole domain,"A printed formula, once inside a case; no interval to test",Show that it is an increasing function,straight,2024-6521-Q25 2023-6521-Q38-ii
+MA-06-003,"Quadratic, decide on an interval","f(x) = x^2 - 6x + 3 and the interval [4, 6]",Whether it is increasing or decreasing there,straight,2024-6523-Q21
+MA-06-003,"Letter in front, decide everywhere","f(x) = a(tan x - cot x), a > 0",Whether it is increasing or decreasing in its domain,straight,2023-6531-Q23
+MA-06-004,"Cubic, extrema asked but none exist",A cubic whose derivative is a perfect square times a number,Its local maxima and local minima; there are none,straight,2025-6542-Q25
+MA-06-004,"Cubic, show it has no extrema",A cubic whose derivative is a perfect square times a number,Show that it has neither maxima nor minima,straight,2024-6511-Q22
+MA-06-005,"Printed polynomial, greatest or least value",A polynomial printed in the case; stationary points from part (i),"Its maximum or minimum value, by the second derivative test",straight,SQP2627-041-Q37-ii 2023C-65C1-Q38-ii
+MA-06-005,Decide the nature of critical points,"f(x) = e^x sin x on [0, pi], printed in a case","Whether each critical point is a maximum, minimum or inflexion",straight,2025-6521-Q38-ii
+MA-06-005,"Cost built from words, least cost",A case on a pool's capacity and prices; C(h) is not printed,"The h for least cost and that cost, second derivative test",data-form,2023C-65C1-Q37A-iii
+MA-06-005,"Maximum already claimed, show it","A ladder of fixed length; area of its triangle, critical point found",Show that the area is maximum at the critical point,proof-asked,2025-6561-Q37A-iii
+MA-06-006,"Polynomial, both extreme values",A polynomial and a closed interval,Its absolute maximum and absolute minimum values,straight,2026C-65B7-Q27B 2025-6511-Q33
+MA-06-006,"Fractional powers or reciprocal, both values","x^(4/3) and x^(1/3), or x/2 + 2/x, on a closed interval",The absolute maximum and absolute minimum values,straight,2024-6512-Q25 2024-6531-Q27B
+MA-06-006,"Trig function, greatest value only","f(x) = cos x + sin^2 x on [0, pi]",Its absolute maximum value,straight,2026-6521-Q23A
+MA-06-006,Sum or product of the extremes,A trig function on a closed interval,"The sum, or the product, of its maximum and minimum values",extra-step,2026C-6572-Q28 2026C-6573-Q28
+MA-06-007,Rectangle revolved into a cylinder,A rectangle's perimeter; it is revolved about one side,The rectangle's dimensions for the greatest volume,straight,2026-6521-Q33B 2026-6522-Q35B 2026-6523-Q32B 2025-6572-Q29
+MA-06-007,Sheet rolled into a cylinder,A rectangular sheet's perimeter; it is rolled along one side,The sheet's dimensions for the greatest volume,straight,2024-6531-Q33B
+MA-06-007,"Closed can, least surface area",A closed cylindrical can of given volume,The dimensions that give the least surface area,straight,2026-65B-Q33A
+MA-06-007,Two numbers with a fixed product,The product of two positive numbers,"The numbers whose sum, or sum of squares, is least",straight,2025-6571-Q29 2023-6513-Q21
+MA-06-007,"Cubes least, then sum of squares",Two numbers with sum 5; the sum of their cubes is least,The sum of the squares of the numbers,extra-step,2023-6551-Q32B
+MA-06-008,"Cone inside a sphere, show height",A cone of maximum volume in a sphere of radius r,Show that its height is 4r/3,straight,2026-65B-Q33B
+MA-06-008,"Rectangles of fixed perimeter, show square",All rectangles with one fixed perimeter,Show that the square has the greatest area,straight,2025-6573-Q29
+MA-06-008,"Rectangles in a circle, show square",All rectangles inscribed in a given circle,Show that the square has the maximum area,straight,2024-65B-Q24
+MA-06-009,"Polynomial, choose the interval",A quadratic or cubic whose derivative changes sign,"The interval where it is increasing, or decreasing",straight,2025-6521-Q02 2023-6551-Q09
+MA-06-009,Cubic that increases on all R,A cubic whose derivative is never negative,The interval where it is increasing; the key is all of R,straight,2024C-65S3-Q08 2023-6553-Q09
+MA-06-009,Power of x times an exponential,y = x^3 e^(-3x),The interval where it is increasing,straight,2026-65B-Q05
+MA-06-009,Sine function with a letter a,"y = a{x + 2a sin(x/a)}, a > 0; y is decreasing",The interval in which x lies,straight,SQP2627-041-Q09
+MA-06-010,Formula printed in the case,A case that prints the function as a polynomial,Its stationary or critical points,straight,SQP2627-041-Q37-i 2023C-65C1-Q38-i
+MA-06-010,Function built from the case's words,An area or cost written from the case in part (i),"Its critical point, once with the derivative as well",data-form,2025-6561-Q37-ii 2023C-65C1-Q37-ii
+MA-06-013,"Constant rate, show how another varies",One measure of a solid or circle changes at a constant rate,Show another varies directly or inversely as the radius or edge,straight,2026-6521-Q23B 2026-6552-Q26 2026-6553-Q26 2023-6522-Q25
+MA-06-013,"Volume loss proportional to surface, show",A balloon's volume decreases in proportion to its surface area,Show that the radius decreases at a constant rate,straight,2026-6551-Q26
+MA-06-013,"Same law, result not printed",A ball's volume decreases in proportion to its surface area,The rate of decrease of its radius; no result is printed,other,2025-6513-Q28
+MA-06-015,"Plant's height, rate of growth","Height y = 4x - (1/2)x^2, x days of sunlight",The rate of growth with respect to sunlight,straight,2025-6541-Q33-i 2024-65B-Q36-i
+MA-06-015,Balloon's diameter given in t,A sphere whose diameter is (2/3)(2t + 1),The rate of change of its volume with respect to t,straight,2025C-65S3-Q23
+MA-06-015,"Falling sandbag, rate at an instant",A case with height y = 60 - 4.9t^2; the time t = 2,How fast the height is decreasing then,extra-step,2024C-65S1-Q36B-iii
+MA-06-015,"Sandbag's shadow, rate at a height","y = 60 - 4.9t^2, sun at 30 degrees, height 35 m",The speed of the shadow along the ground then,extra-step,2024C-65S1-Q36A-iii
+MA-06-016,"Side or radius rate, another measure's rate","The rate at which a side, edge or radius changes","The rate of the perimeter, circumference or surface area",straight,2025-6573-Q10 2024-6531-Q05 2024C-65S1-Q10
+MA-06-016,"Sphere, rate with respect to radius",A sphere and the value of its radius,The rate of its volume or surface area with respect to radius,straight,2024-6533-Q11 2023C-65BC-Q10
+MA-06-016,"Sphere, rate with respect to diameter",A sphere and the value of its radius,The rate of its volume with respect to its diameter,straight,2026-6531-Q09
+MA-06-016,"Tank being filled, height's rate",A cylindrical tank's radius and the rate of filling,The rate at which the height inside increases,straight,2026-6543-Q06 2025-6521-Q11
+MA-06-016,Ball's diameter given in x,A sphere whose diameter is (5/2)(3x + 1); x = 1,The rate of change of its volume with respect to x,straight,2025-6571-Q10
+MA-06-017,"Sphere, volume and radius rates","A sphere whose volume changes as fast, or twice as fast, as its radius",Its surface area,straight,2026-6541-Q06 2025C-65S1-Q09
+MA-06-017,"Circle, area and diameter rates",A circle whose area and diameter change at the same rate,Its radius,straight,2026C-6572-Q11
+MA-06-017,Cubic changing three times as fast,A cubic f(x) that increases three times as fast as x,The values of x,straight,2026C-6571-Q11
+MA-06-017,Angle increasing against its sine,An acute angle that increases twice as fast as its sine,The angle,straight,2023C-65BC-Q07
+MA-06-019,"Single sine minus ax, on R","f(x) = sin x - ax + b, increasing on R",The values of a,straight,2025-6521-Q23
+MA-06-019,"Two trig terms minus 2ax, on R","sqrt(3) sin x - cos x - 2ax plus a constant, decreasing on R",The values of a,straight,2025-6513-Q22 2025-6551-Q26
+MA-06-019,"Quadratic, increasing on an interval","A quadratic with a in its x term, increasing on an interval","The values of a, or its least value",straight,2025-6512-Q22 2025-6541-Q22A
+MA-06-019,"Statement on b, true or false","Statement: for at least one b, b/x is strictly increasing; it is true","True or false, with the justification",proof-asked,2023-6532-Q21
+MA-06-020,Two trig terms minus a multiple,"sin x - cos x - lambda x + C, decreasing on R",The values of lambda,straight,2025-6541-Q05
+MA-06-020,Multiple of x minus sine,"f(x) = kx - sin x, strictly increasing",The values of k,straight,2024-6541-Q18
+MA-06-020,Letter multiplies the whole function,"f(x) = a(x - cos x), strictly decreasing in R",The set in which a lies,straight,2023-6511-Q16
+MA-06-020,"Quadratic on an interval, least a","f(x) = x^2 + ax + 3, strictly increasing in (3, 4)",The minimum value of a,straight,2025C-65BS-Q09
+MA-06-021,2x with a sine or cosine,f(x) = 2x + cos x or 2x - sin x,"Whether it is increasing, decreasing or has an extreme value",straight,2025-6541-Q13 2025-6571-Q11
+MA-06-021,Cubic with no turning point,A cubic whose derivative is always positive,"Whether it is increasing, decreasing or neither on R",straight,2024-6521-Q05
+MA-06-023,Window of given perimeter,"A window, rectangle with a triangle or semicircle on top; its perimeter",The relation between x and y,straight,2026C-6571-Q37-i 2025-65B-Q36-i 2025C-65S1-Q36-i
+MA-06-023,Fence or boundary of given length,"A garden beside a wall, or panels with a partition; total length given",The relation between x and y for the total length,straight,2026C-65B7-Q37-i 2025-6511-Q36-i
+MA-06-023,Cone's height and radius,A conical cup's depth and radius; its semi-vertical angle alpha,The relation between the juice's height h and radius r,straight,2026-6541-Q36-i
+MA-06-023,Angle written from two distances,A camera 5 m high and a car x m away,The angle of elevation theta in terms of x,straight,2024-6511-Q36-i
+MA-06-023,"Height and shadow, sun's angle given","A falling sandbag, the sun at 30 degrees, its shadow",The relation between the shadow's distance x and height y,straight,2024C-65S1-Q36-i
+MA-06-023,Count from a rule in words,Ten subscribers leave for every Rs 1 rise; the rise is x,How many subscribers leave,straight,2026-6511-Q36-i
+MA-06-024,"Perimeter or fence fixed, area","A window, garden or panel area; its perimeter or fencing length",Its area as a function of x only,straight,2026C-6571-Q37-ii 2026C-65B7-Q37-ii 2025-6511-Q36-ii 2025-65B-Q36-ii 2025-65B-Q36B-iii 2025C-65S1-Q36-ii
+MA-06-024,"Fence relation first, then the area",A garden beside a wall and 200 m of fencing,"The relation for the fencing, and also A(x)",extra-step,2023-6541-Q38-i
+MA-06-024,"Area fixed, perimeter asked","A window, rectangle with an equilateral triangle on top; its area",Its perimeter in terms of x,straight,2026C-6571-Q37B-iii 2025C-65S1-Q36B-iii
+MA-06-024,Solid with volume or surface fixed,"A square-based box of fixed volume, or cylinder of fixed sheet area","The surface area, or the volume, with one length as variable",straight,2025-6551-Q36-i 2023-6521-Q36-i
+MA-06-024,"Capacity and prices, total cost",A square-based tank or pool of 250 m^3; land and digging prices,The total cost in terms of one length,straight,2023-6531-Q37-i 2023C-65C1-Q37-i
+MA-06-024,"Prices and numbers, revenue or profit","Prices and the number of buyers or items, changing with x","The revenue, earnings or profit as a function of x",straight,2026-6511-Q36-ii 2025C-65BS-Q37-i 2023C-65BC-Q37-i
+MA-06-024,"Printed area fixed, card with margins",A card with 24 sq. cm of printed matter and given margins,The area of the whole card in terms of x,straight,2024-6551-Q37-i
+MA-06-024,"Ladders to two poles, total length",Two poles across a 20 m road; ladders from one point,The sum of the ladders' lengths in terms of x,straight,2026-6531-Q36-i
+MA-06-024,"Ladder on a wall, distance and area","A ladder of fixed length h, x m up a wall","The foot's distance y, and also the triangle's area",extra-step,2025-6561-Q37-i
+MA-06-024,"Point on a curve, its distance","A jet on 4y = x^2 and a soldier at (0, 5)",The distance between them as f(x),straight,2023-65B-Q37-i
+MA-06-024,"Cone or sphere, formulas in r","A cone with semi-vertical angle 45 degrees, or a sphere","The volume, once with the surface area, in terms of r",straight,2023-6511-Q37-i 2023-65B-Q36-ii
+MA-06-025,Function written in an earlier part,"An area, volume, cost, earnings or profit function from part (i)",Its derivative with respect to its variable,straight,2025-6551-Q36-ii 2025C-65BS-Q37-ii 2023-6521-Q36-ii 2023-6531-Q37-ii 2023C-65BC-Q37-ii
+MA-06-025,"Surface fixed, remove h first",An open cylindrical tumbler of fixed surface area; labels h and r,The derivative of its volume with respect to r,straight,2026-6551-Q38-i
+MA-06-025,Formula printed in the case,"Fuel F = V^2/500 - V/4 + 14, printed in the case",dF/dV,straight,2024-6521-Q36-ii
+MA-06-025,Square of a distance,"The distance f(x) from part (i), and S = [f(x)]^2",dS/dx,straight,2023-65B-Q37-ii
+MA-06-026,"Function from the case, find x","A revenue, earnings, profit, area, volume or cost from the case","The x, number or radius where it is greatest or least",straight,2026-6511-Q36A-iii 2026C-65B7-Q37A-iii 2025C-65BS-Q37A-iii 2024-6541-Q36-i 2023-6521-Q36A-iii 2023-6531-Q37A-iii 2023C-65BC-Q37A-iii
+MA-06-026,"Formula printed, find where it peaks",A height or fuel formula printed in the question or case,"The days, time or speed for the greatest or least value",straight,2025-6541-Q33-ii 2024-6521-Q36A-iii 2024-65B-Q36-ii 2023-6531-Q38-ii
+MA-06-026,Greatest value itself asked,An area or earnings function formed from the case,Its greatest value,straight,2026C-65B7-Q37B-iii 2025-6511-Q36A-iii 2025-6511-Q36B-iii 2025C-65BS-Q37B-iii 2023-6541-Q38-ii
+MA-06-026,Dimensions of the best shape,A window or card whose area is known in terms of x,The dimensions for the greatest or least area,straight,2026C-6571-Q37A-iii 2025-65B-Q36A-iii 2025C-65S1-Q36A-iii 2024-6551-Q37-ii
+MA-06-026,Relation between two lengths asked,"A tumbler, box or pool with its surface or volume fixed",The relation of its two lengths at the greatest or least,straight,2026-6551-Q38-ii 2025-6551-Q36A-iii 2023C-65C1-Q37B-iii
+MA-06-026,"Two ladders, least sum of squares",Two poles across a 20 m road; ladders from one point,The point where the sum of the squares is least,straight,2026-6531-Q36A-iii 2026-6531-Q36B-iii
+MA-06-026,Nearest point on a curve,"A jet on 4y = x^2, shot when nearest to (0, 5)","The jet's position, or its distance, at that instant",straight,2023-65B-Q37A-iii 2023-65B-Q37B-iii
+MA-06-026,"Critical value printed, show the maximum","A box: S constant, V = (1/4)(Sx - 2x^3)",Show that V is maximum for x = sqrt(S/6),straight,2025-6551-Q36B-iii
+MA-06-026,False claim on h and r,An open cylinder of fixed sheet area; claim: h > r at maximum volume,"True or false, with the justification",find-the-error,2023-6521-Q36B-iii
+MA-06-030,Polynomial on a closed interval,A quadratic or cubic and a closed interval,"Its absolute maximum, or its least value",straight,2026-6511-Q07 2026-6512-Q18 2026-6551-Q09 2025-6511-Q08
+MA-06-030,Exponential with no critical point,"f(x) = e^-x in [0, 3]",Its least value,straight,2026-6513-Q11
+MA-06-031,"x^x, where is the critical point",f(x) = x^x,The x of its critical point,straight,2025-6563-Q09
+MA-06-031,"x^x, find its least value",x^x for positive x,Its minimum value,straight,2025-65B-Q10
+MA-06-031,"x/2 + 2/x, where is the minimum",f(x) = x/2 + 2/x,The x of its local minimum,straight,2024-6551-Q09
+MA-06-032,"x + 1/x, choose the true statement","f(x) = x + 1/x, x not 0; four statements on its local extrema",The true statement,straight,2026-6521-Q08
+MA-06-032,"Modulus function, choose the true statement",f(x) = -|x + 1| + 5; four statements on its maximum,The true statement,straight,2026C-6571-Q06
+MA-06-032,"x^2, choose the incorrect statement","f(x) = x^2 on R; four statements on extrema, continuity, derivative",The incorrect statement,straight,2025-6562-Q09
+MA-06-033,"Input given, find the output","A case's printed formula; the speed given, or the days already found","The fuel used, or the maximum height",straight,2024-6521-Q36-i 2024-65B-Q36-iii
+MA-06-033,"Output given, solve for the input",A case's formula and its value: a height or a loss,"The time, or the number of bulbs",straight,2024C-65S1-Q36-ii 2023C-65BC-Q37B-iii

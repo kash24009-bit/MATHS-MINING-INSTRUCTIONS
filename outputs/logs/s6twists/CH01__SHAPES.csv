@@ -1,0 +1,57 @@
+code,shape,given,asked,twist,instance_ids
+MA-01-001,"Rule on two numbers, check equivalence","A rule on two integers or natural numbers: a difference divisible, a product square",Check whether R is an equivalence relation,straight,2026-6511-Q32A 2026-6541-Q26B 2025-6571-Q26B
+MA-01-001,"Rule on ordered pairs, check equivalence","Pairs of natural numbers, related when a^2 + d^2 = b^2 + c^2",Check whether R is an equivalence relation,straight,SQP2627-041-Q32A
+MA-01-001,"Rule on ordered pairs, prove equivalence","Pairs (a, b), (c, d) related by an equation such as ad = bc",Show that R is an equivalence relation,proof-asked,2026C-65B7-Q32A 2025C-65BS-Q32 2024-6521-Q32B 2024-6523-Q33B 2023-6541-Q34A 2023C-65BC-Q32B
+MA-01-001,Relation on students told in words,"A case: two students related when of the same colony, or same sex",Check whether R is an equivalence relation,data-form,2026-6551-Q36A-iii 2023-6551-Q36A-III
+MA-01-002,"Listed pairs, test one property","A relation on {1, 2, 3} listed as ordered pairs","Whether R is symmetric, with reason",straight,2026-6531-Q23B-d1
+MA-01-002,"Rule on natural numbers, test properties","A rule on natural numbers: a division rule, an equation or an inequality","Which of the named properties hold, or whether R is an equivalence relation",straight,2026-65B-Q36-ii 2026-65B-Q36A-iii 2026-65B-Q36B-iii 2026C-6571-Q26A-d2 2025-6521-Q27 2025-6561-Q28A-d2 2024-6511-Q26A
+MA-01-002,Irrational-value rule on real numbers,"Reals related when x - y + sqrt(k), or xy, is irrational","Check whether R is reflexive, symmetric and transitive",straight,2025-6523-Q27 2024-6541-Q33B 2023-6511-Q32
+MA-01-002,"a <= b^3 on reals, test properties","S = {(a, b) : a <= b^3} on the real numbers","Check whether S is reflexive, symmetric or transitive",straight,2024C-65S1-Q32
+MA-01-002,"a <= b^3 on reals, show none holds",The relation a <= b^3 on the real numbers,"Show it is neither reflexive, nor symmetric, nor transitive",proof-asked,2023C-65BC-Q32A 2023C-65C1-Q35A
+MA-01-002,"a <= b^2, plus every self-related x","S = {(a, b) : a <= b^2} on the real numbers","Test the three properties, then find all x with (x, x) in S",extra-step,2024C-65S2-Q32
+MA-01-002,"List the pairs, then test properties",A case: roll numbers 1 to 30 related by y = 3x,List the elements of R; test all three properties,combined,2025-6551-Q37A-iii
+MA-01-002,Relation on real objects in words,"Thumb pins less than 3 cm apart, or rail lines parallel or perpendicular","Which of the named properties hold, or whether R is an equivalence relation",data-form,2026C-6571-Q23 2024-6551-Q36A-i 2024-6551-Q36A-ii 2024-6551-Q36B
+MA-01-004,"Linear over linear, both hold","A linear-over-linear function, one number left out of domain and codomain",Show or check that f is one-one and onto,straight,2026-6511-Q32B 2026-6541-Q26A 2026C-65B7-Q32B 2025-6571-Q21 2024-6541-Q33A 2024-65B-Q32B
+MA-01-004,"Linear, cubic or log onto R","A linear, cubic or log function with codomain R",Show or check that f is one-one and onto,straight,2026C-6571-Q26B 2025-6541-Q26A 2025-6571-Q26A 2023-6531-Q32
+MA-01-004,"Quadratic from [0, inf), both hold","f(x) = 4x^2 + 4x - 5 from [0, inf) to [-5, inf)",Show that f is one-one and onto,straight,2026-6532-Q34-d1 2023-6532-Q34
+MA-01-004,"N to N, one-one but not onto","A linear, square, quadratic or cubic formula from N to N","Prove or check: one-one, not onto",straight,2026-65B-Q26B 2025-6522-Q27 2025-65B-Q38A-iii 2023-65B-Q21B
+MA-01-004,x^2 from N to the perfect squares,"f(x) = x^2 from N to {1, 4, 9, 16, ...}",Prove or check that f is one-one and onto,straight,2025-65B-Q38B-iii 2025C-65S1-Q37A-iii
+MA-01-004,"Odd-even rule on N, bijection","f on N: even n goes to n-1, odd n to n+1",Show that f is a bijection,straight,2025-6561-Q28B
+MA-01-004,"x^2 under a root or below, one fails",x^2 under a root or in the denominator; domain and codomain given,Show or check one-one and onto; only one of them holds,straight,2026-6531-Q32 2023-6521-Q35-d1 2023-6533-Q33
+MA-01-004,"x^2, x^4 or [x] on R, neither holds","x^2, x^4 or the greatest integer function from R to R",Show that f is neither one-one nor onto,straight,2025C-65S1-Q37B-iii 2023C-65BC-Q21B 2023C-65C1-Q22B
+MA-01-004,Find the codomain that makes f onto,"A formula and its domain; the codomain is unknown, f is to be onto","The codomain, or its missing number; also whether f is one-one",reversed,2026-6533-Q33-d1 2024-6521-Q32A 2024-6533-Q33
+MA-01-004,"Find ax + b first, then test","f(x) = ax + b on R; f(1) = 1, f(2) = 3","Find f(x), then check one-one and onto",combined,2024-6511-Q26B
+MA-01-005,"Two small sets, count all relations",A case naming two sets of 2 to 4 members each,The number of relations from the first set to the second,straight,2026-6551-Q36-i 2025-6521-Q36-i 2023-6551-Q36-I
+MA-01-008,Add pairs for an equivalence relation,"A relation on {1, 2, 3} listed as ordered pairs",The pairs to add to make it an equivalence relation,straight,2026-6531-Q23B-d2 2025-6511-Q37B-iii
+MA-01-008,"Add pairs, reflexive but not symmetric",Two ordered pairs on a set of four speakers,The fewest pairs to add for reflexive but not symmetric,straight,2025-6521-Q36B-iii
+MA-01-009,"Listed pairs on {1, 2, 3}","A relation on {1, 2, 3} listed as ordered pairs",Which of the three properties R has,straight,2026-6521-Q01 2026-6522-Q12 2026-6523-Q05
+MA-01-009,Inequality rule on real numbers,"aRb when |a - b| > 0, on real numbers",Which of the three properties R has,straight,2025-6572-Q10
+MA-01-009,Relation on people in words,"Human beings, x related to y when x is 5 cm shorter",Which of the three properties R has,data-form,2024-6513-Q07
+MA-01-010,"Two-element set, count reflexive relations",A set of two elements,The number of reflexive relations on it,straight,2025C-65BS-Q01 2023-6551-Q01
+MA-01-013,"Rule on small sets, list pairs","Small number sets and a rule, such as y divisible by x",All elements of R,straight,2026-65B-Q36-i 2025-6541-Q26B-i
+MA-01-014,"Linear equation on N, domain and range",Natural numbers tied by an equation such as x + 2y = 25,The domain and the range of the relation,straight,2026C-6571-Q26A-d1 2025-6561-Q28A-d1 2023C-65BC-Q21A
+MA-01-014,Rule between two small sets,"Rule x + y = 6 from {1, 2, 3} to {4, 5, 6}",The domain and the range of R,straight,2025-6541-Q26B-iii
+MA-01-014,"Formula on N, find the range","f : N -> R, f(x) = x^2",The range of f,straight,2025C-65S1-Q37-i
+MA-01-014,"f is onto, find set B","f(x) = 2x, one-one and onto; its domain {1, 2, 3, 4}","The set B, which is the range because f is onto",combined,2023-6511-Q21A
+MA-01-015,"Formula and value given, find x",A formula on its domain and one value it takes,Every element of the domain with that image,straight,2026-6532-Q34-d2 2023-6521-Q35-d2
+MA-01-015,No pre-image inside the domain,"f(x) = 4x^2 + 12x + 15 on [0, inf) and the value 7","Whether any a has f(a) = 7, with reason; none does",condition-changed,2026-6533-Q33-d2
+MA-01-016,"Linear over linear into R, check onto",A linear-over-linear function with codomain all of R,Check whether f is onto,straight,2026-6521-Q21A 2023-6541-Q34B-d2
+MA-01-016,"Linear over linear, check one-one","f(x) = (x - 2)/(x - 3), codomain all reals but 1","Whether f is one-one, with reason",straight,2023-65B-Q32B-d2
+MA-01-016,"Linear over linear, prove one property",A linear-over-linear function with its domain and codomain,"Show that f is one-one, or prove that f is onto",proof-asked,2023-6541-Q34B-d1 2023-65B-Q32B-d1
+MA-01-016,"x^2 on R or N, one property","f(x) = x^2 from R to R, or from N to N","Whether f is one-one, or whether f is onto",straight,2025-65B-Q38-i 2025-65B-Q38-ii 2025C-65S1-Q37-ii
+MA-01-016,"Function on ordered pairs, check one-one","f(x, y) = (2y, 3x) from Z x Z to Z x Z",Check whether f is injective,straight,2026-6521-Q21B
+MA-01-017,"Function listed as pairs, check bijective",A function between two small sets listed as ordered pairs,Check whether f is bijective,straight,2025-6521-Q36-ii 2023-6551-Q36B-III
+MA-01-017,"Set sizes only, any function bijective",Sets of three boys and four girls; no particular function,"Whether any function from B to A is bijective, with reason",straight,2026-6551-Q36B-iii
+MA-01-017,Students to roll numbers in N,f from 30 students to N giving each one's roll number,"Whether f is bijective, or the reasons for that answer",straight,2025-6551-Q37-i 2025-6551-Q37-ii
+MA-01-018,"Rule between two sets, function or not","Rule x + y = 6 from {1, 2, 3} to {4, 5, 6}","Whether R is a function, with reason",straight,2025-6541-Q26B-ii
+MA-01-018,"List the pairs, then function or not",A case: roll numbers 1 to 30 related by y = x^3,List the elements of R; whether R is a function,combined,2025-6551-Q37B-iii
+MA-01-018,"Asked injective, but not a function",Listed pairs in which one element has two images,"Whether R is an injective function, with reason",combined,2026-6551-Q36-ii
+MA-01-019,"Not onto, reason shows missing pre-image",Claim that f is not onto; reason: some value has no pre-image,"Judge the claim, the reason, and whether it explains",straight,2026-6541-Q20 2025-6551-Q20
+MA-01-019,Claim backed by a definition,Claim that f is one-one or bijective; reason: a stated definition,"Judge the claim, the reason, and whether it explains",straight,2025-6511-Q19 2025C-65S1-Q19
+MA-01-021,Polynomial from R to R,A quadratic or cubic function from R to R,"Whether f is one-one, onto, both or neither",straight,2026-65B-Q01 2025-6541-Q03 2024-6551-Q01
+MA-01-021,Domain cut to non-negative reals,"A linear or quadratic function on the non-negative reals, codomain given","Whether f is one-one, onto, both or neither",straight,2024-6511-Q01 2024-6521-Q02 2024-6531-Q02
+MA-01-021,Function on natural numbers or integers,"A cubic on Z, or an odd-even rule from N to W","Whether f is one-one, onto, both or neither",straight,2025-6541-Q09 2024-6533-Q08
+MA-01-021,Pick the bijection from four functions,Four formulas from Z to Z,Which one is both one-one and onto,straight,2025-65B-Q01
+MA-01-022,"Divisibility rule, prove and find class","Integers related when their sum or difference is divisible by 2, 4 or 5",Show R is an equivalence relation; the class of one element,straight,2024-6531-Q32 2024-6532-Q35 2024-65B-Q32A 2024C-65S3-Q32
+MA-01-022,"Both odd or both even, find class","A = {1, ..., 7}; a, b related when both odd or both even",Show R is an equivalence relation; the elements of class [1],straight,2023C-65C1-Q35B
+MA-01-022,"Roster form first, then prove and class","A = {5, 6, 7, 8, 9}; |x - y| divisible by 2",Write R in roster form; prove equivalence; elements related to 7,extra-step,2023-65B-Q32A

@@ -644,3 +644,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-28T13:39:24Z | checkpoint | S6 audit applied; twist map tools and sheets (MAT-2022-PROMPT C3)
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B07-20261228-1339-29915r.json
+
+## 2026-12-28T14:02:14Z | checkpoint | Twist map: chapters 01 to 06
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B07-20261228-1402-29915r.json

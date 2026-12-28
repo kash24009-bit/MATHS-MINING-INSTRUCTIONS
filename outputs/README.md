@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T13:39:25Z · batch B07.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T14:02:15Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B07-20261228-1339-29915r.json](vault/MAT-VAULT-B07-20261228-1339-29915r.json) · 29915 rows in all
+- Newest vault: [MAT-VAULT-B07-20261228-1402-29915r.json](vault/MAT-VAULT-B07-20261228-1402-29915r.json) · 29915 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 4846 question rows saved · years closed: 2023
@@ -137,6 +137,7 @@ Optional (yours)
 ## Reports
 - [MAT-FINAL-CHECK-2023.txt](reports/MAT-FINAL-CHECK-2023.txt)
 - [MAT-S6-VERIFICATION.md](reports/MAT-S6-VERIFICATION.md)
+- [MAT-TWISTS.csv](reports/MAT-TWISTS.csv)
 - [MAT-YEAR-2023-REPORT.md](reports/MAT-YEAR-2023-REPORT.md)
 - [MAT-YEAR-2023.xlsx](reports/MAT-YEAR-2023.xlsx)
 - [MAT-YEAR-2024.xlsx](reports/MAT-YEAR-2024.xlsx)
