@@ -1,0 +1,6 @@
+## notes
+- T2-2022-6523 (65/2/3, sibling of 65/2/1 and 65/2/2): 14 questions, 40 marks, 19 rows: 14 shuffles of T2-2022-6521 rows and 5 new rows (T2-2022-6523-Q06A, -Q06B, -Q09, -Q10, -Q13); nothing comes from the questions new in 65/2/2. OR in Q6, Q7, Q8, Q12, a mark printed beside each side, so no side row carries `marks_from`; only the case sub-parts have marks_part (T2-2022-6523-Q14-a, -Q14-b, 2 each). The text layer drops minus, some plus and equals signs, the root in Q6 (a), the cross in Q10 and most arrows.
+- What set 3 changes against 65/2/1: two other integrals in the 2-mark choice (T2-2022-6523-Q06A, -Q06B for T2-2022-6521-Q02A, -Q02B), a homogeneous equation in e^(y/x) (T2-2022-6523-Q09) for the linear one (T2-2022-6521-Q09), vec(c) from a cross and a dot product (T2-2022-6523-Q10) for the parallelogram's diagonals (T2-2022-6521-Q07), and a line crossing the zx-plane (T2-2022-6523-Q13) for the point, line and plane distance (T2-2022-6521-Q11). The deleted topics are T2-2022-6523-Q08A and -Q13 (planes) and -Q14-a (probability distribution).
+- The same content elsewhere: T2-2022-6523-Q13 is the question of T2-2022C-6561-Q10B with two other points, 4 marks for 3; -Q09 is 2023-6512-Q26A with x and y interchanged; -Q06B has x^2 + 4 where 2024-6541-Q25 has x^2 - 1.
+
+## qqueue
