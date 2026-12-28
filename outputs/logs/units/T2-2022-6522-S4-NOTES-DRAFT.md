@@ -1,0 +1,6 @@
+## notes
+- T2-2022-6522 (65/2/2, sibling of 65/2/1): 14 questions, 40 marks, 19 rows: 15 shuffles of T2-2022-6521 rows and 4 new rows (T2-2022-6522-Q06, -Q08, -Q10, -Q13); OR in Q3, Q7, Q9, Q11, a mark printed beside each side, so no side row carries `marks_from`; only the case sub-parts have marks_part (T2-2022-6522-Q14-a, -Q14-b, 2 each). The text layer drops minus, some plus and equals signs, pi, the arrows and the opening words of Q10.
+- What set 2 changes: dy/dx = 2y^2 with a condition, 2 marks (T2-2022-6522-Q06) for the order-and-degree question (T2-2022-6521-Q01), a homogeneous equation with a general solution (T2-2022-6522-Q08) for the linear one (T2-2022-6521-Q09), collinear points and a ratio (T2-2022-6522-Q10) for the parallelogram's diagonals (T2-2022-6521-Q07), and int_0^(pi/2) x/(sin x + cos x) dx (T2-2022-6522-Q13) for int_0^1 x (1 - x)^n dx (T2-2022-6521-Q12). The case Q14 and its picture are the same; the deleted topics are the origin's (T2-2022-6522-Q07A, -Q12, -Q14-a).
+- The same content in other years: T2-2022-6522-Q13 is the integral of 2025-6561-Q32B and 2025-6573-Q32B; -Q10 has the points of 2026-6511-Q14 and 2025C-65S1-Q24A and is one row, since the ratio comes from the scalar that gives b; -Q08 has sin(y/x) where 2026-6521-Q29A and 2025-6551-Q28 have sin^2(y/x).
+
+## qqueue
