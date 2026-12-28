@@ -1,8 +1,8 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T10:21:47Z · batch B07.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T11:04:00Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B07-20261228-1021-29267r.json](vault/MAT-VAULT-B07-20261228-1021-29267r.json) · 29267 rows in all
+- Newest vault: [MAT-VAULT-B07-20261228-1103-29267r.json](vault/MAT-VAULT-B07-20261228-1103-29267r.json) · 29267 rows in all
 - Checks: 16/16 pass
 
 Status - batch 7 · 4846 question rows saved · years closed: 2023
@@ -20,10 +20,10 @@ Next (my work, in order)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2022 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (MAT-08 Y§11)
 - Y2022 S6 classify: groups, follow, one sheet per chapter (predict first, misses after; MAT-10) · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S5 papers with no scheme (T2-2022C-65B6): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S7 derive + year workbook · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
+- Y2022 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - 5 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -145,6 +145,7 @@ Optional (yours)
 - [MAT-YEAR-2025.xlsx](reports/MAT-YEAR-2025.xlsx)
 - [MAT-YEAR-2026.xlsx](reports/MAT-YEAR-2026.xlsx)
 - [MAT-YEAR-CLOSE-2023.md](reports/MAT-YEAR-CLOSE-2023.md)
+- [MAT-YEARCHECK-2022.md](reports/MAT-YEARCHECK-2022.md)
 - [MAT-YEARCHECK-2023.md](reports/MAT-YEARCHECK-2023.md)
 - [MAT-YEARCHECK-2024.md](reports/MAT-YEARCHECK-2024.md)
 - [MAT-YEARCHECK-2025-2025-6563.md](reports/MAT-YEARCHECK-2025-2025-6563.md)
