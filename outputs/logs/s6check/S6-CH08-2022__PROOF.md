@@ -39,3 +39,7 @@
 ## Disagreements and rulings
 
 None.
+
+## First sample (seed 20261212), kept
+
+S6-CH08-2022__SEED1-SAMPLE.csv, -BLIND.csv, -BLINDSHEET.md: 8 of 8 agreed. Its reader fixed all eight codes in a script, then saw the pairs sheet (which shows codes) before the file was on disk, and said so; the codes were written unchanged. To keep the proof strictly blind, the second sample above (seed 20261229) was read by another fresh reader.
