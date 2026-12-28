@@ -1,0 +1,170 @@
+code_a,code_b,row_pairs,ruling,reason
+MA-10-001,MA-10-005,6,,
+MA-10-001,MA-10-013,1,different,"given direction, unit vector along it scaled / direction not given, equal components x from equal inclination, sqrt(3x^2) = 5 sqrt(3) solved (2023-6511-Q22 lines 1 + 1/2 + 1/2 against T2-2022-6541-Q04B 4 x 1/2)"
+MA-10-001,MA-10-032,1,,
+MA-10-001,MA-10-047,1,,
+MA-10-001,MA-10-067,1,,
+MA-10-002,MA-10-021,1,,
+MA-10-002,MA-10-035,1,,
+MA-10-002,MA-10-084,2,,
+MA-10-002,MA-10-090,2,different,section formula with the ratio read from the lengths / components of the unknown vector from a dot equation and a determinant
+MA-10-003,MA-10-004,1,,
+MA-10-003,MA-10-032,1,,
+MA-10-003,MA-10-033,7,different,"cos theta straight from components, a.b/(|a||b|) / a relation of magnitudes squared and expanded first to get a.b"
+MA-10-003,MA-10-056,1,,
+MA-10-003,MA-10-084,1,,
+MA-10-003,MA-10-085,1,,
+MA-10-004,MA-10-029,1,different,"cross product of two sides, its magnitude is the area / sum or difference of the sides, then its length or unit vector (the two demands of T2-2022-6531-Q09A, split -d1 and -d2)"
+MA-10-004,MA-10-035,1,,
+MA-10-004,MA-10-049,3,,
+MA-10-004,MA-10-051,1,,
+MA-10-004,MA-10-056,3,different,"cross product of components by the determinant / no components: cos theta from a.b, then sin theta, then |a||b| sin theta"
+MA-10-004,MA-10-088,1,different,"one cross product of the sides (1) / diagonals first (1), their unit vectors (1), then half the cross product of the diagonals (1)"
+MA-10-004,MA-10-089,1,different,"area from two sides, one side by the triangle law, |AD x AB| (2024-6511-Q25) / both sides by adding and subtracting the diagonals, area as half |AC x BD| (T2-2022-6521-Q07)"
+MA-10-005,MA-10-012,1,different,"a x b by the determinant, a vector is asked / identity |a x b|^2 + |a.b|^2 = |a|^2 |b|^2 solved for a magnitude, no determinant"
+MA-10-005,MA-10-029,3,,
+MA-10-005,MA-10-032,1,different,"cross product by the determinant / terminal minus initial position vector, a subtraction"
+MA-10-005,MA-10-033,8,different,"perpendicular vector as a cross product / relation squared, a.b, cos theta, angle"
+MA-10-005,MA-10-035,8,different,perpendicular vector as a cross product / sum squared and expanded for a dot product sum or a magnitude
+MA-10-005,MA-10-039,5,different,"both vectors known, a vector perpendicular to both by the cross product / zero dot product solved for an unknown scalar or component"
+MA-10-005,MA-10-045,1,different,"cross product of two known vectors / equal cosines from zero dot products and equal magnitudes, no components"
+MA-10-005,MA-10-053,12,different,"cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+MA-10-005,MA-10-056,1,different,cross product as a vector from components / its magnitude from a.b through cos theta and sin theta
+MA-10-005,MA-10-067,3,,
+MA-10-005,MA-10-070,2,,
+MA-10-005,MA-10-080,1,different,cross product and its unit vector / projection formula set to a value and solved for lambda
+MA-10-005,MA-10-084,5,different,"cross product computed from components, a vector or its dot product asked / |a x b| given, sin theta = |a x b|/(|a||b|) and the angle"
+MA-10-005,MA-10-090,4,different,a x b computed from two known vectors / a x c = b with c unknown: component equations from the determinant and the dot product solved
+MA-10-008,MA-10-069,1,,
+MA-10-009,MA-10-020,1,,
+MA-10-012,MA-10-033,3,different,"identity sin^2 theta + cos^2 theta joining the two products, a magnitude asked / relation squared, cos theta, the angle asked"
+MA-10-012,MA-10-035,6,different,"identity joining the cross and dot products / square of a vector sum, or the parallelogram law, with dot products only"
+MA-10-012,MA-10-056,1,different,"both products enter the identity, solved for |a|, no angle found (T2-2022-6541-Q04A 1 + 1/2 + 1/2) / cos theta from a.b, sin theta, then |a||b| sin theta (T2-2022-65B5-Q03 1 + 1); other unknown, other lines"
+MA-10-012,MA-10-080,1,different,identity of the two products solved for a magnitude / projection formula solved for lambda
+MA-10-012,MA-10-083,1,different,"identity of the two products / r x j and r x k worked out from components, then their dot product"
+MA-10-012,MA-10-090,1,different,"identity, magnitudes only, no component of the unknown (SQP2627-041-Q24) / unknown vector in components, dot equation, determinant, equations solved; T2-2022-6551-Q04 is marked by these four lines (4 x 1/2), so it stays, though the identity would also give its |b|"
+MA-10-013,MA-10-084,1,,
+MA-10-016,MA-10-038,1,,
+MA-10-017,MA-10-035,3,different,joining vectors with proportional components / square of a sum expanded by dot products
+MA-10-017,MA-10-086,1,different,"components proportional, the unknown only / the same step for 1 1/2, then two magnitudes and the ratio of division for a further 1 1/2 (T2-2022-6522-Q10): an added marked result"
+MA-10-018,MA-10-020,1,,
+MA-10-018,MA-10-037,1,,
+MA-10-020,MA-10-025,1,,
+MA-10-020,MA-10-034,1,,
+MA-10-020,MA-10-036,3,,
+MA-10-020,MA-10-037,2,,
+MA-10-020,MA-10-041,2,,
+MA-10-020,MA-10-042,1,,
+MA-10-020,MA-10-054,2,,
+MA-10-021,MA-10-035,1,,
+MA-10-021,MA-10-058,1,,
+MA-10-021,MA-10-068,1,,
+MA-10-021,MA-10-087,1,different,"coefficients of a and b proportional, solved for x / equality of magnitudes squared to a zero dot product, a proof"
+MA-10-021,MA-10-090,1,different,coefficients of a and b proportional / component equations from a dot and a cross product
+MA-10-025,MA-10-034,1,,
+MA-10-025,MA-10-036,4,,
+MA-10-025,MA-10-037,1,,
+MA-10-025,MA-10-041,1,,
+MA-10-025,MA-10-054,2,,
+MA-10-025,MA-10-074,1,,
+MA-10-025,MA-10-077,1,,
+MA-10-025,MA-10-078,1,,
+MA-10-028,MA-10-077,1,,
+MA-10-029,MA-10-032,1,different,"sides of a parallelogram added and subtracted, then lengths or unit vectors marked / terminal minus initial position vector only"
+MA-10-029,MA-10-033,2,,
+MA-10-029,MA-10-035,1,different,"diagonals from components, then their lengths / parallelogram law on given magnitudes, no components"
+MA-10-029,MA-10-056,1,different,"sum of the sides and its unit vector / cos theta from a.b, sin theta, the area"
+MA-10-029,MA-10-088,2,different,"a diagonal and its length or unit vector, nothing after it / the same for both, plus the area as half |d1 x d2| for its own 1 mark (T2-2022-6511-Q07B)"
+MA-10-032,MA-10-035,1,,
+MA-10-032,MA-10-047,1,,
+MA-10-032,MA-10-090,1,different,subtraction of position vectors / component equations from a dot and a cross product
+MA-10-033,MA-10-035,14,different,"one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+MA-10-033,MA-10-039,1,different,"magnitudes given, relation squared for the angle / components given, zero dot product solved for lambda"
+MA-10-033,MA-10-044,1,,
+MA-10-033,MA-10-046,4,different,"numbers put in, a.b and the angle found / general theta kept, half angle formula and a square root to prove a result"
+MA-10-033,MA-10-056,5,different,"relation squared to find a.b, then the angle / a.b given, cos theta to sin theta to |a x b|"
+MA-10-033,MA-10-058,1,different,"relation squared for an angle / difference both perpendicular and parallel to a, so zero, a proof"
+MA-10-033,MA-10-059,5,different,"relation squared for an angle / a parallel to b x c, the multiple fixed by sin theta, a proof"
+MA-10-033,MA-10-079,5,different,"equality of magnitudes squared and expanded with values, a.b = 0 / a.b = a.c factored to a.(b - c) = 0 with the zero and equal cases ruled out, nothing squared"
+MA-10-033,MA-10-084,7,different,"relation squared, cos theta / |a x b| = |a||b| sin theta solved for sin theta"
+MA-10-033,MA-10-085,6,,
+MA-10-033,MA-10-087,1,different,"unit magnitudes put in after squaring, a.b as a number, the angle / no magnitudes known: a^2 + 2a.b regrouped as (a + 2b).a = 0, its own 1 mark, a proof for two named vectors"
+MA-10-033,MA-10-090,5,different,relation squared for an angle / component equations from a dot and a cross product
+MA-10-033,MA-10-091,1,different,"square expanded by dot products, the angle asked / cross product of two combinations expanded, a x a = 0, the area asked with the angle given"
+MA-10-034,MA-10-036,1,,
+MA-10-034,MA-10-037,1,,
+MA-10-034,MA-10-043,3,,
+MA-10-034,MA-10-054,20,,
+MA-10-034,MA-10-066,3,,
+MA-10-034,MA-10-075,1,,
+MA-10-035,MA-10-039,3,different,"square of the sum expanded, magnitudes given / zero dot product of a combination with components, solved for lambda"
+MA-10-035,MA-10-044,2,different,a.b + b.c + c.a found from a given zero sum / no sum given: squares expanded and compared with |a + b + c|^2 >= 0 to prove an inequality
+MA-10-035,MA-10-056,5,different,"square of a sum expanded, or the parallelogram law / cos theta from a.b, sin theta, |a||b| sin theta"
+MA-10-035,MA-10-058,6,different,"square of a sum for a value / difference both perpendicular and parallel to a, a proof"
+MA-10-035,MA-10-059,2,different,"square of a sum for a value / unit vector as a multiple of a cross product, a proof"
+MA-10-035,MA-10-072,1,,
+MA-10-035,MA-10-079,3,different,zero sum squared for a dot product sum / equal dot products factored to a perpendicular difference
+MA-10-035,MA-10-080,1,different,"square of a sum expanded / projection formula set to a value, solved for lambda"
+MA-10-035,MA-10-083,1,different,"square of a sum, magnitudes only / two cross products with j and k from components, then their dot product"
+MA-10-035,MA-10-084,3,different,square of a sum by dot products / sine of the angle from |a x b|
+MA-10-035,MA-10-087,1,different,"sum squared and solved for a number / equality of magnitudes squared, regrouped as a zero dot product, a proof"
+MA-10-035,MA-10-090,6,different,"magnitudes from squares expanded by dot products / unknown vector in components, dot equation and determinant solved"
+MA-10-036,MA-10-037,3,,
+MA-10-036,MA-10-041,2,,
+MA-10-036,MA-10-054,6,,
+MA-10-036,MA-10-066,1,,
+MA-10-036,MA-10-074,2,,
+MA-10-036,MA-10-077,1,,
+MA-10-036,MA-10-078,1,,
+MA-10-037,MA-10-074,1,,
+MA-10-037,MA-10-077,2,,
+MA-10-037,MA-10-078,1,,
+MA-10-039,MA-10-080,1,different,"dot product set to zero, no magnitude enters / dot product over |a| set to 2 sqrt(6): projection formula (1) and |a| = sqrt(6) needed"
+MA-10-039,MA-10-084,1,different,zero dot product solved for lambda / sine of the angle from |a x b|
+MA-10-039,MA-10-090,2,different,"one zero dot product, one unknown number / dot and cross conditions together for the three components of a vector"
+MA-10-041,MA-10-054,3,,
+MA-10-041,MA-10-066,1,,
+MA-10-041,MA-10-074,2,,
+MA-10-043,MA-10-054,7,,
+MA-10-043,MA-10-066,1,,
+MA-10-044,MA-10-046,2,different,"squares of three differences bounded by |a + b + c|^2 >= 0 / one square, 2 - 2 cos theta, and the half angle formula"
+MA-10-044,MA-10-058,2,different,squares expanded for an inequality / dot and cross conditions giving a zero difference
+MA-10-044,MA-10-059,1,,
+MA-10-044,MA-10-068,1,,
+MA-10-044,MA-10-084,1,,
+MA-10-044,MA-10-087,1,different,"squares expanded and bounded, an inequality / equality of magnitudes squared, regrouped as a zero dot product"
+MA-10-045,MA-10-046,1,different,cosines of a combination with two of three perpendicular vectors compared / square of the sum and of the difference with the half angle formula
+MA-10-045,MA-10-084,1,different,cosine from dot products of mutually perpendicular vectors / sine of the angle from |a x b|
+MA-10-046,MA-10-059,2,different,"squared difference and the half angle formula / vector parallel to b x c, the multiple fixed by the sine"
+MA-10-046,MA-10-084,2,different,"squared difference and the half angle formula, a proof / |a||b| sin theta set to a number, the angle found"
+MA-10-046,MA-10-091,1,different,"squared difference by dot products, half angle formula / cross product of two combinations expanded, |a||b| sin 30, the area"
+MA-10-047,MA-10-067,1,,
+MA-10-049,MA-10-051,1,,
+MA-10-051,MA-10-089,1,different,"the formula (1/2)|d1 x d2| itself proved (2 marks), then used / the formula quoted, and both sides found by adding and subtracting the diagonals (2 of the 3 marks)"
+MA-10-054,MA-10-066,8,,
+MA-10-055,MA-10-061,1,,
+MA-10-056,MA-10-080,1,different,cos theta to sin theta to |a x b| / projection formula solved for lambda
+MA-10-056,MA-10-083,1,different,"magnitudes and the angle, no components / two cross products with unit vectors from components, then their dot product"
+MA-10-056,MA-10-084,1,,
+MA-10-056,MA-10-090,2,different,|a x b| found from a.b through the angle / a x c given: component equations solved for the unknown vector
+MA-10-058,MA-10-068,1,,
+MA-10-058,MA-10-072,2,different,"difference both perpendicular and parallel to a / a + b + c = 0 crossed with a side, a x a = 0"
+MA-10-058,MA-10-079,2,different,"both the dot and the cross condition, contradiction, vectors equal (T2-2022-6532-Q07A lines (1) and (2)) / the dot condition alone, the angle pi/2 stated"
+MA-10-058,MA-10-087,2,different,equal dot and cross products factored / equality of magnitudes squared and regrouped
+MA-10-058,MA-10-090,1,different,"general vectors, a perpendicular and parallel argument, a proof / numbers: component equations solved for the vector"
+MA-10-058,MA-10-092,2,different,"a.(b - c) = 0 and a x (b - c) = 0 together force b = c / (a - 2d) x (2b - c) expanded term by term to zero, parallel concluded, no dot product"
+MA-10-059,MA-10-079,1,,
+MA-10-059,MA-10-084,1,,
+MA-10-059,MA-10-087,1,different,"vector parallel to a cross product, the multiple from the sine / equality of magnitudes squared to a zero dot product"
+MA-10-067,MA-10-080,2,different,"projection worked out forwards / projection given, the equation solved back for lambda (its own lines, 1 1/2 marks)"
+MA-10-068,MA-10-079,1,,
+MA-10-068,MA-10-087,1,different,"two zero dot products expanded, a.b eliminated, relation of magnitudes / one equality of magnitudes squared, regrouped to a zero dot product: the reverse direction"
+MA-10-068,MA-10-090,1,different,"two perpendicular conditions expanded, a.b eliminated / component equations from a dot and a cross product"
+MA-10-068,MA-10-092,1,different,dot products expanded and eliminated / cross product of two combinations expanded to zero
+MA-10-074,MA-10-077,1,,
+MA-10-074,MA-10-078,1,,
+MA-10-079,MA-10-084,1,,
+MA-10-079,MA-10-090,1,different,"equal dot products factored, right angle by ruling out cases / component equations solved for a vector"
+MA-10-084,MA-10-085,1,,
+MA-10-084,MA-10-090,1,different,sine of the angle from |a x b| / component equations from the determinant and the dot product
+MA-10-087,MA-10-090,1,different,"equality of magnitudes squared, a proof / component equations solved for a vector"

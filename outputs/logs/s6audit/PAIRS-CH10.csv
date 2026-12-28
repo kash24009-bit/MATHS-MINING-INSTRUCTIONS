@@ -1,0 +1,373 @@
+row_a,row_b,overlap,code_a,code_b,ruling,reason
+2023-6511-Q10,2023-6522-Q05,0.50,MA-10-074,MA-10-077,,
+2023-6511-Q10,2023-6553-Q13,0.50,MA-10-074,MA-10-078,,
+2023-6511-Q10,2024-6531-Q08,0.60,MA-10-074,MA-10-037,,
+2023-6511-Q10,2024-6531-Q15,0.75,MA-10-074,MA-10-025,,
+2023-6511-Q10,2025C-65S1-Q16,0.50,MA-10-074,MA-10-036,,
+2023-6511-Q10,2026-6531-Q15,0.75,MA-10-074,MA-10-036,,
+2023-6511-Q22,2024C-65S3-Q30,0.50,MA-10-001,MA-10-005,,
+2023-6511-Q22,2025-6551-Q24A,0.46,MA-10-001,MA-10-005,,
+2023-6511-Q22,T2-2022-6541-Q04B,0.53,MA-10-001,MA-10-013,different,"[codes] given direction, unit vector along it scaled / direction not given, equal components x from equal inclination, sqrt(3x^2) = 5 sqrt(3) solved (2023-6511-Q22 lines 1 + 1/2 + 1/2 against T2-2022-6541-Q04B 4 x 1/2)"
+2023-6512-Q25,2023-6521-Q23,0.56,MA-10-033,MA-10-079,different,"[codes] equality of magnitudes squared and expanded with values, a.b = 0 / a.b = a.c factored to a.(b - c) = 0 with the zero and equal cases ruled out, nothing squared"
+2023-6512-Q25,2023-6551-Q24A,0.47,MA-10-033,MA-10-084,different,"[codes] relation squared, cos theta / |a x b| = |a||b| sin theta solved for sin theta"
+2023-6512-Q25,2023C-65C2-Q25,0.50,MA-10-033,MA-10-085,,
+2023-6512-Q25,2024-65B-Q37A-iii,0.58,MA-10-033,MA-10-003,different,"[codes] cos theta straight from components, a.b/(|a||b|) / a relation of magnitudes squared and expanded first to get a.b"
+2023-6512-Q25,SQP2627-041-Q24,0.57,MA-10-033,MA-10-012,different,"[codes] identity sin^2 theta + cos^2 theta joining the two products, a magnitude asked / relation squared, cos theta, the angle asked"
+2023-6521-Q10,2023-6551-Q14,0.50,MA-10-041,MA-10-074,,
+2023-6521-Q23,2023-6551-Q24A,0.61,MA-10-079,MA-10-084,,
+2023-6521-Q23,2023C-65C1-Q21,0.59,MA-10-079,MA-10-058,different,"[codes] both the dot and the cross condition, contradiction, vectors equal (T2-2022-6532-Q07A lines (1) and (2)) / the dot condition alone, the angle pi/2 stated"
+2023-6521-Q23,2023C-65C1-Q25A,0.59,MA-10-079,MA-10-035,different,[codes] zero sum squared for a dot product sum / equal dot products factored to a perpendicular difference
+2023-6521-Q23,2024-6511-Q24,0.45,MA-10-079,MA-10-068,,
+2023-6521-Q23,2024-6522-Q27,0.53,MA-10-079,MA-10-033,different,"[codes] equality of magnitudes squared and expanded with values, a.b = 0 / a.b = a.c factored to a.(b - c) = 0 with the zero and equal cases ruled out, nothing squared"
+2023-6521-Q23,2024-6532-Q23,0.65,MA-10-079,MA-10-033,different,"[codes] equality of magnitudes squared and expanded with values, a.b = 0 / a.b = a.c factored to a.(b - c) = 0 with the zero and equal cases ruled out, nothing squared"
+2023-6521-Q23,2025-6551-Q30A,0.56,MA-10-079,MA-10-033,different,"[codes] equality of magnitudes squared and expanded with values, a.b = 0 / a.b = a.c factored to a.(b - c) = 0 with the zero and equal cases ruled out, nothing squared"
+2023-6521-Q23,2025C-65BS-Q24A,0.65,MA-10-079,MA-10-035,different,[codes] zero sum squared for a dot product sum / equal dot products factored to a perpendicular difference
+2023-6521-Q23,2025C-65S1-Q30,0.50,MA-10-079,MA-10-059,,
+2023-6521-Q23,T2-2022-6521-Q03,0.50,MA-10-079,MA-10-033,different,"[codes] equality of magnitudes squared and expanded with values, a.b = 0 / a.b = a.c factored to a.(b - c) = 0 with the zero and equal cases ruled out, nothing squared"
+2023-6521-Q23,T2-2022-6523-Q10,0.47,MA-10-079,MA-10-090,different,"[codes] equal dot products factored, right angle by ruling out cases / component equations solved for a vector"
+2023-6521-Q23,T2-2022-6532-Q07A,0.53,MA-10-079,MA-10-058,different,"[codes] both the dot and the cross condition, contradiction, vectors equal (T2-2022-6532-Q07A lines (1) and (2)) / the dot condition alone, the angle pi/2 stated"
+2023-6521-Q23,T2-2022C-6561-Q05,0.56,MA-10-079,MA-10-035,different,[codes] zero sum squared for a dot product sum / equal dot products factored to a perpendicular difference
+2023-6522-Q05,2023-6531-Q12,0.56,MA-10-077,MA-10-028,,
+2023-6522-Q05,2024-6531-Q08,0.50,MA-10-077,MA-10-037,,
+2023-6522-Q05,2024-6531-Q15,0.60,MA-10-077,MA-10-025,,
+2023-6522-Q05,2026-6531-Q15,0.60,MA-10-077,MA-10-036,,
+2023-6522-Q06,2024-6541-Q11,0.46,MA-10-054,MA-10-066,,
+2023-6522-Q06,2025-6511-Q11,0.86,MA-10-054,MA-10-034,,
+2023-6523-Q01,2023C-65C1-Q03,0.50,MA-10-054,MA-10-034,,
+2023-6523-Q01,2024-6541-Q11,0.50,MA-10-054,MA-10-066,,
+2023-6523-Q01,2025-6511-Q11,0.67,MA-10-054,MA-10-034,,
+2023-6523-Q01,2025C-65S1-Q16,0.56,MA-10-054,MA-10-036,,
+2023-6531-Q11,2024-6541-Q11,0.67,MA-10-041,MA-10-066,,
+2023-6531-Q11,2024C-65S1-Q18,0.71,MA-10-041,MA-10-054,,
+2023-6531-Q11,2025C-65S1-Q17,0.77,MA-10-041,MA-10-054,,
+2023-6531-Q21,T2-2022-6532-Q07B,0.57,MA-10-083,MA-10-035,different,"[codes] square of a sum, magnitudes only / two cross products with j and k from components, then their dot product"
+2023-6531-Q21,T2-2022-6541-Q04A,0.57,MA-10-083,MA-10-012,different,"[codes] identity of the two products / r x j and r x k worked out from components, then their dot product"
+2023-6531-Q21,T2-2022-65B5-Q03,0.50,MA-10-083,MA-10-056,different,"[codes] magnitudes and the angle, no components / two cross products with unit vectors from components, then their dot product"
+2023-6533-Q01,2023-6541-Q13,0.58,MA-10-054,MA-10-043,,
+2023-6533-Q01,2023C-65C1-Q03,0.54,MA-10-054,MA-10-034,,
+2023-6533-Q01,2024-6541-Q11,0.54,MA-10-054,MA-10-066,,
+2023-6533-Q01,2025-6511-Q11,0.56,MA-10-054,MA-10-034,,
+2023-6533-Q01,2025-6522-Q01,0.50,MA-10-054,MA-10-043,,
+2023-6533-Q01,2026-65B-Q12,0.50,MA-10-054,MA-10-034,,
+2023-6541-Q13,2023-6543-Q10,0.50,MA-10-043,MA-10-054,,
+2023-6541-Q13,2023-65B-Q12,0.53,MA-10-043,MA-10-034,,
+2023-6541-Q13,2023C-65C1-Q03,0.53,MA-10-043,MA-10-034,,
+2023-6541-Q13,2024-6511-Q07,0.47,MA-10-043,MA-10-054,,
+2023-6541-Q13,2024-6541-Q11,0.53,MA-10-043,MA-10-066,,
+2023-6541-Q13,2024C-65S1-Q18,0.57,MA-10-043,MA-10-054,,
+2023-6541-Q13,2025C-65S1-Q17,0.50,MA-10-043,MA-10-054,,
+2023-6541-Q13,2026-65B-Q12,0.60,MA-10-043,MA-10-034,,
+2023-6541-Q24,2023-65B-Q23,0.67,MA-10-080,MA-10-067,different,"[codes] projection worked out forwards / projection given, the equation solved back for lambda (its own lines, 1 1/2 marks)"
+2023-6542-Q25,2023-6551-Q24A,0.50,MA-10-005,MA-10-084,different,"[codes] cross product computed from components, a vector or its dot product asked / |a x b| given, sin theta = |a x b|/(|a||b|) and the angle"
+2023-6542-Q25,2024-6522-Q27,0.50,MA-10-005,MA-10-033,different,"[codes] perpendicular vector as a cross product / relation squared, a.b, cos theta, angle"
+2023-6542-Q25,2024-6541-Q37-ii,0.56,MA-10-005,MA-10-001,,
+2023-6542-Q25,2024-6553-Q30,0.50,MA-10-005,MA-10-067,,
+2023-6542-Q25,2025-65B-Q24A,0.50,MA-10-005,MA-10-035,different,[codes] perpendicular vector as a cross product / sum squared and expanded for a dot product sum or a magnitude
+2023-6542-Q25,2026-6531-Q24,0.46,MA-10-005,MA-10-033,different,"[codes] perpendicular vector as a cross product / relation squared, a.b, cos theta, angle"
+2023-6542-Q25,2026-6543-Q24,0.46,MA-10-005,MA-10-029,,
+2023-6542-Q25,2026C-65B7-Q24A,0.50,MA-10-005,MA-10-033,different,"[codes] perpendicular vector as a cross product / relation squared, a.b, cos theta, angle"
+2023-6542-Q25,T2-2022-6532-Q07B,0.50,MA-10-005,MA-10-035,different,[codes] perpendicular vector as a cross product / sum squared and expanded for a dot product sum or a magnitude
+2023-6542-Q25,T2-2022-6541-Q04A,0.50,MA-10-005,MA-10-012,different,"[codes] a x b by the determinant, a vector is asked / identity |a x b|^2 + |a.b|^2 = |a|^2 |b|^2 solved for a magnitude, no determinant"
+2023-6542-Q25,T2-2022-6543-Q08,0.46,MA-10-005,MA-10-080,different,[codes] cross product and its unit vector / projection formula set to a value and solved for lambda
+2023-6542-Q25,T2-2022-65B5-Q03,0.45,MA-10-005,MA-10-056,different,[codes] cross product as a vector from components / its magnitude from a.b through cos theta and sin theta
+2023-6543-Q10,2023-65B-Q12,0.46,MA-10-054,MA-10-034,,
+2023-6543-Q10,2023C-65C1-Q03,0.46,MA-10-054,MA-10-034,,
+2023-6543-Q10,2024-6541-Q11,0.46,MA-10-054,MA-10-066,,
+2023-6543-Q10,2025-6522-Q01,0.55,MA-10-054,MA-10-043,,
+2023-6551-Q13,2025-6571-Q16,0.56,MA-10-020,MA-10-034,,
+2023-6551-Q13,2025C-65S1-Q17,0.45,MA-10-020,MA-10-054,,
+2023-6551-Q14,2023C-65C1-Q04,0.50,MA-10-074,MA-10-041,,
+2023-6551-Q24A,2023C-65C1-Q25A,0.60,MA-10-084,MA-10-035,different,[codes] square of a sum by dot products / sine of the angle from |a x b|
+2023-6551-Q24A,2023C-65C2-Q25,0.47,MA-10-084,MA-10-085,,
+2023-6551-Q24A,2024-6522-Q27,0.77,MA-10-084,MA-10-033,different,"[codes] relation squared, cos theta / |a x b| = |a||b| sin theta solved for sin theta"
+2023-6551-Q24A,2024-6532-Q23,0.79,MA-10-084,MA-10-033,different,"[codes] relation squared, cos theta / |a x b| = |a||b| sin theta solved for sin theta"
+2023-6551-Q24A,2024-65B-Q37A-iii,0.54,MA-10-084,MA-10-003,,
+2023-6551-Q24A,2025-6521-Q21B,0.45,MA-10-084,MA-10-002,,
+2023-6551-Q24A,2025-6551-Q30A,0.69,MA-10-084,MA-10-033,different,"[codes] relation squared, cos theta / |a x b| = |a||b| sin theta solved for sin theta"
+2023-6551-Q24A,2025-6561-Q24A,0.50,MA-10-084,MA-10-002,,
+2023-6551-Q24A,2025-6571-Q36A-iii,0.50,MA-10-084,MA-10-056,,
+2023-6551-Q24A,2025-65B-Q29,0.53,MA-10-084,MA-10-005,different,"[codes] cross product computed from components, a vector or its dot product asked / |a x b| given, sin theta = |a x b|/(|a||b|) and the angle"
+2023-6551-Q24A,2025C-65BS-Q24A,0.56,MA-10-084,MA-10-035,different,[codes] square of a sum by dot products / sine of the angle from |a x b|
+2023-6551-Q24A,2025C-65S1-Q30,0.71,MA-10-084,MA-10-059,,
+2023-6551-Q24A,2026-6531-Q24,0.60,MA-10-084,MA-10-033,different,"[codes] relation squared, cos theta / |a x b| = |a||b| sin theta solved for sin theta"
+2023-6551-Q24A,2026-6541-Q25B,0.45,MA-10-084,MA-10-013,,
+2023-6551-Q24A,2026-6551-Q30B,0.50,MA-10-084,MA-10-044,,
+2023-6551-Q24A,2026-65B-Q24,0.47,MA-10-084,MA-10-005,different,"[codes] cross product computed from components, a vector or its dot product asked / |a x b| given, sin theta = |a x b|/(|a||b|) and the angle"
+2023-6551-Q24A,2026C-65B7-Q24A,0.54,MA-10-084,MA-10-033,different,"[codes] relation squared, cos theta / |a x b| = |a||b| sin theta solved for sin theta"
+2023-6551-Q24A,T2-2022-6521-Q03,0.69,MA-10-084,MA-10-033,different,"[codes] relation squared, cos theta / |a x b| = |a||b| sin theta solved for sin theta"
+2023-6551-Q24A,T2-2022-6523-Q10,0.67,MA-10-084,MA-10-090,different,[codes] sine of the angle from |a x b| / component equations from the determinant and the dot product
+2023-6551-Q24A,T2-2022-6531-Q09B,0.53,MA-10-084,MA-10-039,different,[codes] zero dot product solved for lambda / sine of the angle from |a x b|
+2023-6551-Q24A,T2-2022-6541-Q09,0.48,MA-10-084,MA-10-045,different,[codes] cosine from dot products of mutually perpendicular vectors / sine of the angle from |a x b|
+2023-6551-Q24A,T2-2022-6542-Q10,0.45,MA-10-084,MA-10-046,different,"[codes] squared difference and the half angle formula, a proof / |a||b| sin theta set to a number, the angle found"
+2023-6551-Q24A,T2-2022-6551-Q08B,0.59,MA-10-084,MA-10-046,different,"[codes] squared difference and the half angle formula, a proof / |a||b| sin theta set to a number, the angle found"
+2023-6551-Q24A,T2-2022-6552-Q09A,0.57,MA-10-084,MA-10-005,different,"[codes] cross product computed from components, a vector or its dot product asked / |a x b| given, sin theta = |a x b|/(|a||b|) and the angle"
+2023-6551-Q24A,T2-2022C-6561-Q02,0.50,MA-10-084,MA-10-005,different,"[codes] cross product computed from components, a vector or its dot product asked / |a x b| given, sin theta = |a x b|/(|a||b|) and the angle"
+2023-6551-Q24A,T2-2022C-6561-Q05,0.67,MA-10-084,MA-10-035,different,[codes] square of a sum by dot products / sine of the angle from |a x b|
+2023-6551-Q24B,2025-6511-Q23,0.47,MA-10-004,MA-10-049,,
+2023-6551-Q24B,2025C-65S1-Q24B,0.56,MA-10-004,MA-10-056,different,"[codes] cross product of components by the determinant / no components: cos theta from a.b, then sin theta, then |a||b| sin theta"
+2023-6553-Q13,2024-6531-Q08,0.50,MA-10-078,MA-10-037,,
+2023-6553-Q13,2024-6531-Q15,0.67,MA-10-078,MA-10-025,,
+2023-6553-Q13,2026-6531-Q15,0.67,MA-10-078,MA-10-036,,
+2023-6553-Q28B,2024-6552-Q30,0.60,MA-10-005,MA-10-053,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2023-6553-Q28B,2025-65B-Q24A,0.50,MA-10-005,MA-10-035,different,[codes] perpendicular vector as a cross product / sum squared and expanded for a dot product sum or a magnitude
+2023-6553-Q28B,2025C-65BS-Q24B,0.55,MA-10-005,MA-10-053,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2023-65B-Q12,2024-6511-Q07,0.53,MA-10-034,MA-10-054,,
+2023-65B-Q12,2024-65B-Q06,0.56,MA-10-034,MA-10-054,,
+2023-65B-Q12,2025C-65S1-Q17,0.47,MA-10-034,MA-10-054,,
+2023-65B-Q24A,2026-65B-Q24,0.47,MA-10-029,MA-10-005,,
+2023-65B-Q24A,T2-2022-6511-Q07B,0.55,MA-10-029,MA-10-088,different,"[codes] a diagonal and its length or unit vector, nothing after it / the same for both, plus the area as half |d1 x d2| for its own 1 mark (T2-2022-6511-Q07B)"
+2023-65B-Q24A,T2-2022-6531-Q09A-d2,0.52,MA-10-029,MA-10-004,different,"[codes] cross product of two sides, its magnitude is the area / sum or difference of the sides, then its length or unit vector (the two demands of T2-2022-6531-Q09A, split -d1 and -d2)"
+2023C-65BC-Q15,2023C-65C1-Q03,0.47,MA-10-075,MA-10-034,,
+2023C-65BC-Q17,2024C-65S3-Q16,0.50,MA-10-018,MA-10-020,,
+2023C-65C1-Q03,2024-6541-Q11,0.50,MA-10-034,MA-10-066,,
+2023C-65C1-Q03,2024-65B-Q06,0.47,MA-10-034,MA-10-054,,
+2023C-65C1-Q03,2024C-65S1-Q18,0.53,MA-10-034,MA-10-054,,
+2023C-65C1-Q03,2025C-65S1-Q17,0.47,MA-10-034,MA-10-054,,
+2023C-65C1-Q16,2024-6531-Q08,0.50,MA-10-077,MA-10-037,,
+2023C-65C1-Q21,2023C-65C1-Q25A,0.57,MA-10-058,MA-10-035,different,"[codes] square of a sum for a value / difference both perpendicular and parallel to a, a proof"
+2023C-65C1-Q21,2024-6511-Q24,0.60,MA-10-058,MA-10-068,,
+2023C-65C1-Q21,2024C-65S1-Q30,0.47,MA-10-058,MA-10-072,different,"[codes] difference both perpendicular and parallel to a / a + b + c = 0 crossed with a side, a x a = 0"
+2023C-65C1-Q21,2025-6521-Q24,0.47,MA-10-058,MA-10-021,,
+2023C-65C1-Q21,2025C-65BS-Q24A,0.53,MA-10-058,MA-10-035,different,"[codes] square of a sum for a value / difference both perpendicular and parallel to a, a proof"
+2023C-65C1-Q21,2026-6551-Q30B,0.46,MA-10-058,MA-10-044,different,[codes] squares expanded for an inequality / dot and cross conditions giving a zero difference
+2023C-65C1-Q21,T2-2022-6511-Q07A,0.62,MA-10-058,MA-10-092,different,"[codes] a.(b - c) = 0 and a x (b - c) = 0 together force b = c / (a - 2d) x (2b - c) expanded term by term to zero, parallel concluded, no dot product"
+2023C-65C1-Q21,T2-2022-6551-Q08A,0.47,MA-10-058,MA-10-087,different,[codes] equal dot and cross products factored / equality of magnitudes squared and regrouped
+2023C-65C1-Q25A,2024-6522-Q27,0.50,MA-10-035,MA-10-033,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2023C-65C1-Q25A,2024-6532-Q23,0.64,MA-10-035,MA-10-033,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2023C-65C1-Q25A,2024C-65S1-Q30,0.47,MA-10-035,MA-10-072,,
+2023C-65C1-Q25A,2025-6521-Q24,0.47,MA-10-035,MA-10-021,,
+2023C-65C1-Q25A,2025-6551-Q30A,0.54,MA-10-035,MA-10-033,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2023C-65C1-Q25A,2025-6561-Q24A,0.47,MA-10-035,MA-10-002,,
+2023C-65C1-Q25A,2025-65B-Q24B,0.57,MA-10-035,MA-10-017,different,[codes] joining vectors with proportional components / square of a sum expanded by dot products
+2023C-65C1-Q25A,2025C-65S1-Q30,0.47,MA-10-035,MA-10-059,different,"[codes] square of a sum for a value / unit vector as a multiple of a cross product, a proof"
+2023C-65C1-Q25A,2026-6551-Q24B,0.47,MA-10-035,MA-10-004,,
+2023C-65C1-Q25A,2026-6551-Q30B,0.46,MA-10-035,MA-10-044,different,[codes] a.b + b.c + c.a found from a given zero sum / no sum given: squares expanded and compared with |a + b + c|^2 >= 0 to prove an inequality
+2023C-65C1-Q25A,T2-2022-6521-Q03,0.47,MA-10-035,MA-10-033,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2023C-65C1-Q25A,T2-2022-6523-Q10,0.64,MA-10-035,MA-10-090,different,"[codes] magnitudes from squares expanded by dot products / unknown vector in components, dot equation and determinant solved"
+2023C-65C1-Q25A,T2-2022-6531-Q09B,0.60,MA-10-035,MA-10-039,different,"[codes] square of the sum expanded, magnitudes given / zero dot product of a combination with components, solved for lambda"
+2023C-65C1-Q25A,T2-2022-6532-Q07A,0.62,MA-10-035,MA-10-058,different,"[codes] square of a sum for a value / difference both perpendicular and parallel to a, a proof"
+2023C-65C1-Q25A,T2-2022-6541-Q04A,0.50,MA-10-035,MA-10-012,different,"[codes] identity joining the cross and dot products / square of a vector sum, or the parallelogram law, with dot products only"
+2023C-65C1-Q25A,T2-2022-6551-Q08A,0.47,MA-10-035,MA-10-087,different,"[codes] sum squared and solved for a number / equality of magnitudes squared, regrouped as a zero dot product, a proof"
+2023C-65C1-Q25A,T2-2022-65B5-Q03,0.46,MA-10-035,MA-10-056,different,"[codes] square of a sum expanded, or the parallelogram law / cos theta from a.b, sin theta, |a||b| sin theta"
+2023C-65C1-Q25A,T2-2022C-6561-Q02,0.57,MA-10-035,MA-10-005,different,[codes] perpendicular vector as a cross product / sum squared and expanded for a dot product sum or a magnitude
+2023C-65C2-Q25,2024-6522-Q27,0.46,MA-10-085,MA-10-033,,
+2023C-65C2-Q25,2024-6532-Q23,0.50,MA-10-085,MA-10-033,,
+2023C-65C2-Q25,2024-65B-Q37A-iii,0.60,MA-10-085,MA-10-003,,
+2023C-65C2-Q25,2025-6551-Q30A,0.50,MA-10-085,MA-10-033,,
+2023C-65C2-Q25,2026-6531-Q24,0.54,MA-10-085,MA-10-033,,
+2023C-65C2-Q25,2026C-65B7-Q24A,0.45,MA-10-085,MA-10-033,,
+2023C-65C3-Q21,2024-6551-Q30,0.50,MA-10-005,MA-10-070,,
+2023C-65C3-Q21,2024-6552-Q30,0.46,MA-10-005,MA-10-053,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2023C-65C3-Q21,2024-6553-Q30,0.50,MA-10-005,MA-10-067,,
+2023C-65C3-Q21,2026-6511-Q23,0.47,MA-10-005,MA-10-001,,
+2023C-65C3-Q21,T2-2022C-65B6-Q05,0.56,MA-10-005,MA-10-039,different,"[codes] both vectors known, a vector perpendicular to both by the cross product / zero dot product solved for an unknown scalar or component"
+2024-6511-Q07,2024-6541-Q11,0.53,MA-10-054,MA-10-066,,
+2024-6511-Q07,2026-65B-Q12,0.59,MA-10-054,MA-10-034,,
+2024-6511-Q24,2025-6521-Q24,0.50,MA-10-068,MA-10-021,,
+2024-6511-Q24,2026-6551-Q30B,0.50,MA-10-068,MA-10-044,,
+2024-6511-Q24,T2-2022-6511-Q07A,0.47,MA-10-068,MA-10-092,different,[codes] dot products expanded and eliminated / cross product of two combinations expanded to zero
+2024-6511-Q24,T2-2022-6523-Q10,0.47,MA-10-068,MA-10-090,different,"[codes] two perpendicular conditions expanded, a.b eliminated / component equations from a dot and a cross product"
+2024-6511-Q24,T2-2022-6551-Q08A,0.71,MA-10-068,MA-10-087,different,"[codes] two zero dot products expanded, a.b eliminated, relation of magnitudes / one equality of magnitudes squared, regrouped to a zero dot product: the reverse direction"
+2024-6511-Q25,2025-6511-Q23,0.53,MA-10-004,MA-10-049,,
+2024-6511-Q25,T2-2022-6521-Q07,0.50,MA-10-004,MA-10-089,different,"[codes] area from two sides, one side by the triangle law, |AD x AB| (2024-6511-Q25) / both sides by adding and subtracting the diagonals, area as half |AC x BD| (T2-2022-6521-Q07)"
+2024-6521-Q20,2026-6521-Q19,0.58,MA-10-061,MA-10-055,,
+2024-6521-Q29,2025C-65BS-Q29,0.47,MA-10-003,MA-10-004,,
+2024-6522-Q27,2024-65B-Q37A-iii,0.70,MA-10-033,MA-10-003,different,"[codes] cos theta straight from components, a.b/(|a||b|) / a relation of magnitudes squared and expanded first to get a.b"
+2024-6522-Q27,2025-6571-Q36A-iii,0.50,MA-10-033,MA-10-056,different,"[codes] relation squared to find a.b, then the angle / a.b given, cos theta to sin theta to |a x b|"
+2024-6522-Q27,2025-65B-Q29,0.54,MA-10-033,MA-10-005,different,"[codes] perpendicular vector as a cross product / relation squared, a.b, cos theta, angle"
+2024-6522-Q27,2025C-65BS-Q24A,0.47,MA-10-033,MA-10-035,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2024-6522-Q27,2025C-65S1-Q30,0.62,MA-10-033,MA-10-059,different,"[codes] relation squared for an angle / a parallel to b x c, the multiple fixed by sin theta, a proof"
+2024-6522-Q27,2026-6543-Q24,0.50,MA-10-033,MA-10-029,,
+2024-6522-Q27,2026-6551-Q30B,0.50,MA-10-033,MA-10-044,,
+2024-6522-Q27,2026-65B-Q24,0.47,MA-10-033,MA-10-005,different,"[codes] perpendicular vector as a cross product / relation squared, a.b, cos theta, angle"
+2024-6522-Q27,T2-2022-6523-Q10,0.47,MA-10-033,MA-10-090,different,[codes] relation squared for an angle / component equations from a dot and a cross product
+2024-6522-Q27,T2-2022-6551-Q08B,0.60,MA-10-033,MA-10-046,different,"[codes] numbers put in, a.b and the angle found / general theta kept, half angle formula and a square root to prove a result"
+2024-6522-Q27,T2-2022-6552-Q09B,0.45,MA-10-033,MA-10-091,different,"[codes] square expanded by dot products, the angle asked / cross product of two combinations expanded, a x a = 0, the area asked with the angle given"
+2024-6522-Q27,T2-2022C-6561-Q02,0.50,MA-10-033,MA-10-005,different,"[codes] perpendicular vector as a cross product / relation squared, a.b, cos theta, angle"
+2024-6522-Q27,T2-2022C-6561-Q05,0.57,MA-10-033,MA-10-035,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2024-6531-Q08,2024-6531-Q15,0.75,MA-10-037,MA-10-025,,
+2024-6531-Q08,2025-6571-Q16,0.50,MA-10-037,MA-10-034,,
+2024-6531-Q08,2025C-65S1-Q16,0.50,MA-10-037,MA-10-036,,
+2024-6531-Q08,2026-6531-Q15,0.75,MA-10-037,MA-10-036,,
+2024-6531-Q08,2026-6541-Q16,0.67,MA-10-037,MA-10-020,,
+2024-6531-Q15,2024-65B-Q07,0.50,MA-10-025,MA-10-041,,
+2024-6531-Q15,2025-6511-Q11,0.50,MA-10-025,MA-10-034,,
+2024-6531-Q15,2025C-65S1-Q16,0.60,MA-10-025,MA-10-036,,
+2024-6531-Q15,2026-6511-Q15,0.50,MA-10-025,MA-10-054,,
+2024-6531-Q15,2026-6531-Q15,1.00,MA-10-025,MA-10-036,,
+2024-6531-Q15,2026-6541-Q16,0.50,MA-10-025,MA-10-020,,
+2024-6532-Q23,2024-65B-Q37A-iii,0.58,MA-10-033,MA-10-003,different,"[codes] cos theta straight from components, a.b/(|a||b|) / a relation of magnitudes squared and expanded first to get a.b"
+2024-6532-Q23,2025C-65BS-Q24A,0.60,MA-10-033,MA-10-035,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2024-6532-Q23,2025C-65S1-Q30,0.64,MA-10-033,MA-10-059,different,"[codes] relation squared for an angle / a parallel to b x c, the multiple fixed by sin theta, a proof"
+2024-6532-Q23,T2-2022-6523-Q10,0.50,MA-10-033,MA-10-090,different,[codes] relation squared for an angle / component equations from a dot and a cross product
+2024-6532-Q23,T2-2022-6532-Q07A,0.47,MA-10-033,MA-10-058,different,"[codes] relation squared for an angle / difference both perpendicular and parallel to a, so zero, a proof"
+2024-6532-Q23,T2-2022-6551-Q08B,0.53,MA-10-033,MA-10-046,different,"[codes] numbers put in, a.b and the angle found / general theta kept, half angle formula and a square root to prove a result"
+2024-6532-Q23,T2-2022C-6561-Q05,0.60,MA-10-033,MA-10-035,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2024-6541-Q11,2024-65B-Q06,0.67,MA-10-066,MA-10-054,,
+2024-6541-Q11,2024-65B-Q13,0.50,MA-10-066,MA-10-036,,
+2024-6541-Q11,2024C-65S1-Q18,0.92,MA-10-066,MA-10-054,,
+2024-6541-Q11,2025-6511-Q11,0.50,MA-10-066,MA-10-034,,
+2024-6541-Q11,2025C-65S1-Q17,0.83,MA-10-066,MA-10-054,,
+2024-6541-Q11,2026-65B-Q12,0.47,MA-10-066,MA-10-034,,
+2024-6541-Q13,2026-6551-Q16,0.55,MA-10-069,MA-10-008,,
+2024-6541-Q37-ii,2024-65B-Q37-i,0.50,MA-10-001,MA-10-032,,
+2024-6541-Q37-ii,2025-65B-Q29,0.45,MA-10-001,MA-10-005,,
+2024-6541-Q37-ii,2026-6512-Q21,0.50,MA-10-001,MA-10-047,,
+2024-6551-Q30,2025-6551-Q24A,0.47,MA-10-070,MA-10-005,,
+2024-6552-Q30,2024-65B-Q37B-iii,0.56,MA-10-053,MA-10-005,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2024-6552-Q30,2025-6551-Q24A,0.55,MA-10-053,MA-10-005,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2024-6552-Q30,2025-6571-Q36B-iii,0.50,MA-10-053,MA-10-005,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2024-6552-Q30,2025-65B-Q29,0.50,MA-10-053,MA-10-005,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2024-6552-Q30,T2-2022C-6561-Q02,0.46,MA-10-053,MA-10-005,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2024-6553-Q30,2026-6511-Q23,0.50,MA-10-067,MA-10-001,,
+2024-6553-Q30,2026-6512-Q21,0.45,MA-10-067,MA-10-047,,
+2024-6553-Q30,2026-65B-Q24,0.46,MA-10-067,MA-10-005,,
+2024-6553-Q30,T2-2022-6543-Q08,0.50,MA-10-067,MA-10-080,different,"[codes] projection worked out forwards / projection given, the equation solved back for lambda (its own lines, 1 1/2 marks)"
+2024-65B-Q06,2024-65B-Q13,0.47,MA-10-054,MA-10-036,,
+2024-65B-Q06,2025-6511-Q11,0.46,MA-10-054,MA-10-034,,
+2024-65B-Q06,2025-6521-Q12,0.50,MA-10-054,MA-10-034,,
+2024-65B-Q06,2026-65B-Q12,0.62,MA-10-054,MA-10-034,,
+2024-65B-Q07,2025C-65S1-Q16,0.57,MA-10-041,MA-10-036,,
+2024-65B-Q07,2026-6511-Q15,0.50,MA-10-041,MA-10-054,,
+2024-65B-Q07,2026-6531-Q15,0.50,MA-10-041,MA-10-036,,
+2024-65B-Q07,2026-6541-Q16,0.50,MA-10-041,MA-10-020,,
+2024-65B-Q13,2024C-65S1-Q18,0.54,MA-10-036,MA-10-054,,
+2024-65B-Q13,2025C-65S1-Q17,0.46,MA-10-036,MA-10-054,,
+2024-65B-Q37-i,2026-6512-Q21,0.50,MA-10-032,MA-10-047,,
+2024-65B-Q37A-iii,2025-6551-Q30A,0.60,MA-10-003,MA-10-033,different,"[codes] cos theta straight from components, a.b/(|a||b|) / a relation of magnitudes squared and expanded first to get a.b"
+2024-65B-Q37A-iii,2025-6571-Q36-ii,0.57,MA-10-003,MA-10-032,,
+2024-65B-Q37A-iii,2025-6571-Q36A-iii,0.50,MA-10-003,MA-10-056,,
+2024-65B-Q37A-iii,2026-6531-Q24,0.64,MA-10-003,MA-10-033,different,"[codes] cos theta straight from components, a.b/(|a||b|) / a relation of magnitudes squared and expanded first to get a.b"
+2024-65B-Q37A-iii,2026C-65B7-Q24A,0.75,MA-10-003,MA-10-033,different,"[codes] cos theta straight from components, a.b/(|a||b|) / a relation of magnitudes squared and expanded first to get a.b"
+2024-65B-Q37A-iii,T2-2022-6521-Q03,0.50,MA-10-003,MA-10-033,different,"[codes] cos theta straight from components, a.b/(|a||b|) / a relation of magnitudes squared and expanded first to get a.b"
+2024-65B-Q37B-iii,2025C-65BS-Q24B,0.50,MA-10-005,MA-10-053,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2024C-65S1-Q15,2024C-65S3-Q16,0.45,MA-10-041,MA-10-020,,
+2024C-65S1-Q18,2025-6571-Q16,0.46,MA-10-054,MA-10-034,,
+2024C-65S1-Q18,2026-65B-Q12,0.50,MA-10-054,MA-10-034,,
+2024C-65S1-Q30,T2-2022-6532-Q07A,0.50,MA-10-072,MA-10-058,different,"[codes] difference both perpendicular and parallel to a / a + b + c = 0 crossed with a side, a x a = 0"
+2024C-65S3-Q16,2026C-6571-Q15,0.58,MA-10-020,MA-10-037,,
+2025-6511-Q11,2026-6531-Q15,0.50,MA-10-034,MA-10-036,,
+2025-6511-Q23,2025-6541-Q35A,0.60,MA-10-049,MA-10-051,,
+2025-6511-Q23,2026C-65B7-Q24B,0.57,MA-10-049,MA-10-004,,
+2025-6521-Q21B,2025-6521-Q24,0.50,MA-10-002,MA-10-021,,
+2025-6521-Q21B,T2-2022-6523-Q10,0.55,MA-10-002,MA-10-090,different,[codes] section formula with the ratio read from the lengths / components of the unknown vector from a dot equation and a determinant
+2025-6521-Q24,T2-2022-6523-Q10,0.53,MA-10-021,MA-10-090,different,[codes] coefficients of a and b proportional / component equations from a dot and a cross product
+2025-6521-Q24,T2-2022-6551-Q08A,0.47,MA-10-021,MA-10-087,different,"[codes] coefficients of a and b proportional, solved for x / equality of magnitudes squared to a zero dot product, a proof"
+2025-6523-Q01,2026-6541-Q16,0.46,MA-10-042,MA-10-020,,
+2025-6523-Q24,T2-2022-6541-Q04A,0.50,MA-10-035,MA-10-012,different,"[codes] identity joining the cross and dot products / square of a vector sum, or the parallelogram law, with dot products only"
+2025-6523-Q24,T2-2022-6551-Q04,0.67,MA-10-035,MA-10-090,different,"[codes] magnitudes from squares expanded by dot products / unknown vector in components, dot equation and determinant solved"
+2025-6541-Q35A,2026C-65B7-Q24B,0.53,MA-10-051,MA-10-004,,
+2025-6541-Q35A,T2-2022-6521-Q07,0.47,MA-10-051,MA-10-089,different,"[codes] the formula (1/2)|d1 x d2| itself proved (2 marks), then used / the formula quoted, and both sides found by adding and subtracting the diagonals (2 of the 3 marks)"
+2025-6551-Q18,2026-6541-Q16,0.62,MA-10-036,MA-10-020,,
+2025-6551-Q24A,2025C-65BS-Q24B,0.50,MA-10-005,MA-10-053,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2025-6551-Q24B,2025C-65BS-Q24A,0.50,MA-10-058,MA-10-035,different,"[codes] square of a sum for a value / difference both perpendicular and parallel to a, a proof"
+2025-6551-Q30A,2025-6571-Q36A-iii,0.67,MA-10-033,MA-10-056,different,"[codes] relation squared to find a.b, then the angle / a.b given, cos theta to sin theta to |a x b|"
+2025-6551-Q30A,2025C-65BS-Q24A,0.50,MA-10-033,MA-10-035,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2025-6551-Q30A,2025C-65S1-Q30,0.54,MA-10-033,MA-10-059,different,"[codes] relation squared for an angle / a parallel to b x c, the multiple fixed by sin theta, a proof"
+2025-6551-Q30A,T2-2022-6523-Q10,0.50,MA-10-033,MA-10-090,different,[codes] relation squared for an angle / component equations from a dot and a cross product
+2025-6551-Q30A,T2-2022-6531-Q09B,0.47,MA-10-033,MA-10-039,different,"[codes] magnitudes given, relation squared for the angle / components given, zero dot product solved for lambda"
+2025-6551-Q30A,T2-2022-6532-Q07B,0.45,MA-10-033,MA-10-035,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2025-6551-Q30A,T2-2022-6541-Q04A,0.45,MA-10-033,MA-10-012,different,"[codes] identity sin^2 theta + cos^2 theta joining the two products, a magnitude asked / relation squared, cos theta, the angle asked"
+2025-6551-Q30A,T2-2022-6552-Q09A,0.50,MA-10-033,MA-10-005,different,"[codes] perpendicular vector as a cross product / relation squared, a.b, cos theta, angle"
+2025-6551-Q30A,T2-2022C-6561-Q05,0.50,MA-10-033,MA-10-035,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2025-6551-Q30B,2026-6551-Q30B,0.53,MA-10-046,MA-10-044,different,"[codes] squares of three differences bounded by |a + b + c|^2 >= 0 / one square, 2 - 2 cos theta, and the half angle formula"
+2025-6551-Q30B,T2-2022-6552-Q09B,0.48,MA-10-046,MA-10-091,different,"[codes] squared difference by dot products, half angle formula / cross product of two combinations expanded, |a||b| sin 30, the area"
+2025-6561-Q16,2025C-65S1-Q16,0.50,MA-10-025,MA-10-036,,
+2025-6561-Q24A,T2-2022-6523-Q10,0.53,MA-10-002,MA-10-090,different,[codes] section formula with the ratio read from the lengths / components of the unknown vector from a dot equation and a determinant
+2025-6571-Q36-ii,2025-65B-Q24A,0.60,MA-10-032,MA-10-035,,
+2025-6571-Q36-ii,T2-2022-6511-Q02,0.50,MA-10-032,MA-10-029,different,"[codes] sides of a parallelogram added and subtracted, then lengths or unit vectors marked / terminal minus initial position vector only"
+2025-6571-Q36-ii,T2-2022-6551-Q04,0.50,MA-10-032,MA-10-090,different,[codes] subtraction of position vectors / component equations from a dot and a cross product
+2025-6571-Q36-ii,T2-2022C-65B6-Q09-i,0.50,MA-10-032,MA-10-005,different,"[codes] cross product by the determinant / terminal minus initial position vector, a subtraction"
+2025-6571-Q36A-iii,2026-6531-Q24,0.47,MA-10-056,MA-10-033,different,"[codes] relation squared to find a.b, then the angle / a.b given, cos theta to sin theta to |a x b|"
+2025-6571-Q36A-iii,2026C-65B7-Q24A,0.64,MA-10-056,MA-10-033,different,"[codes] relation squared to find a.b, then the angle / a.b given, cos theta to sin theta to |a x b|"
+2025-6571-Q36B-iii,2025-65B-Q24A,0.57,MA-10-005,MA-10-035,different,[codes] perpendicular vector as a cross product / sum squared and expanded for a dot product sum or a magnitude
+2025-6571-Q36B-iii,2025C-65BS-Q24B,0.45,MA-10-005,MA-10-053,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2025-6571-Q36B-iii,T2-2022-6551-Q04,0.50,MA-10-005,MA-10-090,different,[codes] a x b computed from two known vectors / a x c = b with c unknown: component equations from the determinant and the dot product solved
+2025-65B-Q19,2026-6531-Q20,0.53,MA-10-038,MA-10-016,,
+2025-65B-Q24A,2026C-65B7-Q24A,0.57,MA-10-035,MA-10-033,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2025-65B-Q24A,T2-2022-6511-Q02,0.50,MA-10-035,MA-10-029,different,"[codes] diagonals from components, then their lengths / parallelogram law on given magnitudes, no components"
+2025-65B-Q24A,T2-2022-6541-Q04A,0.57,MA-10-035,MA-10-012,different,"[codes] identity joining the cross and dot products / square of a vector sum, or the parallelogram law, with dot products only"
+2025-65B-Q24A,T2-2022-6551-Q04,0.80,MA-10-035,MA-10-090,different,"[codes] magnitudes from squares expanded by dot products / unknown vector in components, dot equation and determinant solved"
+2025-65B-Q24A,T2-2022-65B5-Q03,0.50,MA-10-035,MA-10-056,different,"[codes] square of a sum expanded, or the parallelogram law / cos theta from a.b, sin theta, |a||b| sin theta"
+2025-65B-Q24B,2025C-65BS-Q24A,0.53,MA-10-017,MA-10-035,different,[codes] joining vectors with proportional components / square of a sum expanded by dot products
+2025-65B-Q24B,T2-2022-6522-Q10,0.45,MA-10-017,MA-10-086,different,"[codes] components proportional, the unknown only / the same step for 1 1/2, then two magnitudes and the ratio of division for a further 1 1/2 (T2-2022-6522-Q10): an added marked result"
+2025-65B-Q24B,T2-2022C-6561-Q05,0.53,MA-10-017,MA-10-035,different,[codes] joining vectors with proportional components / square of a sum expanded by dot products
+2025-65B-Q29,2025C-65BS-Q24B,0.46,MA-10-005,MA-10-053,different,"[codes] cross product alone, scaled to a length at most / d = k(a x b) with k solved from the extra dot condition c.d = 3"
+2025-65B-Q29,2026-6531-Q24,0.50,MA-10-005,MA-10-033,different,"[codes] perpendicular vector as a cross product / relation squared, a.b, cos theta, angle"
+2025-65B-Q29,2026-6543-Q24,0.50,MA-10-005,MA-10-029,,
+2025-65B-Q29,T2-2022-6513-Q06,0.47,MA-10-005,MA-10-039,different,"[codes] both vectors known, a vector perpendicular to both by the cross product / zero dot product solved for an unknown scalar or component"
+2025-65B-Q29,T2-2022-6523-Q10,0.47,MA-10-005,MA-10-090,different,[codes] a x b computed from two known vectors / a x c = b with c unknown: component equations from the determinant and the dot product solved
+2025-65B-Q29,T2-2022C-6561-Q05,0.47,MA-10-005,MA-10-035,different,[codes] perpendicular vector as a cross product / sum squared and expanded for a dot product sum or a magnitude
+2025C-65BS-Q24A,T2-2022-6523-Q10,0.60,MA-10-035,MA-10-090,different,"[codes] magnitudes from squares expanded by dot products / unknown vector in components, dot equation and determinant solved"
+2025C-65BS-Q24A,T2-2022-6531-Q09B,0.56,MA-10-035,MA-10-039,different,"[codes] square of the sum expanded, magnitudes given / zero dot product of a combination with components, solved for lambda"
+2025C-65BS-Q24A,T2-2022-6532-Q07A,0.69,MA-10-035,MA-10-058,different,"[codes] square of a sum for a value / difference both perpendicular and parallel to a, a proof"
+2025C-65BS-Q24A,T2-2022-6541-Q04A,0.58,MA-10-035,MA-10-012,different,"[codes] identity joining the cross and dot products / square of a vector sum, or the parallelogram law, with dot products only"
+2025C-65BS-Q24A,T2-2022-65B5-Q03,0.54,MA-10-035,MA-10-056,different,"[codes] square of a sum expanded, or the parallelogram law / cos theta from a.b, sin theta, |a||b| sin theta"
+2025C-65BS-Q24A,T2-2022C-6561-Q02,0.53,MA-10-035,MA-10-005,different,[codes] perpendicular vector as a cross product / sum squared and expanded for a dot product sum or a magnitude
+2025C-65S1-Q16,2026-6511-Q15,0.83,MA-10-036,MA-10-054,,
+2025C-65S1-Q16,2026-6521-Q13,0.56,MA-10-036,MA-10-025,,
+2025C-65S1-Q16,2026-6541-Q16,0.57,MA-10-036,MA-10-020,,
+2025C-65S1-Q16,2026C-6571-Q15,0.45,MA-10-036,MA-10-037,,
+2025C-65S1-Q24B,2026C-65B7-Q24B,0.56,MA-10-056,MA-10-004,different,"[codes] cross product of components by the determinant / no components: cos theta from a.b, then sin theta, then |a||b| sin theta"
+2025C-65S1-Q24B,T2-2022-6523-Q10,0.47,MA-10-056,MA-10-090,different,[codes] |a x b| found from a.b through the angle / a x c given: component equations solved for the unknown vector
+2025C-65S1-Q24B,T2-2022-6531-Q09A-d1,0.46,MA-10-056,MA-10-029,different,"[codes] sum of the sides and its unit vector / cos theta from a.b, sin theta, the area"
+2025C-65S1-Q24B,T2-2022-6531-Q09A-d2,0.46,MA-10-056,MA-10-004,different,"[codes] cross product of components by the determinant / no components: cos theta from a.b, then sin theta, then |a||b| sin theta"
+2025C-65S1-Q30,2026-6531-Q24,0.47,MA-10-059,MA-10-033,different,"[codes] relation squared for an angle / a parallel to b x c, the multiple fixed by sin theta, a proof"
+2025C-65S1-Q30,2026-6551-Q30B,0.58,MA-10-059,MA-10-044,,
+2025C-65S1-Q30,T2-2022-6521-Q03,0.56,MA-10-059,MA-10-033,different,"[codes] relation squared for an angle / a parallel to b x c, the multiple fixed by sin theta, a proof"
+2025C-65S1-Q30,T2-2022-6542-Q10,0.50,MA-10-059,MA-10-046,different,"[codes] squared difference and the half angle formula / vector parallel to b x c, the multiple fixed by the sine"
+2025C-65S1-Q30,T2-2022-6551-Q08A,0.47,MA-10-059,MA-10-087,different,"[codes] vector parallel to a cross product, the multiple from the sine / equality of magnitudes squared to a zero dot product"
+2025C-65S1-Q30,T2-2022-6551-Q08B,0.67,MA-10-059,MA-10-046,different,"[codes] squared difference and the half angle formula / vector parallel to b x c, the multiple fixed by the sine"
+2025C-65S1-Q30,T2-2022C-6561-Q05,0.53,MA-10-059,MA-10-035,different,"[codes] square of a sum for a value / unit vector as a multiple of a cross product, a proof"
+2026-6511-Q13,2026-6511-Q14,0.47,MA-10-037,MA-10-018,,
+2026-6511-Q15,2026-6521-Q13,0.50,MA-10-054,MA-10-025,,
+2026-6511-Q15,2026-6531-Q15,0.50,MA-10-054,MA-10-036,,
+2026-6511-Q15,2026-6541-Q16,0.50,MA-10-054,MA-10-020,,
+2026-6511-Q23,2026-65B-Q24,0.53,MA-10-001,MA-10-005,,
+2026-6531-Q15,2026-6541-Q16,0.50,MA-10-036,MA-10-020,,
+2026-6531-Q24,2026-6543-Q24,0.47,MA-10-033,MA-10-029,,
+2026-6531-Q24,T2-2022-6551-Q08B,0.47,MA-10-033,MA-10-046,different,"[codes] numbers put in, a.b and the angle found / general theta kept, half angle formula and a square root to prove a result"
+2026-6541-Q16,2026C-65B7-Q09,0.45,MA-10-020,MA-10-009,,
+2026-6551-Q30B,T2-2022-6532-Q07A,0.50,MA-10-044,MA-10-058,different,[codes] squares expanded for an inequality / dot and cross conditions giving a zero difference
+2026-6551-Q30B,T2-2022-6551-Q08A,0.58,MA-10-044,MA-10-087,different,"[codes] squares expanded and bounded, an inequality / equality of magnitudes squared, regrouped as a zero dot product"
+2026-6551-Q30B,T2-2022-6551-Q08B,0.57,MA-10-044,MA-10-046,different,"[codes] squares of three differences bounded by |a + b + c|^2 >= 0 / one square, 2 - 2 cos theta, and the half angle formula"
+2026-6551-Q30B,T2-2022C-6561-Q05,0.54,MA-10-044,MA-10-035,different,[codes] a.b + b.c + c.a found from a given zero sum / no sum given: squares expanded and compared with |a + b + c|^2 >= 0 to prove an inequality
+2026C-65B7-Q24A,T2-2022-6532-Q07B,0.56,MA-10-033,MA-10-035,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+2026C-65B7-Q24A,T2-2022-6541-Q04A,0.56,MA-10-033,MA-10-012,different,"[codes] identity sin^2 theta + cos^2 theta joining the two products, a magnitude asked / relation squared, cos theta, the angle asked"
+2026C-65B7-Q24A,T2-2022-6551-Q04,0.50,MA-10-033,MA-10-090,different,[codes] relation squared for an angle / component equations from a dot and a cross product
+2026C-65B7-Q24A,T2-2022-65B5-Q03,0.50,MA-10-033,MA-10-056,different,"[codes] relation squared to find a.b, then the angle / a.b given, cos theta to sin theta to |a x b|"
+T2-2022-6511-Q07A,T2-2022-6532-Q07A,0.47,MA-10-092,MA-10-058,different,"[codes] a.(b - c) = 0 and a x (b - c) = 0 together force b = c / (a - 2d) x (2b - c) expanded term by term to zero, parallel concluded, no dot product"
+T2-2022-6511-Q07B,T2-2022-6531-Q09A-d1,0.68,MA-10-088,MA-10-029,different,"[codes] a diagonal and its length or unit vector, nothing after it / the same for both, plus the area as half |d1 x d2| for its own 1 mark (T2-2022-6511-Q07B)"
+T2-2022-6511-Q07B,T2-2022-6531-Q09A-d2,0.68,MA-10-088,MA-10-004,different,"[codes] one cross product of the sides (1) / diagonals first (1), their unit vectors (1), then half the cross product of the diagonals (1)"
+T2-2022-6513-Q06,T2-2022-6523-Q10,0.50,MA-10-039,MA-10-090,different,"[codes] one zero dot product, one unknown number / dot and cross conditions together for the three components of a vector"
+T2-2022-6513-Q06,T2-2022C-6561-Q02,0.53,MA-10-039,MA-10-005,different,"[codes] both vectors known, a vector perpendicular to both by the cross product / zero dot product solved for an unknown scalar or component"
+T2-2022-6521-Q03,T2-2022-6523-Q10,0.53,MA-10-033,MA-10-090,different,[codes] relation squared for an angle / component equations from a dot and a cross product
+T2-2022-6521-Q03,T2-2022-6551-Q08A,0.47,MA-10-033,MA-10-087,different,"[codes] unit magnitudes put in after squaring, a.b as a number, the angle / no magnitudes known: a^2 + 2a.b regrouped as (a + 2b).a = 0, its own 1 mark, a proof for two named vectors"
+T2-2022-6521-Q03,T2-2022-6551-Q08B,0.47,MA-10-033,MA-10-046,different,"[codes] numbers put in, a.b and the angle found / general theta kept, half angle formula and a square root to prove a result"
+T2-2022-6521-Q03,T2-2022C-6561-Q05,0.53,MA-10-033,MA-10-035,different,"[codes] one vector isolated and squared, then cos theta and the angle / the whole sum squared, solved for the dot product sum or a magnitude, no angle line"
+T2-2022-6523-Q10,T2-2022-6531-Q09B,0.56,MA-10-090,MA-10-039,different,"[codes] one zero dot product, one unknown number / dot and cross conditions together for the three components of a vector"
+T2-2022-6523-Q10,T2-2022-6532-Q07A,0.47,MA-10-090,MA-10-058,different,"[codes] general vectors, a perpendicular and parallel argument, a proof / numbers: component equations solved for the vector"
+T2-2022-6523-Q10,T2-2022-6551-Q08A,0.53,MA-10-090,MA-10-087,different,"[codes] equality of magnitudes squared, a proof / component equations solved for a vector"
+T2-2022-6523-Q10,T2-2022-6552-Q09A,0.50,MA-10-090,MA-10-005,different,[codes] a x b computed from two known vectors / a x c = b with c unknown: component equations from the determinant and the dot product solved
+T2-2022-6523-Q10,T2-2022C-6561-Q02,0.53,MA-10-090,MA-10-005,different,[codes] a x b computed from two known vectors / a x c = b with c unknown: component equations from the determinant and the dot product solved
+T2-2022-6523-Q10,T2-2022C-6561-Q05,0.60,MA-10-090,MA-10-035,different,"[codes] magnitudes from squares expanded by dot products / unknown vector in components, dot equation and determinant solved"
+T2-2022-6531-Q09B,T2-2022-6543-Q08,0.60,MA-10-039,MA-10-080,different,"[codes] dot product set to zero, no magnitude enters / dot product over |a| set to 2 sqrt(6): projection formula (1) and |a| = sqrt(6) needed"
+T2-2022-6531-Q09B,T2-2022-6552-Q09A,0.47,MA-10-039,MA-10-005,different,"[codes] both vectors known, a vector perpendicular to both by the cross product / zero dot product solved for an unknown scalar or component"
+T2-2022-6531-Q09B,T2-2022C-6561-Q02,0.50,MA-10-039,MA-10-005,different,"[codes] both vectors known, a vector perpendicular to both by the cross product / zero dot product solved for an unknown scalar or component"
+T2-2022-6531-Q09B,T2-2022C-6561-Q05,0.56,MA-10-039,MA-10-035,different,"[codes] square of the sum expanded, magnitudes given / zero dot product of a combination with components, solved for lambda"
+T2-2022-6532-Q07A,T2-2022-6551-Q08A,0.50,MA-10-058,MA-10-087,different,[codes] equal dot and cross products factored / equality of magnitudes squared and regrouped
+T2-2022-6532-Q07A,T2-2022C-6561-Q05,0.57,MA-10-058,MA-10-035,different,"[codes] square of a sum for a value / difference both perpendicular and parallel to a, a proof"
+T2-2022-6532-Q07B,T2-2022-6541-Q04A,1.00,MA-10-035,MA-10-012,different,"[codes] identity joining the cross and dot products / square of a vector sum, or the parallelogram law, with dot products only"
+T2-2022-6532-Q07B,T2-2022-6543-Q08,0.50,MA-10-035,MA-10-080,different,"[codes] square of a sum expanded / projection formula set to a value, solved for lambda"
+T2-2022-6532-Q07B,T2-2022-6551-Q04,0.71,MA-10-035,MA-10-090,different,"[codes] magnitudes from squares expanded by dot products / unknown vector in components, dot equation and determinant solved"
+T2-2022-6532-Q07B,T2-2022-65B5-Q03,0.88,MA-10-035,MA-10-056,different,"[codes] square of a sum expanded, or the parallelogram law / cos theta from a.b, sin theta, |a||b| sin theta"
+T2-2022-6541-Q04A,T2-2022-6543-Q08,0.50,MA-10-012,MA-10-080,different,[codes] identity of the two products solved for a magnitude / projection formula solved for lambda
+T2-2022-6541-Q04A,T2-2022-6551-Q04,0.71,MA-10-012,MA-10-090,different,"[codes] identity, magnitudes only, no component of the unknown (SQP2627-041-Q24) / unknown vector in components, dot equation, determinant, equations solved; T2-2022-6551-Q04 is marked by these four lines (4 x 1/2), so it stays, though the identity would also give its |b|"
+T2-2022-6541-Q04A,T2-2022-65B5-Q03,0.88,MA-10-012,MA-10-056,different,"[codes] both products enter the identity, solved for |a|, no angle found (T2-2022-6541-Q04A 1 + 1/2 + 1/2) / cos theta from a.b, sin theta, then |a||b| sin theta (T2-2022-65B5-Q03 1 + 1); other unknown, other lines"
+T2-2022-6541-Q04A,T2-2022C-6561-Q05,0.58,MA-10-012,MA-10-035,different,"[codes] identity joining the cross and dot products / square of a vector sum, or the parallelogram law, with dot products only"
+T2-2022-6541-Q09,T2-2022-6542-Q10,0.48,MA-10-045,MA-10-046,different,[codes] cosines of a combination with two of three perpendicular vectors compared / square of the sum and of the difference with the half angle formula
+T2-2022-6541-Q09,T2-2022C-6561-Q02,0.45,MA-10-045,MA-10-005,different,"[codes] cross product of two known vectors / equal cosines from zero dot products and equal magnitudes, no components"
+T2-2022-6543-Q08,T2-2022-65B5-Q03,0.58,MA-10-080,MA-10-056,different,[codes] cos theta to sin theta to |a x b| / projection formula solved for lambda
+T2-2022-6551-Q04,T2-2022-65B5-Q03,0.62,MA-10-090,MA-10-056,different,[codes] |a x b| found from a.b through the angle / a x c given: component equations solved for the unknown vector
+T2-2022-6552-Q09A,T2-2022C-6561-Q05,0.50,MA-10-005,MA-10-035,different,[codes] perpendicular vector as a cross product / sum squared and expanded for a dot product sum or a magnitude
+T2-2022-65B5-Q03,T2-2022C-6561-Q05,0.54,MA-10-056,MA-10-035,different,"[codes] square of a sum expanded, or the parallelogram law / cos theta from a.b, sin theta, |a||b| sin theta"
