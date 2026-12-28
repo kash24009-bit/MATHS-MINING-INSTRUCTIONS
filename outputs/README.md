@@ -1,11 +1,11 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T08:10:00Z · batch B07.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T08:14:08Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B07-20261228-0809-27884r.json](vault/MAT-VAULT-B07-20261228-0809-27884r.json) · 27884 rows in all
+- Newest vault: [MAT-VAULT-B07-20261228-0814-27952r.json](vault/MAT-VAULT-B07-20261228-0814-27952r.json) · 27952 rows in all
 - Checks: 16/16 pass
 
-Status - batch 7 · 4731 question rows saved · years closed: 2023
+Status - batch 7 · 4750 question rows saved · years closed: 2023
 
 Done
 - 2027: 1 file(s) fully mined
@@ -20,7 +20,7 @@ Next (my work, in order)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2022 S2b BLUEPRINTS rows: each paper's row is written with it at S3/S4
-- Y2022 S4 siblings 65/5: T2-2022-6552, T2-2022-6553
+- Y2022 S4 siblings 65/5: T2-2022-6552 done (B07: 19 rows = 14 shuffle + 5 new; 2 figures, 45 formulae; check-paper PASS 14/14, 40/40; SINGLE READ (her decision 2026-10-03; the year check covers it)), T2-2022-6553
 - Y2022 S4 siblings 65/6: T2-2022C-6562, T2-2022C-6563
 - Y2022 S4 visually-impaired papers (compared with every series): T2-2022-65B5, T2-2022C-65B6
 - 24 received file(s) waiting to be mined.
@@ -127,6 +127,7 @@ Optional (yours)
 | T2-2022-6542 | 65/4/2 | T2 | 20 | 4 | 16 | 2 | 46 | 0 |
 | T2-2022-6543 | 65/4/3 | T2 | 20 | 4 | 16 | 2 | 46 | 0 |
 | T2-2022-6551 | 65/5/1 | T2 | 19 | 19 | 0 | 2 | 46 | 0 |
+| T2-2022-6552 | 65/5/2 | T2 | 19 | 5 | 14 | 2 | 45 | 0 |
 | T2-2022C-6561 | 65/6/1 | COMPT | 19 | 19 | 0 | 2 | 40 | 0 |
 
 ## Reports
