@@ -9,6 +9,7 @@
 ## 3 Codes used once, and look-alike names (mat_s6.py review)
 - once: MA-04-001 NUM · Find the unknown values that make a determinant of order three zero · 2026-6511-Q33B
 - once: MA-04-002 NUM · Find the area of a triangle using determinants · 2023-6552-Q26-d1
+- once: MA-04-005 APP · Solve a system of linear equations using the inverse of a matrix · SQP2627-041-Q38-ii
 - once: MA-04-006 CON · Use the determinant to decide when a system has a unique solution · 2025-6542-Q21
 - once: MA-04-007 PRF · Verify a result about the adjoint or inverse of a matrix · 2026-65B-Q32B
 - once: MA-04-009 APP · Write a situation as a matrix equation and find the adjoint · SQP2627-041-Q38-i
@@ -26,9 +27,7 @@
 - once: MA-04-042 PRF · Show a trigonometric determinant is independent of the angle · 2023-6553-Q26
 - once: MA-04-044 NUM · Find the adjoint of the coefficient matrix of a situation · 2023C-65BC-Q36B-iii
 - once: MA-04-046 MCQ · Find the minor of a given element of a determinant (MCQ) · 2023-65B-Q05
-- look-alike: MA-04-009 'Write a situation as a matrix equation and find the adjoint' · MA-04-029 'Write the equations of a situation as a matrix equation' (1 and 7 uses)
-- look-alike: MA-04-010 'Find the determinant of the adjoint of a matrix product (MCQ)' · MA-04-015 'Find the determinant of a scalar multiple or product of matrices (MCQ)' (7 and 10 uses)
-- look-alike: MA-04-010 'Find the determinant of the adjoint of a matrix product (MCQ)' · MA-04-024 'Find a determinant involving the inverse of a matrix (MCQ)' (7 and 5 uses)
+- look-alike: MA-04-009 'Write a situation as a matrix equation and find the adjoint' · MA-04-029 'Write the equations of a situation, or their matrix equation' (1 and 7 uses)
 - look-alike: MA-04-021 'Find the cofactor of a given element of a determinant (MCQ)' · MA-04-046 'Find the minor of a given element of a determinant (MCQ)' (2 and 1 uses)
 - look-alike: MA-04-024 'Find a determinant involving the inverse of a matrix (MCQ)' · MA-04-037 'Find the inverse of a diagonal matrix (MCQ)' (5 and 1 uses)
 - look-alike: MA-04-043 'Find the determinant of the coefficient matrix of a situation' · MA-04-044 'Find the adjoint of the coefficient matrix of a situation' (2 and 1 uses)
@@ -49,11 +48,9 @@ skeleton: inverse written as the adjoint divided by the determinant (1 1/2 to 2;
 - 2025-6561-Q36A-iii · 2m · conf M [2 more] · (iii) (a) Find A^-1, if possible, and write the formula to find X. · LINES (iii) (a) A^-1 = adjA/|A| = (1/50)[[0, -5, 10], [30, 0, -20~ [1.5] / X = A^-1 B [0.5]
 - 2023-6551-Q37A-III · 4m · conf H [2 more] · (III) Find A^-1. · LINES (III) adj (A) = [[-2, -5, 3], [-10, 19, -7], [8, -13, -1]]'~ [1] / => A^-1 = (1/(-22)) [[-2, -10, 8], [-5, 19, -13], [3, -7, -~ [1]
 
-### MA-04-005 · APP · Solve a system of linear equations using the inverse of a matrix · T-04-05 · 3 question(s)
+### MA-04-005 · APP · Solve a system of linear equations using the inverse of a matrix · T-04-05 · 1 question(s)
 skeleton: solution X = A^-1 B written as (1/|A|) adj A times B and multiplied out to the value of each unknown (1); each unknown stated as the quantity asked, with its unit, in context (1)
 - SQP2627-041-Q38-ii · 2m · conf M · (ii) Using inverse of the matrix, calculate the price of each fruit per kg. · LINES Unique solution of the system is given by X = A^-1 B = (1/2~ [1] / So the price of Apples, Oranges and Pomegranate are respect~ [1]
-- 2024-6531-Q38A-iii · 2m · conf H [2 more] · (iii) (a) Find the number of scholarships of each kind given by the school, using matrices. · LINES (iii) (a) Let A = [[1, 1], [3, 4]], X = [[x], [y]], B = [[5~ [0.5] / X = [[4, -1], [-3, 1]] [[50], [180]] = [[20], [30]] [1] / => x = 20, y = 30 [0.5]
-- 2024C-65S1-Q38-ii · 4m · conf H [2 more] · (ii) Find the dimensions of the plot of land by matrix method. · LINES (ii) The system of linear equations can be written in matri~ [0.5] / => [[x], [y]] = [[1, -1], [1, -2]]^-1 [[50], [0]] = -[[-2, ~ [1] / x = 100m, y = 50m [0.5]
 
 ### MA-04-006 · CON · Use the determinant to decide when a system has a unique solution · T-04-05 · 1 question(s)
 skeleton: condition that the determinant of the coefficient matrix is non-zero for a unique solution (1); value of the unknown excluded (1)
@@ -78,7 +75,7 @@ skeleton: unknowns defined and the equations formed from the situation (1 to 1 1
 skeleton: unknowns defined and the equations written as AX = B with A, X and B shown (1); |A| found non-zero, so the system is consistent with a unique solution, and adj A written out (1)
 - SQP2627-041-Q38-i · 2m · conf M · (i) Write the matrix form of the equations involved in this situation and find the adjoint of the coefficient matrix involved. · LINES Taking price of each kg of apples, oranges and pomegranate ~ [1] / Here |A| = 25 != 0, so the system is consistent and has uni~ [1]
 
-### MA-04-010 · MCQ · Find the determinant of the adjoint of a matrix product (MCQ) · T-04-04 · 7 question(s)
+### MA-04-010 · MCQ · Link the determinant of an adjoint to that of its matrix (MCQ) · T-04-04 · 7 question(s)
 skeleton: correct option from the key (1); no working is marked
 - SQP2627-041-Q05 · 1m · conf H · If P and Q are matrices of same order such that P = [[2, 1], [0, 1]], |Q| = 3, then find |adj(PQ)| · OPTIONS A) -3 | B) 1 | C) 6 | D) 36
 - 2025-6511-Q06 · 1m · conf M · If A is a square matrix of order 2 such that det (A) = 4, then det (4 adj A) is equal to : · OPTIONS A) 16 | B) 64 | C) 256 | D) 512
@@ -174,8 +171,8 @@ skeleton: correct option from the key (1); no working is marked
 - 2025C-65S1-Q05 · 1m · conf H · The cofactor of the element a_32 in the determinant Delta = det[[1, 2, 3], [2, 3, 1], [3, 1, 2]] is : · OPTIONS A) +/- 5 | B) -5 | C) 5 | D) 0
 - 2023C-65C1-Q08 · 1m · conf H [1 more] · The value of the cofactor of the element of second row and third column in the matrix [[4, 3, 2], [2, -1, 0], [1, 2, 3]] is : · OPTIONS A) 5 | B) -5 | C) -11 | D) 11
 
-### MA-04-022 · NUM · Find the determinant and decide whether the inverse exists · T-04-04 · 3 question(s)
-skeleton: determinant found and shown non-zero, so the inverse exists (1)
+### MA-04-022 · NUM · Find the determinant and decide on the inverse or on consistency · T-04-04 · 3 question(s)
+skeleton: determinant found and shown non-zero, so the inverse exists, or the system is consistent, as asked (1)
 - 2026-6541-Q37-ii · 1m · conf H [2 more] · (ii) Find if A^-1 exists. Justify your answer. · LINES (ii) |A| = -8 != 0, so A^-1 exists. [1]
 - 2025-6561-Q36-ii · 1m · conf H [2 more] · (ii) Find |A| and confirm if it is possible to find A^-1. · LINES (ii) |A| = 50 != 0, hence A^-1 exists [1]
 - 2024-6531-Q38-ii · 1m · conf M [2 more] · (ii) Check whether the system of matrix equations so obtained is consistent or not. · LINES (ii) det[[1, 1], [3, 4]] = 1 != 0 therefore system is consi~ [1]
@@ -218,8 +215,8 @@ skeleton: unknown matrix written with letters (1/2); the known product worked ou
 skeleton: product of the scalar multiple and the scaled inverse shown to be the identity, so the result (1); result applied and the determinant shown non-zero (1); adjoint (2); inverse (1/2); inverse of the scalar multiple (1/2)
 - 2025-6541-Q32 · 5m · conf H [2 more] · If A is a 3 x 3 invertible matrix, show that for any scalar k != 0, (kA)^-1 = (1/k) A^-1. Hence calculate (3A)^-1, where A = [[2, -1, 1], [-1, 2, -1], [1, -1, 2]]. · LINES Consider (kA)((1/k) A^-1) = k.(1/k)(A.A^-1) = I => kA and (~ [1] / Therefore (3A)^-1 = (1/3) A^-1. Here, |A| = 4 != 0. Therefo~ [1] / adjA = [[3, 1, -1], [1, 3, 1], [-1, 1, 3]] [2] / Therefore A^-1 = (1/|A|).adjA = (1/4)[[3, 1, -1], [1, 3, 1]~ [0.5] / Therefore (3A)^-1 = (1/12)[[3, 1, -1], [1, 3, 1], [-1, 1, 3~ [0.5]
 
-### MA-04-029 · APP · Write the equations of a situation as a matrix equation · T-04-05 · 7 question(s)
-skeleton: unknowns defined and the equations written as the matrix equation AX = B (1)
+### MA-04-029 · APP · Write the equations of a situation, or their matrix equation · T-04-05 · 7 question(s)
+skeleton: unknowns defined and the equations written as the matrix equation AX = B (1); or, where only the equations are asked, the equations alone (1 each, or 1 for the pair)
 - 2026-6541-Q37-i · 1m · conf H [2 more] · (i) Write the equations representing the various dimensions and express them as the matrix equation AX = B. · LINES (i) [[1, 1, -1], [2, 3, 1], [-3, 1, 7]] [[l], [b], [h]] = [~ [1]
 - 2025-6561-Q36-i · 1m · conf H [2 more] · (i) Form the equations required to solve the problem of finding the price of each item, and express it in the matrix form AX = B. · LINES (i) Let the price of each pen, notepad, eraser be Rs x, Rs ~ [1]
 - 2024-6531-Q38-i · 1m · conf H [2 more] · (i) Express the given information algebraically using matrices. · LINES (i) Let No. of girl child scholarships = x; No. of meritori~ [1]
@@ -228,8 +225,8 @@ skeleton: unknowns defined and the equations written as the matrix equation AX =
 - 2023C-65BC-Q36-i · 1m · conf M · (i) If he charges Rs x for one page of English and Rs y for one page of Hindi, express the above as a pair of linear equations. · LINES (i) 8x + 4y = 200; 5x + 10y = 275 [1]
 - 2023C-65BC-Q36-ii · 1m · conf H · (ii) Express the information in terms of matrix equation AX = B. · LINES (ii) [[8, 4], [5, 10]] [[x], [y]] = [[200], [275]] [1]
 
-### MA-04-030 · NUM · Find the inverse of the coefficient matrix and solve a given system · T-04-05 · 17 question(s)
-skeleton: determinant shown non-zero, so the inverse exists (1/2 to 1); adjoint (1 1/2 to 2); inverse (1/2); system written as AX = B with X = A^-1 B (1/2 to 1); values of the unknowns (1 to 1 1/2); for two unknowns at 3 marks: matrix form (1/2 to 1), inverse and X = A^-1 B multiplied out (1 to 1 1/2), point stated (1/2 to 1)
+### MA-04-030 · NUM · Find the inverse of the coefficient matrix and solve a given system · T-04-05 · 19 question(s)
+skeleton: determinant shown non-zero, so the inverse exists (1/2 to 1); adjoint (1 1/2 to 2 1/2); inverse (1/2 to 1); system written as AX = B with X = A^-1 B (1/2 to 1); values of the unknowns (1 to 1 1/2); for two unknowns at 2 or 3 marks: matrix form (1/2 to 1), inverse and X = A^-1 B multiplied out (1 to 1 1/2), point or values stated (1/2 to 1)
 - 2026-65B-Q32A · 5m · conf H · (a) If A = [[1, -1, 1], [2, 1, -3], [1, 1, 1]], find A^-1. Using A^-1 solve the system of equations : x - y + z = 4, 2x + y - 3z = 0, x + y + z = 2 · LINES For given matrix A, |A| = 10 != 0 (A^-1 exists) [1] / so, adj A = [[4, 2, 2], [-5, 0, 5], [1, -2, 3]] [2] / => A^-1 = (1/|A|)(adj A) = (1/10) [[4, 2, 2], [-5, 0, 5], [~ [0.5] / Now, given equations can be written in matrix form as [[1, ~ [0.5] / [[x], [y], [z]] = (1/10) [[4, 2, 2], [-5, 0, 5], [1, -2, 3]~ [1]
 - 2026C-6571-Q30B · 3m · conf M [2 more] · (b) Two lines are represented by equations 5x - 7y - 2 = 0 and 7x - 5y - 3 = 0 in the xy-plane. Using matrix method, find their point of intersection. · LINES (b) Given equations can be written in matrix form as [[5, -~ [0.5] / (b) Given equations can be written in matrix form as [[5, -~ [0.5] / Now, A^-1 = (1/24) [[-5, 7], [-7, 5]] [1] / Thus, X = (1/24) [[-5, 7], [-7, 5]] [[2], [3]] = [[11/24], ~ [1]
 - 2025-6571-Q27A · 3m · conf M [2 more] · (a) Let 2x + 5y - 1 = 0 and 3x + 2y - 7 = 0 represent the equations of two lines on which the ants are moving on the ground. Using matrix method, find a point common to the paths of the ants. · LINES (a) The system of equations in matrices is: AX = B, where A~ [1] / The solution is given by X = A^-1 B => [[x], [y]] = (-1/11)~ [1.5] / Point common to paths of the ants is (3, -1). [0.5]
@@ -238,9 +235,11 @@ skeleton: determinant shown non-zero, so the inverse exists (1/2 to 1); adjoint 
 - 2024-6511-Q32A · 5m · conf H [2 more] · (a) If A = [[1, -2, 0], [2, -1, -1], [0, -2, 1]], find A^-1 and use it to solve the following system of equations : x - 2y = 10, 2x - y - z = 8, -2y + z = 7 · LINES |A| = 1 != 0 hence A^-1 exists. [1] / Adj A = [[-3, 2, 2], [-2, 1, 1], [-4, 2, 3]] [2] / A^-1 = [[-3, 2, 2], [-2, 1, 1], [-4, 2, 3]] [0.5] / AX = B => [[1, -2, 0], [2, -1, -1], [0, -2, 1]][[x], [y], [~ [1.5]
 - 2024-6521-Q34A · 5m · conf M [1 more] · (a) Solve the following system of equations, using matrices : 2/x + 3/y + 10/z = 4, 4/x - 6/y + 5/z = 1, 6/x + 9/y - 20/z = 2 where x, y, z != 0 · LINES Given system of linear equations is equivalent to AX = B, w~ [0.5] / |A| = 1200 != 0 [0.5] / Cofactors of the elements of A are A_11 = 75, A_12 = 110, A~ [2] / A^-1 = adjA/|A| = (1/1200)[[75, 150, 75], [110, -100, 30], ~ [0.5] / X = A^-1 B = (1/1200)[[75, 150, 75], [110, -100, 30], [72, ~ [1] / therefore x = 2, y = 3, z = 5 [0.5]
 - 2024-6522-Q33B · 5m · conf H · (b) Given A = [[1, 1, 1], [2, 3, 2], [1, 1, 2]], find A^-1. Use it to solve the following system of equations : x + y + z = 1, 2x + 3y + 2z = 2, x + y + 2z = 4 · LINES |A| = 1(4) - 1(2) + 1(-1) = 1 [1] / Cofactors of the elements of A are: A_11 = 4, A_12 = -2, A_~ [2] / Given system of equations can be written as AX = B, where X~ [0.5] / X = A^-1 B = [[4, -1, -1], [-2, 1, 0], [-1, 0, 1]][[1], [2]~ [1] / x = -2, y = 0, z = 3 [0.5]
+- 2024-6531-Q38A-iii · 2m · conf H [2 more] · (iii) (a) Find the number of scholarships of each kind given by the school, using matrices. · LINES (iii) (a) Let A = [[1, 1], [3, 4]], X = [[x], [y]], B = [[5~ [0.5] / X = [[4, -1], [-3, 1]] [[50], [180]] = [[20], [30]] [1] / => x = 20, y = 30 [0.5]
 - 2024-6541-Q34 · 5m · conf H · If A = [[2, 1, -3], [3, 2, 1], [1, 2, -1]], find A^-1 and hence solve the following system of equations : 2x + y - 3z = 13; 3x + 2y + z = 4; x + 2y - z = 8 · LINES For Matrix A = [[2, 1, -3], [3, 2, 1], [1, 2, -1]], |A| = -~ [1] / adj A = [[-4, -5, 7], [4, 1, -11], [4, -3, 1]], [1.5] / Thus, A^-1 = (-1/16) [[-4, -5, 7], [4, 1, -11], [4, -3, 1]] [0.5] / so, Given equation can be written into a matrix equation as~ [0.5] / [[x], [y], [z]] = (-1/16) [[-4, -5, 7], [4, 1, -11], [4, -3~ [1.5]
 - 2024-6551-Q32A · 5m · conf H [2 more] · (a) If A = [[1, 2, -3], [2, 0, -3], [1, 2, 0]], then find A^-1 and hence solve the following system of equations : x + 2y - 3z = 1; 2x - 3z = 2; x + 2y = 3 · LINES (a) |A| = 1(6) - 2(3) - 3(4) = -12 != 0, therefore A^-1 exi~ [1] / adjA = [[6, -6, -6], [-3, 3, -3], [4, 0, -4]] [2] / therefore A^-1 = -(1/12) [[6, -6, -6], [-3, 3, -3], [4, 0, ~ [0.5] / The given system of equations can be written as AX = B, X =~ [1.5]
 - 2024-65B-Q33 · 5m · conf H · Using matrices, solve the following system of linear equations : 3x + 4y + 2z = 8; 2y - 3z = 3; x - 2y + 6z = -2 · LINES [[3, 4, 2], [0, 2, -3], [1, -2, 6]] [[x], [y], [z]] = [[8],~ [0.5] / |A| = 2 != 0 [1] / adj(A) = [[6, -28, -16], [-3, 16, 9], [-2, 10, 6]]; => A^-1~ [2] / therefore [[x], [y], [z]] = (1/2) [[6, -28, -16], [-3, 16, ~ [1] / => x = -2, y = 3, z = 1 [0.5]
+- 2024C-65S1-Q38-ii · 4m · conf H [2 more] · (ii) Find the dimensions of the plot of land by matrix method. · LINES (ii) The system of linear equations can be written in matri~ [0.5] / => [[x], [y]] = [[1, -1], [1, -2]]^-1 [[50], [0]] = -[[-2, ~ [1] / x = 100m, y = 50m [0.5]
 - 2023-6511-Q33B · 5m · conf H [2 more] · (b) Solve the following system of equations by matrix method : x + 2y + 3z = 6, 2x - y + z = 2, 3x + 2y - 2z = 3 · LINES (b) Given system is [[1, 2, 3], [2, -1, 1], [3, 2, -2]][[x]~ [0.5] / A_11 = 0, A_12 = 7, A_13 = 7 [1] / A_21 = 10, A_22 = -11, A_23 = 4; A_31 = 5, A_32 = 5, A_33 =~ [1.5] / therefore A^-1 = (1/35)[[0, 10, 5], [7, -11, 5], [7, 4, -5]] [1] / => X = (1/35)[[0, 10, 5], [7, -11, 5], [7, 4, -5]][[6], [2]~ [1]
 - 2023-6541-Q32 · 5m · conf H [2 more] · Find the inverse of the matrix A = [[1, -1, 2], [0, 2, -3], [3, -2, 4]]. Using the inverse, A^-1, solve the system of linear equations x - y + 2z = 1; 2y - 3z = 1; 3x - 2y + 4z = 3. · LINES A = [[1, -1, 2], [0, 2, -3], [3, -2, 4]]; |A| = 1(8 - 6) + ~ [1] / therefore A is invertible. adj A = [[2, 0, -1], [-9, -2, 3]~ [1.5] / => A^-1 = (1/|A|) adj A = [[-2, 0, 1], [9, 2, -3], [6, 1, -~ [0.5] / The given system of equation can be written as AX = B, when~ [1] / => [[x], [y], [z]] = [[-2, 0, 1], [9, 2, -3], [6, 1, -2]] [~ [1]
 - 2023-65B-Q33 · 5m · conf H · Using matrices, solve the following system of linear equations : x - y + 2z = 7 ; 3x + 4y - 5z = -5 ; 2x - y + 3z = 12 · LINES Given system of equations can be written as AX = B, where A~ [0.5] / here, |A| = 4 != 0 => A^-1 exists. [1] / therefore adj A = [[7, 1, -3], [-19, -1, 11], [-11, -1, 7]]~ [2.5] / X = A^-1 B = (1/4) [[7, 1, -3], [-19, -1, 11], [-11, -1, 7]~ [1]
@@ -290,7 +289,7 @@ skeleton: correct option from the key (1); no working is marked
 - 2024-6551-Q04 · 1m · conf M [2 more] · If inverse of matrix [[7, -3, -3], [-1, 1, 0], [-1, 0, 1]] is the matrix [[1, 3, 3], [1, lambda, 3], [1, 3, 4]], then value of lambda is : · OPTIONS A) -4 | B) 1 | C) 3 | D) 4
 
 ### MA-04-039 · NUM · Find the inverse of a product from one given inverse · T-04-04 · 2 question(s)
-skeleton: reversal law for the inverse of a product and the determinant shown non-zero (1); cofactors and adjoint (2); inverse (1/2); inverse of the product as the product of the inverses in reverse order (1); its determinant (1/2)
+skeleton: reversal law for the inverse of a product and the determinant shown non-zero (1 to 1 1/2); cofactors and adjoint (2); inverse (1/2); inverse of the product as the product of the inverses in reverse order (1); where asked, its determinant (1/2)
 - 2024-6522-Q33A · 5m · conf M · (a) If A = [[5, 0, 4], [2, 3, 2], [1, 2, 1]] and B^-1 = [[1, 3, 3], [1, 4, 3], [1, 3, 4]], find (AB)^-1. Also, find |(AB)^-1|. · LINES We know that (AB)^-1 = B^-1 A^-1; |A| = 5(-1) + 4(1) = -1 !~ [1] / Cofactors of the elements of A are: A_11 = -1, A_12 = 0, A_~ [2] / A^-1 = adj A/|A| = [[1, -8, 12], [0, -1, 2], [-1, 10, -15]] [0.5] / (AB)^-1 = B^-1 A^-1 = [[1, 3, 3], [1, 4, 3], [1, 3, 4]][[1,~ [1] / |(AB)^-1| = |B^-1 A^-1| = |B^-1||A^-1| = 1 x 1/(-1) = -1 [0.5]
 - 2023-6511-Q33A · 5m · conf H [2 more] · (a) If A = [[1, 2, -2], [-1, 3, 0], [0, -2, 1]] and B^-1 = [[3, -1, 1], [-15, 6, -5], [5, -2, 2]], find (AB)^-1. · LINES (a) A = [[1, 2, -2], [-1, 3, 0], [0, -2, 1]], B^-1 = [[3, -~ [0.5] / |A| = 1(3) - 2(-1) - 2(2) = 3 + 2 - 4 = 1 != 0 [1] / adj(A) = [[3, 2, 6], [1, 1, 2], [2, 2, 5]] [2] / A^-1 = (1/1)[[3, 2, 6], [1, 1, 2], [2, 2, 5]] [0.5] / therefore B^-1 A^-1 = [[3, -1, 1], [-15, 6, -5], [5, -2, 2]~ [1]
 

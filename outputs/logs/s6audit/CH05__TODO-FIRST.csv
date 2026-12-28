@@ -1,0 +1,28 @@
+kind,codes,rows
+identical,MA-05-033,2024-6511-Q27A 2024-6551-Q26B
+identical,MA-05-023,2023-6521-Q15 2023-6513-Q04
+used-once,MA-05-008,2025-6571-Q23A
+used-once,MA-05-013,SQP2627-041-Q10
+used-once,MA-05-015,SQP2627-041-Q22
+used-once,MA-05-022,2025C-65S1-Q20
+used-once,MA-05-024,2025-6521-Q14
+used-once,MA-05-025,2025-6571-Q09
+used-once,MA-05-032,2025-6521-Q29B
+used-once,MA-05-034,2025-6543-Q04
+used-once,MA-05-041,2026C-6571-Q22B
+used-once,MA-05-042,2024-6531-Q26B
+used-once,MA-05-045,2024-6553-Q07
+used-once,MA-05-048,2023C-65C1-Q14
+used-once,MA-05-049,2023-6511-Q38-i
+look-alike,MA-05-001 MA-05-004,
+look-alike,MA-05-002 MA-05-044,
+look-alike,MA-05-011 MA-05-041,
+look-alike,MA-05-014 MA-05-029,
+look-alike,MA-05-014 MA-05-036,
+look-alike,MA-05-017 MA-05-022,
+look-alike,MA-05-028 MA-05-035,
+look-alike,MA-05-031 MA-05-038,
+look-alike,MA-05-031 MA-05-045,
+look-alike,MA-05-038 MA-05-039,
+look-alike,MA-05-038 MA-05-045,
+look-alike,MA-05-039 MA-05-046,

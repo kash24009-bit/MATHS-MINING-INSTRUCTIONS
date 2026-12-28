@@ -1,93 +1,270 @@
 {
- "cases_listed": 249,
- "edition": "2026-12-14",
+ "cases_listed": 269,
+ "chapters": {
+  "01": {
+   "papers": 82,
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "02": {
+   "papers": 82,
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "03": {
+   "papers": 82,
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "04": {
+   "papers": 82,
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "05": {
+   "papers": 82,
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "06": {
+   "papers": 82,
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "07": {
+   "papers": 102,
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "08": {
+   "papers": 102,
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "09": {
+   "papers": 102,
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "10": {
+   "papers": 102,
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "11": {
+   "papers": 102,
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "12": {
+   "papers": 82,
+   "years": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  },
+  "13": {
+   "papers": 102,
+   "years": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ]
+  }
+ },
+ "edition": "2026-12-28",
  "files": {
+  "CH01-TWISTS.md": {
+   "bytes": 13262,
+   "sha256": "60a5d708ed8292c10bf8ebfe4a754450e04fe5cc715cdb6ccfecb46bb2936c5c"
+  },
   "CH01.md": {
-   "bytes": 13524,
-   "sha256": "66095235efa5c151296ddd1f1002ae1dfe395e7cbb1b9ce91f2639b573a74059"
+   "bytes": 13710,
+   "sha256": "f68b3fc13f6a3c89fd2a5c271ab8ced0305e12a930dba81f213a59a65ca0200c"
+  },
+  "CH02-TWISTS.md": {
+   "bytes": 9566,
+   "sha256": "28a162abddee38312fa54d08a524ab08a1fbceb2902ef25e16438273b12c267d"
   },
   "CH02.md": {
-   "bytes": 8779,
-   "sha256": "650a9fb50c6ef2304c81d9ea5c035dfd34bd346299d484017caeb544577af297"
+   "bytes": 8854,
+   "sha256": "93087161eab9a974e7021c46d12c72f32afc36c1e7794f536fbdfd86adf5d5fe"
+  },
+  "CH03-TWISTS.md": {
+   "bytes": 17561,
+   "sha256": "11ad37e4c4b7c7af9491d515afdd49d7e79b1273b0a32c93d905c3dc7a09f3aa"
   },
   "CH03.md": {
-   "bytes": 19997,
-   "sha256": "1ae98b14408bffe31b8e40740734cb39861d13878b2947d15bd95f5441d39f76"
+   "bytes": 20680,
+   "sha256": "f8d3704e42764f29a5610bde3e339b0793be80886615a6e188651537c878928a"
+  },
+  "CH04-TWISTS.md": {
+   "bytes": 13440,
+   "sha256": "7f7a3176124f003ff51a9d5aaf1746db46b3607f8836bccb7f837ea956571ef8"
   },
   "CH04.md": {
-   "bytes": 20939,
-   "sha256": "18698fd717fc8a334062549451df12fe46f36d82be16b2202ad68ba798113257"
+   "bytes": 21499,
+   "sha256": "40f9826e0d2c57d90dd4ed141d0cc5418d07d4f40113e28c6e582ae2662c7f47"
+  },
+  "CH05-TWISTS.md": {
+   "bytes": 24977,
+   "sha256": "f805e891ac56fc7adc892e707a15909a57b31daaa9d24ad0035a38e141366ec6"
   },
   "CH05.md": {
-   "bytes": 23244,
-   "sha256": "10dd794a1fe981288e20c2bb21666167575bf083a47dd40a4fd37937619f5292"
+   "bytes": 23646,
+   "sha256": "7f3ac4cc086009ea1eaf44834549d4d7dba153dac4d58014f0ce4d93f1c3733e"
+  },
+  "CH06-TWISTS.md": {
+   "bytes": 25008,
+   "sha256": "e2d0b80f2960578f42cd72fff3d91246ca21627c5352c136ac75725bc74c1a07"
   },
   "CH06.md": {
-   "bytes": 20058,
-   "sha256": "aae7355a7c2fc2010a2b1caabbcb8a83ef6a2d43be5ee0848ce49a36c076a35f"
+   "bytes": 20490,
+   "sha256": "a51da7b4e538b975a9453345ddf1415b9aa24b755c2e985ef5b9732f3d950219"
+  },
+  "CH07-TWISTS.md": {
+   "bytes": 22831,
+   "sha256": "9d1c6bf8c747d9e4d2f712d9b96327600132899eac990f5af8e8ba3da3205815"
   },
   "CH07.md": {
-   "bytes": 14521,
-   "sha256": "f1d6cf3f040470ee54b64b4e57d910818a42c3066c6a69d3998a13a58a4409c1"
+   "bytes": 15865,
+   "sha256": "29c08a270bb3f60bd477c1ec16feb405adffec99a27cf08f511105ee762e6231"
+  },
+  "CH08-TWISTS.md": {
+   "bytes": 9189,
+   "sha256": "7c4c06c3b5eae0b840733f1772b59e5bf88510e5e02d4fb96492db86e8b15b1d"
   },
   "CH08.md": {
-   "bytes": 7267,
-   "sha256": "4090109be1255bfc0eb98e1996816d9e65b90cc581fd66f7cc240696b502b4eb"
+   "bytes": 7976,
+   "sha256": "60f145a43e1748ffb1682aa4d452c14712590c8ed9f946505f7528e71adbc607"
+  },
+  "CH09-TWISTS.md": {
+   "bytes": 15080,
+   "sha256": "69888997de25c757f44d4207b13e47f3547a6b931a5a15fdfeb2bb8201bd91c1"
   },
   "CH09.md": {
-   "bytes": 9618,
-   "sha256": "2fcbe2c412e6d6c73f4b97ea561dde9ca4b9d7cec090b46df9218a6c3c0866f8"
+   "bytes": 9304,
+   "sha256": "31d374cec2ff3dcca30d34bc4d3128e15e613283b30cc43f6c8a797cc73c02b6"
   },
   "CH10-2.md": {
-   "bytes": 12624,
-   "sha256": "8f9ab19ccb16965c3569240a4e5d4bff6ddaf2d8348bc203bcfe3a8c5bfebe18"
+   "bytes": 16827,
+   "sha256": "091fc27cb3a939acdccad741642d279166e38cf63d67cf5a7a655ac931b96bfd"
+  },
+  "CH10-TWISTS.md": {
+   "bytes": 22813,
+   "sha256": "86a70bc7d4cac36bceb1924138eda7d94038c9b73edd2d30ebdead01f8c695d8"
   },
   "CH10.md": {
-   "bytes": 25188,
-   "sha256": "badcf259c1dacc8e790a69aa7f5b742995ad91377f4faf2317961eedc694ad7a"
+   "bytes": 25466,
+   "sha256": "197c49f97c05a245aa83440a97fbe16c4e2412f50d65e04a93212d569c4ec1bd"
+  },
+  "CH11-TWISTS.md": {
+   "bytes": 22459,
+   "sha256": "90ca7a42ead53a527a9bf84a7766482a3b0da6160ebb3bf2d594eec085384320"
   },
   "CH11.md": {
-   "bytes": 18778,
-   "sha256": "7815918d83f99b1ed647ca1e0b22c377baad93675209837822ce38d62f4d5f8a"
+   "bytes": 22219,
+   "sha256": "618d3879706c632282469981cfaf1a309ed101db2def4bdbf3191d1d65d6a66a"
+  },
+  "CH12-TWISTS.md": {
+   "bytes": 10833,
+   "sha256": "a123675b71657645ac2b2e42b691abc4d33ed0bcc8576d5e8c8f9047729c04a4"
   },
   "CH12.md": {
-   "bytes": 8815,
-   "sha256": "6f742bec075bd5da86746caf5690fd5fca2e558e7ab443d9c8126ff5060574da"
+   "bytes": 9302,
+   "sha256": "968914f424b68f1e994af459835b0364578de06e74553722a111ea1243d63350"
+  },
+  "CH13-TWISTS.md": {
+   "bytes": 19172,
+   "sha256": "dc89a0b6c8a033fc2bef9a1008f0cb41ed00304862e7ec0b21b4122a7284d442"
   },
   "CH13.md": {
-   "bytes": 23724,
-   "sha256": "159a03f38c35fa1ac80cdb7b7a56bb88fd625de7af0767ade124087a90877982"
+   "bytes": 20127,
+   "sha256": "2b1cc86f39b146f2fbb4e6da4f6fc62ef77e152b370fba42aadc8b6029db7f30"
   },
   "MATHS-2027-OVERVIEW.md": {
-   "bytes": 6363,
-   "sha256": "93f9eebd846969f9727f90f04421f56284437085181a1347f85c117664eb5b93"
+   "bytes": 7307,
+   "sha256": "d4c7191dfca6b6fff1cfbeca965e0042b9b2e9ac0e41f24629ae2067f44f2df6"
   }
  },
  "inputs": {
-  "instructor/INSTRUCTOR-CALIBRATION.md": "285c29e5232fe4126ef3ba1ff0ebd8515e4a94e8d7f1f84086f053d47d82052f",
-  "instructor/INSTRUCTOR-REPORT.md": "110a9e3c84f4cac090ff8b8231dd022a1b6a2d78bae3742bbf12eccd58d1b4a0",
-  "instructor/INSTRUCTOR-RUN.json": "139b51962463cf561d52bce5565fb87b40c1f047ed52f21aafeabe6a76686d91",
-  "instructor/INSTRUCTOR-TIERS.csv": "65fff1ef5576d08d2d75ed0be67bf951364ce0d40ad94813a062a851e8677821",
-  "j/CLASSIFY.csv": "f935ee89e27d77f6be4eb126c74fa66f1f4749fe75b8b99eec0c9b8aa41673c9",
-  "j/REGISTRY.csv": "9f8a44b0cca88956f90ee5263f097d8e28df71d498d332a3cca9cd41718636bf",
-  "j/SYLLABUS.csv": "a40f93ed36045ed283f65f68c21f27db2dcf6a50eaf134c982d72ef18e5fe3fe",
-  "l1/CASES.csv": "73f2d8c45e37453715959000f395928ff4ab02f93ddd5e4e64d81e2f33df087b",
-  "l1/ERRATA.csv": "d02fcd88142e062d858a6f4f5e246fdb57264ebc12e8f0579a79502592e29dfa",
-  "l1/INSTANCES.csv": "4b2d011b1061c261bda7c8c1acc5204d3d82a73b6fa8f25ba73114906efd7ff4"
+  "instructor/INSTRUCTOR-CALIBRATION.md": "07534caf493a03dcaeae05e37f8949cab122b93b0e21fb4b0f004072933bbe91",
+  "instructor/INSTRUCTOR-REPORT.md": "38b3a60e0683975c739f6ae2728facde9db2e8eb515f9bbe23a2145dc65a8086",
+  "instructor/INSTRUCTOR-RUN.json": "54770a6fa8fffaee8d9094dbc55d4945c2e46ffd93183ae5d5a19ffa60cc1b37",
+  "instructor/INSTRUCTOR-TIERS.csv": "a9a96187d31afe327b48c05738e3945866e5c19cc2c154e46582d0795d38cf07",
+  "j/CLASSIFY.csv": "adba236181b670aff5a3cfd9124acf6c3844a56fca965a5239de81e6cd65b055",
+  "j/REGISTRY.csv": "4068798891f1a64f1cdcdbfc5062cd031f5b5647747a9223ad3398d2c6feb224",
+  "j/SYLLABUS.csv": "d8682bd9d973179281f9eff4f9be45ad7a296d7ce0ac3ca5fc5ea0fd31b459b1",
+  "l1/CASES.csv": "46a8124d92482ecd8f7c55ea2598aa8e7043f0d2e94a0423176a1887c91a5bc1",
+  "l1/ERRATA.csv": "46133f8b20462ce0deb2b28eb82eb966fd60bdff704a1a685ade03e1812f2dec",
+  "l1/INSTANCES.csv": "b7bf631e29c93df7e13a85e78b1c08777e18ee62a19f63d8a5313d4c761c5d22"
  },
- "instructor_run_sha256_after": "139b51962463cf561d52bce5565fb87b40c1f047ed52f21aafeabe6a76686d91",
- "instructor_run_sha256_before": "139b51962463cf561d52bce5565fb87b40c1f047ed52f21aafeabe6a76686d91",
+ "instructor_run_sha256_after": "54770a6fa8fffaee8d9094dbc55d4945c2e46ffd93183ae5d5a19ffa60cc1b37",
+ "instructor_run_sha256_before": "54770a6fa8fffaee8d9094dbc55d4945c2e46ffd93183ae5d5a19ffa60cc1b37",
  "patterns": {
   "MA-01-001": {
    "chapter": "01",
    "difficulty": "Medium",
    "n": 1,
    "n_years": 4,
-   "papers": 30,
+   "papers": 24,
    "proof": [
-    "2026C-6571-Q23",
-    "2026C-6571-Q26A-d2",
-    "2026C-65B7-Q32A"
+    "2026C-65B7-Q32A",
+    "2026-6511-Q32A",
+    "2026-6541-Q26B"
    ],
    "tier": "Keep - Core"
   },
@@ -96,18 +273,18 @@
    "difficulty": "Medium",
    "n": 3,
    "n_years": 4,
-   "papers": 27,
+   "papers": 33,
    "proof": [
-    "2026-6531-Q23B-d1",
-    "2026-65B-Q36-ii",
-    "2025-6521-Q27"
+    "2026C-6571-Q23",
+    "2026C-6571-Q26A-d2",
+    "2026-6531-Q23B-d1"
    ],
    "tier": "Keep - Core"
   },
   "MA-01-003": {
    "chapter": "01",
    "difficulty": "Medium",
-   "n": 22,
+   "n": 25,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -131,7 +308,7 @@
   "MA-01-005": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 12,
+   "n": 7,
    "n_years": 3,
    "papers": 9,
    "proof": [
@@ -139,7 +316,7 @@
     "2025-6521-Q36-i",
     "2023-6551-Q36-I"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-01-006": {
    "chapter": "01",
@@ -164,7 +341,7 @@
   "MA-01-008": {
    "chapter": "01",
    "difficulty": "Medium",
-   "n": 11,
+   "n": 6,
    "n_years": 2,
    "papers": 9,
    "proof": [
@@ -172,12 +349,12 @@
     "2025-6511-Q37B-iii",
     "2025-6521-Q36B-iii"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-01-009": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 6,
+   "n": 9,
    "n_years": 3,
    "papers": 5,
    "proof": [
@@ -202,7 +379,7 @@
   "MA-01-011": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 23,
+   "n": 26,
    "n_years": 1,
    "papers": 6,
    "proof": [
@@ -250,7 +427,7 @@
   "MA-01-015": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 10,
+   "n": 13,
    "n_years": 2,
    "papers": 5,
    "proof": [
@@ -276,7 +453,7 @@
   "MA-01-017": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 7,
+   "n": 8,
    "n_years": 3,
    "papers": 12,
    "proof": [
@@ -289,7 +466,7 @@
   "MA-01-018": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 13,
+   "n": 10,
    "n_years": 2,
    "papers": 9,
    "proof": [
@@ -297,12 +474,12 @@
     "2025-6541-Q26B-ii",
     "2025-6551-Q37B-iii"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-01-019": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 14,
+   "n": 11,
    "n_years": 2,
    "papers": 12,
    "proof": [
@@ -310,12 +487,12 @@
     "2025C-65S1-Q19",
     "2025-6511-Q19"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-01-020": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 24,
+   "n": 27,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -326,7 +503,7 @@
   "MA-01-021": {
    "chapter": "01",
    "difficulty": "Medium",
-   "n": 8,
+   "n": 12,
    "n_years": 3,
    "papers": 13,
    "proof": [
@@ -339,7 +516,7 @@
   "MA-01-022": {
    "chapter": "01",
    "difficulty": "Medium",
-   "n": 9,
+   "n": 14,
    "n_years": 2,
    "papers": 8,
    "proof": [
@@ -347,7 +524,7 @@
     "2024-6531-Q32",
     "2024-6532-Q35"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-01-023": {
    "chapter": "01",
@@ -363,7 +540,7 @@
   "MA-01-024": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 25,
+   "n": 28,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -375,7 +552,7 @@
   "MA-01-025": {
    "chapter": "01",
    "difficulty": "Medium",
-   "n": 29,
+   "n": 30,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -386,7 +563,7 @@
   "MA-01-026": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 26,
+   "n": 22,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -408,7 +585,7 @@
   "MA-01-028": {
    "chapter": "01",
    "difficulty": "Medium",
-   "n": 30,
+   "n": 29,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -419,7 +596,7 @@
   "MA-01-029": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 27,
+   "n": 23,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -430,7 +607,7 @@
   "MA-01-030": {
    "chapter": "01",
    "difficulty": "Easy",
-   "n": 28,
+   "n": 24,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -480,7 +657,7 @@
   "MA-02-004": {
    "chapter": "02",
    "difficulty": "Easy",
-   "n": 8,
+   "n": 7,
    "n_years": 2,
    "papers": 10,
    "proof": [
@@ -488,7 +665,7 @@
     "2023-6521-Q21B-d1",
     "2023-6531-Q24B-d1"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-02-005": {
    "chapter": "02",
@@ -506,7 +683,7 @@
   "MA-02-006": {
    "chapter": "02",
    "difficulty": "Easy",
-   "n": 6,
+   "n": 8,
    "n_years": 3,
    "papers": 17,
    "proof": [
@@ -527,12 +704,12 @@
     "2026-6542-Q01",
     "2026-6543-Q01"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-02-008": {
    "chapter": "02",
    "difficulty": "Medium",
-   "n": 12,
+   "n": 13,
    "n_years": 2,
    "papers": 5,
    "proof": [
@@ -540,7 +717,7 @@
     "2026C-6572-Q03",
     "2025-6522-Q05"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-02-009": {
    "chapter": "02",
@@ -558,7 +735,7 @@
   "MA-02-010": {
    "chapter": "02",
    "difficulty": "Medium",
-   "n": 14,
+   "n": 10,
    "n_years": 2,
    "papers": 4,
    "proof": [
@@ -566,12 +743,12 @@
     "2024-6531-Q21",
     "2024-6532-Q24"
    ],
-   "tier": "Return"
+   "tier": "Keep - Likely"
   },
   "MA-02-011": {
    "chapter": "02",
    "difficulty": "Medium",
-   "n": 16,
+   "n": 17,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -593,7 +770,7 @@
   "MA-02-013": {
    "chapter": "02",
    "difficulty": "Medium",
-   "n": 13,
+   "n": 14,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -606,19 +783,19 @@
   "MA-02-014": {
    "chapter": "02",
    "difficulty": "Easy",
-   "n": 10,
+   "n": 12,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2026-6521-Q34-d2",
     "2024-6511-Q38-i"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-02-015": {
    "chapter": "02",
    "difficulty": "Easy",
-   "n": 7,
+   "n": 6,
    "n_years": 3,
    "papers": 17,
    "proof": [
@@ -631,26 +808,26 @@
   "MA-02-016": {
    "chapter": "02",
    "difficulty": "Medium",
-   "n": 17,
+   "n": 11,
    "n_years": 1,
    "papers": 4,
    "proof": [
     "2025-6511-Q18",
     "2025-6561-Q03"
    ],
-   "tier": "Return"
+   "tier": "Keep - Likely"
   },
   "MA-02-017": {
    "chapter": "02",
    "difficulty": "Easy",
-   "n": 11,
+   "n": 16,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2024-65B-Q19",
     "2023C-65C1-Q19"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-02-018": {
    "chapter": "02",
@@ -666,7 +843,7 @@
   "MA-03-002": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 43,
+   "n": 41,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -679,19 +856,19 @@
   "MA-03-003": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 30,
+   "n": 42,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2026C-6571-Q30A",
     "2023C-65BC-Q22"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Return"
   },
   "MA-03-004": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 1,
+   "n": 2,
    "n_years": 3,
    "papers": 10,
    "proof": [
@@ -704,7 +881,7 @@
   "MA-03-006": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 36,
+   "n": 32,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -716,7 +893,7 @@
   "MA-03-007": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 18,
+   "n": 1,
    "n_years": 3,
    "papers": 8,
    "proof": [
@@ -724,12 +901,12 @@
     "2025C-65BS-Q36A-iii",
     "2025-6571-Q27B"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-03-008": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 5,
+   "n": 9,
    "n_years": 3,
    "papers": 7,
    "proof": [
@@ -742,7 +919,7 @@
   "MA-03-009": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 34,
+   "n": 29,
    "n_years": 0,
    "papers": 0,
    "proof": [],
@@ -751,7 +928,7 @@
   "MA-03-010": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 6,
+   "n": 10,
    "n_years": 3,
    "papers": 6,
    "proof": [
@@ -764,19 +941,19 @@
   "MA-03-011": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 31,
+   "n": 43,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2026C-65B7-Q36-i",
     "2025C-65BS-Q36-i"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Return"
   },
   "MA-03-012": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 7,
+   "n": 11,
    "n_years": 3,
    "papers": 7,
    "proof": [
@@ -789,7 +966,7 @@
   "MA-03-013": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 37,
+   "n": 33,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -801,7 +978,7 @@
   "MA-03-014": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 20,
+   "n": 12,
    "n_years": 2,
    "papers": 8,
    "proof": [
@@ -809,12 +986,12 @@
     "2026-6553-Q02",
     "2024-6521-Q01"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-03-015": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 8,
+   "n": 3,
    "n_years": 2,
    "papers": 11,
    "proof": [
@@ -827,19 +1004,19 @@
   "MA-03-016": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 22,
+   "n": 25,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2026-65B-Q02",
     "2025-6571-Q03"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-03-017": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 9,
+   "n": 4,
    "n_years": 3,
    "papers": 18,
    "proof": [
@@ -852,7 +1029,7 @@
   "MA-03-018": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 4,
+   "n": 7,
    "n_years": 4,
    "papers": 7,
    "proof": [
@@ -865,19 +1042,19 @@
   "MA-03-019": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 17,
+   "n": 31,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2026C-65B7-Q21A",
     "2025-6562-Q26"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-03-020": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 35,
+   "n": 30,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -888,7 +1065,7 @@
   "MA-03-021": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 21,
+   "n": 13,
    "n_years": 2,
    "papers": 7,
    "proof": [
@@ -896,12 +1073,12 @@
     "2023-6532-Q15",
     "2023-6541-Q02"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-03-022": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 2,
+   "n": 5,
    "n_years": 4,
    "papers": 20,
    "proof": [
@@ -914,7 +1091,7 @@
   "MA-03-023": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 24,
+   "n": 21,
    "n_years": 2,
    "papers": 6,
    "proof": [
@@ -926,7 +1103,7 @@
   "MA-03-024": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 19,
+   "n": 20,
    "n_years": 2,
    "papers": 3,
    "proof": [
@@ -939,7 +1116,7 @@
   "MA-03-025": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 13,
+   "n": 19,
    "n_years": 3,
    "papers": 6,
    "proof": [
@@ -952,7 +1129,7 @@
   "MA-03-026": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 14,
+   "n": 16,
    "n_years": 3,
    "papers": 12,
    "proof": [
@@ -965,7 +1142,7 @@
   "MA-03-027": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 15,
+   "n": 17,
    "n_years": 3,
    "papers": 9,
    "proof": [
@@ -978,7 +1155,7 @@
   "MA-03-028": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 3,
+   "n": 6,
    "n_years": 4,
    "papers": 24,
    "proof": [
@@ -991,7 +1168,7 @@
   "MA-03-029": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 10,
+   "n": 14,
    "n_years": 3,
    "papers": 4,
    "proof": [
@@ -1004,19 +1181,19 @@
   "MA-03-030": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 23,
+   "n": 26,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2026-6511-Q03",
     "2025-6553-Q08"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-03-031": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 11,
+   "n": 8,
    "n_years": 3,
    "papers": 13,
    "proof": [
@@ -1040,7 +1217,7 @@
   "MA-03-033": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 38,
+   "n": 34,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1051,7 +1228,7 @@
   "MA-03-034": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 12,
+   "n": 15,
    "n_years": 4,
    "papers": 11,
    "proof": [
@@ -1064,7 +1241,7 @@
   "MA-03-035": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 16,
+   "n": 18,
    "n_years": 3,
    "papers": 10,
    "proof": [
@@ -1077,7 +1254,7 @@
   "MA-03-036": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 25,
+   "n": 22,
    "n_years": 2,
    "papers": 6,
    "proof": [
@@ -1089,7 +1266,7 @@
   "MA-03-037": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 39,
+   "n": 35,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1100,7 +1277,7 @@
   "MA-03-038": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 32,
+   "n": 27,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1122,7 +1299,7 @@
   "MA-03-040": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 40,
+   "n": 36,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1133,19 +1310,19 @@
   "MA-03-041": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 26,
+   "n": 38,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2024-6522-Q06",
     "2023-6523-Q10"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-03-042": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 28,
+   "n": 23,
    "n_years": 2,
    "papers": 8,
    "proof": [
@@ -1158,19 +1335,19 @@
   "MA-03-043": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 27,
+   "n": 39,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2024-65B-Q04",
     "2023C-65C1-Q15"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-03-044": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 42,
+   "n": 40,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1181,7 +1358,7 @@
   "MA-03-045": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 29,
+   "n": 24,
    "n_years": 1,
    "papers": 4,
    "proof": [
@@ -1193,7 +1370,7 @@
   "MA-03-046": {
    "chapter": "03",
    "difficulty": "Medium",
-   "n": 33,
+   "n": 28,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1205,7 +1382,7 @@
   "MA-03-047": {
    "chapter": "03",
    "difficulty": "Easy",
-   "n": 41,
+   "n": 37,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1216,7 +1393,7 @@
   "MA-04-001": {
    "chapter": "04",
    "difficulty": "Hard",
-   "n": 28,
+   "n": 24,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1227,7 +1404,7 @@
   "MA-04-002": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 37,
+   "n": 34,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -1238,7 +1415,7 @@
   "MA-04-004": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 4,
+   "n": 5,
    "n_years": 3,
    "papers": 9,
    "proof": [
@@ -1251,19 +1428,16 @@
   "MA-04-005": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 35,
-   "n_years": 1,
-   "papers": 6,
-   "proof": [
-    "2024C-65S1-Q38-ii",
-    "2024-6531-Q38A-iii"
-   ],
+   "n": 31,
+   "n_years": 0,
+   "papers": 0,
+   "proof": [],
    "tier": "Return"
   },
   "MA-04-006": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 32,
+   "n": 28,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -1274,7 +1448,7 @@
   "MA-04-007": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 24,
+   "n": 20,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -1285,7 +1459,7 @@
   "MA-04-008": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 15,
+   "n": 2,
    "n_years": 2,
    "papers": 12,
    "proof": [
@@ -1293,12 +1467,12 @@
     "2026-6551-Q32",
     "2026-6552-Q32"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-04-009": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 36,
+   "n": 32,
    "n_years": 0,
    "papers": 0,
    "proof": [],
@@ -1307,7 +1481,7 @@
   "MA-04-010": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 12,
+   "n": 13,
    "n_years": 3,
    "papers": 14,
    "proof": [
@@ -1320,31 +1494,31 @@
   "MA-04-011": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 22,
+   "n": 43,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2026C-65B7-Q19",
     "2025C-65BS-Q19"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Return"
   },
   "MA-04-012": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 20,
+   "n": 37,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2025-6522-Q04",
     "2023-6532-Q02"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Return"
   },
   "MA-04-013": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 6,
+   "n": 7,
    "n_years": 4,
    "papers": 28,
    "proof": [
@@ -1357,7 +1531,7 @@
   "MA-04-014": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 5,
+   "n": 6,
    "n_years": 4,
    "papers": 18,
    "proof": [
@@ -1370,7 +1544,7 @@
   "MA-04-015": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 7,
+   "n": 8,
    "n_years": 4,
    "papers": 15,
    "proof": [
@@ -1383,7 +1557,7 @@
   "MA-04-016": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 33,
+   "n": 29,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -1394,7 +1568,7 @@
   "MA-04-017": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 25,
+   "n": 21,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1405,7 +1579,7 @@
   "MA-04-018": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 13,
+   "n": 14,
    "n_years": 3,
    "papers": 7,
    "proof": [
@@ -1418,43 +1592,43 @@
   "MA-04-019": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 18,
+   "n": 19,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2026-6541-Q04",
     "2024-65B-Q12"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-04-020": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 17,
+   "n": 33,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2026-65B-Q21B",
     "2023-6552-Q26-d2"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-04-021": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 23,
+   "n": 44,
    "n_years": 2,
    "papers": 3,
    "proof": [
     "2025C-65S1-Q05",
     "2023C-65C1-Q08"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Return"
   },
   "MA-04-022": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 10,
+   "n": 11,
    "n_years": 3,
    "papers": 9,
    "proof": [
@@ -1467,7 +1641,7 @@
   "MA-04-023": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 8,
+   "n": 9,
    "n_years": 4,
    "papers": 11,
    "proof": [
@@ -1480,7 +1654,7 @@
   "MA-04-024": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 14,
+   "n": 15,
    "n_years": 3,
    "papers": 5,
    "proof": [
@@ -1493,7 +1667,7 @@
   "MA-04-025": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 19,
+   "n": 16,
    "n_years": 2,
    "papers": 6,
    "proof": [
@@ -1505,7 +1679,7 @@
   "MA-04-026": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 11,
+   "n": 12,
    "n_years": 3,
    "papers": 5,
    "proof": [
@@ -1518,7 +1692,7 @@
   "MA-04-027": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 26,
+   "n": 22,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1529,7 +1703,7 @@
   "MA-04-028": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 27,
+   "n": 23,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1540,7 +1714,7 @@
   "MA-04-029": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 9,
+   "n": 10,
    "n_years": 4,
    "papers": 16,
    "proof": [
@@ -1555,7 +1729,7 @@
    "difficulty": "Medium",
    "n": 1,
    "n_years": 4,
-   "papers": 30,
+   "papers": 36,
    "proof": [
     "2026C-6571-Q30B",
     "2026-65B-Q32A",
@@ -1566,7 +1740,7 @@
   "MA-04-031": {
    "chapter": "04",
    "difficulty": "Hard",
-   "n": 3,
+   "n": 4,
    "n_years": 4,
    "papers": 11,
    "proof": [
@@ -1579,7 +1753,7 @@
   "MA-04-032": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 2,
+   "n": 3,
    "n_years": 3,
    "papers": 11,
    "proof": [
@@ -1592,7 +1766,7 @@
   "MA-04-033": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 38,
+   "n": 35,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -1603,7 +1777,7 @@
   "MA-04-034": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 42,
+   "n": 40,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1614,7 +1788,7 @@
   "MA-04-035": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 39,
+   "n": 38,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -1626,7 +1800,7 @@
   "MA-04-036": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 43,
+   "n": 41,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1637,7 +1811,7 @@
   "MA-04-037": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 40,
+   "n": 39,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1648,7 +1822,7 @@
   "MA-04-038": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 44,
+   "n": 42,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1659,14 +1833,14 @@
   "MA-04-039": {
    "chapter": "04",
    "difficulty": "Hard",
-   "n": 16,
+   "n": 18,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2024-6522-Q33A",
     "2023-6511-Q33A"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-04-040": {
    "chapter": "04",
@@ -1682,7 +1856,7 @@
   "MA-04-041": {
    "chapter": "04",
    "difficulty": "Hard",
-   "n": 29,
+   "n": 25,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -1693,7 +1867,7 @@
   "MA-04-042": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 31,
+   "n": 27,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -1704,7 +1878,7 @@
   "MA-04-043": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 34,
+   "n": 30,
    "n_years": 1,
    "papers": 4,
    "proof": [
@@ -1727,19 +1901,19 @@
   "MA-04-045": {
    "chapter": "04",
    "difficulty": "Medium",
-   "n": 21,
+   "n": 17,
    "n_years": 1,
    "papers": 5,
    "proof": [
     "2023-6521-Q14",
     "2023-6531-Q05"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Likely"
   },
   "MA-04-046": {
    "chapter": "04",
    "difficulty": "Easy",
-   "n": 41,
+   "n": 36,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -1750,7 +1924,7 @@
   "MA-04-047": {
    "chapter": "04",
    "difficulty": "Hard",
-   "n": 30,
+   "n": 26,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1762,32 +1936,32 @@
   "MA-05-001": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 29,
+   "n": 17,
    "n_years": 1,
    "papers": 6,
    "proof": [
     "2026-6511-Q21A",
     "2026-6521-Q38A-iii"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Core"
   },
   "MA-05-002": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 32,
-   "n_years": 2,
-   "papers": 5,
+   "n": 6,
+   "n_years": 3,
+   "papers": 8,
    "proof": [
     "2026C-6571-Q22A",
-    "2023C-65C1-Q23",
-    "2023C-65C3-Q23"
+    "2024-6531-Q26B",
+    "2023C-65C1-Q23"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Core"
   },
   "MA-05-003": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 34,
+   "n": 33,
    "n_years": 1,
    "papers": 4,
    "proof": [
@@ -1812,7 +1986,7 @@
   "MA-05-005": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 5,
+   "n": 7,
    "n_years": 4,
    "papers": 21,
    "proof": [
@@ -1825,7 +1999,7 @@
   "MA-05-006": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 24,
+   "n": 29,
    "n_years": 2,
    "papers": 7,
    "proof": [
@@ -1833,7 +2007,7 @@
     "2025C-65BS-Q33A",
     "2025-6561-Q27A"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-05-007": {
    "chapter": "05",
@@ -1864,7 +2038,7 @@
    "difficulty": "Medium",
    "n": 2,
    "n_years": 4,
-   "papers": 23,
+   "papers": 19,
    "proof": [
     "2026-6551-Q33B",
     "2025C-65S1-Q33A",
@@ -1875,7 +2049,7 @@
   "MA-05-010": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 10,
+   "n": 15,
    "n_years": 3,
    "papers": 12,
    "proof": [
@@ -1888,20 +2062,20 @@
   "MA-05-011": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 6,
+   "n": 8,
    "n_years": 4,
-   "papers": 17,
+   "papers": 14,
    "proof": [
     "2026-6551-Q22B",
-    "2025-6521-Q29A",
-    "2025-6551-Q23B"
+    "2025-6551-Q23B",
+    "2025-65B-Q33B"
    ],
    "tier": "Keep - Core"
   },
   "MA-05-012": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 43,
+   "n": 45,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -1912,7 +2086,7 @@
   "MA-05-013": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 44,
+   "n": 42,
    "n_years": 0,
    "papers": 0,
    "proof": [],
@@ -1921,19 +2095,19 @@
   "MA-05-014": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 31,
+   "n": 46,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2025C-65S2-Q06",
     "2023C-65C2-Q01"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Return"
   },
   "MA-05-015": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 38,
+   "n": 36,
    "n_years": 0,
    "papers": 0,
    "proof": [],
@@ -1955,19 +2129,19 @@
   "MA-05-017": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 30,
+   "n": 24,
    "n_years": 1,
    "papers": 6,
    "proof": [
     "2025-6511-Q20",
     "2025-6571-Q19"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Core"
   },
   "MA-05-018": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 9,
+   "n": 14,
    "n_years": 4,
    "papers": 12,
    "proof": [
@@ -1993,7 +2167,7 @@
   "MA-05-020": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 17,
+   "n": 23,
    "n_years": 3,
    "papers": 9,
    "proof": [
@@ -2006,7 +2180,7 @@
   "MA-05-021": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 13,
+   "n": 18,
    "n_years": 4,
    "papers": 21,
    "proof": [
@@ -2030,7 +2204,7 @@
   "MA-05-023": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 14,
+   "n": 13,
    "n_years": 4,
    "papers": 24,
    "proof": [
@@ -2065,7 +2239,7 @@
   "MA-05-026": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 18,
+   "n": 22,
    "n_years": 3,
    "papers": 8,
    "proof": [
@@ -2078,9 +2252,9 @@
   "MA-05-027": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 15,
+   "n": 19,
    "n_years": 4,
-   "papers": 20,
+   "papers": 21,
    "proof": [
     "2026C-6571-Q14",
     "2026C-65B7-Q05",
@@ -2091,7 +2265,7 @@
   "MA-05-028": {
    "chapter": "05",
    "difficulty": "Hard",
-   "n": 8,
+   "n": 10,
    "n_years": 3,
    "papers": 7,
    "proof": [
@@ -2104,20 +2278,20 @@
   "MA-05-029": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 19,
-   "n_years": 3,
-   "papers": 9,
+   "n": 27,
+   "n_years": 2,
+   "papers": 8,
    "proof": [
     "2026C-6571-Q10",
     "2026-6531-Q08",
     "2026-6532-Q01"
    ],
-   "tier": "Keep - Core"
+   "tier": "Keep - Likely"
   },
   "MA-05-030": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 20,
+   "n": 25,
    "n_years": 3,
    "papers": 6,
    "proof": [
@@ -2130,7 +2304,7 @@
   "MA-05-031": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 16,
+   "n": 20,
    "n_years": 4,
    "papers": 14,
    "proof": [
@@ -2143,7 +2317,7 @@
   "MA-05-032": {
    "chapter": "05",
    "difficulty": "Hard",
-   "n": 35,
+   "n": 34,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -2154,7 +2328,7 @@
   "MA-05-033": {
    "chapter": "05",
    "difficulty": "Hard",
-   "n": 23,
+   "n": 11,
    "n_years": 2,
    "papers": 8,
    "proof": [
@@ -2162,12 +2336,12 @@
     "2024-6511-Q27A",
     "2024-6551-Q26B"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-05-034": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 45,
+   "n": 43,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -2178,7 +2352,7 @@
   "MA-05-035": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 25,
+   "n": 16,
    "n_years": 2,
    "papers": 12,
    "proof": [
@@ -2186,12 +2360,12 @@
     "2025-6511-Q21A",
     "2025-6551-Q34A"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-05-036": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 27,
+   "n": 21,
    "n_years": 2,
    "papers": 8,
    "proof": [
@@ -2199,12 +2373,12 @@
     "2024-6531-Q14",
     "2024-6532-Q02"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-05-037": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 11,
+   "n": 9,
    "n_years": 3,
    "papers": 23,
    "proof": [
@@ -2217,7 +2391,7 @@
   "MA-05-038": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 21,
+   "n": 26,
    "n_years": 3,
    "papers": 10,
    "proof": [
@@ -2242,9 +2416,9 @@
   "MA-05-040": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 7,
+   "n": 5,
    "n_years": 4,
-   "papers": 12,
+   "papers": 15,
    "proof": [
     "2026C-65B7-Q33",
     "2026-6511-Q34",
@@ -2263,21 +2437,10 @@
    ],
    "tier": "Return"
   },
-  "MA-05-042": {
-   "chapter": "05",
-   "difficulty": "Medium",
-   "n": 33,
-   "n_years": 1,
-   "papers": 3,
-   "proof": [
-    "2024-6531-Q26B"
-   ],
-   "tier": "Return"
-  },
   "MA-05-043": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 22,
+   "n": 30,
    "n_years": 2,
    "papers": 5,
    "proof": [
@@ -2285,24 +2448,24 @@
     "2024-6531-Q26A",
     "2023-65B-Q22"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-05-044": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 26,
+   "n": 31,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2024-6552-Q27",
     "2023-6521-Q25B"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-05-045": {
    "chapter": "05",
    "difficulty": "Medium",
-   "n": 46,
+   "n": 44,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -2313,7 +2476,7 @@
   "MA-05-046": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 41,
+   "n": 38,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -2326,14 +2489,14 @@
   "MA-05-047": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 28,
+   "n": 32,
    "n_years": 2,
    "papers": 3,
    "proof": [
     "2024C-65S3-Q07",
     "2023-6551-Q06"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-05-048": {
    "chapter": "05",
@@ -2349,7 +2512,7 @@
   "MA-05-049": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 36,
+   "n": 35,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -2360,13 +2523,25 @@
   "MA-05-051": {
    "chapter": "05",
    "difficulty": "Easy",
-   "n": 42,
+   "n": 41,
    "n_years": 1,
    "papers": 3,
    "proof": [
     "2023-6541-Q36-i"
    ],
    "tier": "Return"
+  },
+  "MA-05-052": {
+   "chapter": "05",
+   "difficulty": "Hard",
+   "n": 28,
+   "n_years": 2,
+   "papers": 4,
+   "proof": [
+    "2025-6551-Q34B",
+    "2024-6542-Q26"
+   ],
+   "tier": "Keep - Possible"
   },
   "MA-06-001": {
    "chapter": "06",
@@ -2397,40 +2572,40 @@
   "MA-06-003": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 8,
-   "n_years": 3,
-   "papers": 16,
+   "n": 6,
+   "n_years": 4,
+   "papers": 17,
    "proof": [
+    "2026-6551-Q23",
     "2025-6541-Q22B",
-    "2025-6552-Q26",
-    "2024-6521-Q25"
+    "2025-6552-Q26"
    ],
    "tier": "Keep - Core"
   },
   "MA-06-004": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 18,
+   "n": 31,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2025-6542-Q25",
     "2024-6511-Q22"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-06-005": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 19,
+   "n": 9,
    "n_years": 2,
-   "papers": 6,
+   "papers": 9,
    "proof": [
     "2025-6521-Q38-ii",
-    "2023C-65C1-Q37A-iii",
-    "2023C-65C1-Q38-ii"
+    "2025-6561-Q37A-iii",
+    "2023C-65C1-Q37A-iii"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-06-006": {
    "chapter": "06",
@@ -2461,7 +2636,7 @@
   "MA-06-008": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 6,
+   "n": 19,
    "n_years": 3,
    "papers": 3,
    "proof": [
@@ -2469,12 +2644,12 @@
     "2025-6573-Q29",
     "2024-65B-Q24"
    ],
-   "tier": "Keep - Core"
+   "tier": "Keep - Likely"
   },
   "MA-06-009": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 11,
+   "n": 12,
    "n_years": 4,
    "papers": 8,
    "proof": [
@@ -2487,7 +2662,7 @@
   "MA-06-010": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 24,
+   "n": 20,
    "n_years": 2,
    "papers": 6,
    "proof": [
@@ -2511,7 +2686,7 @@
   "MA-06-012": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 26,
+   "n": 24,
    "n_years": 1,
    "papers": 8,
    "proof": [
@@ -2549,7 +2724,7 @@
   "MA-06-015": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 16,
+   "n": 23,
    "n_years": 2,
    "papers": 8,
    "proof": [
@@ -2557,12 +2732,12 @@
     "2025-6541-Q33-i",
     "2024C-65S1-Q36A-iii"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-06-016": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 12,
+   "n": 13,
    "n_years": 4,
    "papers": 13,
    "proof": [
@@ -2575,7 +2750,7 @@
   "MA-06-017": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 14,
+   "n": 21,
    "n_years": 3,
    "papers": 7,
    "proof": [
@@ -2583,7 +2758,7 @@
     "2026C-6572-Q11",
     "2026-6541-Q06"
    ],
-   "tier": "Keep - Core"
+   "tier": "Keep - Likely"
   },
   "MA-06-018": {
    "chapter": "06",
@@ -2600,7 +2775,7 @@
   "MA-06-019": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 17,
+   "n": 10,
    "n_years": 2,
    "papers": 10,
    "proof": [
@@ -2608,12 +2783,12 @@
     "2025-6513-Q22",
     "2025-6521-Q23"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-06-020": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 15,
+   "n": 18,
    "n_years": 3,
    "papers": 10,
    "proof": [
@@ -2626,7 +2801,7 @@
   "MA-06-021": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 20,
+   "n": 15,
    "n_years": 2,
    "papers": 9,
    "proof": [
@@ -2634,7 +2809,7 @@
     "2025-6571-Q11",
     "2024-6521-Q05"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-06-022": {
    "chapter": "06",
@@ -2650,7 +2825,7 @@
   "MA-06-023": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 13,
+   "n": 14,
    "n_years": 3,
    "papers": 23,
    "proof": [
@@ -2663,7 +2838,7 @@
   "MA-06-024": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 9,
+   "n": 8,
    "n_years": 4,
    "papers": 44,
    "proof": [
@@ -2676,7 +2851,7 @@
   "MA-06-025": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 10,
+   "n": 11,
    "n_years": 4,
    "papers": 18,
    "proof": [
@@ -2691,7 +2866,7 @@
    "difficulty": "Medium",
    "n": 4,
    "n_years": 4,
-   "papers": 54,
+   "papers": 51,
    "proof": [
     "2026C-6571-Q37A-iii",
     "2026C-65B7-Q37A-iii",
@@ -2735,7 +2910,7 @@
   "MA-06-030": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 21,
+   "n": 16,
    "n_years": 2,
    "papers": 9,
    "proof": [
@@ -2743,12 +2918,12 @@
     "2026-6512-Q18",
     "2026-6513-Q11"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-06-031": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 25,
+   "n": 22,
    "n_years": 2,
    "papers": 5,
    "proof": [
@@ -2761,7 +2936,7 @@
   "MA-06-032": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 23,
+   "n": 26,
    "n_years": 2,
    "papers": 7,
    "proof": [
@@ -2769,12 +2944,12 @@
     "2026-6521-Q08",
     "2025-6562-Q09"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-06-033": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 22,
+   "n": 17,
    "n_years": 2,
    "papers": 8,
    "proof": [
@@ -2782,7 +2957,7 @@
     "2024-6521-Q36-i",
     "2024-65B-Q36-iii"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-06-034": {
    "chapter": "06",
@@ -2820,7 +2995,7 @@
   "MA-06-037": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 38,
+   "n": 40,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -2831,7 +3006,7 @@
   "MA-06-038": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 39,
+   "n": 38,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -2843,7 +3018,7 @@
   "MA-06-039": {
    "chapter": "06",
    "difficulty": "Medium",
-   "n": 27,
+   "n": 25,
    "n_years": 1,
    "papers": 7,
    "proof": [
@@ -2856,7 +3031,7 @@
   "MA-06-040": {
    "chapter": "06",
    "difficulty": "Hard",
-   "n": 28,
+   "n": 27,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -2891,7 +3066,7 @@
   "MA-06-043": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 31,
+   "n": 28,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -2902,7 +3077,7 @@
   "MA-06-044": {
    "chapter": "06",
    "difficulty": "Easy",
-   "n": 40,
+   "n": 39,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -2913,9 +3088,9 @@
   "MA-07-002": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 2,
-   "n_years": 4,
-   "papers": 24,
+   "n": 4,
+   "n_years": 5,
+   "papers": 28,
    "proof": [
     "2026C-65B7-Q23",
     "2026-6531-Q26A",
@@ -2926,26 +3101,26 @@
   "MA-07-003": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 20,
-   "n_years": 3,
-   "papers": 10,
+   "n": 12,
+   "n_years": 4,
+   "papers": 14,
    "proof": [
     "2025-6512-Q30A",
     "2025-6521-Q22",
     "2025-6542-Q28"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-07-004": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 23,
-   "n_years": 2,
-   "papers": 5,
+   "n": 24,
+   "n_years": 3,
+   "papers": 8,
    "proof": [
     "2025-6513-Q27A",
     "2024C-65S1-Q24A",
-    "2024-6541-Q25"
+    "T2-2022C-65B6-Q11"
    ],
    "tier": "Keep - Likely"
   },
@@ -2953,8 +3128,8 @@
    "chapter": "07",
    "difficulty": "Medium",
    "n": 9,
-   "n_years": 4,
-   "papers": 12,
+   "n_years": 5,
+   "papers": 15,
    "proof": [
     "2026-6511-Q26",
     "2026-6512-Q30",
@@ -2966,8 +3141,8 @@
    "chapter": "07",
    "difficulty": "Medium",
    "n": 5,
-   "n_years": 4,
-   "papers": 19,
+   "n_years": 5,
+   "papers": 24,
    "proof": [
     "2026-65B-Q23",
     "2025-6541-Q28",
@@ -2978,9 +3153,9 @@
   "MA-07-007": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 6,
-   "n_years": 4,
-   "papers": 30,
+   "n": 2,
+   "n_years": 5,
+   "papers": 46,
    "proof": [
     "2026C-6571-Q32",
     "2026C-65B7-Q28A",
@@ -2991,7 +3166,7 @@
   "MA-07-008": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 12,
+   "n": 13,
    "n_years": 3,
    "papers": 13,
    "proof": [
@@ -3004,7 +3179,7 @@
   "MA-07-009": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 26,
+   "n": 28,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -3016,19 +3191,19 @@
    "chapter": "07",
    "difficulty": "Medium",
    "n": 10,
-   "n_years": 4,
-   "papers": 11,
+   "n_years": 5,
+   "papers": 12,
    "proof": [
-    "2026C-6573-Q32",
     "2026-6511-Q28",
-    "2025-6541-Q34B"
+    "2025-6541-Q34B",
+    "2024-6513-Q34B"
    ],
    "tier": "Keep - Core"
   },
   "MA-07-011": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 27,
+   "n": 29,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -3039,7 +3214,7 @@
   "MA-07-012": {
    "chapter": "07",
    "difficulty": "Easy",
-   "n": 18,
+   "n": 25,
    "n_years": 3,
    "papers": 12,
    "proof": [
@@ -3047,12 +3222,12 @@
     "2026-6511-Q08",
     "2025C-65S1-Q10"
    ],
-   "tier": "Keep - Core"
+   "tier": "Keep - Likely"
   },
   "MA-07-013": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 30,
+   "n": 32,
    "n_years": 0,
    "papers": 0,
    "proof": [],
@@ -3061,19 +3236,20 @@
   "MA-07-014": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 24,
-   "n_years": 2,
-   "papers": 6,
+   "n": 18,
+   "n_years": 3,
+   "papers": 9,
    "proof": [
     "2026-6521-Q28",
-    "2024-6531-Q23B"
+    "2024-6531-Q23B",
+    "T2-2022-6511-Q03A"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-07-015": {
    "chapter": "07",
    "difficulty": "Easy",
-   "n": 25,
+   "n": 26,
    "n_years": 2,
    "papers": 9,
    "proof": [
@@ -3081,12 +3257,12 @@
     "2025-6561-Q10",
     "2023-6521-Q05"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-07-016": {
    "chapter": "07",
    "difficulty": "Easy",
-   "n": 14,
+   "n": 16,
    "n_years": 4,
    "papers": 36,
    "proof": [
@@ -3099,7 +3275,7 @@
   "MA-07-017": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 19,
+   "n": 20,
    "n_years": 3,
    "papers": 13,
    "proof": [
@@ -3112,7 +3288,7 @@
   "MA-07-018": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 17,
+   "n": 21,
    "n_years": 4,
    "papers": 13,
    "proof": [
@@ -3125,7 +3301,7 @@
   "MA-07-019": {
    "chapter": "07",
    "difficulty": "Easy",
-   "n": 15,
+   "n": 17,
    "n_years": 4,
    "papers": 35,
    "proof": [
@@ -3138,7 +3314,7 @@
   "MA-07-020": {
    "chapter": "07",
    "difficulty": "Easy",
-   "n": 16,
+   "n": 19,
    "n_years": 4,
    "papers": 28,
    "proof": [
@@ -3151,7 +3327,7 @@
   "MA-07-021": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 21,
+   "n": 22,
    "n_years": 2,
    "papers": 4,
    "proof": [
@@ -3163,7 +3339,7 @@
   "MA-07-022": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 13,
+   "n": 14,
    "n_years": 3,
    "papers": 9,
    "proof": [
@@ -3176,9 +3352,9 @@
   "MA-07-023": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 4,
-   "n_years": 3,
-   "papers": 15,
+   "n": 8,
+   "n_years": 4,
+   "papers": 16,
    "proof": [
     "2026-6541-Q32A",
     "2026-65B-Q27B",
@@ -3190,8 +3366,8 @@
    "chapter": "07",
    "difficulty": "Medium",
    "n": 11,
-   "n_years": 4,
-   "papers": 12,
+   "n_years": 5,
+   "papers": 15,
    "proof": [
     "2026C-65B7-Q28B",
     "2026-6511-Q27B",
@@ -3202,9 +3378,9 @@
   "MA-07-025": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 7,
-   "n_years": 4,
-   "papers": 17,
+   "n": 6,
+   "n_years": 5,
+   "papers": 25,
    "proof": [
     "2026-6531-Q28A",
     "2025-6541-Q34A",
@@ -3215,7 +3391,7 @@
   "MA-07-026": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 22,
+   "n": 23,
    "n_years": 2,
    "papers": 4,
    "proof": [
@@ -3228,8 +3404,8 @@
    "chapter": "07",
    "difficulty": "Hard",
    "n": 1,
-   "n_years": 4,
-   "papers": 13,
+   "n_years": 5,
+   "papers": 16,
    "proof": [
     "2026-6531-Q26B",
     "2026-6541-Q32B",
@@ -3240,9 +3416,9 @@
   "MA-07-028": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 8,
-   "n_years": 4,
-   "papers": 25,
+   "n": 7,
+   "n_years": 5,
+   "papers": 31,
    "proof": [
     "2026C-65B7-Q29",
     "2026-6521-Q27B",
@@ -3254,19 +3430,19 @@
    "chapter": "07",
    "difficulty": "Medium",
    "n": 3,
-   "n_years": 4,
-   "papers": 42,
+   "n_years": 5,
+   "papers": 55,
    "proof": [
     "2026C-6572-Q32",
-    "2026-6521-Q27A",
-    "2026-6531-Q27"
+    "2026C-6573-Q32",
+    "2026-6521-Q27A"
    ],
    "tier": "Keep - Core"
   },
   "MA-07-030": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 28,
+   "n": 30,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -3277,7 +3453,7 @@
   "MA-07-031": {
    "chapter": "07",
    "difficulty": "Easy",
-   "n": 29,
+   "n": 31,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -3288,7 +3464,7 @@
   "MA-07-032": {
    "chapter": "07",
    "difficulty": "Medium",
-   "n": 31,
+   "n": 33,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -3296,12 +3472,38 @@
    ],
    "tier": "Return"
   },
+  "MA-07-033": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 27,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "T2-2022C-6562-Q04",
+    "T2-2022-6521-Q12",
+    "T2-2022-6551-Q07"
+   ],
+   "tier": "Return"
+  },
+  "MA-07-034": {
+   "chapter": "07",
+   "difficulty": "Medium",
+   "n": 15,
+   "n_years": 3,
+   "papers": 7,
+   "proof": [
+    "2024-6543-Q28",
+    "2023-6511-Q31A",
+    "T2-2022-6551-Q10A"
+   ],
+   "tier": "Keep - Core"
+  },
   "MA-08-001": {
    "chapter": "08",
-   "difficulty": "Easy",
+   "difficulty": "Medium",
    "n": 3,
-   "n_years": 4,
-   "papers": 18,
+   "n_years": 5,
+   "papers": 26,
    "proof": [
     "2026C-6571-Q33A",
     "2026-6531-Q38A-iii",
@@ -3313,7 +3515,7 @@
    "chapter": "08",
    "difficulty": "Medium",
    "n": 1,
-   "n_years": 4,
+   "n_years": 5,
    "papers": 36,
    "proof": [
     "2026C-6571-Q33B",
@@ -3325,22 +3527,22 @@
   "MA-08-004": {
    "chapter": "08",
    "difficulty": "Medium",
-   "n": 10,
-   "n_years": 1,
-   "papers": 5,
+   "n": 4,
+   "n_years": 2,
+   "papers": 17,
    "proof": [
     "2023-6512-Q33",
     "2023-6521-Q34",
     "2023-6523-Q35"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Core"
   },
   "MA-08-005": {
    "chapter": "08",
    "difficulty": "Medium",
    "n": 2,
-   "n_years": 3,
-   "papers": 11,
+   "n_years": 4,
+   "papers": 13,
    "proof": [
     "2026-6542-Q33",
     "2026-6543-Q33",
@@ -3351,7 +3553,7 @@
   "MA-08-006": {
    "chapter": "08",
    "difficulty": "Medium",
-   "n": 8,
+   "n": 9,
    "n_years": 2,
    "papers": 9,
    "proof": [
@@ -3359,12 +3561,12 @@
     "2026-6551-Q12",
     "2025-6551-Q13"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-08-007": {
    "chapter": "08",
    "difficulty": "Medium",
-   "n": 7,
+   "n": 11,
    "n_years": 2,
    "papers": 6,
    "proof": [
@@ -3372,14 +3574,14 @@
     "2025-6511-Q31",
     "2025-6553-Q32"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-08-008": {
    "chapter": "08",
-   "difficulty": "Hard",
-   "n": 6,
-   "n_years": 2,
-   "papers": 8,
+   "difficulty": "Medium",
+   "n": 10,
+   "n_years": 3,
+   "papers": 10,
    "proof": [
     "2025C-65S1-Q34",
     "2025-6571-Q33",
@@ -3391,18 +3593,19 @@
    "chapter": "08",
    "difficulty": "Hard",
    "n": 5,
-   "n_years": 2,
-   "papers": 4,
+   "n_years": 3,
+   "papers": 8,
    "proof": [
     "2025-65B-Q34",
-    "2023-6531-Q33"
+    "2023-6531-Q33",
+    "T2-2022-6521-Q13B"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-08-010": {
    "chapter": "08",
    "difficulty": "Medium",
-   "n": 12,
+   "n": 14,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -3413,7 +3616,7 @@
   "MA-08-011": {
    "chapter": "08",
    "difficulty": "Easy",
-   "n": 4,
+   "n": 6,
    "n_years": 3,
    "papers": 19,
    "proof": [
@@ -3426,7 +3629,7 @@
   "MA-08-012": {
    "chapter": "08",
    "difficulty": "Medium",
-   "n": 16,
+   "n": 17,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -3437,7 +3640,7 @@
   "MA-08-013": {
    "chapter": "08",
    "difficulty": "Medium",
-   "n": 9,
+   "n": 8,
    "n_years": 2,
    "papers": 12,
    "proof": [
@@ -3445,24 +3648,24 @@
     "2026-6531-Q12",
     "2025-6511-Q17"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-08-014": {
    "chapter": "08",
    "difficulty": "Easy",
-   "n": 13,
+   "n": 7,
    "n_years": 1,
    "papers": 6,
    "proof": [
     "2026-6511-Q38-ii",
     "2026-6521-Q37-i"
    ],
-   "tier": "Return"
+   "tier": "Keep - Core"
   },
   "MA-08-015": {
    "chapter": "08",
    "difficulty": "Easy",
-   "n": 14,
+   "n": 15,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -3473,7 +3676,7 @@
   "MA-08-016": {
    "chapter": "08",
    "difficulty": "Easy",
-   "n": 15,
+   "n": 16,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -3484,7 +3687,7 @@
   "MA-08-017": {
    "chapter": "08",
    "difficulty": "Medium",
-   "n": 11,
+   "n": 12,
    "n_years": 1,
    "papers": 5,
    "proof": [
@@ -3494,23 +3697,36 @@
    ],
    "tier": "Return"
   },
-  "MA-09-001": {
-   "chapter": "09",
-   "difficulty": "Easy",
-   "n": 16,
+  "MA-08-018": {
+   "chapter": "08",
+   "difficulty": "Medium",
+   "n": 13,
    "n_years": 1,
    "papers": 3,
    "proof": [
-    "2025-6571-Q37-i"
+    "T2-2022-6551-Q12"
    ],
    "tier": "Return"
+  },
+  "MA-09-001": {
+   "chapter": "09",
+   "difficulty": "Medium",
+   "n": 12,
+   "n_years": 2,
+   "papers": 10,
+   "proof": [
+    "2025-6571-Q37-i",
+    "T2-2022C-6561-Q06B",
+    "T2-2022-6511-Q01"
+   ],
+   "tier": "Keep - Likely"
   },
   "MA-09-003": {
    "chapter": "09",
    "difficulty": "Medium",
-   "n": 6,
-   "n_years": 3,
-   "papers": 8,
+   "n": 7,
+   "n_years": 4,
+   "papers": 23,
    "proof": [
     "2026-65B-Q28B",
     "2024C-65S3-Q29",
@@ -3522,8 +3738,8 @@
    "chapter": "09",
    "difficulty": "Medium",
    "n": 1,
-   "n_years": 4,
-   "papers": 35,
+   "n_years": 5,
+   "papers": 48,
    "proof": [
     "2026C-65B7-Q30A",
     "2026-6511-Q29A",
@@ -3535,8 +3751,8 @@
    "chapter": "09",
    "difficulty": "Medium",
    "n": 2,
-   "n_years": 4,
-   "papers": 25,
+   "n_years": 5,
+   "papers": 29,
    "proof": [
     "2026C-6573-Q34",
     "2026-6521-Q29B",
@@ -3548,8 +3764,8 @@
    "chapter": "09",
    "difficulty": "Medium",
    "n": 3,
-   "n_years": 4,
-   "papers": 15,
+   "n_years": 5,
+   "papers": 22,
    "proof": [
     "2026C-65B7-Q30B",
     "2026-6511-Q29B",
@@ -3557,22 +3773,10 @@
    ],
    "tier": "Keep - Core"
   },
-  "MA-09-007": {
-   "chapter": "09",
-   "difficulty": "Medium",
-   "n": 15,
-   "n_years": 1,
-   "papers": 6,
-   "proof": [
-    "2025-6541-Q38-i",
-    "2025-6571-Q37-ii"
-   ],
-   "tier": "Return"
-  },
   "MA-09-008": {
    "chapter": "09",
    "difficulty": "Easy",
-   "n": 17,
+   "n": 15,
    "n_years": 0,
    "papers": 0,
    "proof": [],
@@ -3581,7 +3785,7 @@
   "MA-09-009": {
    "chapter": "09",
    "difficulty": "Easy",
-   "n": 7,
+   "n": 6,
    "n_years": 4,
    "papers": 50,
    "proof": [
@@ -3595,8 +3799,8 @@
    "chapter": "09",
    "difficulty": "Medium",
    "n": 4,
-   "n_years": 4,
-   "papers": 24,
+   "n_years": 5,
+   "papers": 27,
    "proof": [
     "2026C-6571-Q34",
     "2026C-6572-Q34",
@@ -3608,8 +3812,8 @@
    "chapter": "09",
    "difficulty": "Medium",
    "n": 5,
-   "n_years": 4,
-   "papers": 21,
+   "n_years": 5,
+   "papers": 32,
    "proof": [
     "2026-6532-Q27B",
     "2026-6541-Q34A",
@@ -3620,7 +3824,7 @@
   "MA-09-012": {
    "chapter": "09",
    "difficulty": "Medium",
-   "n": 12,
+   "n": 8,
    "n_years": 2,
    "papers": 9,
    "proof": [
@@ -3628,12 +3832,12 @@
     "2025-6571-Q37A-iii",
     "2024-6531-Q37-ii"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Core"
   },
   "MA-09-013": {
    "chapter": "09",
    "difficulty": "Medium",
-   "n": 20,
+   "n": 18,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -3644,7 +3848,7 @@
   "MA-09-014": {
    "chapter": "09",
    "difficulty": "Easy",
-   "n": 8,
+   "n": 9,
    "n_years": 4,
    "papers": 26,
    "proof": [
@@ -3657,7 +3861,7 @@
   "MA-09-015": {
    "chapter": "09",
    "difficulty": "Easy",
-   "n": 18,
+   "n": 16,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -3668,7 +3872,7 @@
   "MA-09-016": {
    "chapter": "09",
    "difficulty": "Easy",
-   "n": 10,
+   "n": 11,
    "n_years": 3,
    "papers": 8,
    "proof": [
@@ -3681,7 +3885,7 @@
   "MA-09-017": {
    "chapter": "09",
    "difficulty": "Medium",
-   "n": 9,
+   "n": 10,
    "n_years": 4,
    "papers": 33,
    "proof": [
@@ -3694,19 +3898,19 @@
   "MA-09-018": {
    "chapter": "09",
    "difficulty": "Easy",
-   "n": 11,
+   "n": 13,
    "n_years": 2,
    "papers": 6,
    "proof": [
     "2026-6541-Q13",
     "2024-6531-Q07"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-09-020": {
    "chapter": "09",
    "difficulty": "Easy",
-   "n": 19,
+   "n": 17,
    "n_years": 2,
    "papers": 4,
    "proof": [
@@ -3719,14 +3923,14 @@
   "MA-09-021": {
    "chapter": "09",
    "difficulty": "Medium",
-   "n": 13,
+   "n": 19,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2024C-65S2-Q14",
     "2023C-65BC-Q14"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Return"
   },
   "MA-09-022": {
    "chapter": "09",
@@ -3742,7 +3946,7 @@
   "MA-10-001": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 8,
+   "n": 11,
    "n_years": 4,
    "papers": 10,
    "proof": [
@@ -3768,7 +3972,7 @@
   "MA-10-003": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 20,
+   "n": 6,
    "n_years": 2,
    "papers": 9,
    "proof": [
@@ -3776,14 +3980,14 @@
     "2024-6521-Q29",
     "2024-6541-Q37A-iii"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-10-004": {
    "chapter": "10",
    "difficulty": "Medium",
    "n": 1,
-   "n_years": 4,
-   "papers": 12,
+   "n_years": 5,
+   "papers": 15,
    "proof": [
     "2026C-65B7-Q24B",
     "2026-6513-Q24",
@@ -3795,8 +3999,8 @@
    "chapter": "10",
    "difficulty": "Medium",
    "n": 2,
-   "n_years": 4,
-   "papers": 16,
+   "n_years": 5,
+   "papers": 21,
    "proof": [
     "2026-6541-Q25A",
     "2026-65B-Q24",
@@ -3807,31 +4011,31 @@
   "MA-10-006": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 22,
+   "n": 56,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2026-6541-Q24",
     "2023-6523-Q21"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-10-008": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 28,
+   "n": 31,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2026-6551-Q16",
     "2025C-65BS-Q15"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-10-009": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 60,
+   "n": 64,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -3842,7 +4046,7 @@
   "MA-10-010": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 46,
+   "n": 50,
    "n_years": 0,
    "papers": 0,
    "proof": [],
@@ -3851,7 +4055,7 @@
   "MA-10-011": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 10,
+   "n": 15,
    "n_years": 3,
    "papers": 6,
    "proof": [
@@ -3864,29 +4068,31 @@
   "MA-10-012": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 47,
-   "n_years": 0,
-   "papers": 0,
-   "proof": [],
+   "n": 57,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "T2-2022-6541-Q04A"
+   ],
    "tier": "Return"
   },
   "MA-10-013": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 21,
-   "n_years": 2,
-   "papers": 9,
+   "n": 5,
+   "n_years": 3,
+   "papers": 12,
    "proof": [
     "2026-6541-Q25B",
     "2025-6521-Q21A",
     "2025-6561-Q24B"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-10-014": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 12,
+   "n": 26,
    "n_years": 3,
    "papers": 5,
    "proof": [
@@ -3894,12 +4100,12 @@
     "2024C-65S2-Q16",
     "2023-6512-Q05"
    ],
-   "tier": "Keep - Core"
+   "tier": "Keep - Likely"
   },
   "MA-10-016": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 61,
+   "n": 69,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -3910,7 +4116,7 @@
   "MA-10-017": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 16,
+   "n": 19,
    "n_years": 2,
    "papers": 7,
    "proof": [
@@ -3923,19 +4129,19 @@
   "MA-10-018": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 32,
+   "n": 33,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2026-6511-Q14",
     "2023C-65BC-Q17"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-10-019": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 74,
+   "n": 81,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -3946,7 +4152,7 @@
   "MA-10-020": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 5,
+   "n": 12,
    "n_years": 4,
    "papers": 11,
    "proof": [
@@ -3959,7 +4165,7 @@
   "MA-10-021": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 48,
+   "n": 51,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -3970,7 +4176,7 @@
   "MA-10-022": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 39,
+   "n": 42,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -3981,31 +4187,31 @@
   "MA-10-023": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 36,
+   "n": 76,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2025-6541-Q06",
     "2023-6543-Q16"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Return"
   },
   "MA-10-024": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 29,
+   "n": 32,
    "n_years": 2,
    "papers": 6,
    "proof": [
     "2025-6551-Q17",
     "2024-6511-Q15"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-10-025": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 11,
+   "n": 16,
    "n_years": 3,
    "papers": 9,
    "proof": [
@@ -4018,7 +4224,7 @@
   "MA-10-026": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 42,
+   "n": 46,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4029,7 +4235,7 @@
   "MA-10-027": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 49,
+   "n": 58,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4040,32 +4246,32 @@
   "MA-10-028": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 33,
+   "n": 34,
    "n_years": 2,
    "papers": 6,
    "proof": [
     "2025-6541-Q11",
     "2023-6531-Q12"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-10-029": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 23,
-   "n_years": 2,
-   "papers": 5,
+   "n": 7,
+   "n_years": 3,
+   "papers": 9,
    "proof": [
     "2026-6511-Q24",
     "2026-6543-Q24",
     "2023-65B-Q24A"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-10-030": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 50,
+   "n": 52,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4076,7 +4282,7 @@
   "MA-10-031": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 62,
+   "n": 70,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4087,21 +4293,21 @@
   "MA-10-032": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 26,
+   "n": 71,
    "n_years": 2,
    "papers": 4,
    "proof": [
     "2025-6571-Q36-ii",
     "2024-65B-Q37-i"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-10-033": {
    "chapter": "10",
    "difficulty": "Medium",
    "n": 3,
-   "n_years": 4,
-   "papers": 10,
+   "n_years": 5,
+   "papers": 13,
    "proof": [
     "2026C-65B7-Q24A",
     "2026-6531-Q24",
@@ -4112,7 +4318,7 @@
   "MA-10-034": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 13,
+   "n": 17,
    "n_years": 3,
    "papers": 12,
    "proof": [
@@ -4125,9 +4331,9 @@
   "MA-10-035": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 18,
-   "n_years": 2,
-   "papers": 8,
+   "n": 20,
+   "n_years": 3,
+   "papers": 12,
    "proof": [
     "2025C-65BS-Q24A",
     "2025-6523-Q24",
@@ -4138,7 +4344,7 @@
   "MA-10-036": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 14,
+   "n": 27,
    "n_years": 3,
    "papers": 10,
    "proof": [
@@ -4146,12 +4352,12 @@
     "2025C-65S1-Q16",
     "2025-6551-Q18"
    ],
-   "tier": "Keep - Core"
+   "tier": "Keep - Likely"
   },
   "MA-10-037": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 6,
+   "n": 13,
    "n_years": 4,
    "papers": 16,
    "proof": [
@@ -4164,7 +4370,7 @@
   "MA-10-038": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 63,
+   "n": 65,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4175,18 +4381,20 @@
   "MA-10-039": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 51,
-   "n_years": 1,
-   "papers": 3,
+   "n": 30,
+   "n_years": 2,
+   "papers": 7,
    "proof": [
-    "2026-6551-Q24A"
+    "2026-6551-Q24A",
+    "T2-2022C-65B6-Q05",
+    "T2-2022-6513-Q06"
    ],
-   "tier": "Return"
+   "tier": "Keep - Possible"
   },
   "MA-10-040": {
    "chapter": "10",
    "difficulty": "Hard",
-   "n": 43,
+   "n": 47,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4197,7 +4405,7 @@
   "MA-10-041": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 9,
+   "n": 14,
    "n_years": 4,
    "papers": 15,
    "proof": [
@@ -4210,7 +4418,7 @@
   "MA-10-042": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 15,
+   "n": 18,
    "n_years": 3,
    "papers": 7,
    "proof": [
@@ -4223,19 +4431,19 @@
   "MA-10-043": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 27,
+   "n": 72,
    "n_years": 2,
    "papers": 3,
    "proof": [
     "2025-6522-Q01",
     "2023-6541-Q13"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-10-044": {
    "chapter": "10",
    "difficulty": "Hard",
-   "n": 44,
+   "n": 48,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4246,30 +4454,33 @@
   "MA-10-045": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 19,
-   "n_years": 2,
-   "papers": 2,
+   "n": 28,
+   "n_years": 3,
+   "papers": 3,
    "proof": [
     "2026-65B-Q30",
-    "2024-6533-Q21"
+    "2024-6533-Q21",
+    "T2-2022-6541-Q09"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-10-046": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 40,
-   "n_years": 1,
-   "papers": 3,
+   "n": 29,
+   "n_years": 2,
+   "papers": 6,
    "proof": [
-    "2025-6551-Q30B"
+    "2025-6551-Q30B",
+    "T2-2022-6542-Q10",
+    "T2-2022-6551-Q08B"
    ],
-   "tier": "Return"
+   "tier": "Keep - Possible"
   },
   "MA-10-047": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 52,
+   "n": 53,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4280,7 +4491,7 @@
   "MA-10-048": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 31,
+   "n": 24,
    "n_years": 2,
    "papers": 4,
    "proof": [
@@ -4292,7 +4503,7 @@
   "MA-10-049": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 53,
+   "n": 59,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4303,7 +4514,7 @@
   "MA-10-050": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 67,
+   "n": 73,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4314,7 +4525,7 @@
   "MA-10-051": {
    "chapter": "10",
    "difficulty": "Hard",
-   "n": 38,
+   "n": 36,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4325,7 +4536,7 @@
   "MA-10-052": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 75,
+   "n": 82,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4336,19 +4547,19 @@
   "MA-10-053": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 17,
+   "n": 43,
    "n_years": 2,
    "papers": 2,
    "proof": [
     "2025C-65BS-Q24B",
     "2024-6552-Q30"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-10-054": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 7,
+   "n": 10,
    "n_years": 4,
    "papers": 17,
    "proof": [
@@ -4361,31 +4572,32 @@
   "MA-10-055": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 34,
+   "n": 35,
    "n_years": 2,
    "papers": 6,
    "proof": [
     "2026-6521-Q19",
     "2025-6561-Q19"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-10-056": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 54,
-   "n_years": 1,
-   "papers": 6,
+   "n": 60,
+   "n_years": 2,
+   "papers": 7,
    "proof": [
     "2025C-65S1-Q24B",
-    "2025-6571-Q36A-iii"
+    "2025-6571-Q36A-iii",
+    "T2-2022-65B5-Q03"
    ],
    "tier": "Return"
   },
   "MA-10-057": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 76,
+   "n": 83,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4396,19 +4608,20 @@
   "MA-10-058": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 24,
-   "n_years": 2,
-   "papers": 4,
+   "n": 22,
+   "n_years": 3,
+   "papers": 5,
    "proof": [
     "2025-6551-Q24B",
-    "2023C-65C1-Q21"
+    "2023C-65C1-Q21",
+    "T2-2022-6532-Q07A"
    ],
    "tier": "Keep - Likely"
   },
   "MA-10-059": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 77,
+   "n": 84,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4419,7 +4632,7 @@
   "MA-10-060": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 37,
+   "n": 25,
    "n_years": 2,
    "papers": 6,
    "proof": [
@@ -4427,12 +4640,12 @@
     "2023C-65BC-Q16",
     "2023C-65C2-Q17"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Likely"
   },
   "MA-10-061": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 35,
+   "n": 23,
    "n_years": 1,
    "papers": 4,
    "proof": [
@@ -4440,12 +4653,12 @@
     "2024-6523-Q20",
     "2024-6533-Q19"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Likely"
   },
   "MA-10-062": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 64,
+   "n": 66,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -4456,7 +4669,7 @@
   "MA-10-063": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 78,
+   "n": 85,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4467,7 +4680,7 @@
   "MA-10-064": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 68,
+   "n": 77,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4478,7 +4691,7 @@
   "MA-10-065": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 69,
+   "n": 78,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4489,7 +4702,7 @@
   "MA-10-066": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 70,
+   "n": 79,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4500,20 +4713,20 @@
   "MA-10-067": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 25,
-   "n_years": 2,
-   "papers": 5,
+   "n": 8,
+   "n_years": 3,
+   "papers": 8,
    "proof": [
     "2024-6541-Q37B-iii",
     "2024-6553-Q30",
     "2023-65B-Q23"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-10-068": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 55,
+   "n": 61,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4524,7 +4737,7 @@
   "MA-10-069": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 71,
+   "n": 80,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4535,7 +4748,7 @@
   "MA-10-070": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 41,
+   "n": 37,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4546,7 +4759,7 @@
   "MA-10-071": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 56,
+   "n": 54,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4557,7 +4770,7 @@
   "MA-10-072": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 79,
+   "n": 86,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4568,7 +4781,7 @@
   "MA-10-073": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 80,
+   "n": 87,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4579,7 +4792,7 @@
   "MA-10-074": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 30,
+   "n": 9,
    "n_years": 1,
    "papers": 11,
    "proof": [
@@ -4587,12 +4800,12 @@
     "2023-6521-Q08",
     "2023-6541-Q12"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-10-075": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 65,
+   "n": 67,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -4604,7 +4817,7 @@
   "MA-10-077": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 72,
+   "n": 74,
    "n_years": 1,
    "papers": 5,
    "proof": [
@@ -4617,7 +4830,7 @@
   "MA-10-078": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 73,
+   "n": 75,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4628,7 +4841,7 @@
   "MA-10-079": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 57,
+   "n": 55,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -4639,18 +4852,19 @@
   "MA-10-080": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 58,
-   "n_years": 1,
-   "papers": 2,
+   "n": 62,
+   "n_years": 2,
+   "papers": 3,
    "proof": [
-    "2023-6541-Q24"
+    "2023-6541-Q24",
+    "T2-2022-6543-Q08"
    ],
    "tier": "Return"
   },
   "MA-10-081": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 81,
+   "n": 88,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4661,7 +4875,7 @@
   "MA-10-082": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 66,
+   "n": 68,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4672,7 +4886,7 @@
   "MA-10-083": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 59,
+   "n": 63,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4683,7 +4897,7 @@
   "MA-10-084": {
    "chapter": "10",
    "difficulty": "Easy",
-   "n": 45,
+   "n": 49,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4694,7 +4908,7 @@
   "MA-10-085": {
    "chapter": "10",
    "difficulty": "Medium",
-   "n": 82,
+   "n": 89,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -4702,25 +4916,112 @@
    ],
    "tier": "Return"
   },
+  "MA-10-086": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 38,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "T2-2022-6522-Q10"
+   ],
+   "tier": "Return"
+  },
+  "MA-10-087": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 39,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "T2-2022-6551-Q08A"
+   ],
+   "tier": "Return"
+  },
+  "MA-10-088": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 44,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "T2-2022-6511-Q07B"
+   ],
+   "tier": "Return"
+  },
+  "MA-10-089": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 40,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "T2-2022-6521-Q07"
+   ],
+   "tier": "Return"
+  },
+  "MA-10-090": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 21,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "T2-2022-6523-Q10",
+    "T2-2022-6551-Q04"
+   ],
+   "tier": "Keep - Likely"
+  },
+  "MA-10-091": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 41,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "T2-2022-6552-Q09B"
+   ],
+   "tier": "Return"
+  },
+  "MA-10-092": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 45,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "T2-2022-6511-Q07A"
+   ],
+   "tier": "Return"
+  },
+  "MA-10-093": {
+   "chapter": "10",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [],
+   "tier": "deleted"
+  },
   "MA-11-001": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 22,
-   "n_years": 2,
-   "papers": 6,
+   "n": 17,
+   "n_years": 3,
+   "papers": 9,
    "proof": [
     "2025C-65BS-Q25",
     "2023-6522-Q23",
     "2023-6533-Q23"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-11-002": {
    "chapter": "11",
    "difficulty": "Easy",
-   "n": 6,
-   "n_years": 3,
-   "papers": 21,
+   "n": 4,
+   "n_years": 4,
+   "papers": 22,
    "proof": [
     "2026C-6571-Q36-ii",
     "2026C-65B7-Q25",
@@ -4731,7 +5032,7 @@
   "MA-11-003": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 8,
+   "n": 9,
    "n_years": 4,
    "papers": 14,
    "proof": [
@@ -4744,9 +5045,9 @@
   "MA-11-004": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 1,
-   "n_years": 4,
-   "papers": 31,
+   "n": 2,
+   "n_years": 5,
+   "papers": 36,
    "proof": [
     "2026C-6571-Q29A",
     "2026-6541-Q30B",
@@ -4757,9 +5058,9 @@
   "MA-11-005": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 7,
-   "n_years": 3,
-   "papers": 19,
+   "n": 6,
+   "n_years": 4,
+   "papers": 31,
    "proof": [
     "2026C-65B7-Q38A-iii",
     "2026-6531-Q35A",
@@ -4770,9 +5071,9 @@
   "MA-11-006": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 2,
+   "n": 1,
    "n_years": 4,
-   "papers": 27,
+   "papers": 25,
    "proof": [
     "2026C-6571-Q36A-iii",
     "2026-6522-Q23",
@@ -4794,7 +5095,7 @@
   "MA-11-008": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 31,
+   "n": 32,
    "n_years": 0,
    "papers": 0,
    "proof": [],
@@ -4816,7 +5117,7 @@
   "MA-11-010": {
    "chapter": "11",
    "difficulty": "Easy",
-   "n": 34,
+   "n": 40,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4828,8 +5129,8 @@
    "chapter": "11",
    "difficulty": "Medium",
    "n": 3,
-   "n_years": 4,
-   "papers": 26,
+   "n_years": 5,
+   "papers": 35,
    "proof": [
     "2026C-6571-Q36B-iii",
     "2026-6513-Q32",
@@ -4866,7 +5167,7 @@
   "MA-11-014": {
    "chapter": "11",
    "difficulty": "Easy",
-   "n": 35,
+   "n": 37,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -4879,9 +5180,9 @@
   "MA-11-015": {
    "chapter": "11",
    "difficulty": "Easy",
-   "n": 13,
+   "n": 11,
    "n_years": 3,
-   "papers": 19,
+   "papers": 18,
    "proof": [
     "2025-6521-Q06",
     "2025-6542-Q06",
@@ -4892,7 +5193,7 @@
   "MA-11-016": {
    "chapter": "11",
    "difficulty": "Easy",
-   "n": 11,
+   "n": 13,
    "n_years": 4,
    "papers": 13,
    "proof": [
@@ -4907,7 +5208,7 @@
    "difficulty": "Easy",
    "n": 14,
    "n_years": 3,
-   "papers": 17,
+   "papers": 15,
    "proof": [
     "2025-6521-Q09",
     "2025-6521-Q13",
@@ -4918,7 +5219,7 @@
   "MA-11-018": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 32,
+   "n": 33,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -4930,7 +5231,7 @@
   "MA-11-019": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 5,
+   "n": 7,
    "n_years": 4,
    "papers": 14,
    "proof": [
@@ -4943,9 +5244,9 @@
   "MA-11-020": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 4,
-   "n_years": 3,
-   "papers": 17,
+   "n": 5,
+   "n_years": 4,
+   "papers": 18,
    "proof": [
     "2026-6541-Q30A",
     "2025-6511-Q34B-d1",
@@ -4956,7 +5257,7 @@
   "MA-11-021": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 17,
+   "n": 18,
    "n_years": 2,
    "papers": 4,
    "proof": [
@@ -4969,7 +5270,7 @@
   "MA-11-022": {
    "chapter": "11",
    "difficulty": "Easy",
-   "n": 9,
+   "n": 8,
    "n_years": 4,
    "papers": 13,
    "proof": [
@@ -4995,19 +5296,19 @@
   "MA-11-024": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 24,
+   "n": 25,
    "n_years": 2,
    "papers": 6,
    "proof": [
     "2026-6511-Q20",
     "2023-6541-Q20"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-11-025": {
    "chapter": "11",
    "difficulty": "Easy",
-   "n": 36,
+   "n": 41,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5018,19 +5319,20 @@
   "MA-11-026": {
    "chapter": "11",
    "difficulty": "Easy",
-   "n": 21,
-   "n_years": 2,
-   "papers": 2,
+   "n": 24,
+   "n_years": 3,
+   "papers": 3,
    "proof": [
     "2026-6533-Q03",
-    "2024C-65S3-Q17"
+    "2024C-65S3-Q17",
+    "2023-6512-Q07"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-11-027": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 40,
+   "n": 44,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5041,19 +5343,19 @@
   "MA-11-028": {
    "chapter": "11",
    "difficulty": "Hard",
-   "n": 20,
+   "n": 23,
    "n_years": 2,
    "papers": 6,
    "proof": [
     "2026-6551-Q35B",
     "2023-6531-Q35A-d1"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-11-029": {
    "chapter": "11",
    "difficulty": "Hard",
-   "n": 19,
+   "n": 22,
    "n_years": 2,
    "papers": 9,
    "proof": [
@@ -5061,12 +5363,12 @@
     "2024C-65S1-Q34B",
     "2024-6531-Q35A"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-11-030": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 33,
+   "n": 34,
    "n_years": 1,
    "papers": 4,
    "proof": [
@@ -5089,7 +5391,7 @@
   "MA-11-032": {
    "chapter": "11",
    "difficulty": "Hard",
-   "n": 29,
+   "n": 30,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5100,7 +5402,7 @@
   "MA-11-033": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 18,
+   "n": 19,
    "n_years": 2,
    "papers": 4,
    "proof": [
@@ -5112,7 +5414,7 @@
   "MA-11-034": {
    "chapter": "11",
    "difficulty": "Hard",
-   "n": 30,
+   "n": 29,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -5123,7 +5425,7 @@
   "MA-11-035": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 23,
+   "n": 21,
    "n_years": 2,
    "papers": 5,
    "proof": [
@@ -5136,7 +5438,7 @@
   "MA-11-036": {
    "chapter": "11",
    "difficulty": "Easy",
-   "n": 37,
+   "n": 42,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5147,7 +5449,7 @@
   "MA-11-037": {
    "chapter": "11",
    "difficulty": "Easy",
-   "n": 25,
+   "n": 20,
    "n_years": 1,
    "papers": 5,
    "proof": [
@@ -5155,7 +5457,7 @@
     "2023-6511-Q20",
     "2023-65B-Q20"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Likely"
   },
   "MA-11-038": {
    "chapter": "11",
@@ -5172,11 +5474,12 @@
   "MA-11-039": {
    "chapter": "11",
    "difficulty": "Medium",
-   "n": 41,
-   "n_years": 1,
-   "papers": 3,
+   "n": 35,
+   "n_years": 2,
+   "papers": 4,
    "proof": [
-    "2023C-65C1-Q25B"
+    "2023C-65C1-Q25B",
+    "T2-2022-6551-Q05"
    ],
    "tier": "Return"
   },
@@ -5202,6 +5505,140 @@
    ],
    "tier": "Return"
   },
+  "MA-11-043": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 31,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [
+    "T2-2022-6541-Q10A"
+   ],
+   "tier": "Return"
+  },
+  "MA-11-044": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 36,
+   "n_years": 1,
+   "papers": 4,
+   "proof": [
+    "T2-2022C-65B6-Q10A",
+    "T2-2022-6521-Q06"
+   ],
+   "tier": "Return"
+  },
+  "MA-11-045": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-046": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 5,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-047": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-048": {
+   "chapter": "11",
+   "difficulty": "Hard",
+   "n": 0,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-049": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-050": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-051": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 5,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-052": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-053": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 6,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-054": {
+   "chapter": "11",
+   "difficulty": "Hard",
+   "n": 0,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-055": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-11-056": {
+   "chapter": "11",
+   "difficulty": "Medium",
+   "n": 43,
+   "n_years": 1,
+   "papers": 2,
+   "proof": [
+    "2023-6522-Q07",
+    "2023-6523-Q18"
+   ],
+   "tier": "Return"
+  },
   "MA-12-002": {
    "chapter": "12",
    "difficulty": "Medium",
@@ -5217,21 +5654,21 @@
   },
   "MA-12-003": {
    "chapter": "12",
-   "difficulty": "Easy",
-   "n": 2,
+   "difficulty": "Medium",
+   "n": 5,
    "n_years": 3,
-   "papers": 4,
+   "papers": 8,
    "proof": [
     "2026C-65B7-Q31",
-    "2024-65B-Q30",
-    "2023C-65BC-Q34"
+    "2024-6521-Q37-ii",
+    "2024-6543-Q30-i"
    ],
    "tier": "Keep - Core"
   },
   "MA-12-004": {
    "chapter": "12",
    "difficulty": "Medium",
-   "n": 3,
+   "n": 2,
    "n_years": 3,
    "papers": 17,
    "proof": [
@@ -5244,7 +5681,7 @@
   "MA-12-005": {
    "chapter": "12",
    "difficulty": "Medium",
-   "n": 11,
+   "n": 12,
    "n_years": 2,
    "papers": 5,
    "proof": [
@@ -5257,7 +5694,7 @@
   "MA-12-006": {
    "chapter": "12",
    "difficulty": "Easy",
-   "n": 10,
+   "n": 15,
    "n_years": 2,
    "papers": 5,
    "proof": [
@@ -5265,25 +5702,23 @@
     "2026C-6572-Q24",
     "2026C-6573-Q24"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-12-007": {
    "chapter": "12",
    "difficulty": "Medium",
-   "n": 12,
-   "n_years": 2,
-   "papers": 5,
+   "n": 16,
+   "n_years": 1,
+   "papers": 1,
    "proof": [
-    "2025-6573-Q24",
-    "2024-6521-Q37-ii",
-    "2024-6543-Q30-i"
+    "2025-6573-Q24"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-12-008": {
    "chapter": "12",
    "difficulty": "Medium",
-   "n": 4,
+   "n": 11,
    "n_years": 3,
    "papers": 4,
    "proof": [
@@ -5291,12 +5726,12 @@
     "2025C-65BS-Q30",
     "2025-65B-Q30"
    ],
-   "tier": "Keep - Core"
+   "tier": "Keep - Likely"
   },
   "MA-12-009": {
    "chapter": "12",
    "difficulty": "Easy",
-   "n": 7,
+   "n": 6,
    "n_years": 3,
    "papers": 12,
    "proof": [
@@ -5309,7 +5744,7 @@
   "MA-12-010": {
    "chapter": "12",
    "difficulty": "Easy",
-   "n": 13,
+   "n": 7,
    "n_years": 2,
    "papers": 6,
    "proof": [
@@ -5317,12 +5752,12 @@
     "2025C-65BS-Q17",
     "2025-6511-Q16"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Core"
   },
   "MA-12-011": {
    "chapter": "12",
    "difficulty": "Easy",
-   "n": 15,
+   "n": 17,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -5333,19 +5768,19 @@
   "MA-12-012": {
    "chapter": "12",
    "difficulty": "Medium",
-   "n": 14,
+   "n": 13,
    "n_years": 2,
    "papers": 6,
    "proof": [
     "2026-6551-Q20",
     "2024-6541-Q20"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Likely"
   },
   "MA-12-013": {
    "chapter": "12",
    "difficulty": "Easy",
-   "n": 16,
+   "n": 18,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5356,7 +5791,7 @@
   "MA-12-014": {
    "chapter": "12",
    "difficulty": "Medium",
-   "n": 19,
+   "n": 20,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5367,7 +5802,7 @@
   "MA-12-015": {
    "chapter": "12",
    "difficulty": "Easy",
-   "n": 17,
+   "n": 19,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5378,7 +5813,7 @@
   "MA-12-016": {
    "chapter": "12",
    "difficulty": "Easy",
-   "n": 5,
+   "n": 3,
    "n_years": 4,
    "papers": 28,
    "proof": [
@@ -5391,7 +5826,7 @@
   "MA-12-017": {
    "chapter": "12",
    "difficulty": "Medium",
-   "n": 8,
+   "n": 9,
    "n_years": 3,
    "papers": 9,
    "proof": [
@@ -5404,9 +5839,9 @@
   "MA-12-018": {
    "chapter": "12",
    "difficulty": "Easy",
-   "n": 6,
+   "n": 4,
    "n_years": 4,
-   "papers": 27,
+   "papers": 22,
    "proof": [
     "2026-6511-Q17",
     "2026-6551-Q15",
@@ -5417,7 +5852,7 @@
   "MA-12-019": {
    "chapter": "12",
    "difficulty": "Medium",
-   "n": 9,
+   "n": 10,
    "n_years": 3,
    "papers": 16,
    "proof": [
@@ -5430,44 +5865,58 @@
   "MA-12-020": {
    "chapter": "12",
    "difficulty": "Easy",
-   "n": 18,
+   "n": 8,
    "n_years": 1,
    "papers": 6,
    "proof": [
     "2024-6521-Q10",
     "2024-6531-Q10"
    ],
-   "tier": "Return"
+   "tier": "Keep - Core"
+  },
+  "MA-12-021": {
+   "chapter": "12",
+   "difficulty": "Medium",
+   "n": 14,
+   "n_years": 3,
+   "papers": 5,
+   "proof": [
+    "2025C-65S1-Q13",
+    "2024-65B-Q11",
+    "2023-65B-Q17"
+   ],
+   "tier": "Keep - Likely"
   },
   "MA-13-001": {
    "chapter": "13",
-   "difficulty": "Easy",
-   "n": 4,
+   "difficulty": "Medium",
+   "n": 5,
    "n_years": 3,
-   "papers": 11,
+   "papers": 18,
    "proof": [
     "2026-6521-Q31B",
     "2026-6551-Q31A-i",
-    "2025-6542-Q29A"
+    "2023C-65C1-Q36B-iii"
    ],
    "tier": "Keep - Core"
   },
   "MA-13-002": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 45,
-   "n_years": 2,
-   "papers": 4,
+   "n": 34,
+   "n_years": 3,
+   "papers": 8,
    "proof": [
     "2026C-6571-Q25A",
-    "2025C-65BS-Q31A-i"
+    "2025C-65BS-Q31A-i",
+    "T2-2022C-6561-Q03"
    ],
    "tier": "Return"
   },
   "MA-13-003": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 3,
+   "n": 15,
    "n_years": 3,
    "papers": 6,
    "proof": [
@@ -5475,14 +5924,14 @@
     "2026-6551-Q31B",
     "2024-65B-Q31A"
    ],
-   "tier": "Keep - Core"
+   "tier": "Keep - Likely"
   },
   "MA-13-004": {
    "chapter": "13",
    "difficulty": "Medium",
    "n": 1,
-   "n_years": 4,
-   "papers": 45,
+   "n_years": 5,
+   "papers": 54,
    "proof": [
     "2026-6511-Q31A",
     "2026-6541-Q31",
@@ -5494,8 +5943,8 @@
    "chapter": "13",
    "difficulty": "Medium",
    "n": 2,
-   "n_years": 4,
-   "papers": 73,
+   "n_years": 5,
+   "papers": 84,
    "proof": [
     "2026C-6571-Q38-i",
     "2026C-65B7-Q35A",
@@ -5506,20 +5955,16 @@
   "MA-13-006": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 22,
-   "n_years": 3,
-   "papers": 31,
-   "proof": [
-    "2025-6521-Q30A",
-    "2025-6541-Q29B",
-    "2025-6562-Q31"
-   ],
-   "tier": "Return"
+   "n": 0,
+   "n_years": 4,
+   "papers": 35,
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-008": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 18,
+   "n": 33,
    "n_years": 2,
    "papers": 5,
    "proof": [
@@ -5527,12 +5972,12 @@
     "2023C-65C1-Q05",
     "2023C-65C3-Q06"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-13-009": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 16,
+   "n": 28,
    "n_years": 2,
    "papers": 5,
    "proof": [
@@ -5540,12 +5985,12 @@
     "2026-65B-Q17",
     "2025-6571-Q18"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Return"
   },
   "MA-13-010": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 44,
+   "n": 32,
    "n_years": 0,
    "papers": 0,
    "proof": [],
@@ -5554,20 +5999,20 @@
   "MA-13-011": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 5,
-   "n_years": 3,
-   "papers": 10,
+   "n": 6,
+   "n_years": 4,
+   "papers": 17,
    "proof": [
+    "2025-6542-Q29A",
     "2025-6543-Q29B-ii",
-    "2025-6551-Q31A-ii",
-    "2024-6541-Q38-ii"
+    "2025-6551-Q31A-ii"
    ],
    "tier": "Keep - Core"
   },
   "MA-13-012": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 46,
+   "n": 35,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5578,9 +6023,9 @@
   "MA-13-013": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 8,
-   "n_years": 3,
-   "papers": 18,
+   "n": 7,
+   "n_years": 4,
+   "papers": 21,
    "proof": [
     "2026-6521-Q36-ii",
     "2026-6531-Q37-ii",
@@ -5591,20 +6036,20 @@
   "MA-13-014": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 9,
+   "n": 8,
    "n_years": 3,
-   "papers": 19,
+   "papers": 22,
    "proof": [
+    "2026-6511-Q37A-ii",
     "2026-6521-Q36-i",
-    "2026-6531-Q37-i",
-    "2024-6521-Q38-i"
+    "2026-6531-Q37-i"
    ],
    "tier": "Keep - Core"
   },
   "MA-13-015": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 20,
+   "n": 16,
    "n_years": 2,
    "papers": 7,
    "proof": [
@@ -5612,12 +6057,12 @@
     "2025-6571-Q25B",
     "2023-6511-Q36B-iii"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Likely"
   },
   "MA-13-016": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 27,
+   "n": 21,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5628,11 +6073,10 @@
   "MA-13-017": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 37,
+   "n": 26,
    "n_years": 1,
-   "papers": 6,
+   "papers": 3,
    "proof": [
-    "2025-6541-Q36-i",
     "2025-6551-Q31A-i"
    ],
    "tier": "Return"
@@ -5640,9 +6084,9 @@
   "MA-13-018": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 6,
-   "n_years": 3,
-   "papers": 19,
+   "n": 3,
+   "n_years": 4,
+   "papers": 31,
    "proof": [
     "2026-6511-Q37-iii",
     "2026-6521-Q31A-i",
@@ -5653,7 +6097,7 @@
   "MA-13-019": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 28,
+   "n": 20,
    "n_years": 1,
    "papers": 1,
    "proof": [
@@ -5664,21 +6108,22 @@
   "MA-13-020": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 15,
-   "n_years": 2,
-   "papers": 4,
+   "n": 4,
+   "n_years": 3,
+   "papers": 7,
    "proof": [
     "2025-6521-Q30B",
-    "2023C-65BC-Q31A-i"
+    "2023C-65BC-Q31A-i",
+    "T2-2022-6551-Q06A"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Core"
   },
   "MA-13-021": {
    "chapter": "13",
    "difficulty": "Medium",
    "n": 13,
    "n_years": 3,
-   "papers": 9,
+   "papers": 8,
    "proof": [
     "2026-6521-Q18",
     "2025-6513-Q07",
@@ -5715,7 +6160,7 @@
   "MA-13-024": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 38,
+   "n": 29,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5726,19 +6171,19 @@
   "MA-13-025": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 17,
+   "n": 19,
    "n_years": 2,
    "papers": 6,
    "proof": [
     "2026-6511-Q19",
     "2023-6551-Q19"
    ],
-   "tier": "Keep - Likely"
+   "tier": "Keep - Possible"
   },
   "MA-13-026": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 7,
+   "n": 9,
    "n_years": 4,
    "papers": 11,
    "proof": [
@@ -5751,7 +6196,7 @@
   "MA-13-027": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 19,
+   "n": 18,
    "n_years": 2,
    "papers": 5,
    "proof": [
@@ -5777,7 +6222,7 @@
   "MA-13-029": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 47,
+   "n": 36,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5788,7 +6233,7 @@
   "MA-13-030": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 11,
+   "n": 17,
    "n_years": 3,
    "papers": 5,
    "proof": [
@@ -5796,122 +6241,84 @@
     "2025-6541-Q19",
     "2023C-65BC-Q20"
    ],
-   "tier": "Keep - Core"
+   "tier": "Keep - Likely"
   },
   "MA-13-031": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 24,
-   "n_years": 3,
-   "papers": 10,
-   "proof": [
-    "2025C-65BS-Q31B",
-    "2025-6541-Q29A",
-    "2025-6551-Q31B-i"
-   ],
-   "tier": "Return"
+   "n": 0,
+   "n_years": 4,
+   "papers": 17,
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-032": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 23,
+   "n": 0,
    "n_years": 3,
    "papers": 18,
-   "proof": [
-    "2025-6511-Q30A-ii",
-    "2025-6543-Q29A-iii",
-    "2025-6551-Q31B-ii"
-   ],
-   "tier": "Return"
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-033": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 25,
-   "n_years": 3,
-   "papers": 16,
-   "proof": [
-    "2025-6511-Q30A-i",
-    "2025-6543-Q29A-i",
-    "2024C-65S1-Q37-i"
-   ],
-   "tier": "Return"
+   "n": 0,
+   "n_years": 4,
+   "papers": 22,
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-034": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 34,
+   "n": 0,
    "n_years": 1,
    "papers": 4,
-   "proof": [
-    "2025C-65S1-Q31B",
-    "2025-6542-Q29B-i"
-   ],
-   "tier": "Return"
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-035": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 26,
+   "n": 0,
    "n_years": 3,
    "papers": 14,
-   "proof": [
-    "2025-6542-Q29B-ii",
-    "2025-6543-Q29A-ii",
-    "2024C-65S1-Q37-ii"
-   ],
-   "tier": "Return"
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-036": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 35,
+   "n": 0,
    "n_years": 2,
    "papers": 6,
-   "proof": [
-    "2026-6511-Q37-i",
-    "2023C-65C1-Q36-ii"
-   ],
-   "tier": "Return"
-  },
-  "MA-13-037": {
-   "chapter": "13",
-   "difficulty": "Easy",
-   "n": 31,
-   "n_years": 1,
-   "papers": 3,
-   "proof": [
-    "2026-6511-Q37A-ii"
-   ],
-   "tier": "Return"
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-038": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 36,
+   "n": 0,
    "n_years": 2,
    "papers": 4,
-   "proof": [
-    "2025-6522-Q11",
-    "2024-6541-Q17"
-   ],
-   "tier": "Return"
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-039": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 39,
+   "n": 0,
    "n_years": 1,
    "papers": 1,
-   "proof": [
-    "2025-6523-Q11"
-   ],
-   "tier": "Return"
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-041": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 48,
+   "n": 37,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5922,7 +6329,7 @@
   "MA-13-042": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 40,
+   "n": 30,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5933,7 +6340,7 @@
   "MA-13-043": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 29,
+   "n": 22,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5944,40 +6351,34 @@
   "MA-13-044": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 30,
+   "n": 0,
    "n_years": 1,
    "papers": 1,
-   "proof": [
-    "2024-6551-Q31"
-   ],
-   "tier": "Return"
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-045": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 41,
+   "n": 0,
    "n_years": 1,
    "papers": 3,
-   "proof": [
-    "2024-6531-Q36-i"
-   ],
-   "tier": "Return"
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-046": {
    "chapter": "13",
    "difficulty": "Medium",
-   "n": 49,
+   "n": 0,
    "n_years": 1,
    "papers": 3,
-   "proof": [
-    "2024C-65S1-Q37A-iii"
-   ],
-   "tier": "Return"
+   "proof": [],
+   "tier": "deleted"
   },
   "MA-13-047": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 42,
+   "n": 31,
    "n_years": 1,
    "papers": 3,
    "proof": [
@@ -5988,20 +6389,20 @@
   "MA-13-048": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 21,
-   "n_years": 1,
-   "papers": 7,
+   "n": 11,
+   "n_years": 2,
+   "papers": 8,
    "proof": [
+    "2025-6571-Q17",
     "2023-6511-Q12",
-    "2023-6523-Q03",
-    "2023-6531-Q14"
+    "2023-6523-Q03"
    ],
-   "tier": "Keep - Possible"
+   "tier": "Keep - Core"
   },
   "MA-13-049": {
    "chapter": "13",
    "difficulty": "Hard",
-   "n": 32,
+   "n": 23,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -6012,7 +6413,7 @@
   "MA-13-050": {
    "chapter": "13",
    "difficulty": "Easy",
-   "n": 43,
+   "n": 27,
    "n_years": 1,
    "papers": 2,
    "proof": [
@@ -6024,13 +6425,42 @@
   "MA-13-051": {
    "chapter": "13",
    "difficulty": "Hard",
-   "n": 33,
+   "n": 24,
    "n_years": 1,
    "papers": 3,
    "proof": [
     "2023-6511-Q30B"
    ],
    "tier": "Return"
+  },
+  "MA-13-052": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 25,
+   "n_years": 1,
+   "papers": 1,
+   "proof": [
+    "T2-2022-6541-Q01"
+   ],
+   "tier": "Return"
+  },
+  "MA-13-053": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [],
+   "tier": "deleted"
+  },
+  "MA-13-054": {
+   "chapter": "13",
+   "difficulty": "Medium",
+   "n": 0,
+   "n_years": 1,
+   "papers": 3,
+   "proof": [],
+   "tier": "deleted"
   }
  }
 }

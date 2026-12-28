@@ -6,6 +6,11 @@ j/SYLLABUS.csv, through the kit's own readers, so ERRATA apply) and the Instruct
 (outputs/instructor/MAT/INSTRUCTOR-TIERS.csv, INSTRUCTOR-REPORT.md, INSTRUCTOR-CALIBRATION.md, INSTRUCTOR-RUN.json).
 Writes only: outputs/instructor/MAT/teacher/ (one CHnn.md per chapter, MATHS-2027-OVERVIEW.md, TEACHER-RUN.json).
 Every number it writes is computed here from those files.
+
+Edition 2026-12-28 (her MAT-2022-PROMPT, step D): Term 2 (exam T2) and Term 1 papers count as board papers; years and
+papers are counted only where the chapter was covered: a year in which no board paper asked anything from the chapter
+(2022 for chapters 01 to 06 and 12: the Term 2 paper did not cover them) is left out of both denominators, the same
+rule as the Physics edition; patterns of a deleted topic stand apart at the end, outside the learning order.
 """
 import csv, hashlib, json, os, re, sys
 from collections import defaultdict, Counter
@@ -29,6 +34,8 @@ TYPE_WORDS = {
     "CMP": "compare",
 }
 DIFF = {"E": "Easy", "M": "Medium", "H": "Hard"}
+BOARD = ("MAIN", "COMPT", "T1", "T2")
+DELETED = "topic deleted or under deletion check"      # the Instructor's own reason for such a pattern
 CAP = 25600          # bytes, a chapter file (her plan of 2026-12-12, step F)
 CAP_OVERVIEW = 10240  # bytes, the overview
 NOTE_CONT = "The chapter continues in {nxt}, numbering carried on."
@@ -83,10 +90,15 @@ def main():
     for s in syl:
         chap_name.setdefault(s["chapter"], s["chapter_name"])
 
-    board = [r for r in inst if r["exam"] in ("MAIN", "COMPT") and r.get("vi_alt", "") != "y"]
+    board = [r for r in inst if r["exam"] in BOARD and r.get("vi_alt", "") != "y"]
     board_years = sorted({r["year"] for r in board})
     all_papers = sorted({r["paper_id"] for r in board})
-    P = len(all_papers)
+    cov = defaultdict(set)                      # chapter -> board years whose papers cover it
+    for r in board:
+        cov[r["chapter"]].add(r["year"])
+    pap_y = defaultdict(set)
+    for r in board:
+        pap_y[r["year"]].add(r["paper_id"])
     by_code = defaultdict(list)
     for r in board:
         c = code_of.get(r["instance_id"])
@@ -98,7 +110,7 @@ def main():
     def newest_key(r):
         return (-int(r["year"]), 0 if r["exam"] == "COMPT" else 1, r["paper_code"], int(re.sub(r"\D", "", r["q_no"]) or 0), r["part"], r["side"])
 
-    run_out = {"edition": "2026-12-14", "inputs": {}, "files": {}, "patterns": {}}
+    run_out = {"edition": "2026-12-28", "inputs": {}, "files": {}, "patterns": {}}
     for rel in ("l1/INSTANCES.csv", "l1/CASES.csv", "j/CLASSIFY.csv", "j/REGISTRY.csv", "j/SYLLABUS.csv", "l1/ERRATA.csv"):
         run_out["inputs"][rel] = sha(os.path.join(V, rel))
     for f in ("INSTRUCTOR-TIERS.csv", "INSTRUCTOR-REPORT.md", "INSTRUCTOR-CALIBRATION.md", "INSTRUCTOR-RUN.json"):
@@ -116,22 +128,30 @@ def main():
         if re.fullmatch(r"CH\d\d-\d+\.md", fn):
             os.remove(os.path.join(OUT, fn))
     for ch in sorted(per_chapter):
+        cy = sorted(cov[ch])
+        P = len(set().union(*(pap_y[y] for y in cy)))
+        gone = [y for y in board_years if y not in cov[ch]]
+        out_of = [t for t in per_chapter[ch] if t["reason"] == DELETED]
+        order = [t for t in per_chapter[ch] if t["reason"] != DELETED]
+        run_out.setdefault("chapters", {})[ch] = {"years": cy, "papers": P}
         head = [f"# Chapter {ch} · {chap_name.get(ch, '')} · Mathematics 2027 · teacher edition · {stamp}",
                 "",
-                f"Patterns in this chapter: {len(per_chapter[ch])}. Numbered in the Mining Instructor's learning order. "
-                f"Board papers counted: {P} ({', '.join(board_years)}, main and compartment). "
-                "No chance figures are shown: see MATHS-2027-OVERVIEW.md for why.",
+                f"Patterns in this chapter: {len(order)}. Numbered in the Mining Instructor's learning order. "
+                f"Board papers counted: {P} ({', '.join(cy)}, main and compartment). "
+                + (f"The {' and '.join(gone)} board papers did not cover this chapter, so years count out of {len(cy)}. " if gone else "")
+                + "No chance figures are shown: see MATHS-2027-OVERVIEW.md for why. "
+                f"How the board has turned each pattern: CH{ch}-TWISTS.md.",
                 ""]
         items = []
-        for i, t in enumerate(per_chapter[ch], 1):
+        for i, t in enumerate(order, 1):
             c = t["code"]
             rows = by_code.get(c, [])
             papers = {r["paper_id"] for r in rows}
             ny = int(t["n_years"] or 0)
             if ny:
-                asked = f"asked in {ny} of {len(board_years)} years ({t['years']}), in {len(papers)} of {P} papers"
+                asked = f"asked in {ny} of {len(cy)} years ({t['years']}), in {len(papers)} of {P} papers"
             else:
-                asked = f"not yet on a board paper (0 of {len(board_years)} years, 0 of {P} papers); on the 2027 sample paper"
+                asked = f"not yet on a board paper (0 of {len(cy)} years, 0 of {P} papers); on the 2027 sample paper"
             mk = fmt_marks([row_marks(r) for r in rows if row_marks(r)])
             came = f"came as {mk}" if mk else "no board marks yet"
             seen, proof = set(), []
@@ -159,6 +179,17 @@ def main():
             run_out["patterns"][c] = {"chapter": ch, "n": i, "n_years": ny, "papers": len(papers),
                                      "proof": [r["instance_id"] for r in proof], "tier": t["keep_return"],
                                      "difficulty": t["difficulty"]}
+        if out_of:
+            items.append("")
+            items.append("## Topic deleted, or under a deletion check, for 2026-27: outside the learning order")
+            for t in out_of:
+                c = t["code"]
+                rows = by_code.get(c, [])
+                items.append(f"- {t['name'].rstrip('.')} · asked in {int(t['n_years'] or 0)} of {len(cy)} years ({t['years'] or 'none'}), "
+                             f"in {len({r['paper_id'] for r in rows})} of {P} papers ({c})")
+                run_out["patterns"][c] = {"chapter": ch, "n": 0, "n_years": int(t["n_years"] or 0),
+                                          "papers": len({r["paper_id"] for r in rows}), "proof": [], "tier": "deleted",
+                                          "difficulty": t["difficulty"]}
         # size cap: a chapter file over CAP is cut at pattern boundaries into CHnn.md, CHnn-2.md, ...
         chunks, cur = [], []
         for it in items:
@@ -178,6 +209,11 @@ def main():
             open(os.path.join(OUT, fn), "w", encoding="utf-8").write("\n".join(body))
 
     # overview
+    n_all = len(tiers)
+    tiers = [t for t in tiers if t["reason"] != DELETED]
+    per_chapter = defaultdict(list)
+    for t in tiers:
+        per_chapter[t["chapter"]].append(t)
     tc = Counter(t["keep_return"] for t in tiers)
     fc = Counter(t["frequency"] for t in tiers)
     dc = Counter(t["difficulty"] for t in tiers)
@@ -191,26 +227,30 @@ def main():
           "only counts of years and papers. The learning order inside a chapter is the Instructor's rank "
           "(expected marks per unit of difficulty); use it as a map of what the board asks, not as a forecast.",
           "A 2024 question part that asks two things was mined as one row (the 2025 and 2026 rows split such parts); "
-          "it counts once, under its own pattern.", "",
+          "it counts once, under its own pattern.",
+          "The 2022 papers are Term 2 papers (chapters 07 to 11 and 13). A chapter they did not cover counts its years "
+          "out of the other four, so no pattern looks rarer than it is.", "",
           "## The sort", "",
-          f"- Patterns: {len(tiers)} in {len(per_chapter)} chapters. Kept: Core {tc.get('Keep - Core', 0)}, "
+          f"- Patterns in the learning order: {len(tiers)} in {len(per_chapter)} chapters "
+          f"({n_all - len(tiers)} more belong to deleted topics and stand apart in their chapter). Kept: Core {tc.get('Keep - Core', 0)}, "
           f"Likely {tc.get('Keep - Likely', 0)}, Possible {tc.get('Keep - Possible', 0)}. "
           f"Returned for now: {tc.get('Return', 0)} ("
           + "; ".join(f"{v} {k}" for k, v in sorted(rc.items())) + "), still listed in their chapter.",
-          f"- Asked in every board year: {fc.get('Every year', 0)}. In most years: {fc.get('Most years', 0)}. "
+          f"- Asked in every board year that covered the chapter: {fc.get('Every year', 0)}. In most years: {fc.get('Most years', 0)}. "
+          f"In some years: {fc.get('Some years', 0)}. "
           f"In one year: {fc.get('Once', 0)}. Only on the 2027 sample paper: {fc.get('Sample paper only', 0)}.",
           f"- Difficulty: Easy {dc.get('Easy', 0)}, Medium {dc.get('Medium', 0)}, Hard {dc.get('Hard', 0)}.", "",
           "## Chapters", "",
-          "| chapter | patterns | every year | most years | one year | sample paper only | returned | files |",
-          "|---|---|---|---|---|---|---|---|"]
+          "| chapter | patterns | years counted | every year | most years | some years | one year | sample paper only | returned | files |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
     for ch in sorted(per_chapter):
         ts = per_chapter[ch]
         f2 = Counter(t["frequency"] for t in ts)
         files = sorted((fn for fn in os.listdir(OUT) if re.fullmatch(rf"CH{ch}(-\d+)?\.md", fn)),
                        key=lambda fn: (len(fn), fn))
-        ov.append(f"| {ch} {chap_name.get(ch, '')} | {len(ts)} | {f2.get('Every year', 0)} | {f2.get('Most years', 0)} | "
-                  f"{f2.get('Once', 0)} | {f2.get('Sample paper only', 0)} | "
-                  f"{sum(1 for t in ts if t['keep_return'] == 'Return')} | {', '.join(files)} |")
+        ov.append(f"| {ch} {chap_name.get(ch, '')} | {len(ts)} | {len(cov[ch])} | {f2.get('Every year', 0)} | {f2.get('Most years', 0)} | "
+                  f"{f2.get('Some years', 0)} | {f2.get('Once', 0)} | {f2.get('Sample paper only', 0)} | "
+                  f"{sum(1 for t in ts if t['keep_return'] == 'Return')} | {', '.join(files + [f'CH{ch}-TWISTS.md'])} |")
     ov += ["", "## Case-based questions, by chapter and year", "",
            "Each case is one board question with sub-parts (paper · question number). Compartment papers are marked C.", ""]
     pc = {}

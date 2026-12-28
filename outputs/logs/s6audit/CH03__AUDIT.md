@@ -15,10 +15,11 @@
 - once: MA-03-040 MCQ · Count the possible orders of a matrix (MCQ) · 2024-6511-Q02
 - once: MA-03-044 AR · Judge a claim about the symmetry of a matrix expression (A-R) · 2024-6521-Q19
 - once: MA-03-047 MCQ · Find the symmetric or skew symmetric part of a matrix (MCQ) · 2023-6521-Q02
+- look-alike: MA-03-008 'Find an unknown entry from a matrix product equation (MCQ)' · MA-03-025 'Find an unknown or a relation from a matrix power equation (MCQ)' (8 and 4 uses)
 - look-alike: MA-03-008 'Find an unknown entry from a matrix product equation (MCQ)' · MA-03-043 'Find an unknown matrix from a product equation (MCQ)' (8 and 2 uses)
 - look-alike: MA-03-010 'Find unknown entries of a symmetric matrix (MCQ)' · MA-03-029 'Find unknown entries of a skew symmetric matrix (MCQ)' (5 and 4 uses)
-- look-alike: MA-03-012 'Judge a claim about the type of a given matrix (A-R)' · MA-03-044 'Judge a claim about the symmetry of a matrix expression (A-R)' (3 and 1 uses)
 - look-alike: MA-03-016 'Count the possible matrices of an order with given entries (MCQ)' · MA-03-041 'Count special matrices of an order with given entries (MCQ)' (2 and 2 uses)
+- look-alike: MA-03-025 'Find an unknown or a relation from a matrix power equation (MCQ)' · MA-03-043 'Find an unknown matrix from a product equation (MCQ)' (4 and 2 uses)
 - look-alike: MA-03-029 'Find unknown entries of a skew symmetric matrix (MCQ)' · MA-03-047 'Find the symmetric or skew symmetric part of a matrix (MCQ)' (4 and 1 uses)
 - look-alike: MA-03-035 'Find the inverse from a polynomial relation of a matrix (MCQ)' · MA-03-036 'Find the inverse of a scalar multiple of a matrix (MCQ)' (4 and 2 uses)
 - look-alike: MA-03-035 'Find the inverse from a polynomial relation of a matrix (MCQ)' · MA-03-037 'Find the inverse of a diagonal matrix (MCQ)' (4 and 1 uses)
@@ -27,7 +28,7 @@
 ## 4 Every code with every question on it (newest first; marks; [n more sets] = shuffles)
 
 ### MA-03-002 · NUM · Find unknowns from a matrix equation by equating corresponding entries · T-03-02 · 3 question(s)
-skeleton: matrix equation reduced to two equal matrices and corresponding entries equated (1); each equation solved (1/2 to 1); the common value checked against the other entries and stated (1/2)
+skeleton: corresponding entries of the two equal matrices equated (1); the equations solved and the value that fits every entry stated (1/2 + 1/2); or, for two unknowns, the equation of each formed and solved, both roots kept (1 each)
 - 2026C-6571-Q21 · 2m · conf H · Solve the matrix equation for x and y. [[x^2], [y^2]] - 3 [[x], [3y]] = [[-2], [-20]] · LINES x^2 - 3x = -2 => x^2 - 3x + 2 = 0 => x = 1, 2 [1] / y^2 - 9y = -20 => y^2 - 9y + 20 = 0 => y = 4, 5 [1]
 - 2026C-6572-Q21 · 2m · conf H · Solve the given matrix equation for x, given x > 0 : x [[2x, 2], [3, x]] + 2 [[8, 5x], [4, 0]] = 2 [[x^2 + 8, 24], [10, 8]] · LINES The given equation can be written as, [[2x^2 + 16, 12x], [3~ [1] / On comparing, we get 12x = 48 => x = 4 [0.5] / Since, x = 4 satisfies 3x + 8 = 20 and x^2 = 16. Thus, x = 4 [0.5]
 - 2026C-6573-Q21 · 2m · conf H · Find the value of x if A = B, where A = [[6, 3x], [8, -6]] and B = [[6, x^2 + 2], [8, x^2 - 5x]]. · LINES As A = B so 3x = x^2 + 2 and -6 = x^2 - 5x [1] / Thus, 3x - 2 = 5x - 6 [0.5] / gives x = 2 [0.5]
@@ -53,7 +54,7 @@ skeleton: unknown matrix written with its order fixed by the product rule (1/2);
 - 2025-6572-Q22 · 2m · conf H · If [[3, -1], [0, 1], [2, -3]] A = [[2], [-5], [-17]], then find matrix A. · LINES Let A = [[x], [y]] => [[3, -1], [0, 1], [2, -3]] [[x], [y]]~ [0.5] / => 3x - y = 2, y = -5 and [0.5] / => x = -1 [0.5] / Put the values in 2x - 3y = -17, L.H.S. = 2(-1) - 3(-5) != ~ [0.5]
 
 ### MA-03-007 · APP · Use matrix multiplication to find totals in a real-life situation · T-03-02 · 6 question(s)
-skeleton: rate matrix written and multiplied with the data matrix in a conformable order (1 to 2); totals read from the product and stated (1/2 to 1); a further total or a profit found where asked (1/2)
+skeleton: rate matrix written and multiplied with the data matrix in a conformable order (1 to 2); totals read from the product and stated (1/2 to 1); a further total or a profit found where asked (1/2); or, where no matrix is asked for, the numbers times the rates added (1) and the total stated (1)
 - 2026C-65B7-Q36A-iii · 2m · conf H · (iii) (a) If dealers P and Q each earned a profit of Rs 30,000 on one motorcycle A and Rs 20,000 on one motorcycle B in the year 2022, then find the total profit earned by each, using the matrix multiplication. · LINES (iii) (a) Profit matrix = P_1 = [[30000], [20000]]. So, pro~ [1] / Profit earned by dealer P in 2022 = Rs 62,00,000. Profit ea~ [1]
 - 2026C-65B7-Q36B-iii · 2m · conf H · (iii) (b) If dealers P and Q each earned a profit of Rs 40,000 on one motorcycle A and Rs 30,000 on one motorcycle B in the year 2023, then using the matrix multiplication find the total profit of each in the year 2023. · LINES (iii) (b) Profit matrix = P_2 = [[40000], [30000]]. So, pro~ [1] / Profit earned by dealer P in 2023 = Rs 1,65,00,000. Profit ~ [1]
 - 2025-6571-Q27B · 3m · conf M [2 more] · (b) A shopkeeper sells 50 Chemistry, 60 Physics and 35 Maths books on day I and sells 40 Chemistry, 45 Physics and 50 Maths books on day II. If the selling price for each such subject book is Rs 150 (Chemistry), Rs 175 (Physics) and Rs 180 (Maths), then find his total sale in two days, using matrix~ · LINES (a) (sic; the OR answer is labelled (a) for (b)) Let A = [[~ [1] / Total sales day wise = [[50, 60, 35], [40, 45, 50]] [[150],~ [1] / Total sales in two days = Rs 24,300 + Rs 22,875 = Rs 47,175 [0.5] / Profit = Rs 47,175 - Rs 35,000 = Rs 12,175. [0.5]
@@ -91,7 +92,7 @@ skeleton: matrix with the data placed in the stated rows and columns (1)
 - 2025C-65BS-Q36-i · 1m · conf H · (i) Write A, the matrix for cost per visit/communication. · LINES (i) A = (15 10 25) [1]
 - 2025C-65BS-Q36-ii · 1m · conf H · (ii) Write B, the matrix representing number of contacts in two villages, X and Y. · LINES (ii) B = [[100, 150], [150, 200], [110, 150]] [1]
 
-### MA-03-012 · AR · Judge a claim about the type of a given matrix (A-R) · T-03-01 · 3 question(s)
+### MA-03-012 · AR · Judge a claim about a type of matrix and its definition (A-R) · T-03-01 · 3 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2025-6521-Q19 · 1m · conf H [2 more] · Assertion (A): A = diag [3 5 2] is a scalar matrix of order 3 x 3. Reason (R): If a diagonal matrix has all non-zero elements equal, it is known as a scalar matrix. · OPTIONS 
 - 2024-6531-Q19 · 1m · conf M [2 more] · Assertion (A): Every scalar matrix is a diagonal matrix. Reason (R): In a diagonal matrix, all the diagonal elements are 0. · OPTIONS 
@@ -191,7 +192,7 @@ skeleton: square of the matrix worked out (1/2 to 1); substituted in the equatio
 - 2025-6543-Q21 · 2m · conf H · If A = [[2, -2], [-2, 2]] and A^2 = kA, then find the value of k. · LINES A = [[2, -2], [-2, 2]] => A^2 = [[8, -8], [-8, 8]] [1] / A^2 = kA => [[8, -8], [-8, 8]] = [[2k, -2k], [-2k, 2k]] [0.5] / => k = 4 [0.5]
 - 2025-6573-Q22 · 2m · conf H · If A = [[1, 0], [-1, 5]], then find the value of K if A^2 = 6A + KI_2, where I_2 is an identity matrix. · LINES A^2 = 6A + KI_2 => [[1, 0], [-6, 25]] = [[6 + K, 0], [-6, 3~ [1.5] / => 6 + K = 1 => K = -5, also satisfies 30 + K = 25. [0.5]
 
-### MA-03-025 · MCQ · Find a relation among entries from a matrix power equation (MCQ) · T-03-02 · 4 question(s)
+### MA-03-025 · MCQ · Find an unknown or a relation from a matrix power equation (MCQ) · T-03-02 · 4 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2026-6551-Q01 · 1m · conf H · If matrix A = [[-p, q], [r, p]] is such that A^2 = I, then : · OPTIONS A) 1 + p^2 + qr = 0 | B) 1 - p^2 - qr = 0 | C) 1 - p^2 + qr = 0 | D) 1 + p^2 - qr = 0
 - 2024-6521-Q17 · 1m · conf M [1 more] · If F(x) = [[cos x, -sin x, 0], [sin x, cos x, 0], [0, 0, 1]] and [F(x)]^2 = F(kx), then the value of k is : · OPTIONS A) 1 | B) 2 | C) 0 | D) -2

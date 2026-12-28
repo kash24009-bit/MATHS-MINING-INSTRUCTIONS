@@ -1,0 +1,391 @@
+row_a,row_b,overlap,code_a,code_b,ruling,reason
+2023-6511-Q01,2023-6511-Q14,0.50,MA-03-035,MA-03-042,different,[codes] 035 has no entries and multiplies the relation by A^-1 for the inverse; 042 squares a matrix of numbers to find a scalar in the relation.
+2023-6511-Q01,2023-6531-Q01,0.50,MA-03-035,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 035 multiplies a relation in A by A^-1 to read the inverse."
+2023-6511-Q01,2023-6541-Q03,0.50,MA-03-035,MA-03-027,different,[codes] 027 lowers powers with the relation; 035 multiplies the relation by A^-1 to bring out the inverse.
+2023-6511-Q01,2023C-65C1-Q10,0.71,MA-03-035,MA-03-042,different,[codes] 035 has no entries and multiplies the relation by A^-1 for the inverse; 042 squares a matrix of numbers to find a scalar in the relation.
+2023-6511-Q01,2024-6523-Q05,0.56,MA-03-035,MA-03-031,different,[codes] 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation; 035 multiplies a relation in A by A^-1 to read the inverse.
+2023-6511-Q01,2024-6541-Q01,0.50,MA-03-035,MA-03-017,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 035 multiplies a relation in A by A^-1 to read the inverse.
+2023-6511-Q01,2024-6542-Q05,0.57,MA-03-035,MA-03-042,different,[codes] 035 has no entries and multiplies the relation by A^-1 for the inverse; 042 squares a matrix of numbers to find a scalar in the relation.
+2023-6511-Q01,2024-6543-Q04,0.57,MA-03-035,MA-03-042,different,[codes] 035 has no entries and multiplies the relation by A^-1 for the inverse; 042 squares a matrix of numbers to find a scalar in the relation.
+2023-6511-Q01,2024-6553-Q05,0.50,MA-03-035,MA-03-025,different,[codes] 025 squares a matrix with letters in it and equates every entry; 035 multiplies a relation in A by A^-1 to read the inverse.
+2023-6511-Q01,2024-65B-Q01,0.45,MA-03-035,MA-03-017,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 035 multiplies a relation in A by A^-1 to read the inverse.
+2023-6511-Q01,2026-6521-Q03,0.50,MA-03-035,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 035 multiplies a relation in A by A^-1 to read the inverse."
+2023-6511-Q01,2026-6531-Q05,0.50,MA-03-035,MA-03-027,different,[codes] 027 lowers powers with the relation; 035 multiplies the relation by A^-1 to bring out the inverse.
+2023-6511-Q04,2023-6521-Q02,0.50,MA-03-023,MA-03-047,different,[codes] 023 only moves given matrices across a sum; in 047 neither part is given and the skew symmetric one is (A - A')/2.
+2023-6511-Q04,2023-6532-Q15,0.60,MA-03-023,MA-03-021,different,[codes] 021 multiplies two given matrices with no unknown; 023 takes the matrix across a sum equal to O by adding entries.
+2023-6511-Q04,2023-6541-Q03,0.67,MA-03-023,MA-03-027,different,"[codes] 023 takes the matrix across a sum equal to O by adding entries; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+2023-6511-Q04,2025-6511-Q13,0.50,MA-03-023,MA-03-017,different,[codes] 017 solves for letters by equating entries; 023 finds a whole matrix by moving the others across a sum equal to O.
+2023-6511-Q14,2023-6542-Q01,0.60,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2023-6511-Q14,2023C-65BC-Q04,0.50,MA-03-042,MA-03-031,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2023-6511-Q14,2024-6511-Q05,0.60,MA-03-042,MA-03-017,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2023-6511-Q14,2024-6513-Q06,0.50,MA-03-042,MA-03-022,different,"[codes] 022 compares rows and columns only, no entry is worked out; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+2023-6511-Q14,2024-6521-Q17,0.57,MA-03-042,MA-03-025,different,[codes] 025's unknowns are entries inside the squared matrix; 042 squares a matrix of numbers and the unknown is the scalar multiplying A or I.
+2023-6511-Q14,2024-6541-Q03,0.60,MA-03-042,MA-03-026,different,[codes] 026 evaluates a power or sum; 042 has an unknown scalar in the equation and equates entries to find it.
+2023-6511-Q14,2024-6543-Q05,0.50,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2023-6511-Q14,2025-6571-Q07,0.60,MA-03-042,MA-03-017,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2023-6511-Q14,2025C-65S2-Q02,0.60,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2023-6511-Q14,2025C-65S3-Q03,0.60,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2023-6511-Q14,2026-6521-Q04,0.57,MA-03-042,MA-03-031,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2023-6511-Q14,2026-6531-Q02,0.80,MA-03-042,MA-03-035,different,[codes] 035 has no entries and multiplies the relation by A^-1 for the inverse; 042 squares a matrix of numbers to find a scalar in the relation.
+2023-6521-Q01,2023-6532-Q15,0.67,MA-03-026,MA-03-021,different,"[codes] 021 multiplies two different matrices once; 026 works out powers (A^3, A^2023, a series) or a sum with the square, from how the square turns out."
+2023-6521-Q01,2023-6541-Q01,0.50,MA-03-026,MA-03-017,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6521-Q01,2023-65B-Q03,1.00,MA-03-026,MA-03-017,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6521-Q01,2023C-65C2-Q11,0.50,MA-03-026,MA-03-008,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6521-Q01,2025-6511-Q01,0.50,MA-03-026,MA-03-037,different,"[codes] 026 works out powers of a given matrix and combines them, no unknown; 037 takes the reciprocal of each diagonal entry."
+2023-6521-Q01,2025-6511-Q13,0.50,MA-03-026,MA-03-017,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6521-Q01,2025-6513-Q06,0.50,MA-03-026,MA-03-017,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6521-Q01,2025-6561-Q02,0.50,MA-03-026,MA-03-015,different,"[codes] 015 looks at given numbers and names the type; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6521-Q01,2025-6562-Q02,0.50,MA-03-026,MA-03-015,different,"[codes] 015 looks at given numbers and names the type; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6521-Q01,2025-6563-Q02,0.50,MA-03-026,MA-03-015,different,"[codes] 015 looks at given numbers and names the type; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6521-Q02,2023-6541-Q03,0.50,MA-03-047,MA-03-027,different,"[codes] 027 replaces a power or product by a given relation such as A^2 = A, with no entries; 047 takes half of A - A' as the skew symmetric part."
+2023-6521-Q02,2024-65B-Q02,0.50,MA-03-047,MA-03-029,different,[codes] 029 finds letters in a matrix already skew symmetric; 047 works out the part (A - A')/2 of any square matrix.
+2023-6521-Q02,2025-6552-Q08,0.62,MA-03-047,MA-03-028,different,[codes] 028 decides the kind of a matrix or expression; 047 works out the entries of (A - A')/2.
+2023-6521-Q02,2025-65B-Q03,0.50,MA-03-047,MA-03-017,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 047 takes half of A - A' as the skew symmetric part.
+2023-6523-Q10,2025-6571-Q03,0.50,MA-03-041,MA-03-016,different,"[codes] 016 raises the choices to the number of all entries; 041 must first count the free entries a scalar or symmetric matrix leaves, so 016's rule gives a wrong option."
+2023-6523-Q10,2026-65B-Q02,0.60,MA-03-041,MA-03-016,different,"[codes] 016 raises the choices to the number of all entries; 041 must first count the free entries a scalar or symmetric matrix leaves, so 016's rule gives a wrong option."
+2023-6531-Q01,2023-6542-Q01,0.60,MA-03-010,MA-03-008,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix."
+2023-6531-Q01,2023C-65BC-Q02,0.83,MA-03-010,MA-03-029,different,"[codes] 010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+2023-6531-Q01,2023C-65C1-Q10,0.67,MA-03-010,MA-03-042,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+2023-6531-Q01,2023C-65C3-Q14,0.50,MA-03-010,MA-03-017,different,"[codes] 010 gets its equations by setting a matrix equal to its own transpose; 017 is given the two matrices, or kI, to equate."
+2023-6531-Q01,2024-6511-Q05,0.60,MA-03-010,MA-03-017,different,"[codes] 010 gets its equations by setting a matrix equal to its own transpose; 017 is given the two matrices, or kI, to equate."
+2023-6531-Q01,2024-6523-Q05,0.50,MA-03-010,MA-03-031,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation."
+2023-6531-Q01,2024-6541-Q01,0.67,MA-03-010,MA-03-017,different,"[codes] 010 gets its equations by setting a matrix equal to its own transpose; 017 is given the two matrices, or kI, to equate."
+2023-6531-Q01,2024-6541-Q03,0.60,MA-03-010,MA-03-026,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6531-Q01,2024-6542-Q05,0.50,MA-03-010,MA-03-042,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+2023-6531-Q01,2024-6543-Q04,0.50,MA-03-010,MA-03-042,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+2023-6531-Q01,2024-6551-Q02,0.83,MA-03-010,MA-03-029,different,"[codes] 010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+2023-6531-Q01,2025-6571-Q07,0.60,MA-03-010,MA-03-017,different,"[codes] 010 gets its equations by setting a matrix equal to its own transpose; 017 is given the two matrices, or kI, to equate."
+2023-6531-Q01,2025C-65BS-Q04,0.57,MA-03-010,MA-03-029,different,"[codes] 010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+2023-6531-Q01,2025C-65S2-Q02,0.60,MA-03-010,MA-03-008,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix."
+2023-6531-Q01,2025C-65S3-Q03,0.60,MA-03-010,MA-03-008,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix."
+2023-6531-Q01,2026-6531-Q02,0.50,MA-03-010,MA-03-035,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 035 multiplies a relation in A by A^-1 to read the inverse."
+2023-6531-Q03,2023-6533-Q10,0.56,MA-03-028,MA-03-034,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2023-6531-Q34A,2025-6571-Q22,1.00,MA-03-045,MA-03-004,different,"[codes] 045 finds the cube as well, with 1 to 1 1/2 marks of its own; 004 stops at the square (2023 review)."
+2023-6532-Q15,2023-6541-Q03,0.60,MA-03-021,MA-03-027,different,"[codes] 021 multiplies two given matrices with no unknown; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+2023-6532-Q15,2023-6551-Q04,0.50,MA-03-021,MA-03-025,different,[codes] 021 multiplies two matrices of numbers; 025 squares a matrix with letters and solves the equations its entries give.
+2023-6532-Q15,2023-65B-Q03,0.67,MA-03-021,MA-03-017,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 021 multiplies two given matrices with no unknown.
+2023-6532-Q15,2026-6552-Q01,0.50,MA-03-021,MA-03-031,different,[codes] 021 multiplies two given matrices with no unknown; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation.
+2023-6533-Q10,2025-6523-Q04,0.75,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2023-6533-Q10,2025-6541-Q02,0.55,MA-03-034,MA-03-027,different,"[codes] 027 is given a relation (A^2 = A, AB = A) and substitutes it; 034 has none and only keeps the order of the products."
+2023-6533-Q10,2026-6531-Q03,0.50,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2023-6541-Q01,2023C-65C2-Q11,1.00,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2023-6541-Q01,2024-6551-Q05,0.50,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2023-6541-Q01,2024-65B-Q04,0.50,MA-03-017,MA-03-043,different,[codes] 043 needs a product with four unknown entries or an inverse; 017 has only sums and multiples.
+2023-6541-Q01,2025-6511-Q01,1.00,MA-03-017,MA-03-037,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 037 takes the reciprocal of each diagonal entry.
+2023-6541-Q01,2025-6551-Q01,1.00,MA-03-017,MA-03-026,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6541-Q01,2025-6561-Q02,1.00,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2023-6541-Q01,2025-6562-Q02,1.00,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2023-6541-Q01,2025-6563-Q02,1.00,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2023-6541-Q01,2026C-6571-Q09,0.50,MA-03-017,MA-03-021,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 021 multiplies two given matrices with no unknown.
+2023-6541-Q01,SQP2627-041-Q06,0.50,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2023-6541-Q03,2025-6511-Q13,0.50,MA-03-027,MA-03-017,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+2023-6541-Q03,2026-6551-Q04,0.50,MA-03-027,MA-03-023,different,"[codes] 023 takes the matrix across a sum equal to O by adding entries; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+2023-6541-Q04,2023-6553-Q02,0.83,MA-03-021,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 021 multiplies two given matrices with no unknown."
+2023-6541-Q04,2024-6521-Q12,0.50,MA-03-021,MA-03-018,different,[codes] 018 puts i and j into a rule for the entries; 021 multiplies two given matrices with no unknown.
+2023-6542-Q01,2023C-65BC-Q02,0.50,MA-03-008,MA-03-029,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 029 uses a_ij = -a_ji and a zero diagonal.
+2023-6542-Q01,2023C-65C1-Q10,0.60,MA-03-008,MA-03-042,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2023-6542-Q01,2024-6511-Q05,1.00,MA-03-008,MA-03-017,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2023-6542-Q01,2024-6521-Q17,0.50,MA-03-008,MA-03-025,different,"[codes] 008 multiplies two different matrices and takes every root of the equation; 025 squares a matrix with letters in it, where all entries must hold at once (a root is rejected in 2024-6553-Q05 and 2023-6551-Q04, a relation is left in 2026-6551-Q01)."
+2023-6542-Q01,2024-6541-Q01,0.60,MA-03-008,MA-03-017,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2023-6542-Q01,2024-6541-Q03,1.00,MA-03-008,MA-03-026,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6542-Q01,2024-6542-Q05,0.75,MA-03-008,MA-03-042,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2023-6542-Q01,2024-6543-Q04,0.75,MA-03-008,MA-03-042,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2023-6542-Q01,2024-6551-Q02,0.50,MA-03-008,MA-03-029,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 029 uses a_ij = -a_ji and a zero diagonal.
+2023-6542-Q01,2025-6571-Q07,1.00,MA-03-008,MA-03-017,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2023-6542-Q01,2025-65B-Q04,0.50,MA-03-008,MA-03-022,different,"[codes] 008 works out a product and solves for a letter; 022 needs only the orders of the factors, no entry."
+2023-6542-Q01,2026-6521-Q03,0.60,MA-03-008,MA-03-010,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix."
+2023-6542-Q01,2026-6521-Q04,0.50,MA-03-008,MA-03-031,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation.
+2023-6542-Q01,2026-6531-Q02,0.75,MA-03-008,MA-03-035,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 035 multiplies a relation in A by A^-1 to read the inverse.
+2023-6542-Q01,2026C-65B7-Q02,0.50,MA-03-008,MA-03-022,different,"[codes] 008 works out a product and solves for a letter; 022 needs only the orders of the factors, no entry."
+2023-6551-Q03,2026-6521-Q05,0.60,MA-03-035,MA-03-036,different,[codes] 035 multiplies a relation such as A^2 - A + I = O by A^-1; 036 uses (kA)^-1 = (1/k) A^-1 with no relation.
+2023-6551-Q04,2026C-6571-Q09,0.67,MA-03-025,MA-03-021,different,[codes] 021 multiplies two matrices of numbers; 025 squares a matrix with letters and solves the equations its entries give.
+2023-6551-Q26,2025-6571-Q22,0.60,MA-03-045,MA-03-004,different,"[codes] 045 finds the cube as well, with 1 to 1 1/2 marks of its own; 004 stops at the square (2023 review)."
+2023-6552-Q04,2025-6512-Q13,0.46,MA-03-026,MA-03-018,different,"[codes] 018 stops at the entries, or the transpose, that the rule gives; 026 goes on to square the matrix."
+2023-6552-Q04,2026-6531-Q05,0.50,MA-03-026,MA-03-027,different,[codes] 026 multiplies out a matrix of numbers; 027 has no entries and reduces powers by a given relation such as A^2 = A.
+2023-6552-Q04,2026-6532-Q15,0.62,MA-03-026,MA-03-022,different,"[codes] 022 compares rows and columns only, no entry is worked out; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6552-Q04,2026-6533-Q08,0.62,MA-03-026,MA-03-022,different,"[codes] 022 compares rows and columns only, no entry is worked out; 026 works out powers of a given matrix and combines them, no unknown."
+2023-6552-Q04,2026-6551-Q01,0.57,MA-03-026,MA-03-025,different,[codes] 025 has letters in the matrix and solves the equations from its square; 026 has only numbers and stops at the power or sum.
+2023-6552-Q04,2026-6551-Q02,0.62,MA-03-026,MA-03-027,different,[codes] 026 multiplies out a matrix of numbers; 027 has no entries and reduces powers by a given relation such as A^2 = A.
+2023-6553-Q02,2023C-65C1-Q10,0.57,MA-03-010,MA-03-042,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+2023-65B-Q02,2024-6551-Q06,0.55,MA-03-018,MA-03-026,different,"[codes] 018 stops at the entries, or the transpose, that the rule gives; 026 goes on to square the matrix."
+2023-65B-Q03,2023C-65C2-Q11,0.50,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2023-65B-Q03,2025-6511-Q01,0.50,MA-03-017,MA-03-037,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 037 takes the reciprocal of each diagonal entry.
+2023-65B-Q03,2025-6551-Q01,0.50,MA-03-017,MA-03-026,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+2023-65B-Q03,2025-6561-Q02,0.50,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2023-65B-Q03,2025-6562-Q02,0.50,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2023-65B-Q03,2025-6563-Q02,0.50,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2023-65B-Q19,2024-6521-Q19,0.60,MA-03-012,MA-03-044,different,[codes] 012 judges a type by its entry definition; 044 needs the transpose of the product B'AB.
+2023C-65BC-Q02,2023C-65C1-Q10,0.57,MA-03-029,MA-03-042,different,[codes] 029 uses a_ij = -a_ji and a zero diagonal; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation.
+2023C-65BC-Q02,2024-6511-Q05,0.50,MA-03-029,MA-03-017,different,[codes] 029 gets its equations from a_ij = -a_ji and a zero diagonal of one matrix; 017 equates two given matrices or a matrix with kI.
+2023C-65BC-Q02,2024-6541-Q01,0.57,MA-03-029,MA-03-017,different,[codes] 029 gets its equations from a_ij = -a_ji and a zero diagonal of one matrix; 017 equates two given matrices or a matrix with kI.
+2023C-65BC-Q02,2024-6541-Q03,0.50,MA-03-029,MA-03-026,different,"[codes] 026 works out powers of a given matrix and combines them, no unknown; 029 uses a_ij = -a_ji and a zero diagonal."
+2023C-65BC-Q02,2025-6521-Q04,0.50,MA-03-029,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+2023C-65BC-Q02,2025-6552-Q08,0.50,MA-03-029,MA-03-028,different,[codes] 028 tests an expression in whole matrices by its transpose; 029 solves for letters in one matrix from opposite entries and a zero diagonal.
+2023C-65BC-Q02,2025-6571-Q07,0.50,MA-03-029,MA-03-017,different,[codes] 029 gets its equations from a_ij = -a_ji and a zero diagonal of one matrix; 017 equates two given matrices or a matrix with kI.
+2023C-65BC-Q02,2025C-65S2-Q02,0.50,MA-03-029,MA-03-008,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 029 uses a_ij = -a_ji and a zero diagonal.
+2023C-65BC-Q02,2025C-65S3-Q03,0.50,MA-03-029,MA-03-008,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 029 uses a_ij = -a_ji and a zero diagonal.
+2023C-65BC-Q02,2026-6521-Q03,0.83,MA-03-029,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+2023C-65BC-Q02,SQP2627-041-Q04,0.57,MA-03-029,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+2023C-65BC-Q04,2023C-65C1-Q10,0.50,MA-03-031,MA-03-042,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2023C-65BC-Q04,2024-6521-Q17,0.86,MA-03-031,MA-03-025,different,[codes] 025 multiplies the matrix by itself; 031 adds its transpose and solves 2 cos x = 1 or the like.
+2023C-65BC-Q04,2024-6542-Q05,0.57,MA-03-031,MA-03-042,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2023C-65BC-Q04,2024-6543-Q04,0.57,MA-03-031,MA-03-042,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2023C-65BC-Q04,2024-65B-Q01,0.45,MA-03-031,MA-03-017,different,"[codes] 031 first adds the transpose, so that the off-diagonal entries cancel and the diagonal doubles; 017 equates the matrix as it stands."
+2023C-65BC-Q04,2026-6531-Q02,0.57,MA-03-031,MA-03-035,different,[codes] 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation; 035 multiplies a relation in A by A^-1 to read the inverse.
+2023C-65C1-Q10,2023C-65C3-Q14,0.50,MA-03-042,MA-03-017,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2023C-65C1-Q10,2024-6511-Q05,0.60,MA-03-042,MA-03-017,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2023C-65C1-Q10,2024-6521-Q17,0.57,MA-03-042,MA-03-025,different,[codes] 025's unknowns are entries inside the squared matrix; 042 squares a matrix of numbers and the unknown is the scalar multiplying A or I.
+2023C-65C1-Q10,2024-6523-Q05,0.50,MA-03-042,MA-03-031,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2023C-65C1-Q10,2024-6541-Q01,0.67,MA-03-042,MA-03-017,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2023C-65C1-Q10,2024-6541-Q03,0.60,MA-03-042,MA-03-026,different,[codes] 026 evaluates a power or sum; 042 has an unknown scalar in the equation and equates entries to find it.
+2023C-65C1-Q10,2024-6543-Q05,0.50,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2023C-65C1-Q10,2024-6551-Q02,0.57,MA-03-042,MA-03-029,different,[codes] 029 uses a_ij = -a_ji and a zero diagonal; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation.
+2023C-65C1-Q10,2025-6571-Q07,0.60,MA-03-042,MA-03-017,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2023C-65C1-Q10,2025C-65S2-Q02,0.60,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2023C-65C1-Q10,2025C-65S3-Q03,0.60,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2023C-65C1-Q10,2026-6521-Q03,0.67,MA-03-042,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+2023C-65C1-Q10,2026-6521-Q04,0.57,MA-03-042,MA-03-031,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2023C-65C1-Q10,2026-6531-Q02,0.80,MA-03-042,MA-03-035,different,[codes] 035 has no entries and multiplies the relation by A^-1 for the inverse; 042 squares a matrix of numbers to find a scalar in the relation.
+2023C-65C1-Q10,2026-6551-Q04,0.50,MA-03-042,MA-03-023,different,[codes] 023 takes the matrix across a sum equal to O by adding entries; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation.
+2023C-65C1-Q15,2026-6551-Q01,0.60,MA-03-043,MA-03-025,different,[codes] 025 equates the entries of a square of one matrix; 043 finds a whole second factor from a product.
+2023C-65C2-Q11,2024-65B-Q04,0.50,MA-03-008,MA-03-043,different,"[codes] 008 solves for one letter, or a column of them, inside given matrices; 043 finds a whole 2 x 2 matrix, four unknown entries or an inverse on the right side."
+2023C-65C2-Q11,2025-6511-Q01,1.00,MA-03-008,MA-03-037,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 037 takes the reciprocal of each diagonal entry.
+2023C-65C2-Q11,2025-6513-Q06,1.00,MA-03-008,MA-03-017,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2023C-65C2-Q11,2025-6551-Q01,1.00,MA-03-008,MA-03-026,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 026 works out powers of a given matrix and combines them, no unknown."
+2023C-65C2-Q11,2025-6561-Q02,1.00,MA-03-008,MA-03-015,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 015 looks at given numbers and names the type.
+2023C-65C2-Q11,2025-6562-Q02,1.00,MA-03-008,MA-03-015,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 015 looks at given numbers and names the type.
+2023C-65C2-Q11,2025-6563-Q02,1.00,MA-03-008,MA-03-015,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 015 looks at given numbers and names the type.
+2023C-65C2-Q11,2026C-6571-Q09,0.50,MA-03-008,MA-03-021,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 021 multiplies two given matrices with no unknown.
+2023C-65C3-Q14,2025-6541-Q10,0.50,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2023C-65C3-Q14,2025C-65S3-Q02,0.50,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2023C-65C3-Q14,2026-6521-Q03,0.50,MA-03-017,MA-03-010,different,"[codes] 010 gets its equations by setting a matrix equal to its own transpose; 017 is given the two matrices, or kI, to equate."
+2023C-65C3-Q14,2026C-65B7-Q03,0.50,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2024-6511-Q05,2024-6521-Q17,0.50,MA-03-017,MA-03-025,different,[codes] 025 must square the matrix before entries can be equated; 017 equates at once.
+2024-6511-Q05,2024-6541-Q03,1.00,MA-03-017,MA-03-026,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6511-Q05,2024-6542-Q05,0.75,MA-03-017,MA-03-042,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2024-6511-Q05,2024-6543-Q04,0.75,MA-03-017,MA-03-042,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2024-6511-Q05,2024-6551-Q02,0.50,MA-03-017,MA-03-029,different,[codes] 029 gets its equations from a_ij = -a_ji and a zero diagonal of one matrix; 017 equates two given matrices or a matrix with kI.
+2024-6511-Q05,2024-6551-Q05,0.67,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2024-6511-Q05,2025-65B-Q04,0.50,MA-03-017,MA-03-022,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 022 compares rows and columns only, no entry is worked out."
+2024-6511-Q05,2025C-65S2-Q02,1.00,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2024-6511-Q05,2025C-65S3-Q03,1.00,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2024-6511-Q05,2026-6521-Q03,0.60,MA-03-017,MA-03-010,different,"[codes] 010 gets its equations by setting a matrix equal to its own transpose; 017 is given the two matrices, or kI, to equate."
+2024-6511-Q05,2026-6521-Q04,0.50,MA-03-017,MA-03-031,different,"[codes] 031 first adds the transpose, so that the off-diagonal entries cancel and the diagonal doubles; 017 equates the matrix as it stands."
+2024-6511-Q05,2026-6531-Q02,0.75,MA-03-017,MA-03-035,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 035 multiplies a relation in A by A^-1 to read the inverse.
+2024-6511-Q05,2026C-65B7-Q02,0.50,MA-03-017,MA-03-022,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 022 compares rows and columns only, no entry is worked out."
+2024-6511-Q05,SQP2627-041-Q06,0.67,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2024-6511-Q18,2025-6523-Q04,0.58,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2024-6511-Q18,2025-6541-Q02,0.69,MA-03-034,MA-03-027,different,"[codes] 027 is given a relation (A^2 = A, AB = A) and substitutes it; 034 has none and only keeps the order of the products."
+2024-6511-Q32B,2025-6543-Q21,0.80,MA-03-038,MA-03-024,different,"[codes] 024 squares one matrix and finds a scalar multiplying it; 038 multiplies a matrix by its inverse, sets I and finds entries."
+2024-6511-Q32B,2025-6563-Q26,0.75,MA-03-038,MA-03-020,different,[codes] 038 starts from A A^-1 = I and finds four unknowns in two 3 x 3 matrices; 020 gets one quadratic from a product equal to O.
+2024-6511-Q32B,2026C-6573-Q21,0.80,MA-03-038,MA-03-002,different,[codes] 038 rests on A A^-1 = I (1) and a 3 x 3 product (1 1/2) before any entry is equated; 002 has neither.
+2024-6513-Q06,2025-6523-Q04,0.56,MA-03-022,MA-03-028,different,"[codes] 022 compares rows and columns only, no entry is worked out; 028 takes the transpose of an expression and compares it with plus or minus itself."
+2024-6513-Q06,2025-6552-Q03,0.55,MA-03-022,MA-03-034,different,"[codes] 022 decides orders by conformability; 034 expands products of square matrices of one order, keeping AB and BA apart."
+2024-6513-Q06,2025-65B-Q05,0.67,MA-03-022,MA-03-034,different,"[codes] 022 decides orders by conformability; 034 expands products of square matrices of one order, keeping AB and BA apart."
+2024-6513-Q06,2026-6511-Q06,0.46,MA-03-022,MA-03-028,different,"[codes] 022 compares rows and columns only, no entry is worked out; 028 takes the transpose of an expression and compares it with plus or minus itself."
+2024-6513-Q06,2026-6512-Q17,0.46,MA-03-022,MA-03-028,different,"[codes] 022 compares rows and columns only, no entry is worked out; 028 takes the transpose of an expression and compares it with plus or minus itself."
+2024-6513-Q06,2026-6531-Q03,0.50,MA-03-022,MA-03-028,different,"[codes] 022 compares rows and columns only, no entry is worked out; 028 takes the transpose of an expression and compares it with plus or minus itself."
+2024-6521-Q12,2024-6531-Q01,0.56,MA-03-018,MA-03-014,different,[codes] 014 recalls the entries a named type must have; 018 works out entries by putting i and j into a rule.
+2024-6521-Q12,2026-6513-Q06,0.50,MA-03-018,MA-03-014,different,[codes] 014 recalls the entries a named type must have; 018 works out entries by putting i and j into a rule.
+2024-6521-Q12,2026C-6571-Q02,0.50,MA-03-018,MA-03-028,different,[codes] 018 puts i and j into a rule for the entries; 028 takes the transpose of an expression and compares it with plus or minus itself.
+2024-6521-Q17,2024-6541-Q03,0.50,MA-03-025,MA-03-026,different,[codes] 025 has letters in the matrix and solves the equations from its square; 026 has only numbers and stops at the power or sum.
+2024-6521-Q17,2024-6542-Q05,0.67,MA-03-025,MA-03-042,different,[codes] 025's unknowns are entries inside the squared matrix; 042 squares a matrix of numbers and the unknown is the scalar multiplying A or I.
+2024-6521-Q17,2024-6543-Q04,0.67,MA-03-025,MA-03-042,different,[codes] 025's unknowns are entries inside the squared matrix; 042 squares a matrix of numbers and the unknown is the scalar multiplying A or I.
+2024-6521-Q17,2024-65B-Q01,0.50,MA-03-025,MA-03-017,different,[codes] 025 must square the matrix before entries can be equated; 017 equates at once.
+2024-6521-Q17,2025-6571-Q07,0.50,MA-03-025,MA-03-017,different,[codes] 025 must square the matrix before entries can be equated; 017 equates at once.
+2024-6521-Q17,2025C-65S2-Q02,0.50,MA-03-025,MA-03-008,different,"[codes] 008 multiplies two different matrices and takes every root of the equation; 025 squares a matrix with letters in it, where all entries must hold at once (a root is rejected in 2024-6553-Q05 and 2023-6551-Q04, a relation is left in 2026-6551-Q01)."
+2024-6521-Q17,2025C-65S3-Q03,0.50,MA-03-025,MA-03-008,different,"[codes] 008 multiplies two different matrices and takes every root of the equation; 025 squares a matrix with letters in it, where all entries must hold at once (a root is rejected in 2024-6553-Q05 and 2023-6551-Q04, a relation is left in 2026-6551-Q01)."
+2024-6521-Q17,2026-6521-Q04,1.00,MA-03-025,MA-03-031,different,[codes] 025 multiplies the matrix by itself; 031 adds its transpose and solves 2 cos x = 1 or the like.
+2024-6521-Q17,2026-6522-Q15,0.83,MA-03-025,MA-03-031,different,[codes] 025 multiplies the matrix by itself; 031 adds its transpose and solves 2 cos x = 1 or the like.
+2024-6521-Q17,2026-6531-Q02,0.67,MA-03-025,MA-03-035,different,[codes] 025 squares a matrix with letters in it and equates every entry; 035 multiplies a relation in A by A^-1 to read the inverse.
+2024-6521-Q17,2026-6552-Q01,0.50,MA-03-025,MA-03-031,different,[codes] 025 multiplies the matrix by itself; 031 adds its transpose and solves 2 cos x = 1 or the like.
+2024-6521-Q17,2026C-6571-Q01,0.62,MA-03-025,MA-03-031,different,[codes] 025 multiplies the matrix by itself; 031 adds its transpose and solves 2 cos x = 1 or the like.
+2024-6522-Q06,2025-6571-Q03,0.54,MA-03-041,MA-03-016,different,"[codes] 016 raises the choices to the number of all entries; 041 must first count the free entries a scalar or symmetric matrix leaves, so 016's rule gives a wrong option."
+2024-6522-Q06,2026-65B-Q02,0.80,MA-03-041,MA-03-016,different,"[codes] 016 raises the choices to the number of all entries; 041 must first count the free entries a scalar or symmetric matrix leaves, so 016's rule gives a wrong option."
+2024-6523-Q05,2024-6541-Q01,0.50,MA-03-031,MA-03-017,different,"[codes] 031 first adds the transpose, so that the off-diagonal entries cancel and the diagonal doubles; 017 equates the matrix as it stands."
+2024-6523-Q05,2024-65B-Q01,0.45,MA-03-031,MA-03-017,different,"[codes] 031 first adds the transpose, so that the off-diagonal entries cancel and the diagonal doubles; 017 equates the matrix as it stands."
+2024-6523-Q05,2026-6521-Q03,0.50,MA-03-031,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation."
+2024-6523-Q05,SQP2627-041-Q04,0.50,MA-03-031,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation."
+2024-6531-Q01,2024-65B-Q01,0.45,MA-03-014,MA-03-017,different,"[codes] 014 states the entry condition of a type; 017 solves for a letter by equating a given matrix with another, here cos x = 1 and sin x = 0."
+2024-6531-Q01,2025-6512-Q13,0.46,MA-03-014,MA-03-018,different,[codes] 014 recalls the entries a named type must have; 018 works out entries by putting i and j into a rule.
+2024-6531-Q01,2026C-6571-Q02,0.67,MA-03-014,MA-03-028,different,[codes] 014 is about the entries of one named type; 028 takes transposes of sums and products built from a matrix.
+2024-6531-Q12,2024-65B-Q02,0.50,MA-03-028,MA-03-029,different,[codes] 028 tests an expression in whole matrices by its transpose; 029 solves for letters in one matrix from opposite entries and a zero diagonal.
+2024-6532-Q07,2026-6521-Q05,0.60,MA-03-028,MA-03-036,different,[codes] 028 takes the transpose of an expression and compares it with plus or minus itself; 036 uses (kA)^-1 = (1/k) A^-1.
+2024-6541-Q01,2024-6541-Q03,0.60,MA-03-017,MA-03-026,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6541-Q01,2024-6542-Q05,0.50,MA-03-017,MA-03-042,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2024-6541-Q01,2024-6543-Q04,0.50,MA-03-017,MA-03-042,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2024-6541-Q01,2024-6551-Q02,0.57,MA-03-017,MA-03-029,different,[codes] 029 gets its equations from a_ij = -a_ji and a zero diagonal of one matrix; 017 equates two given matrices or a matrix with kI.
+2024-6541-Q01,2025C-65S2-Q02,0.60,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2024-6541-Q01,2025C-65S3-Q03,0.60,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2024-6541-Q01,2026-6521-Q03,0.67,MA-03-017,MA-03-010,different,"[codes] 010 gets its equations by setting a matrix equal to its own transpose; 017 is given the two matrices, or kI, to equate."
+2024-6541-Q01,2026-6531-Q02,0.50,MA-03-017,MA-03-035,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 035 multiplies a relation in A by A^-1 to read the inverse.
+2024-6541-Q03,2024-6542-Q05,0.75,MA-03-026,MA-03-042,different,[codes] 026 evaluates a power or sum; 042 has an unknown scalar in the equation and equates entries to find it.
+2024-6541-Q03,2024-6543-Q04,0.75,MA-03-026,MA-03-042,different,[codes] 026 evaluates a power or sum; 042 has an unknown scalar in the equation and equates entries to find it.
+2024-6541-Q03,2024-6551-Q02,0.50,MA-03-026,MA-03-029,different,"[codes] 026 works out powers of a given matrix and combines them, no unknown; 029 uses a_ij = -a_ji and a zero diagonal."
+2024-6541-Q03,2024-6551-Q05,0.67,MA-03-026,MA-03-008,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6541-Q03,2025-6571-Q07,1.00,MA-03-026,MA-03-017,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6541-Q03,2025-65B-Q04,0.50,MA-03-026,MA-03-022,different,"[codes] 022 compares rows and columns only, no entry is worked out; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6541-Q03,2025C-65S2-Q02,1.00,MA-03-026,MA-03-008,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6541-Q03,2025C-65S3-Q03,1.00,MA-03-026,MA-03-008,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6541-Q03,2026-6521-Q03,0.60,MA-03-026,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6541-Q03,2026-6521-Q04,0.50,MA-03-026,MA-03-031,different,"[codes] 026 works out powers of a given matrix and combines them, no unknown; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation."
+2024-6541-Q03,2026-6531-Q02,0.75,MA-03-026,MA-03-035,different,"[codes] 026 works out powers of a given matrix and combines them, no unknown; 035 multiplies a relation in A by A^-1 to read the inverse."
+2024-6541-Q03,2026C-65B7-Q02,0.50,MA-03-026,MA-03-022,different,"[codes] 022 compares rows and columns only, no entry is worked out; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6541-Q03,SQP2627-041-Q06,0.67,MA-03-026,MA-03-008,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6542-Q05,2024-6543-Q05,0.57,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2024-6542-Q05,2024-6551-Q05,0.50,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2024-6542-Q05,2024-6553-Q05,0.50,MA-03-042,MA-03-025,different,[codes] 025's unknowns are entries inside the squared matrix; 042 squares a matrix of numbers and the unknown is the scalar multiplying A or I.
+2024-6542-Q05,2025-6551-Q03,0.50,MA-03-042,MA-03-022,different,"[codes] 022 compares rows and columns only, no entry is worked out; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+2024-6542-Q05,2025-6571-Q07,0.75,MA-03-042,MA-03-017,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2024-6542-Q05,2025C-65S2-Q02,0.75,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2024-6542-Q05,2025C-65S3-Q03,0.75,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2024-6542-Q05,2026-6521-Q03,0.50,MA-03-042,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+2024-6542-Q05,2026-6521-Q04,0.67,MA-03-042,MA-03-031,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2024-6542-Q05,2026-6522-Q15,0.50,MA-03-042,MA-03-031,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2024-6542-Q05,2026-6523-Q08,0.50,MA-03-042,MA-03-031,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2024-6542-Q05,2026-6531-Q02,1.00,MA-03-042,MA-03-035,different,[codes] 035 has no entries and multiplies the relation by A^-1 for the inverse; 042 squares a matrix of numbers to find a scalar in the relation.
+2024-6542-Q05,2026C-6571-Q09,0.50,MA-03-042,MA-03-021,different,[codes] 021 stops at the product; 042 uses the square in an equation and solves for a scalar.
+2024-6542-Q05,SQP2627-041-Q06,0.50,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2024-6543-Q04,2024-6543-Q05,0.57,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2024-6543-Q04,2024-6551-Q05,0.50,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2024-6543-Q04,2024-6553-Q05,0.50,MA-03-042,MA-03-025,different,[codes] 025's unknowns are entries inside the squared matrix; 042 squares a matrix of numbers and the unknown is the scalar multiplying A or I.
+2024-6543-Q04,2025-6551-Q03,0.50,MA-03-042,MA-03-022,different,"[codes] 022 compares rows and columns only, no entry is worked out; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+2024-6543-Q04,2025-6571-Q07,0.75,MA-03-042,MA-03-017,different,[codes] 042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+2024-6543-Q04,2025C-65S2-Q02,0.75,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2024-6543-Q04,2025C-65S3-Q03,0.75,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2024-6543-Q04,2026-6521-Q03,0.50,MA-03-042,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+2024-6543-Q04,2026-6521-Q04,0.67,MA-03-042,MA-03-031,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2024-6543-Q04,2026-6522-Q15,0.50,MA-03-042,MA-03-031,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2024-6543-Q04,2026-6523-Q08,0.50,MA-03-042,MA-03-031,different,[codes] 031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+2024-6543-Q04,2026-6531-Q02,1.00,MA-03-042,MA-03-035,different,[codes] 035 has no entries and multiplies the relation by A^-1 for the inverse; 042 squares a matrix of numbers to find a scalar in the relation.
+2024-6543-Q04,2026C-6571-Q09,0.50,MA-03-042,MA-03-021,different,[codes] 021 stops at the product; 042 uses the square in an equation and solves for a scalar.
+2024-6543-Q04,SQP2627-041-Q06,0.50,MA-03-042,MA-03-008,different,"[codes] 008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+2024-6543-Q05,2026-6531-Q02,0.57,MA-03-008,MA-03-035,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 035 multiplies a relation in A by A^-1 to read the inverse.
+2024-6551-Q02,2025-6521-Q04,0.50,MA-03-029,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+2024-6551-Q02,2025-6552-Q08,0.50,MA-03-029,MA-03-028,different,[codes] 028 tests an expression in whole matrices by its transpose; 029 solves for letters in one matrix from opposite entries and a zero diagonal.
+2024-6551-Q02,2025-6571-Q07,0.50,MA-03-029,MA-03-017,different,[codes] 029 gets its equations from a_ij = -a_ji and a zero diagonal of one matrix; 017 equates two given matrices or a matrix with kI.
+2024-6551-Q02,2025C-65S2-Q02,0.50,MA-03-029,MA-03-008,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 029 uses a_ij = -a_ji and a zero diagonal.
+2024-6551-Q02,2025C-65S3-Q03,0.50,MA-03-029,MA-03-008,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 029 uses a_ij = -a_ji and a zero diagonal.
+2024-6551-Q02,2026-6521-Q03,0.83,MA-03-029,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+2024-6551-Q02,SQP2627-041-Q04,0.57,MA-03-029,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+2024-6551-Q05,2025-6511-Q01,0.50,MA-03-008,MA-03-037,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 037 takes the reciprocal of each diagonal entry.
+2024-6551-Q05,2025-6513-Q06,0.50,MA-03-008,MA-03-017,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2024-6551-Q05,2025-6551-Q01,0.50,MA-03-008,MA-03-026,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 026 works out powers of a given matrix and combines them, no unknown."
+2024-6551-Q05,2025-6561-Q02,0.50,MA-03-008,MA-03-015,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 015 looks at given numbers and names the type.
+2024-6551-Q05,2025-6562-Q02,0.50,MA-03-008,MA-03-015,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 015 looks at given numbers and names the type.
+2024-6551-Q05,2025-6563-Q02,0.50,MA-03-008,MA-03-015,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 015 looks at given numbers and names the type.
+2024-6551-Q05,2025-6571-Q07,0.67,MA-03-008,MA-03-017,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2024-6551-Q05,2026-6531-Q02,0.50,MA-03-008,MA-03-035,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 035 multiplies a relation in A by A^-1 to read the inverse.
+2024-6551-Q06,2026-6541-Q02,0.45,MA-03-026,MA-03-018,different,"[codes] 018 stops at the entries, or the transpose, that the rule gives; 026 goes on to square the matrix."
+2024-6553-Q05,2026-6531-Q02,0.50,MA-03-025,MA-03-035,different,[codes] 025 squares a matrix with letters in it and equates every entry; 035 multiplies a relation in A by A^-1 to read the inverse.
+2024-65B-Q01,2026-6521-Q04,0.50,MA-03-017,MA-03-031,different,"[codes] 031 first adds the transpose, so that the off-diagonal entries cancel and the diagonal doubles; 017 equates the matrix as it stands."
+2024-65B-Q01,2026C-6571-Q01,0.45,MA-03-017,MA-03-031,different,"[codes] 031 first adds the transpose, so that the off-diagonal entries cancel and the diagonal doubles; 017 equates the matrix as it stands."
+2024-65B-Q02,2025-6552-Q08,0.56,MA-03-029,MA-03-028,different,[codes] 028 tests an expression in whole matrices by its transpose; 029 solves for letters in one matrix from opposite entries and a zero diagonal.
+2024-65B-Q02,2026-6512-Q17,0.54,MA-03-029,MA-03-028,different,[codes] 028 tests an expression in whole matrices by its transpose; 029 solves for letters in one matrix from opposite entries and a zero diagonal.
+2024-65B-Q02,2026-6531-Q03,0.45,MA-03-029,MA-03-028,different,[codes] 028 tests an expression in whole matrices by its transpose; 029 solves for letters in one matrix from opposite entries and a zero diagonal.
+2024-65B-Q04,2025-6511-Q01,0.50,MA-03-043,MA-03-037,different,[codes] 037 inverts a diagonal matrix by reciprocals; 043 finds a factor of a given product.
+2024-65B-Q04,2025-6511-Q13,0.50,MA-03-043,MA-03-017,different,[codes] 043 needs a product with four unknown entries or an inverse; 017 has only sums and multiples.
+2024-65B-Q04,2025-6513-Q06,0.50,MA-03-043,MA-03-017,different,[codes] 043 needs a product with four unknown entries or an inverse; 017 has only sums and multiples.
+2024-65B-Q04,2025-6521-Q04,0.67,MA-03-043,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 043 finds a whole unknown matrix from a product equation."
+2024-65B-Q04,2025-6551-Q01,0.50,MA-03-043,MA-03-026,different,"[codes] 026 works out powers of a given matrix and combines them, no unknown; 043 finds a whole unknown matrix from a product equation."
+2024-65B-Q04,2025-6561-Q02,0.50,MA-03-043,MA-03-015,different,[codes] 015 looks at given numbers and names the type; 043 finds a whole unknown matrix from a product equation.
+2024-65B-Q04,2025-6562-Q02,0.50,MA-03-043,MA-03-015,different,[codes] 015 looks at given numbers and names the type; 043 finds a whole unknown matrix from a product equation.
+2024-65B-Q04,2025-6563-Q02,0.50,MA-03-043,MA-03-015,different,[codes] 015 looks at given numbers and names the type; 043 finds a whole unknown matrix from a product equation.
+2024-65B-Q04,2026-6551-Q01,0.50,MA-03-043,MA-03-025,different,[codes] 025 equates the entries of a square of one matrix; 043 finds a whole second factor from a product.
+2024-65B-Q04,2026-6551-Q04,0.50,MA-03-043,MA-03-023,different,"[codes] 023 undoes an addition; 043 undoes a multiplication, by four unknown entries or an inverse."
+2024C-65S1-Q03,2025-6523-Q04,0.45,MA-03-022,MA-03-028,different,"[codes] 022 compares rows and columns only, no entry is worked out; 028 takes the transpose of an expression and compares it with plus or minus itself."
+2025-6511-Q01,2025-6513-Q06,1.00,MA-03-037,MA-03-017,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 037 takes the reciprocal of each diagonal entry.
+2025-6511-Q01,2025-6551-Q01,1.00,MA-03-037,MA-03-026,different,"[codes] 026 works out powers of a given matrix and combines them, no unknown; 037 takes the reciprocal of each diagonal entry."
+2025-6511-Q01,2025-6561-Q02,1.00,MA-03-037,MA-03-015,different,[codes] 015 looks at given numbers and names the type; 037 takes the reciprocal of each diagonal entry.
+2025-6511-Q01,2025-6562-Q02,1.00,MA-03-037,MA-03-015,different,[codes] 015 looks at given numbers and names the type; 037 takes the reciprocal of each diagonal entry.
+2025-6511-Q01,2025-6563-Q02,1.00,MA-03-037,MA-03-015,different,[codes] 015 looks at given numbers and names the type; 037 takes the reciprocal of each diagonal entry.
+2025-6511-Q01,2026C-6571-Q09,0.50,MA-03-037,MA-03-021,different,[codes] 021 multiplies two given matrices with no unknown; 037 takes the reciprocal of each diagonal entry.
+2025-6511-Q01,SQP2627-041-Q06,0.50,MA-03-037,MA-03-008,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 037 takes the reciprocal of each diagonal entry.
+2025-6512-Q09,2025-6512-Q13,0.47,MA-03-022,MA-03-018,different,"[codes] 018 puts i and j into a rule for the entries; 022 compares rows and columns only, no entry is worked out."
+2025-6512-Q13,2025-6521-Q17,0.47,MA-03-018,MA-03-034,different,[codes] 018 puts i and j into a rule for the entries; 034 expands a product of sums keeping AB and BA apart.
+2025-6512-Q13,2026-6532-Q15,0.50,MA-03-018,MA-03-022,different,"[codes] 018 puts i and j into a rule for the entries; 022 compares rows and columns only, no entry is worked out."
+2025-6512-Q13,2026-6533-Q08,0.50,MA-03-018,MA-03-022,different,"[codes] 018 puts i and j into a rule for the entries; 022 compares rows and columns only, no entry is worked out."
+2025-6512-Q13,2026C-6571-Q02,0.54,MA-03-018,MA-03-028,different,[codes] 018 puts i and j into a rule for the entries; 028 takes the transpose of an expression and compares it with plus or minus itself.
+2025-6513-Q06,2025-6551-Q01,1.00,MA-03-017,MA-03-026,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+2025-6513-Q06,2025-6561-Q02,1.00,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2025-6513-Q06,2025-6562-Q02,1.00,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2025-6513-Q06,2025-6563-Q02,1.00,MA-03-017,MA-03-015,different,[codes] 015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+2025-6513-Q06,2026C-6571-Q09,0.50,MA-03-017,MA-03-021,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 021 multiplies two given matrices with no unknown.
+2025-6513-Q06,SQP2627-041-Q06,0.50,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2025-6521-Q04,2025-6552-Q08,0.50,MA-03-010,MA-03-028,different,"[codes] 010 solves for letters in one symmetric matrix of numbers; 028 has no entries and tests an expression, or both conditions together, by the transpose."
+2025-6521-Q17,2025-6541-Q02,0.53,MA-03-034,MA-03-027,different,"[codes] 027 is given a relation (A^2 = A, AB = A) and substitutes it; 034 has none and only keeps the order of the products."
+2025-6521-Q17,2026-6511-Q06,0.47,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-6521-Q17,2026-6512-Q17,0.47,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-6523-Q04,2025-6541-Q02,0.70,MA-03-028,MA-03-027,different,"[codes] 027 replaces a power or product by a given relation such as A^2 = A, with no entries; 028 takes the transpose of an expression and compares it with plus or minus itself."
+2025-6523-Q04,2025-6552-Q03,0.70,MA-03-028,MA-03-034,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-6523-Q04,2025-65B-Q05,0.88,MA-03-028,MA-03-034,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-6523-Q04,2026-6521-Q02,0.50,MA-03-028,MA-03-034,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-6541-Q02,2025-6552-Q03,0.67,MA-03-027,MA-03-034,different,"[codes] 027 is given a relation (A^2 = A, AB = A) and substitutes it; 034 has none and only keeps the order of the products."
+2025-6541-Q02,2025-65B-Q05,0.64,MA-03-027,MA-03-034,different,"[codes] 027 is given a relation (A^2 = A, AB = A) and substitutes it; 034 has none and only keeps the order of the products."
+2025-6541-Q02,2026-6531-Q03,0.50,MA-03-027,MA-03-028,different,"[codes] 027 replaces a power or product by a given relation such as A^2 = A, with no entries; 028 takes the transpose of an expression and compares it with plus or minus itself."
+2025-6543-Q21,2025-6563-Q26,0.60,MA-03-024,MA-03-020,different,"[codes] 020 multiplies a row, a square and a column matrix with x inside; 024 squares one matrix and finds a scalar outside it."
+2025-6543-Q21,2026C-6573-Q21,0.67,MA-03-024,MA-03-002,different,[codes] 002 equates entries that are already sums and multiples; 024 must square the matrix first (1/2 to 1) and finds a scalar multiplying A or I.
+2025-6543-Q21,2026C-65B7-Q21B,0.60,MA-03-024,MA-03-032,different,"[codes] 024 squares a matrix and solves for a scalar; 032 transposes and subtracts, with no unknown."
+2025-6551-Q01,2025-6561-Q02,1.00,MA-03-026,MA-03-015,different,"[codes] 015 looks at given numbers and names the type; 026 works out powers of a given matrix and combines them, no unknown."
+2025-6551-Q01,2025-6562-Q02,1.00,MA-03-026,MA-03-015,different,"[codes] 015 looks at given numbers and names the type; 026 works out powers of a given matrix and combines them, no unknown."
+2025-6551-Q01,2025-6563-Q02,1.00,MA-03-026,MA-03-015,different,"[codes] 015 looks at given numbers and names the type; 026 works out powers of a given matrix and combines them, no unknown."
+2025-6551-Q01,2026C-6571-Q09,0.50,MA-03-026,MA-03-021,different,"[codes] 021 multiplies two different matrices once; 026 works out powers (A^3, A^2023, a series) or a sum with the square, from how the square turns out."
+2025-6551-Q01,SQP2627-041-Q06,0.50,MA-03-026,MA-03-008,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 026 works out powers of a given matrix and combines them, no unknown."
+2025-6551-Q03,2026-6531-Q02,0.50,MA-03-022,MA-03-035,different,"[codes] 022 compares rows and columns only, no entry is worked out; 035 multiplies a relation in A by A^-1 to read the inverse."
+2025-6552-Q03,2026-6511-Q06,0.47,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-6552-Q03,2026-6512-Q17,0.47,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-6552-Q03,2026-6531-Q03,0.50,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-6561-Q02,2026C-6571-Q09,0.50,MA-03-015,MA-03-021,different,[codes] 015 looks at given numbers and names the type; 021 multiplies two given matrices with no unknown.
+2025-6561-Q02,SQP2627-041-Q06,0.50,MA-03-015,MA-03-008,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 015 looks at given numbers and names the type.
+2025-6561-Q36B-iii,2025-6573-Q22,0.57,MA-03-004,MA-03-024,different,"[codes] Both square the matrix, but 004 only evaluates the combination; 024 has unknown scalars, equates entries and solves for them."
+2025-6562-Q02,2026C-6571-Q09,0.50,MA-03-015,MA-03-021,different,[codes] 015 looks at given numbers and names the type; 021 multiplies two given matrices with no unknown.
+2025-6562-Q02,SQP2627-041-Q06,0.50,MA-03-015,MA-03-008,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 015 looks at given numbers and names the type.
+2025-6563-Q02,2026C-6571-Q09,0.50,MA-03-015,MA-03-021,different,[codes] 015 looks at given numbers and names the type; 021 multiplies two given matrices with no unknown.
+2025-6563-Q02,SQP2627-041-Q06,0.50,MA-03-015,MA-03-008,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 015 looks at given numbers and names the type.
+2025-6563-Q26,2026C-6573-Q21,0.60,MA-03-020,MA-03-002,different,"[codes] 002 has no product of matrices, only sums and multiples, before entries are equated; 020 multiplies three matrices with x in two of them and gets one quadratic."
+2025-6563-Q26,2026C-65B7-Q21A,0.50,MA-03-020,MA-03-019,different,"[codes] 019 only multiplies given matrices; 020 has an unknown, sets the product equal to O (1) and solves the quadratic (1)."
+2025-6571-Q07,2025-65B-Q04,0.50,MA-03-017,MA-03-022,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 022 compares rows and columns only, no entry is worked out."
+2025-6571-Q07,2025C-65S2-Q02,1.00,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2025-6571-Q07,2025C-65S3-Q03,1.00,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2025-6571-Q07,2026-6521-Q03,0.60,MA-03-017,MA-03-010,different,"[codes] 010 gets its equations by setting a matrix equal to its own transpose; 017 is given the two matrices, or kI, to equate."
+2025-6571-Q07,2026-6521-Q04,0.50,MA-03-017,MA-03-031,different,"[codes] 031 first adds the transpose, so that the off-diagonal entries cancel and the diagonal doubles; 017 equates the matrix as it stands."
+2025-6571-Q07,2026-6531-Q02,0.75,MA-03-017,MA-03-035,different,[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 035 multiplies a relation in A by A^-1 to read the inverse.
+2025-6571-Q07,2026C-65B7-Q02,0.50,MA-03-017,MA-03-022,different,"[codes] 017 has no product: it equates the entries of two matrices already in sum or plain form; 022 compares rows and columns only, no entry is worked out."
+2025-6571-Q07,SQP2627-041-Q06,0.67,MA-03-017,MA-03-008,different,"[codes] 008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+2025-6572-Q22,2026C-65B7-Q21B,0.50,MA-03-006,MA-03-032,different,[codes] 006 solves a product equation for an unknown matrix; 032 transposes one matrix and subtracts.
+2025-6573-Q22,2026C-6573-Q21,0.50,MA-03-024,MA-03-002,different,[codes] 002 equates entries that are already sums and multiples; 024 must square the matrix first (1/2 to 1) and finds a scalar multiplying A or I.
+2025-65B-Q04,2025C-65S2-Q02,0.50,MA-03-022,MA-03-008,different,"[codes] 008 works out a product and solves for a letter; 022 needs only the orders of the factors, no entry."
+2025-65B-Q04,2025C-65S3-Q03,0.50,MA-03-022,MA-03-008,different,"[codes] 008 works out a product and solves for a letter; 022 needs only the orders of the factors, no entry."
+2025-65B-Q05,2026-6511-Q06,0.54,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-65B-Q05,2026-6512-Q17,0.54,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-65B-Q05,2026-6513-Q10,0.45,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025-65B-Q05,2026-6531-Q03,0.60,MA-03-034,MA-03-028,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2025C-65BS-Q04,2026-6521-Q03,0.57,MA-03-029,MA-03-010,different,"[codes] 010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+2025C-65S1-Q01,2026-6532-Q15,0.62,MA-03-026,MA-03-022,different,"[codes] 022 compares rows and columns only, no entry is worked out; 026 works out powers of a given matrix and combines them, no unknown."
+2025C-65S1-Q01,2026-6533-Q08,0.62,MA-03-026,MA-03-022,different,"[codes] 022 compares rows and columns only, no entry is worked out; 026 works out powers of a given matrix and combines them, no unknown."
+2025C-65S1-Q01,2026-6551-Q01,0.57,MA-03-026,MA-03-025,different,[codes] 025 has letters in the matrix and solves the equations from its square; 026 has only numbers and stops at the power or sum.
+2025C-65S1-Q01,2026-6551-Q02,0.62,MA-03-026,MA-03-027,different,[codes] 026 multiplies out a matrix of numbers; 027 has no entries and reduces powers by a given relation such as A^2 = A.
+2025C-65S2-Q02,2026-6521-Q03,0.60,MA-03-008,MA-03-010,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix."
+2025C-65S2-Q02,2026-6521-Q04,0.50,MA-03-008,MA-03-031,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation.
+2025C-65S2-Q02,2026-6531-Q02,0.75,MA-03-008,MA-03-035,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 035 multiplies a relation in A by A^-1 to read the inverse.
+2025C-65S2-Q02,2026C-65B7-Q02,0.50,MA-03-008,MA-03-022,different,"[codes] 008 works out a product and solves for a letter; 022 needs only the orders of the factors, no entry."
+2025C-65S3-Q03,2026-6521-Q03,0.60,MA-03-008,MA-03-010,different,"[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix."
+2025C-65S3-Q03,2026-6521-Q04,0.50,MA-03-008,MA-03-031,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation.
+2025C-65S3-Q03,2026-6531-Q02,0.75,MA-03-008,MA-03-035,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 035 multiplies a relation in A by A^-1 to read the inverse.
+2025C-65S3-Q03,2026C-65B7-Q02,0.50,MA-03-008,MA-03-022,different,"[codes] 008 works out a product and solves for a letter; 022 needs only the orders of the factors, no entry."
+2026-6511-Q06,2026-6521-Q02,0.53,MA-03-028,MA-03-034,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2026-6512-Q17,2026-6521-Q02,0.53,MA-03-028,MA-03-034,different,[codes] 028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+2026-6513-Q06,2026C-6571-Q02,0.60,MA-03-014,MA-03-028,different,[codes] 014 is about the entries of one named type; 028 takes transposes of sums and products built from a matrix.
+2026-6521-Q03,2026-6531-Q02,0.50,MA-03-010,MA-03-035,different,"[codes] 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 035 multiplies a relation in A by A^-1 to read the inverse."
+2026-6521-Q04,2026-6531-Q02,0.67,MA-03-031,MA-03-035,different,[codes] 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation; 035 multiplies a relation in A by A^-1 to read the inverse.
+2026-6522-Q15,2026-6531-Q02,0.50,MA-03-031,MA-03-035,different,[codes] 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation; 035 multiplies a relation in A by A^-1 to read the inverse.
+2026-6523-Q08,2026-6531-Q02,0.50,MA-03-031,MA-03-035,different,[codes] 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation; 035 multiplies a relation in A by A^-1 to read the inverse.
+2026-6531-Q02,2026C-6571-Q09,0.50,MA-03-035,MA-03-021,different,[codes] 021 multiplies two given matrices with no unknown; 035 multiplies a relation in A by A^-1 to read the inverse.
+2026-6531-Q02,SQP2627-041-Q06,0.50,MA-03-035,MA-03-008,different,[codes] 008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 035 multiplies a relation in A by A^-1 to read the inverse.
+2026-6531-Q05,2026-6551-Q01,0.50,MA-03-027,MA-03-025,different,"[codes] 025 squares a matrix with letters in it and equates every entry; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+2026-6532-Q15,2026-6551-Q01,0.67,MA-03-022,MA-03-025,different,"[codes] 022 compares rows and columns only, no entry is worked out; 025 squares a matrix with letters in it and equates every entry."
+2026-6532-Q15,2026-6551-Q02,0.50,MA-03-022,MA-03-027,different,"[codes] 022 compares rows and columns only, no entry is worked out; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+2026-6533-Q08,2026-6551-Q01,0.67,MA-03-022,MA-03-025,different,"[codes] 022 compares rows and columns only, no entry is worked out; 025 squares a matrix with letters in it and equates every entry."
+2026-6533-Q08,2026-6551-Q02,0.50,MA-03-022,MA-03-027,different,"[codes] 022 compares rows and columns only, no entry is worked out; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+2026-6551-Q01,2026-6551-Q02,0.67,MA-03-025,MA-03-027,different,"[codes] 025 squares a matrix with letters in it and equates every entry; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+2026-6551-Q04,2026C-6571-Q09,0.50,MA-03-023,MA-03-021,different,[codes] 021 multiplies two given matrices with no unknown; 023 takes the matrix across a sum equal to O by adding entries.

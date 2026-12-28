@@ -69,7 +69,7 @@ skeleton: domain of the inverse function stated (1 where printed); argument plac
 - 2023-6551-Q21 · 2m · conf M · Write the domain and range (principle (sic) value branch) of the following functions : f(x) = tan^-1 x · LINES Domain = R ; Range = (-pi/2, pi/2) (printed 1 + 1 in one ce~ [1] / Domain = R ; Range = (-pi/2, pi/2) (printed 1 + 1 in one ce~ [1]
 
 ### MA-02-004 · GRF · Draw the graph of an inverse trigonometric function on its principal branch · T-02-02 · 4 question(s)
-skeleton: correct graph of the function on its principal value branch, between the end points of its domain (2)
+skeleton: correct graph of the function on its principal value branch, between the end points of its domain or of the interval given (2, or 1 where the range is asked as well)
 - 2024-6511-Q38A-iii · 2m · conf H [2 more] · (iii) (a) Draw the graph of sin^-1 x from [-1, 1] to its principal value branch. · LINES (iii) (a) Correct graph (printed in the marks cell as "Corr~ [2]
 - 2023-6521-Q21B-d1 · 2m · conf H [2 more] · (b) Draw the graph of cos^-1 x, where x in [-1, 0]. Also, write its range. · LINES Or: Correct Graph (printed: y = cos^-1 x for x in [-1, 0], ~ [1]
 - 2023-6531-Q24B-d1 · 2m · conf H [2 more] · (b) Draw the graph of f(x) = sin^-1 x, x in [-1/sqrt(2), 1/sqrt(2)]. Also, write range of f(x). · LINES Or: (b) Correct graph (printed: y = sin^-1 x for x in [-1/s~ [1]

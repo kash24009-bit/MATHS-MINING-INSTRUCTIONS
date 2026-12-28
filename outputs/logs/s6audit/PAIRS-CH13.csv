@@ -1,122 +1,122 @@
 row_a,row_b,overlap,code_a,code_b,ruling,reason
-2023-6511-Q12,2025-6551-Q02,0.50,MA-13-048,MA-13-024,,
-2023-6511-Q12,2025-6571-Q17,0.50,MA-13-048,MA-13-021,,
-2023-6511-Q12,2025-6572-Q17,0.67,MA-13-048,MA-13-022,,
-2023-6511-Q12,2025C-65BS-Q18,0.50,MA-13-048,MA-13-022,,
-2023-6511-Q12,2026-6551-Q18,0.67,MA-13-048,MA-13-022,,
-2023-6511-Q12,2026C-6573-Q18,0.67,MA-13-048,MA-13-022,,
-2023-6511-Q12,2026C-65B7-Q18,1.00,MA-13-048,MA-13-022,,
+2023-6511-Q12,2025-6551-Q02,0.50,MA-13-048,MA-13-024,different,[codes] sum of two complements from union and intersection / ratio for a conditional probability
+2023-6511-Q12,2025-6571-Q17,0.50,MA-13-048,MA-13-048,same,now one code
+2023-6511-Q12,2025-6572-Q17,0.67,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6511-Q12,2025C-65BS-Q18,0.50,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6511-Q12,2026-6551-Q18,0.67,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6511-Q12,2026C-6573-Q18,0.67,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6511-Q12,2026C-65B7-Q18,1.00,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
 2023-6511-Q30A-i,2023-6511-Q36-i,1.00,MA-13-033,MA-13-047,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
 2023-6511-Q30A-i,2023-6511-Q36-ii,1.00,MA-13-033,MA-13-047,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
-2023-6511-Q30A-i,2023-6531-Q36B-iii,0.50,MA-13-033,MA-13-032,,
-2023-6511-Q30A-ii,2023-6511-Q36A-iii,1.00,MA-13-035,MA-13-011,,
-2023-6511-Q30A-ii,2023-6521-Q37-i,1.00,MA-13-035,MA-13-013,,
-2023-6511-Q30A-ii,2023-6521-Q37-ii,0.50,MA-13-035,MA-13-013,,
-2023-6511-Q30A-ii,2023-6521-Q37A-iii,1.00,MA-13-035,MA-13-005,,
-2023-6511-Q30A-ii,2024-6521-Q38-ii,1.00,MA-13-035,MA-13-013,,
-2023-6511-Q30A-ii,2024-6521-Q38A-iii,1.00,MA-13-035,MA-13-004,,
-2023-6511-Q30A-ii,2024-6521-Q38B-iii,1.00,MA-13-035,MA-13-005,,
-2023-6511-Q30A-iii,2023-6511-Q36-i,0.50,MA-13-032,MA-13-047,,
-2023-6511-Q30A-iii,2023-6511-Q36-ii,0.50,MA-13-032,MA-13-047,,
-2023-6511-Q30A-iii,2023-6531-Q36-i,0.50,MA-13-032,MA-13-033,,
-2023-6511-Q30A-iii,2024-6531-Q36-ii,0.50,MA-13-032,MA-13-033,,
-2023-6511-Q30A-iii,2024C-65S1-Q37-i,0.50,MA-13-032,MA-13-033,,
+2023-6511-Q30A-i,2023-6531-Q36B-iii,0.50,MA-13-033,MA-13-032,different,"[codes] values times probabilities added / probabilities alone added and set to one, solved for k or p"
+2023-6511-Q30A-ii,2023-6511-Q36A-iii,1.00,MA-13-035,MA-13-011,different,"[codes] ratio of two probabilities, a condition given / entries of a table added, no condition"
+2023-6511-Q30A-ii,2023-6521-Q37-i,1.00,MA-13-035,MA-13-013,different,"[codes] conditional probability read from the case / probabilities of the stated values of X added, or one minus the excluded; only 'Find P(...)' is shared"
+2023-6511-Q30A-ii,2023-6521-Q37-ii,0.50,MA-13-035,MA-13-013,different,"[codes] conditional probability read from the case / probabilities of the stated values of X added, or one minus the excluded; only 'Find P(...)' is shared"
+2023-6511-Q30A-ii,2023-6521-Q37A-iii,1.00,MA-13-035,MA-13-005,different,[codes] Bayes' ratio / entries of a distribution table added or taken from one
+2023-6511-Q30A-ii,2024-6521-Q38-ii,1.00,MA-13-035,MA-13-013,different,"[codes] conditional probability read from the case / probabilities of the stated values of X added, or one minus the excluded; only 'Find P(...)' is shared"
+2023-6511-Q30A-ii,2024-6521-Q38A-iii,1.00,MA-13-035,MA-13-004,different,"[codes] total probability over the causes / entries of a random variable's table added, no conditional probability"
+2023-6511-Q30A-ii,2024-6521-Q38B-iii,1.00,MA-13-035,MA-13-005,different,[codes] Bayes' ratio / entries of a distribution table added or taken from one
+2023-6511-Q30A-iii,2023-6511-Q36-i,0.50,MA-13-032,MA-13-047,different,"[codes] mean of a random variable / unknown region of a Venn diagram, x + 0.21 = 0.44"
+2023-6511-Q30A-iii,2023-6511-Q36-ii,0.50,MA-13-032,MA-13-047,different,"[codes] mean of a random variable / unknown region of a Venn diagram, x + 0.21 = 0.44"
+2023-6511-Q30A-iii,2023-6531-Q36-i,0.50,MA-13-032,MA-13-033,different,"[codes] values times probabilities added / probabilities alone added and set to one, solved for k or p"
+2023-6511-Q30A-iii,2024-6531-Q36-ii,0.50,MA-13-032,MA-13-033,different,"[codes] values times probabilities added / probabilities alone added and set to one, solved for k or p"
+2023-6511-Q30A-iii,2024C-65S1-Q37-i,0.50,MA-13-032,MA-13-033,different,"[codes] values times probabilities added / probabilities alone added and set to one, solved for k or p"
 2023-6511-Q30B,2023C-65BC-Q31A-ii,0.46,MA-13-051,MA-13-020,different,"[codes] independence tested by comparing the product / independence given, two equations x(1 - y) and (1 - x)y reduced to a quadratic with two pairs of answers"
-2023-6511-Q30B,2024-6511-Q31,0.89,MA-13-051,MA-13-043,,
+2023-6511-Q30B,2024-6511-Q31,0.89,MA-13-051,MA-13-043,different,"[codes] one unknown from the union, a linear equation, then the complements' union / two unknowns from two equations, a quadratic with two pairs"
 2023-6511-Q30B,T2-2022-6551-Q06A,0.67,MA-13-051,MA-13-020,different,"[codes] independence tested by comparing the product / independence given, two equations x(1 - y) and (1 - x)y reduced to a quadratic with two pairs of answers"
 2023-6511-Q36-i,2023-6531-Q36-i,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
-2023-6511-Q36-i,2023-6531-Q36B-iii,0.50,MA-13-047,MA-13-032,,
+2023-6511-Q36-i,2023-6531-Q36B-iii,0.50,MA-13-047,MA-13-032,different,"[codes] mean of a random variable / unknown region of a Venn diagram, x + 0.21 = 0.44"
 2023-6511-Q36-i,2024-6531-Q36-ii,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
 2023-6511-Q36-i,2024C-65S1-Q37-i,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
 2023-6511-Q36-i,T2-2022C-6561-Q14-a,0.50,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
 2023-6511-Q36-ii,2023-6531-Q36-i,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
-2023-6511-Q36-ii,2023-6531-Q36B-iii,0.50,MA-13-047,MA-13-032,,
+2023-6511-Q36-ii,2023-6531-Q36B-iii,0.50,MA-13-047,MA-13-032,different,"[codes] mean of a random variable / unknown region of a Venn diagram, x + 0.21 = 0.44"
 2023-6511-Q36-ii,2024-6531-Q36-ii,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
 2023-6511-Q36-ii,2024C-65S1-Q37-i,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
 2023-6511-Q36-ii,T2-2022C-6561-Q14-a,0.50,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
-2023-6511-Q36A-iii,2023-6521-Q37-i,1.00,MA-13-011,MA-13-013,,
-2023-6511-Q36A-iii,2023-6521-Q37-ii,0.50,MA-13-011,MA-13-013,,
-2023-6511-Q36A-iii,2023-6521-Q37A-iii,1.00,MA-13-011,MA-13-005,,
-2023-6511-Q36A-iii,2023-6531-Q36-ii,1.00,MA-13-011,MA-13-035,,
-2023-6511-Q36A-iii,2024-6521-Q38-ii,1.00,MA-13-011,MA-13-013,,
-2023-6511-Q36A-iii,2024-6521-Q38A-iii,1.00,MA-13-011,MA-13-004,,
-2023-6511-Q36A-iii,2024-6521-Q38B-iii,1.00,MA-13-011,MA-13-005,,
-2023-6511-Q36A-iii,2024-6531-Q36B-iii,1.00,MA-13-011,MA-13-035,,
-2023-6521-Q30A-d1,2024-6553-Q31,0.63,MA-13-031,MA-13-006,different,"[codes] mean marked too, or the draws not independent trials / independent repeated trials, distribution alone: 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay in 006; the paired 031 rows have replacement and no mean in their demand"
+2023-6511-Q36A-iii,2023-6521-Q37-i,1.00,MA-13-011,MA-13-013,different,"[codes] a ratio is formed, P(C and B) over P(B) with P(B) added first (1 + 1) / the conditional probability is itself a figure of the case, read, taken from one or added (1)"
+2023-6511-Q36A-iii,2023-6521-Q37-ii,0.50,MA-13-011,MA-13-013,different,"[codes] a ratio is formed, P(C and B) over P(B) with P(B) added first (1 + 1) / the conditional probability is itself a figure of the case, read, taken from one or added (1)"
+2023-6511-Q36A-iii,2023-6521-Q37A-iii,1.00,MA-13-011,MA-13-005,different,"[codes] reverse of the rates given, so the denominator is the total over all causes / P(both) and P(given) read or added directly, no causes"
+2023-6511-Q36A-iii,2023-6531-Q36-ii,1.00,MA-13-011,MA-13-035,different,"[codes] ratio of two probabilities, a condition given / entries of a table added, no condition"
+2023-6511-Q36A-iii,2024-6521-Q38-ii,1.00,MA-13-011,MA-13-013,different,"[codes] a ratio is formed, P(C and B) over P(B) with P(B) added first (1 + 1) / the conditional probability is itself a figure of the case, read, taken from one or added (1)"
+2023-6511-Q36A-iii,2024-6521-Q38A-iii,1.00,MA-13-011,MA-13-004,different,"[codes] sum over the causes of prior times conditional, 'Find P(A)' / P(both) over P(given), 'Find P(C/B)' = 0.23/0.36, no partition"
+2023-6511-Q36A-iii,2024-6521-Q38B-iii,1.00,MA-13-011,MA-13-005,different,"[codes] reverse of the rates given, so the denominator is the total over all causes / P(both) and P(given) read or added directly, no causes"
+2023-6511-Q36A-iii,2024-6531-Q36B-iii,1.00,MA-13-011,MA-13-035,different,"[codes] ratio of two probabilities, a condition given / entries of a table added, no condition"
+2023-6521-Q30A-d1,2024-6553-Q31,0.63,MA-13-031,MA-13-006,different,"[codes] Two methods: 006 lists the values and finds each probability from counted outcomes or draws, with the mean where asked; 031 is a count in repeated independent trials, products over the trials with the number of arrangements, distribution alone. 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay on 006; the paired 031 rows have replacement and no mean in their demand. No row moves; second reader refused n 1 of the chapter's changes: the six rows of 006 without a mean count pairs or draw without replacement, so they are not 031's either"
 2023-6521-Q30A-d1,2025C-65BS-Q31A-i,0.47,MA-13-031,MA-13-002,different,"[codes] without replacement, one probability asked / with replacement, whole distribution of a count over repeated independent trials"
-2023-6521-Q30A-d1,T2-2022-6511-Q05,0.47,MA-13-031,MA-13-006,different,"[codes] mean marked too, or the draws not independent trials / independent repeated trials, distribution alone: 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay in 006; the paired 031 rows have replacement and no mean in their demand"
+2023-6521-Q30A-d1,T2-2022-6511-Q05,0.47,MA-13-031,MA-13-006,different,"[codes] Two methods: 006 lists the values and finds each probability from counted outcomes or draws, with the mean where asked; 031 is a count in repeated independent trials, products over the trials with the number of arrangements, distribution alone. 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay on 006; the paired 031 rows have replacement and no mean in their demand. No row moves; second reader refused n 1 of the chapter's changes: the six rows of 006 without a mean count pairs or draw without replacement, so they are not 031's either"
 2023-6521-Q30A-d2,2024-6553-Q31,0.63,MA-13-032,MA-13-006,different,"[codes] distribution built, values and probabilities marked (1/2 + 1 1/2) / mean alone from the finished distribution (2023-6521-Q30A-d2, its one line is the sum of x P(x))"
-2023-6521-Q30A-d2,2025C-65BS-Q31A-i,0.47,MA-13-032,MA-13-002,,
+2023-6521-Q30A-d2,2025C-65BS-Q31A-i,0.47,MA-13-032,MA-13-002,different,"[codes] product of two dependent draws, one probability / values times probabilities added for a mean; only the draw of balls is shared"
 2023-6521-Q30A-d2,T2-2022-6511-Q05,0.47,MA-13-032,MA-13-006,different,"[codes] distribution built, values and probabilities marked (1/2 + 1 1/2) / mean alone from the finished distribution (2023-6521-Q30A-d2, its one line is the sum of x P(x))"
 2023-6521-Q30A-d2,T2-2022C-65B6-Q04,0.55,MA-13-032,MA-13-031,different,"[codes] distribution built over repeated trials / mean alone from the finished distribution; 2023-6521-Q30A prints both demands, and its -d2 row holds only the mean"
-2023-6521-Q37-i,2023-6531-Q36-ii,1.00,MA-13-013,MA-13-035,,
-2023-6521-Q37-i,2024-6521-Q38A-iii,1.00,MA-13-013,MA-13-004,,
-2023-6521-Q37-i,2024-6521-Q38B-iii,1.00,MA-13-013,MA-13-005,,
-2023-6521-Q37-i,2024-6531-Q36B-iii,1.00,MA-13-013,MA-13-035,,
-2023-6521-Q37-ii,2023-6531-Q36-ii,0.50,MA-13-013,MA-13-035,,
-2023-6521-Q37-ii,2024-6521-Q38A-iii,0.50,MA-13-013,MA-13-004,,
-2023-6521-Q37-ii,2024-6521-Q38B-iii,0.50,MA-13-013,MA-13-005,,
-2023-6521-Q37-ii,2024-6531-Q36B-iii,0.50,MA-13-013,MA-13-035,,
-2023-6521-Q37-ii,2026C-6571-Q25B,0.67,MA-13-013,MA-13-012,,
-2023-6521-Q37A-iii,2023-6531-Q36-ii,1.00,MA-13-005,MA-13-035,,
-2023-6521-Q37A-iii,2024-6521-Q38-ii,1.00,MA-13-005,MA-13-013,,
+2023-6521-Q37-i,2023-6531-Q36-ii,1.00,MA-13-013,MA-13-035,different,"[codes] conditional probability read from the case / probabilities of the stated values of X added, or one minus the excluded; only 'Find P(...)' is shared"
+2023-6521-Q37-i,2024-6521-Q38A-iii,1.00,MA-13-013,MA-13-004,different,"[codes] two products added over the causes (2024-6521-Q38A-iii) / one rate of the case read, or one minus it, one line (2023-6521-Q37-i, -ii)"
+2023-6521-Q37-i,2024-6521-Q38B-iii,1.00,MA-13-013,MA-13-005,different,[codes] P(cause given event) by Bayes' ratio / P(event given cause) read from the case: the two directions of the same case (2023-6521-Q37A-iii against -i)
+2023-6521-Q37-i,2024-6531-Q36B-iii,1.00,MA-13-013,MA-13-035,different,"[codes] conditional probability read from the case / probabilities of the stated values of X added, or one minus the excluded; only 'Find P(...)' is shared"
+2023-6521-Q37-ii,2023-6531-Q36-ii,0.50,MA-13-013,MA-13-035,different,"[codes] conditional probability read from the case / probabilities of the stated values of X added, or one minus the excluded; only 'Find P(...)' is shared"
+2023-6521-Q37-ii,2024-6521-Q38A-iii,0.50,MA-13-013,MA-13-004,different,"[codes] two products added over the causes (2024-6521-Q38A-iii) / one rate of the case read, or one minus it, one line (2023-6521-Q37-i, -ii)"
+2023-6521-Q37-ii,2024-6521-Q38B-iii,0.50,MA-13-013,MA-13-005,different,[codes] P(cause given event) by Bayes' ratio / P(event given cause) read from the case: the two directions of the same case (2023-6521-Q37A-iii against -i)
+2023-6521-Q37-ii,2024-6531-Q36B-iii,0.50,MA-13-013,MA-13-035,different,"[codes] conditional probability read from the case / probabilities of the stated values of X added, or one minus the excluded; only 'Find P(...)' is shared"
+2023-6521-Q37-ii,2026C-6571-Q25B,0.67,MA-13-013,MA-13-012,different,"[codes] P(neither) by the union, over P(not B) (1 + 1/2 + 1/2) / one minus a conditional probability already in the case (1)"
+2023-6521-Q37A-iii,2023-6531-Q36-ii,1.00,MA-13-005,MA-13-035,different,[codes] Bayes' ratio / entries of a distribution table added or taken from one
+2023-6521-Q37A-iii,2024-6521-Q38-ii,1.00,MA-13-005,MA-13-013,different,[codes] P(cause given event) by Bayes' ratio / P(event given cause) read from the case: the two directions of the same case (2023-6521-Q37A-iii against -i)
 2023-6521-Q37A-iii,2024-6521-Q38A-iii,1.00,MA-13-005,MA-13-004,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
-2023-6521-Q37A-iii,2024-6531-Q36B-iii,1.00,MA-13-005,MA-13-035,,
-2023-6522-Q08,2023-6523-Q03,0.56,MA-13-023,MA-13-048,,
-2023-6522-Q08,2023-6533-Q05,0.70,MA-13-023,MA-13-028,,
-2023-6522-Q08,2023-6551-Q17,0.50,MA-13-023,MA-13-048,,
-2023-6522-Q08,2023-6552-Q18,0.78,MA-13-023,MA-13-028,,
-2023-6522-Q08,2024-6531-Q11,0.67,MA-13-023,MA-13-022,,
-2023-6522-Q08,2025-6511-Q07,0.80,MA-13-023,MA-13-028,,
-2023-6522-Q08,2025-6513-Q07,0.60,MA-13-023,MA-13-021,,
-2023-6522-Q08,2025-6521-Q07,0.78,MA-13-023,MA-13-021,,
-2023-6522-Q08,2025-6573-Q17,0.88,MA-13-023,MA-13-022,,
-2023-6522-Q08,2026-6521-Q18,0.56,MA-13-023,MA-13-021,,
-2023-6522-Q08,2026-6531-Q18,0.89,MA-13-023,MA-13-027,,
-2023-6522-Q08,2026C-6571-Q18,0.78,MA-13-023,MA-13-027,,
-2023-6523-Q03,2023-6532-Q10,0.56,MA-13-048,MA-13-021,,
-2023-6523-Q03,2023-6542-Q16,0.83,MA-13-048,MA-13-022,,
-2023-6523-Q03,2025-6511-Q07,0.45,MA-13-048,MA-13-028,,
-2023-6523-Q03,2026-6521-Q18,0.50,MA-13-048,MA-13-021,,
-2023-6523-Q03,2026-6531-Q18,0.50,MA-13-048,MA-13-027,,
-2023-6523-Q03,2026C-6572-Q18,0.67,MA-13-048,MA-13-022,,
-2023-6523-Q03,2026C-65B7-Q18,0.50,MA-13-048,MA-13-022,,
-2023-6531-Q14,2025-6551-Q02,0.75,MA-13-048,MA-13-024,,
-2023-6531-Q14,2025-6571-Q17,0.75,MA-13-048,MA-13-021,,
-2023-6531-Q14,2025-6572-Q17,0.50,MA-13-048,MA-13-022,,
-2023-6531-Q14,2026-6551-Q18,0.50,MA-13-048,MA-13-022,,
-2023-6531-Q14,2026C-6573-Q18,0.50,MA-13-048,MA-13-022,,
-2023-6531-Q14,2026C-65B7-Q18,0.75,MA-13-048,MA-13-022,,
-2023-6531-Q36-ii,2024-6521-Q38-ii,1.00,MA-13-035,MA-13-013,,
-2023-6531-Q36-ii,2024-6521-Q38A-iii,1.00,MA-13-035,MA-13-004,,
-2023-6531-Q36-ii,2024-6521-Q38B-iii,1.00,MA-13-035,MA-13-005,,
-2023-6531-Q36B-iii,2024-6531-Q36-ii,0.50,MA-13-032,MA-13-033,,
-2023-6531-Q36B-iii,2024C-65S1-Q37-i,0.50,MA-13-032,MA-13-033,,
-2023-6532-Q10,2023-6542-Q16,0.62,MA-13-021,MA-13-022,,
-2023-6532-Q10,2023-6551-Q17,0.67,MA-13-021,MA-13-048,,
-2023-6532-Q10,2026C-6572-Q18,0.50,MA-13-021,MA-13-022,,
-2023-6533-Q05,2024-6531-Q11,0.45,MA-13-028,MA-13-022,,
-2023-6533-Q05,2024-6551-Q18,0.67,MA-13-028,MA-13-023,,
-2023-6533-Q05,2025-6521-Q07,0.70,MA-13-028,MA-13-021,,
-2023-6533-Q05,2025-6573-Q17,0.60,MA-13-028,MA-13-022,,
-2023-6533-Q05,2026-6531-Q18,0.80,MA-13-028,MA-13-027,,
-2023-6533-Q05,2026-65B-Q16,0.67,MA-13-028,MA-13-023,,
-2023-6533-Q05,2026C-6571-Q18,0.89,MA-13-028,MA-13-027,,
-2023-6542-Q16,2023-6551-Q17,0.71,MA-13-022,MA-13-048,,
-2023-6542-Q16,2026-6521-Q18,0.57,MA-13-022,MA-13-021,,
-2023-6551-Q17,2026-6531-Q18,0.45,MA-13-048,MA-13-027,,
-2023-6551-Q17,2026C-6572-Q18,0.57,MA-13-048,MA-13-022,,
-2023-6552-Q18,2024-6531-Q11,0.67,MA-13-028,MA-13-022,,
-2023-6552-Q18,2024-6551-Q18,0.75,MA-13-028,MA-13-023,,
-2023-6552-Q18,2025-6513-Q07,0.60,MA-13-028,MA-13-021,,
-2023-6552-Q18,2025-6521-Q07,0.78,MA-13-028,MA-13-021,,
-2023-6552-Q18,2025-6573-Q17,0.88,MA-13-028,MA-13-022,,
-2023-6552-Q18,2026-6521-Q18,0.56,MA-13-028,MA-13-021,,
-2023-6552-Q18,2026-6531-Q18,0.89,MA-13-028,MA-13-027,,
-2023-6552-Q18,2026-65B-Q16,0.75,MA-13-028,MA-13-023,,
-2023-6552-Q18,2026C-6571-Q18,0.78,MA-13-028,MA-13-027,,
-2023-6552-Q18,SQP2627-041-Q18,0.50,MA-13-028,MA-13-010,,
-2023C-65BC-Q20,2024C-65S1-Q20,0.57,MA-13-030,MA-13-041,,
+2023-6521-Q37A-iii,2024-6531-Q36B-iii,1.00,MA-13-005,MA-13-035,different,[codes] Bayes' ratio / entries of a distribution table added or taken from one
+2023-6522-Q08,2023-6523-Q03,0.56,MA-13-023,MA-13-048,different,"[codes] P(A) = 2P(B) from the two ratios, then the sum 2/3 / one ratio of given probabilities"
+2023-6522-Q08,2023-6533-Q05,0.70,MA-13-023,MA-13-028,different,"[codes] no independence, common P(both) cancelled to relate P(A) and P(B) / independence and complements"
+2023-6522-Q08,2023-6551-Q17,0.50,MA-13-023,MA-13-048,different,"[codes] P(A) = 2P(B) from the two ratios, then the sum 2/3 / one ratio of given probabilities"
+2023-6522-Q08,2023-6552-Q18,0.78,MA-13-023,MA-13-028,different,"[codes] no independence, common P(both) cancelled to relate P(A) and P(B) / independence and complements"
+2023-6522-Q08,2024-6531-Q11,0.67,MA-13-023,MA-13-022,different,[codes] two formulas used for a number from given probabilities / ratio of the two conditional probabilities turned into a relation of P(A) and P(B)
+2023-6522-Q08,2025-6511-Q07,0.80,MA-13-023,MA-13-028,different,"[codes] no independence, common P(both) cancelled to relate P(A) and P(B) / independence and complements"
+2023-6522-Q08,2025-6513-Q07,0.60,MA-13-023,MA-13-021,different,"[codes] value or formula of P(A'/B') / a relation, P(A) = P(B) or P(A) = 2P(B), drawn from two conditional probabilities set against each other"
+2023-6522-Q08,2025-6521-Q07,0.78,MA-13-023,MA-13-021,different,"[codes] value or formula of P(A'/B') / a relation, P(A) = P(B) or P(A) = 2P(B), drawn from two conditional probabilities set against each other"
+2023-6522-Q08,2025-6573-Q17,0.88,MA-13-023,MA-13-022,different,[codes] two formulas used for a number from given probabilities / ratio of the two conditional probabilities turned into a relation of P(A) and P(B)
+2023-6522-Q08,2026-6521-Q18,0.56,MA-13-023,MA-13-021,different,"[codes] value or formula of P(A'/B') / a relation, P(A) = P(B) or P(A) = 2P(B), drawn from two conditional probabilities set against each other"
+2023-6522-Q08,2026-6531-Q18,0.89,MA-13-023,MA-13-027,different,[codes] relation from two conditional probabilities compared / unknown from the union with the product rule
+2023-6522-Q08,2026C-6571-Q18,0.78,MA-13-023,MA-13-027,different,[codes] relation from two conditional probabilities compared / unknown from the union with the product rule
+2023-6523-Q03,2023-6532-Q10,0.56,MA-13-048,MA-13-021,different,"[codes] Two methods: 021 needs the complement of the union over P(B'); 048 uses the definition with at most one difference first. Moved: 2025-6571-Q17 from 021 to 048, (5/7 - 4/7)/(5/7) = 1/5, key (D), no union used, the difference step of 2023-6523-Q03 on 048; second reader agreed"
+2023-6523-Q03,2023-6542-Q16,0.83,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6523-Q03,2025-6511-Q07,0.45,MA-13-048,MA-13-028,different,"[codes] independence makes the condition drop out / no independence, difference 3/5 - 1/5 and then the ratio"
+2023-6523-Q03,2026-6521-Q18,0.50,MA-13-048,MA-13-021,different,"[codes] Two methods: 021 needs the complement of the union over P(B'); 048 uses the definition with at most one difference first. Moved: 2025-6571-Q17 from 021 to 048, (5/7 - 4/7)/(5/7) = 1/5, key (D), no union used, the difference step of 2023-6523-Q03 on 048; second reader agreed"
+2023-6523-Q03,2026-6531-Q18,0.50,MA-13-048,MA-13-027,different,"[codes] independence and the union solved for P(F) first / events not independent, P(both) over P(A)"
+2023-6523-Q03,2026C-6572-Q18,0.67,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6523-Q03,2026C-65B7-Q18,0.50,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6531-Q14,2025-6551-Q02,0.75,MA-13-048,MA-13-024,different,[codes] sum of two complements from union and intersection / ratio for a conditional probability
+2023-6531-Q14,2025-6571-Q17,0.75,MA-13-048,MA-13-048,same,now one code
+2023-6531-Q14,2025-6572-Q17,0.50,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6531-Q14,2026-6551-Q18,0.50,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6531-Q14,2026C-6573-Q18,0.50,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6531-Q14,2026C-65B7-Q18,0.75,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6531-Q36-ii,2024-6521-Q38-ii,1.00,MA-13-035,MA-13-013,different,"[codes] conditional probability read from the case / probabilities of the stated values of X added, or one minus the excluded; only 'Find P(...)' is shared"
+2023-6531-Q36-ii,2024-6521-Q38A-iii,1.00,MA-13-035,MA-13-004,different,"[codes] total probability over the causes / entries of a random variable's table added, no conditional probability"
+2023-6531-Q36-ii,2024-6521-Q38B-iii,1.00,MA-13-035,MA-13-005,different,[codes] Bayes' ratio / entries of a distribution table added or taken from one
+2023-6531-Q36B-iii,2024-6531-Q36-ii,0.50,MA-13-032,MA-13-033,different,"[codes] values times probabilities added / probabilities alone added and set to one, solved for k or p"
+2023-6531-Q36B-iii,2024C-65S1-Q37-i,0.50,MA-13-032,MA-13-033,different,"[codes] values times probabilities added / probabilities alone added and set to one, solved for k or p"
+2023-6532-Q10,2023-6542-Q16,0.62,MA-13-021,MA-13-022,different,"[codes] both events complemented, one minus the union over P(B') / P(A or B), P(A) or a plain conditional probability from the definition with the addition rule; 2025-6571-Q17, with no union in it, leaves 021 (CHANGES n 10)"
+2023-6532-Q10,2023-6551-Q17,0.67,MA-13-021,MA-13-048,different,"[codes] Two methods: 021 needs the complement of the union over P(B'); 048 uses the definition with at most one difference first. Moved: 2025-6571-Q17 from 021 to 048, (5/7 - 4/7)/(5/7) = 1/5, key (D), no union used, the difference step of 2023-6523-Q03 on 048; second reader agreed"
+2023-6532-Q10,2026C-6572-Q18,0.50,MA-13-021,MA-13-022,different,"[codes] both events complemented, one minus the union over P(B') / P(A or B), P(A) or a plain conditional probability from the definition with the addition rule; 2025-6571-Q17, with no union in it, leaves 021 (CHANGES n 10)"
+2023-6533-Q05,2024-6531-Q11,0.45,MA-13-028,MA-13-022,different,"[codes] addition rule with a given conditional probability / independence, conditional equals unconditional, no union"
+2023-6533-Q05,2024-6551-Q18,0.67,MA-13-028,MA-13-023,different,"[codes] no independence, common P(both) cancelled to relate P(A) and P(B) / independence and complements"
+2023-6533-Q05,2025-6521-Q07,0.70,MA-13-028,MA-13-021,different,"[codes] events not independent, P(A'/B') = (1 - union)/P(B') / independent, so P(E/F') = P(E) with nothing to divide"
+2023-6533-Q05,2025-6573-Q17,0.60,MA-13-028,MA-13-022,different,"[codes] addition rule with a given conditional probability / independence, conditional equals unconditional, no union"
+2023-6533-Q05,2026-6531-Q18,0.80,MA-13-028,MA-13-027,different,"[codes] union given, addition rule with the product rule solved / property used directly: P(E/F') = P(E), P(X n Y') = P(X)P(Y')"
+2023-6533-Q05,2026-65B-Q16,0.67,MA-13-028,MA-13-023,different,"[codes] no independence, common P(both) cancelled to relate P(A) and P(B) / independence and complements"
+2023-6533-Q05,2026C-6571-Q18,0.89,MA-13-028,MA-13-027,different,"[codes] union given, addition rule with the product rule solved / property used directly: P(E/F') = P(E), P(X n Y') = P(X)P(Y')"
+2023-6542-Q16,2023-6551-Q17,0.71,MA-13-022,MA-13-048,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6542-Q16,2026-6521-Q18,0.57,MA-13-022,MA-13-021,different,"[codes] both events complemented, one minus the union over P(B') / P(A or B), P(A) or a plain conditional probability from the definition with the addition rule; 2025-6571-Q17, with no union in it, leaves 021 (CHANGES n 10)"
+2023-6551-Q17,2026-6531-Q18,0.45,MA-13-048,MA-13-027,different,"[codes] independence and the union solved for P(F) first / events not independent, P(both) over P(A)"
+2023-6551-Q17,2026C-6572-Q18,0.57,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2023-6552-Q18,2024-6531-Q11,0.67,MA-13-028,MA-13-022,different,"[codes] addition rule with a given conditional probability / independence, conditional equals unconditional, no union"
+2023-6552-Q18,2024-6551-Q18,0.75,MA-13-028,MA-13-023,different,"[codes] no independence, common P(both) cancelled to relate P(A) and P(B) / independence and complements"
+2023-6552-Q18,2025-6513-Q07,0.60,MA-13-028,MA-13-021,different,"[codes] events not independent, P(A'/B') = (1 - union)/P(B') / independent, so P(E/F') = P(E) with nothing to divide"
+2023-6552-Q18,2025-6521-Q07,0.78,MA-13-028,MA-13-021,different,"[codes] events not independent, P(A'/B') = (1 - union)/P(B') / independent, so P(E/F') = P(E) with nothing to divide"
+2023-6552-Q18,2025-6573-Q17,0.88,MA-13-028,MA-13-022,different,"[codes] addition rule with a given conditional probability / independence, conditional equals unconditional, no union"
+2023-6552-Q18,2026-6521-Q18,0.56,MA-13-028,MA-13-021,different,"[codes] events not independent, P(A'/B') = (1 - union)/P(B') / independent, so P(E/F') = P(E) with nothing to divide"
+2023-6552-Q18,2026-6531-Q18,0.89,MA-13-028,MA-13-027,different,"[codes] union given, addition rule with the product rule solved / property used directly: P(E/F') = P(E), P(X n Y') = P(X)P(Y')"
+2023-6552-Q18,2026-65B-Q16,0.75,MA-13-028,MA-13-023,different,"[codes] no independence, common P(both) cancelled to relate P(A) and P(B) / independence and complements"
+2023-6552-Q18,2026C-6571-Q18,0.78,MA-13-028,MA-13-027,different,"[codes] union given, addition rule with the product rule solved / property used directly: P(E/F') = P(E), P(X n Y') = P(X)P(Y')"
+2023-6552-Q18,SQP2627-041-Q18,0.50,MA-13-028,MA-13-010,different,"[codes] equation of two products in the unknown k / independence property used straight, P(B'/A) = 1 - P(B), no equation"
+2023C-65BC-Q20,2024C-65S1-Q20,0.57,MA-13-030,MA-13-041,different,"[codes] claims on the product rule for independent events / P(R|S) = 1 read as S inside R, a set relation with no independence"
 2023C-65BC-Q31A-i,T2-2022-6511-Q04,0.50,MA-13-020,MA-13-011,different,"[codes] P(A and B) from one conditional probability, then divided to give the other / P(A and B) from the complements' union, then compared with the product (independent) or with zero (mutually exclusive)"
 2023C-65BC-Q31A-ii,T2-2022-6511-Q04,0.54,MA-13-020,MA-13-011,different,"[codes] P(A and B) from one conditional probability, then divided to give the other / P(A and B) from the complements' union, then compared with the product (independent) or with zero (mutually exclusive)"
 2023C-65BC-Q38-i,2025-6551-Q38-ii,0.45,MA-13-004,MA-13-005,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
@@ -131,82 +131,82 @@ row_a,row_b,overlap,code_a,code_b,ruling,reason
 2023C-65C1-Q28A,T2-2022C-6561-Q04,0.47,MA-13-005,MA-13-004,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
 2023C-65C1-Q28A,T2-2022C-65B6-Q04,0.54,MA-13-005,MA-13-031,different,[codes] Bayes' ratio for one cause / distribution of a count in repeated independent draws
 2023C-65C1-Q36-i,T2-2022C-65B6-Q14-a,0.50,MA-13-014,MA-13-004,different,"[codes] sum over the groups of share times rate (T2-2022C-65B6-Q14-a: 60% and 40% with 5% and 10%) / the share of one group read off, one line, no rate used (2026-6531-Q37-i = 3/5)"
-2023C-65C1-Q36A-iii,2024-6551-Q31,0.45,MA-13-006,MA-13-044,,
-2023C-65C1-Q36A-iii,2025-6542-Q29B-ii,0.50,MA-13-006,MA-13-035,,
-2023C-65C1-Q36A-iii,2025C-65S1-Q31B,0.54,MA-13-006,MA-13-034,,
+2023C-65C1-Q36A-iii,2024-6551-Q31,0.45,MA-13-006,MA-13-044,different,"[codes] table built from counted cases, then the mean / table with two unknowns, total one and mean 3 solved together (1/2 + 1/2 + 1)"
+2023C-65C1-Q36A-iii,2025-6542-Q29B-ii,0.50,MA-13-006,MA-13-035,different,"[codes] table built from the experiment and its mean / one probability from a table already given, 1 - P(X = 1)"
+2023C-65C1-Q36A-iii,2025C-65S1-Q31B,0.54,MA-13-006,MA-13-034,different,"[codes] table built from the students' ages, then the mean / table and mean given, an unknown value of X solved from E(X) = 2.94 (1 + 1)"
 2024-6511-Q31,T2-2022-6511-Q04,0.50,MA-13-043,MA-13-011,different,"[codes] events not independent, definition of conditional probability used both ways / independence given, addition rule with the product rule solved for the unknown"
 2024-6511-Q31,T2-2022-6551-Q06A,0.62,MA-13-043,MA-13-020,different,"[codes] independence tested, product compared with the intersection / independence given and used, addition rule solved for P(F), then one minus the intersection"
-2024-6521-Q38-ii,2024-6531-Q36B-iii,1.00,MA-13-013,MA-13-035,,
-2024-6521-Q38A-iii,2024-6531-Q36B-iii,1.00,MA-13-004,MA-13-035,,
-2024-6521-Q38B-iii,2024-6531-Q36B-iii,1.00,MA-13-005,MA-13-035,,
-2024-6531-Q11,2024-6551-Q18,0.62,MA-13-022,MA-13-023,,
-2024-6531-Q11,2025-6511-Q07,0.55,MA-13-022,MA-13-028,,
-2024-6531-Q11,2025-6513-Q07,0.88,MA-13-022,MA-13-021,,
-2024-6531-Q11,2025-6521-Q07,0.67,MA-13-022,MA-13-021,,
-2024-6531-Q11,2026-6521-Q18,0.62,MA-13-022,MA-13-021,,
-2024-6531-Q11,2026-6531-Q18,0.60,MA-13-022,MA-13-027,,
-2024-6531-Q11,2026-65B-Q16,0.62,MA-13-022,MA-13-023,,
-2024-6531-Q11,2026C-6571-Q18,0.50,MA-13-022,MA-13-027,,
+2024-6521-Q38-ii,2024-6531-Q36B-iii,1.00,MA-13-013,MA-13-035,different,"[codes] conditional probability read from the case / probabilities of the stated values of X added, or one minus the excluded; only 'Find P(...)' is shared"
+2024-6521-Q38A-iii,2024-6531-Q36B-iii,1.00,MA-13-004,MA-13-035,different,"[codes] total probability over the causes / entries of a random variable's table added, no conditional probability"
+2024-6521-Q38B-iii,2024-6531-Q36B-iii,1.00,MA-13-005,MA-13-035,different,[codes] Bayes' ratio / entries of a distribution table added or taken from one
+2024-6531-Q11,2024-6551-Q18,0.62,MA-13-022,MA-13-023,different,[codes] two formulas used for a number from given probabilities / ratio of the two conditional probabilities turned into a relation of P(A) and P(B)
+2024-6531-Q11,2025-6511-Q07,0.55,MA-13-022,MA-13-028,different,"[codes] addition rule with a given conditional probability / independence, conditional equals unconditional, no union"
+2024-6531-Q11,2025-6513-Q07,0.88,MA-13-022,MA-13-021,different,"[codes] both events complemented, one minus the union over P(B') / P(A or B), P(A) or a plain conditional probability from the definition with the addition rule; 2025-6571-Q17, with no union in it, leaves 021 (CHANGES n 10)"
+2024-6531-Q11,2025-6521-Q07,0.67,MA-13-022,MA-13-021,different,"[codes] both events complemented, one minus the union over P(B') / P(A or B), P(A) or a plain conditional probability from the definition with the addition rule; 2025-6571-Q17, with no union in it, leaves 021 (CHANGES n 10)"
+2024-6531-Q11,2026-6521-Q18,0.62,MA-13-022,MA-13-021,different,"[codes] both events complemented, one minus the union over P(B') / P(A or B), P(A) or a plain conditional probability from the definition with the addition rule; 2025-6571-Q17, with no union in it, leaves 021 (CHANGES n 10)"
+2024-6531-Q11,2026-6531-Q18,0.60,MA-13-022,MA-13-027,different,"[codes] P(both) from a conditional probability / P(both) = P(E)P(F) from independence, one equation in the unknown"
+2024-6531-Q11,2026-65B-Q16,0.62,MA-13-022,MA-13-023,different,[codes] two formulas used for a number from given probabilities / ratio of the two conditional probabilities turned into a relation of P(A) and P(B)
+2024-6531-Q11,2026C-6571-Q18,0.50,MA-13-022,MA-13-027,different,"[codes] P(both) from a conditional probability / P(both) = P(E)P(F) from independence, one equation in the unknown"
 2024-6541-Q38-i,2025-6521-Q37A-i,0.45,MA-13-018,MA-13-004,different,"[codes] one bag or transfer is the unknown cause, weighted conditional probabilities added / one ball from each box, independent draws, P(both white) + P(both red) (T2-2022-6551-Q06B)"
 2024-6541-Q38-i,2025-6521-Q37B-i,0.45,MA-13-018,MA-13-004,different,"[codes] one bag or transfer is the unknown cause, weighted conditional probabilities added / one ball from each box, independent draws, P(both white) + P(both red) (T2-2022-6551-Q06B)"
-2024-6541-Q38-i,2026-6521-Q36-i,0.50,MA-13-018,MA-13-014,,
-2024-6551-Q18,2025-6511-Q07,0.60,MA-13-023,MA-13-028,,
-2024-6551-Q18,2025-6513-Q07,0.56,MA-13-023,MA-13-021,,
-2024-6551-Q18,2025-6521-Q07,0.75,MA-13-023,MA-13-021,,
-2024-6551-Q18,2025-6573-Q17,0.86,MA-13-023,MA-13-022,,
-2024-6551-Q18,2026-6521-Q18,0.50,MA-13-023,MA-13-021,,
-2024-6551-Q18,2026-6531-Q18,0.67,MA-13-023,MA-13-027,,
-2024-6551-Q18,2026C-6571-Q18,0.75,MA-13-023,MA-13-027,,
+2024-6541-Q38-i,2026-6521-Q36-i,0.50,MA-13-018,MA-13-014,different,"[codes] one group's share, 20/50, one line / 1 - (4/5)(2/3)(3/4), product of independent events"
+2024-6551-Q18,2025-6511-Q07,0.60,MA-13-023,MA-13-028,different,"[codes] no independence, common P(both) cancelled to relate P(A) and P(B) / independence and complements"
+2024-6551-Q18,2025-6513-Q07,0.56,MA-13-023,MA-13-021,different,"[codes] value or formula of P(A'/B') / a relation, P(A) = P(B) or P(A) = 2P(B), drawn from two conditional probabilities set against each other"
+2024-6551-Q18,2025-6521-Q07,0.75,MA-13-023,MA-13-021,different,"[codes] value or formula of P(A'/B') / a relation, P(A) = P(B) or P(A) = 2P(B), drawn from two conditional probabilities set against each other"
+2024-6551-Q18,2025-6573-Q17,0.86,MA-13-023,MA-13-022,different,[codes] two formulas used for a number from given probabilities / ratio of the two conditional probabilities turned into a relation of P(A) and P(B)
+2024-6551-Q18,2026-6521-Q18,0.50,MA-13-023,MA-13-021,different,"[codes] value or formula of P(A'/B') / a relation, P(A) = P(B) or P(A) = 2P(B), drawn from two conditional probabilities set against each other"
+2024-6551-Q18,2026-6531-Q18,0.67,MA-13-023,MA-13-027,different,[codes] relation from two conditional probabilities compared / unknown from the union with the product rule
+2024-6551-Q18,2026C-6571-Q18,0.75,MA-13-023,MA-13-027,different,[codes] relation from two conditional probabilities compared / unknown from the union with the product rule
 2024-6552-Q31,2025C-65BS-Q31A-i,0.52,MA-13-004,MA-13-002,different,"[codes] one named draw sequence from one box, product of successive draws / unknown bag, P(colour) under each cause weighted and added (2025C-65BS-Q31A-ii against T2-2022-6542-Q06)"
 2024-6552-Q31,2025C-65BS-Q31A-ii,0.54,MA-13-004,MA-13-002,different,"[codes] one named draw sequence from one box, product of successive draws / unknown bag, P(colour) under each cause weighted and added (2025C-65BS-Q31A-ii against T2-2022-6542-Q06)"
 2024-6552-Q31,T2-2022-6541-Q01,0.58,MA-13-004,MA-13-052,different,"[codes] cause unknown, add over all causes / first draw given, divide P(both) by P(first draw)"
 2024-6552-Q31,T2-2022-6551-Q06B,0.61,MA-13-004,MA-13-018,different,"[codes] one bag or transfer is the unknown cause, weighted conditional probabilities added / one ball from each box, independent draws, P(both white) + P(both red) (T2-2022-6551-Q06B)"
 2024-6552-Q31,T2-2022-6553-Q13,0.47,MA-13-004,MA-13-005,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
 2024-6552-Q31,T2-2022C-65B6-Q04,0.50,MA-13-004,MA-13-031,different,"[codes] partition of causes, one probability / one bag with replacement, distribution of a count from products over the trials"
-2024-6553-Q31,T2-2022C-65B6-Q04,0.59,MA-13-006,MA-13-031,different,"[codes] mean marked too, or the draws not independent trials / independent repeated trials, distribution alone: 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay in 006; the paired 031 rows have replacement and no mean in their demand"
-2024C-65S1-Q20,2025-6541-Q19,0.47,MA-13-041,MA-13-030,,
-2024C-65S1-Q20,2026-65B-Q20,0.58,MA-13-041,MA-13-030,,
-2025-6511-Q07,2025-6513-Q07,0.50,MA-13-028,MA-13-021,,
-2025-6511-Q07,2025-6521-Q07,0.80,MA-13-028,MA-13-021,,
-2025-6511-Q07,2025-6573-Q17,0.70,MA-13-028,MA-13-022,,
-2025-6511-Q07,2026-6521-Q18,0.45,MA-13-028,MA-13-021,,
-2025-6511-Q07,2026-6531-Q18,0.90,MA-13-028,MA-13-027,,
-2025-6511-Q07,2026-65B-Q16,0.60,MA-13-028,MA-13-023,,
-2025-6511-Q07,2026C-6571-Q18,0.80,MA-13-028,MA-13-027,,
-2025-6513-Q07,2025-6573-Q17,0.67,MA-13-021,MA-13-022,,
-2025-6513-Q07,2026-6531-Q18,0.55,MA-13-021,MA-13-027,,
-2025-6513-Q07,2026-65B-Q16,0.56,MA-13-021,MA-13-023,,
-2025-6513-Q07,2026C-6571-Q18,0.45,MA-13-021,MA-13-027,,
-2025-6521-Q07,2025-6573-Q17,0.88,MA-13-021,MA-13-022,,
-2025-6521-Q07,2026-6531-Q18,0.70,MA-13-021,MA-13-027,,
-2025-6521-Q07,2026-65B-Q16,0.75,MA-13-021,MA-13-023,,
-2025-6521-Q07,2026C-6571-Q18,0.60,MA-13-021,MA-13-027,,
+2024-6553-Q31,T2-2022C-65B6-Q04,0.59,MA-13-006,MA-13-031,different,"[codes] Two methods: 006 lists the values and finds each probability from counted outcomes or draws, with the mean where asked; 031 is a count in repeated independent trials, products over the trials with the number of arrangements, distribution alone. 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay on 006; the paired 031 rows have replacement and no mean in their demand. No row moves; second reader refused n 1 of the chapter's changes: the six rows of 006 without a mean count pairs or draw without replacement, so they are not 031's either"
+2024C-65S1-Q20,2025-6541-Q19,0.47,MA-13-041,MA-13-030,different,"[codes] claims on the product rule for independent events / P(R|S) = 1 read as S inside R, a set relation with no independence"
+2024C-65S1-Q20,2026-65B-Q20,0.58,MA-13-041,MA-13-030,different,"[codes] claims on the product rule for independent events / P(R|S) = 1 read as S inside R, a set relation with no independence"
+2025-6511-Q07,2025-6513-Q07,0.50,MA-13-028,MA-13-021,different,"[codes] events not independent, P(A'/B') = (1 - union)/P(B') / independent, so P(E/F') = P(E) with nothing to divide"
+2025-6511-Q07,2025-6521-Q07,0.80,MA-13-028,MA-13-021,different,"[codes] events not independent, P(A'/B') = (1 - union)/P(B') / independent, so P(E/F') = P(E) with nothing to divide"
+2025-6511-Q07,2025-6573-Q17,0.70,MA-13-028,MA-13-022,different,"[codes] addition rule with a given conditional probability / independence, conditional equals unconditional, no union"
+2025-6511-Q07,2026-6521-Q18,0.45,MA-13-028,MA-13-021,different,"[codes] events not independent, P(A'/B') = (1 - union)/P(B') / independent, so P(E/F') = P(E) with nothing to divide"
+2025-6511-Q07,2026-6531-Q18,0.90,MA-13-028,MA-13-027,different,"[codes] union given, addition rule with the product rule solved / property used directly: P(E/F') = P(E), P(X n Y') = P(X)P(Y')"
+2025-6511-Q07,2026-65B-Q16,0.60,MA-13-028,MA-13-023,different,"[codes] no independence, common P(both) cancelled to relate P(A) and P(B) / independence and complements"
+2025-6511-Q07,2026C-6571-Q18,0.80,MA-13-028,MA-13-027,different,"[codes] union given, addition rule with the product rule solved / property used directly: P(E/F') = P(E), P(X n Y') = P(X)P(Y')"
+2025-6513-Q07,2025-6573-Q17,0.67,MA-13-021,MA-13-022,different,"[codes] both events complemented, one minus the union over P(B') / P(A or B), P(A) or a plain conditional probability from the definition with the addition rule; 2025-6571-Q17, with no union in it, leaves 021 (CHANGES n 10)"
+2025-6513-Q07,2026-6531-Q18,0.55,MA-13-021,MA-13-027,different,"[codes] no independence, complement of the union over P(B') / independence with the addition rule solved for the unknown"
+2025-6513-Q07,2026-65B-Q16,0.56,MA-13-021,MA-13-023,different,"[codes] value or formula of P(A'/B') / a relation, P(A) = P(B) or P(A) = 2P(B), drawn from two conditional probabilities set against each other"
+2025-6513-Q07,2026C-6571-Q18,0.45,MA-13-021,MA-13-027,different,"[codes] no independence, complement of the union over P(B') / independence with the addition rule solved for the unknown"
+2025-6521-Q07,2025-6573-Q17,0.88,MA-13-021,MA-13-022,different,"[codes] both events complemented, one minus the union over P(B') / P(A or B), P(A) or a plain conditional probability from the definition with the addition rule; 2025-6571-Q17, with no union in it, leaves 021 (CHANGES n 10)"
+2025-6521-Q07,2026-6531-Q18,0.70,MA-13-021,MA-13-027,different,"[codes] no independence, complement of the union over P(B') / independence with the addition rule solved for the unknown"
+2025-6521-Q07,2026-65B-Q16,0.75,MA-13-021,MA-13-023,different,"[codes] value or formula of P(A'/B') / a relation, P(A) = P(B) or P(A) = 2P(B), drawn from two conditional probabilities set against each other"
+2025-6521-Q07,2026C-6571-Q18,0.60,MA-13-021,MA-13-027,different,"[codes] no independence, complement of the union over P(B') / independence with the addition rule solved for the unknown"
 2025-6521-Q37A-i,2026-6521-Q36-i,0.50,MA-13-004,MA-13-014,different,"[codes] sum over the groups of share times rate (T2-2022C-65B6-Q14-a: 60% and 40% with 5% and 10%) / the share of one group read off, one line, no rate used (2026-6531-Q37-i = 3/5)"
 2025-6521-Q37B-i,2026-6521-Q36-i,0.50,MA-13-004,MA-13-014,different,"[codes] sum over the groups of share times rate (T2-2022C-65B6-Q14-a: 60% and 40% with 5% and 10%) / the share of one group read off, one line, no rate used (2026-6531-Q37-i = 3/5)"
-2025-6542-Q29B-i,2025-6543-Q29A-i,0.60,MA-13-034,MA-13-033,,
-2025-6542-Q29B-i,2025-6543-Q29A-ii,0.88,MA-13-034,MA-13-035,,
-2025-6542-Q29B-i,2025-6543-Q29A-iii,0.64,MA-13-034,MA-13-032,,
-2025-6542-Q29B-ii,2025-6543-Q29A-i,0.60,MA-13-035,MA-13-033,,
-2025-6542-Q29B-ii,2025-6543-Q29A-iii,0.50,MA-13-035,MA-13-032,,
-2025-6542-Q29B-ii,2025C-65S1-Q31B,0.64,MA-13-035,MA-13-034,,
-2025-6543-Q29A-i,2025C-65S1-Q31B,0.50,MA-13-033,MA-13-034,,
-2025-6543-Q29A-ii,2025C-65S1-Q31B,0.55,MA-13-035,MA-13-034,,
-2025-6551-Q02,2025-6571-Q17,1.00,MA-13-024,MA-13-021,,
-2025-6551-Q02,2025-6572-Q17,0.67,MA-13-024,MA-13-022,,
-2025-6551-Q02,2025C-65BS-Q18,0.50,MA-13-024,MA-13-022,,
-2025-6551-Q02,2026-6551-Q18,0.67,MA-13-024,MA-13-022,,
-2025-6551-Q02,2026C-6573-Q18,0.67,MA-13-024,MA-13-022,,
-2025-6551-Q02,2026C-65B7-Q18,0.50,MA-13-024,MA-13-022,,
+2025-6542-Q29B-i,2025-6543-Q29A-i,0.60,MA-13-034,MA-13-033,different,"[codes] total of the probabilities is one, unknown a probability / mean is 3.2 or 2.94, unknown a value of X"
+2025-6542-Q29B-i,2025-6543-Q29A-ii,0.88,MA-13-034,MA-13-035,different,[codes] unknown value of X from the mean / probability of stated values; 2025C-65S1-Q31B carries both demands and stays with its main one (1 + 1 of 3)
+2025-6542-Q29B-i,2025-6543-Q29A-iii,0.64,MA-13-034,MA-13-032,different,[codes] mean evaluated / mean given as 3.2 and lambda solved from it (1 + 1)
+2025-6542-Q29B-ii,2025-6543-Q29A-i,0.60,MA-13-035,MA-13-033,different,"[codes] total of one solved for p / 1 - P(X = 1) or a sum of known entries, nothing solved"
+2025-6542-Q29B-ii,2025-6543-Q29A-iii,0.50,MA-13-035,MA-13-032,different,[codes] values weighted by probabilities / probabilities of the stated values added or taken from one
+2025-6542-Q29B-ii,2025C-65S1-Q31B,0.64,MA-13-035,MA-13-034,different,[codes] unknown value of X from the mean / probability of stated values; 2025C-65S1-Q31B carries both demands and stays with its main one (1 + 1 of 3)
+2025-6543-Q29A-i,2025C-65S1-Q31B,0.50,MA-13-033,MA-13-034,different,"[codes] total of the probabilities is one, unknown a probability / mean is 3.2 or 2.94, unknown a value of X"
+2025-6543-Q29A-ii,2025C-65S1-Q31B,0.55,MA-13-035,MA-13-034,different,[codes] unknown value of X from the mean / probability of stated values; 2025C-65S1-Q31B carries both demands and stays with its main one (1 + 1 of 3)
+2025-6551-Q02,2025-6571-Q17,1.00,MA-13-024,MA-13-048,different,[codes] sum of two complements from union and intersection / ratio for a conditional probability
+2025-6551-Q02,2025-6572-Q17,0.67,MA-13-024,MA-13-022,different,"[codes] definition of conditional probability needed as well as the addition rule / addition rule alone, with complements"
+2025-6551-Q02,2025C-65BS-Q18,0.50,MA-13-024,MA-13-022,different,"[codes] definition of conditional probability needed as well as the addition rule / addition rule alone, with complements"
+2025-6551-Q02,2026-6551-Q18,0.67,MA-13-024,MA-13-022,different,"[codes] definition of conditional probability needed as well as the addition rule / addition rule alone, with complements"
+2025-6551-Q02,2026C-6573-Q18,0.67,MA-13-024,MA-13-022,different,"[codes] definition of conditional probability needed as well as the addition rule / addition rule alone, with complements"
+2025-6551-Q02,2026C-65B7-Q18,0.50,MA-13-024,MA-13-022,different,"[codes] definition of conditional probability needed as well as the addition rule / addition rule alone, with complements"
 2025-6551-Q38-i,T2-2022-6531-Q14-b,0.55,MA-13-004,MA-13-005,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
-2025-6571-Q17,2025-6572-Q17,0.67,MA-13-021,MA-13-022,,
-2025-6571-Q17,2025C-65BS-Q18,0.50,MA-13-021,MA-13-022,,
-2025-6571-Q17,2026-6551-Q18,0.67,MA-13-021,MA-13-022,,
-2025-6571-Q17,2026C-6573-Q18,0.67,MA-13-021,MA-13-022,,
-2025-6571-Q17,2026C-65B7-Q18,0.50,MA-13-021,MA-13-022,,
-2025-6573-Q17,2026-6521-Q18,0.62,MA-13-022,MA-13-021,,
-2025-6573-Q17,2026-6531-Q18,0.78,MA-13-022,MA-13-027,,
-2025-6573-Q17,2026-65B-Q16,0.86,MA-13-022,MA-13-023,,
-2025-6573-Q17,2026C-6571-Q18,0.67,MA-13-022,MA-13-027,,
+2025-6571-Q17,2025-6572-Q17,0.67,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2025-6571-Q17,2025C-65BS-Q18,0.50,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2025-6571-Q17,2026-6551-Q18,0.67,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2025-6571-Q17,2026C-6573-Q18,0.67,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2025-6571-Q17,2026C-65B7-Q18,0.50,MA-13-048,MA-13-022,different,"[codes] addition rule needed too, to reach the union or to come from it / definition alone, at most one product or difference first (2023-6551-Q17), as S6-REVIEW-2023-3 ruled"
+2025-6573-Q17,2026-6521-Q18,0.62,MA-13-022,MA-13-021,different,"[codes] both events complemented, one minus the union over P(B') / P(A or B), P(A) or a plain conditional probability from the definition with the addition rule; 2025-6571-Q17, with no union in it, leaves 021 (CHANGES n 10)"
+2025-6573-Q17,2026-6531-Q18,0.78,MA-13-022,MA-13-027,different,"[codes] P(both) from a conditional probability / P(both) = P(E)P(F) from independence, one equation in the unknown"
+2025-6573-Q17,2026-65B-Q16,0.86,MA-13-022,MA-13-023,different,[codes] two formulas used for a number from given probabilities / ratio of the two conditional probabilities turned into a relation of P(A) and P(B)
+2025-6573-Q17,2026C-6571-Q18,0.67,MA-13-022,MA-13-027,different,"[codes] P(both) from a conditional probability / P(both) = P(E)P(F) from independence, one equation in the unknown"
 2025-65B-Q37-i,2026-6531-Q37-i,0.47,MA-13-004,MA-13-014,different,"[codes] sum over the groups of share times rate (T2-2022C-65B6-Q14-a: 60% and 40% with 5% and 10%) / the share of one group read off, one line, no rate used (2026-6531-Q37-i = 3/5)"
 2025-65B-Q37-i,2026-6531-Q37A-iii,0.50,MA-13-004,MA-13-005,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
 2025C-65BS-Q31A-i,T2-2022-6511-Q05,0.48,MA-13-002,MA-13-006,different,"[codes] one probability of one stated outcome / every value of X listed and each probability found, table marked (T2-2022-6511-Q05 1/2 + 1 1/2)"
@@ -218,18 +218,18 @@ row_a,row_b,overlap,code_a,code_b,ruling,reason
 2025C-65BS-Q31A-ii,T2-2022-6551-Q06B,0.48,MA-13-002,MA-13-018,different,"[codes] second draw depends on the first, fraction taken from what is left / independent draws from two boxes, products of unchanged probabilities added over the cases"
 2025C-65BS-Q31A-ii,T2-2022-6553-Q13,0.46,MA-13-002,MA-13-005,different,"[codes] product of successive draws without replacement / backwards from the red ball to the box, Bayes' ratio over the total probability"
 2025C-65BS-Q31B,T2-2022C-65B6-Q03,0.46,MA-13-031,MA-13-002,different,"[codes] without replacement, one probability asked / with replacement, whole distribution of a count over repeated independent trials"
-2025C-65S1-Q18,2026C-65B7-Q16,0.58,MA-13-029,MA-13-026,,
+2025C-65S1-Q18,2026C-65B7-Q16,0.58,MA-13-029,MA-13-026,different,"[codes] at least one head, 1 - (1/2)^3 / at least two heads, arrangements for two and three counted and added; the complement product does not give it"
 2026-6511-Q31A,T2-2022-6541-Q01,0.46,MA-13-004,MA-13-052,different,"[codes] cause unknown, add over all causes / first draw given, divide P(both) by P(first draw)"
 2026-6511-Q31A,T2-2022-6551-Q06B,0.47,MA-13-004,MA-13-018,different,"[codes] one bag or transfer is the unknown cause, weighted conditional probabilities added / one ball from each box, independent draws, P(both white) + P(both red) (T2-2022-6551-Q06B)"
 2026-6511-Q31A,T2-2022C-65B6-Q04,0.47,MA-13-004,MA-13-031,different,"[codes] partition of causes, one probability / one bag with replacement, distribution of a count from products over the trials"
-2026-6511-Q37A-ii,2026-6521-Q36-i,0.50,MA-13-037,MA-13-014,,
-2026-6521-Q18,2026-6531-Q18,0.50,MA-13-021,MA-13-027,,
-2026-6521-Q18,2026-65B-Q16,0.50,MA-13-021,MA-13-023,,
-2026-6531-Q18,2026-65B-Q16,0.67,MA-13-027,MA-13-023,,
-2026-6531-Q18,SQP2627-041-Q18,0.47,MA-13-027,MA-13-010,,
+2026-6511-Q37A-ii,2026-6521-Q36-i,0.50,MA-13-014,MA-13-014,same,now one code
+2026-6521-Q18,2026-6531-Q18,0.50,MA-13-021,MA-13-027,different,"[codes] no independence, complement of the union over P(B') / independence with the addition rule solved for the unknown"
+2026-6521-Q18,2026-65B-Q16,0.50,MA-13-021,MA-13-023,different,"[codes] value or formula of P(A'/B') / a relation, P(A) = P(B) or P(A) = 2P(B), drawn from two conditional probabilities set against each other"
+2026-6531-Q18,2026-65B-Q16,0.67,MA-13-027,MA-13-023,different,[codes] relation from two conditional probabilities compared / unknown from the union with the product rule
+2026-6531-Q18,SQP2627-041-Q18,0.47,MA-13-027,MA-13-010,different,"[codes] from exactly one, k(5/6) + (1 - k)/6 = 1/3 / from the union, P(E) + P(F) - P(E)P(F) = 1/2"
 2026-6531-Q37-i,T2-2022C-65B6-Q14-a,0.50,MA-13-014,MA-13-004,different,"[codes] sum over the groups of share times rate (T2-2022C-65B6-Q14-a: 60% and 40% with 5% and 10%) / the share of one group read off, one line, no rate used (2026-6531-Q37-i = 3/5)"
-2026-65B-Q16,2026C-6571-Q18,0.75,MA-13-023,MA-13-027,,
-T2-2022-6511-Q05,T2-2022C-65B6-Q04,0.63,MA-13-006,MA-13-031,different,"[codes] mean marked too, or the draws not independent trials / independent repeated trials, distribution alone: 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay in 006; the paired 031 rows have replacement and no mean in their demand"
+2026-65B-Q16,2026C-6571-Q18,0.75,MA-13-023,MA-13-027,different,[codes] relation from two conditional probabilities compared / unknown from the union with the product rule
+T2-2022-6511-Q05,T2-2022C-65B6-Q04,0.63,MA-13-006,MA-13-031,different,"[codes] Two methods: 006 lists the values and finds each probability from counted outcomes or draws, with the mean where asked; 031 is a count in repeated independent trials, products over the trials with the number of arrangements, distribution alone. 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay on 006; the paired 031 rows have replacement and no mean in their demand. No row moves; second reader refused n 1 of the chapter's changes: the six rows of 006 without a mean count pairs or draw without replacement, so they are not 031's either"
 T2-2022-6531-Q05,T2-2022C-65B6-Q03,0.46,MA-13-031,MA-13-002,different,"[codes] without replacement, one probability asked / with replacement, whole distribution of a count over repeated independent trials"
 T2-2022-6541-Q01,T2-2022-6542-Q06,0.56,MA-13-052,MA-13-004,different,"[codes] cause unknown, add over all causes / first draw given, divide P(both) by P(first draw)"
 T2-2022-6541-Q01,T2-2022-6551-Q06B,0.58,MA-13-052,MA-13-018,different,"[codes] independent draws from two boxes, products added / dependent draws from one bag with the first given, ratio of P(both) to P(first)"

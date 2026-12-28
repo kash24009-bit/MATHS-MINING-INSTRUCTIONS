@@ -1,0 +1,53 @@
+kind,codes,rows
+raised,MA-11-004 MA-11-005,2023C-65BC-Q35A T2-2022-6541-Q10B
+raised,MA-11-005,2025-6541-Q30
+raised,MA-11-006 MA-11-011,2025-6561-Q30A
+raised,MA-11-005,T2-2022-6511-Q14-i T2-2022-6531-Q10
+used-once,MA-11-007,2026-6511-Q35
+used-once,MA-11-008,SQP2627-041-Q23A
+used-once,MA-11-025,2026-6531-Q16
+used-once,MA-11-027,2026C-6571-Q29B
+used-once,MA-11-031,2024-6522-Q32
+used-once,MA-11-032,2024-6541-Q35B
+used-once,MA-11-034,2024-6513-Q32
+used-once,MA-11-036,2023-6531-Q20
+used-once,MA-11-040,2023-6521-Q33B
+used-once,MA-11-042,2023-6513-Q02
+used-once,MA-11-043,T2-2022-6541-Q10A
+used-once,MA-11-045,T2-2022C-6561-Q09
+used-once,MA-11-048,T2-2022-6541-Q11
+used-once,MA-11-049,T2-2022-6541-Q03
+used-once,MA-11-052,T2-2022-6513-Q08
+used-once,MA-11-054,T2-2022-6553-Q10
+used-once,MA-11-055,T2-2022C-6562-Q08
+look-alike,MA-11-001 MA-11-043,
+look-alike,MA-11-003 MA-11-004,
+look-alike,MA-11-003 MA-11-011,
+look-alike,MA-11-003 MA-11-028,
+look-alike,MA-11-004 MA-11-011,
+look-alike,MA-11-004 MA-11-028,
+look-alike,MA-11-006 MA-11-009,
+look-alike,MA-11-006 MA-11-019,
+look-alike,MA-11-006 MA-11-049,
+look-alike,MA-11-006 MA-11-055,
+look-alike,MA-11-009 MA-11-021,
+look-alike,MA-11-009 MA-11-029,
+look-alike,MA-11-009 MA-11-040,
+look-alike,MA-11-011 MA-11-028,
+look-alike,MA-11-014 MA-11-023,
+look-alike,MA-11-019 MA-11-034,
+look-alike,MA-11-021 MA-11-029,
+look-alike,MA-11-021 MA-11-047,
+look-alike,MA-11-025 MA-11-035,
+look-alike,MA-11-027 MA-11-033,
+look-alike,MA-11-029 MA-11-032,
+look-alike,MA-11-029 MA-11-040,
+look-alike,MA-11-032 MA-11-040,
+look-alike,MA-11-045 MA-11-046,
+look-alike,MA-11-046 MA-11-050,
+look-alike,MA-11-049 MA-11-055,
+look-alike,MA-11-050 MA-11-053,
+look-alike,MA-11-050 MA-11-054,
+look-alike,MA-11-050 MA-11-055,
+look-alike,MA-11-051 MA-11-052,
+look-alike,MA-11-053 MA-11-054,

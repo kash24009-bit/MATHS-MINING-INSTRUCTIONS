@@ -1,7 +1,8 @@
 code_a,code_b,row_pairs,ruling,reason
 MA-06-001,MA-06-012,2,different,"001 has one changing variable, so one chain rule step gives the unknown rate (dS/dt = 8 pi r dr/dt); 012 has two, radius and height, and needs the product rule or implicit differentiation with both rates."
-MA-06-002,MA-06-019,13,different,002 solves f'(x) = 0 for x and reads the sign in each sub-interval; 019 has a constant in f and finds its values from the bounds of f'(x) on the whole domain.
+MA-06-002,MA-06-019,9,different,002 solves f'(x) = 0 for x and reads the sign in each sub-interval; 019 has a constant in f and finds its values from the bounds of f'(x) on the whole domain.
 MA-06-002,MA-06-026,2,different,002 gives the intervals where the derivative is positive or negative; 026 stops at the zero of the derivative and tests it by the second derivative for a maximum or minimum.
+MA-06-003,MA-06-019,4,different,"003: no unknown constant, the derivative of a given function has one sign on the whole domain (4/(x + 1)^2 > 0, 5/(x + 1)^2 > 0) and the verdict follows; 019: a constant 'a' stands in the function and its values come from the bounds of the derivative (cos x >= a gives a <= -1; -2a >= 0 gives a <= 0)."
 MA-06-006,MA-06-026,1,different,006 compares the function's values at the critical points and at both ends of a closed interval; 026 has no end points and proves the maximum by the sign of the second derivative.
 MA-06-006,MA-06-039,4,different,"006 compares values at critical points and end points, with no test of each point; 039 has no interval and classifies each critical point by the second derivative (f''(-1) < 0, f''(1) > 0)."
 MA-06-006,MA-06-043,6,different,"006 differentiates, solves for critical points and compares values; 043 carries -1 <= sin 2x <= 1 to the function, with no derivative and no interval."

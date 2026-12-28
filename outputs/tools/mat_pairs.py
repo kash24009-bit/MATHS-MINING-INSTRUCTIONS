@@ -66,7 +66,16 @@ def pairs(chapter=None):
     return out
 
 
+_FILE = {}
+
+
 def on_file(cc):
+    if cc not in _FILE:                            # read once a run: a chapter holds thousands of pairs
+        _FILE[cc] = _on_file(cc)
+    return _FILE[cc]
+
+
+def _on_file(cc):
     p = os.path.join(OUT, f"PAIRS-CH{cc}.csv")
     if not os.path.exists(p):
         return {}

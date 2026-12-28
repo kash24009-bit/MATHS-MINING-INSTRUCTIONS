@@ -13,6 +13,7 @@
 - once: MA-13-010 MCQ · Find an unknown probability when exactly one independent event occurs (MCQ) · SQP2627-041-Q18
 - once: MA-13-012 NUM · Find the conditional probability of the complements of two events · 2026C-6571-Q25B
 - once: MA-13-016 PRF · Prove a relation among the probabilities of two events · 2026-6511-Q31B
+- once: MA-13-017 APP · Find the probability that two events both happen from a conditional probability · 2025-6551-Q31A-i
 - once: MA-13-019 NUM · Find an unknown probability when exactly one independent event occurs · 2025-65B-Q31B
 - once: MA-13-024 MCQ · Use the addition rule with the complements of two events (MCQ) · 2025-6551-Q02
 - once: MA-13-029 MCQ · Find the probability of a number of heads in repeated tosses (MCQ) · 2025C-65S1-Q18
@@ -38,12 +39,11 @@
 
 ## 4 Every code with every question on it (newest first; marks; [n more sets] = shuffles)
 
-### MA-13-001 · APP · Find a conditional probability by counting the outcomes of an experiment · T-13-01 · 10 question(s)
-skeleton: sample space or the outcomes of the experiment listed (1); probabilities of both events together and of the given event, from the counted outcomes (1); conditional probability as the probability of both over that of the given event, evaluated (1); in 2026 65/5/1 Q31(a) each conditional probability as a ratio of counted outcomes (1 or 1/2)
+### MA-13-001 · APP · Find a conditional probability by counting the outcomes of an experiment · T-13-01 · 9 question(s)
+skeleton: events defined and their outcomes, or the sample space, listed (1/2 to 1, where marked on its own); probabilities of both events together and of the given event, from the counted outcomes (1/2 to 1, where marked on its own); conditional probability as the probability of both over that of the given event, evaluated (1 to 1 1/2); in 2026 65/5/1 Q31(a) each conditional probability as a ratio of counted outcomes (1 or 1~
 - 2026-6521-Q31B · 3m · conf H [2 more] · Mother, Father and Son line up at random for a family picture. Let events E : Son on one end and F : Father in the middle. Find P(E/F). · LINES There are 3 people - Mother (M), Father (F), Son (S). Sampl~ [1] / Given E : Son on one end, F : Father in the middle; P(E n F~ [1] / Therefore P(E|F) = P(E n F)/P(F) = 1 [1]
 - 2026-6551-Q31A-i · 3m · conf H [2 more] · (a) A die is rolled. Consider events : A = {1, 2, 5}, B = {3, 5}, C = {2, 3, 4, 5} and hence find : (i) P(A|C) and P(C|A) · LINES (a) (i) P(A|C) = n(A n C)/n(C) = 2/4 or 1/2 [1] / and P(C|A) = n(C n A)/n(A) = 2/3 [0.5]
 - 2026-6551-Q31A-ii · 3m · conf H [2 more] · (a) A die is rolled. Consider events : A = {1, 2, 5}, B = {3, 5}, C = {2, 3, 4, 5} and hence find : (ii) P(A n B|C) and P(A U B|C) · LINES (ii) P(A n B|C) = n(A n B n C)/n(C) = 1/4 [1] / and P(A U B|C) = n[(A U B) n C]/n(C) = 3/4 [0.5]
-- 2025-6542-Q29A · 3m · conf H · (a) Consider the experiment of tossing a coin. If the coin shows head, toss it again; but if it shows a tail, then throw a die. Find the conditional probability of the event A : 'the die shows a number greater than 3' given that B : 'there is at least one tail'. · LINES Let A : The die shows a number greater than 3 and B : There~ [1] / P(B) = P(HT, T1, T2, T3, T4, T5, T6) = 1/4 + 6/12 = 3/4 [1] / P(A|B) = P(B n A)/P(B) = (1/4)/(3/4) = 1/3 [1]
 - 2023-65B-Q38-ii · 2m · conf H · (ii) If it is known that the number on the drawn card is greater than 4, then what is the probability that it is an even number ? · LINES (ii) A: getting even number = {2, 4, 6, 8, 10} [0.5] / B: getting number greater than 4 = {5, 6, 7, 8, 9, 10} [0.5] / A intersection B = {6, 8, 10}; Now P(A|B) = P(A intersectio~ [1]
 - 2023C-65C1-Q36B-iii · 2m · conf H [2 more] · (iii) (b) A student was selected at random and his age was found to be greater than 15 years. Find the probability that his age is a prime number. · LINES (iii) (b) A : getting Prime number = {17, 19}; B : age is g~ [1] / P(A|B) = P(A n B)/P(B) = 2/3 (sic; counting the 10 equally ~ [1]
 - T2-2022-6521-Q04 · 2m · conf H [2 more] · A pair of dice is thrown. It is given that the sum of numbers appearing on both dice is an even number. Find the probability that the number appearing on at least one die is 3. · LINES A: number appearing on at least one die is 3; B: sum of num~ [0.5] / P(A/B) = P(A n B)/P(B) = (5/36)/(18/36) [1] / = 5/18 [0.5]
@@ -184,8 +184,9 @@ skeleton: correct option from the key (1); no working is marked
 skeleton: correct option from the key (1); no working is marked
 - SQP2627-041-Q18 · 1m · conf H · A and B are two independent events such that P(A) = 1/6, P(B) = k. If the probability of occurrence of exactly one of them is 1/3, then find the value of k. · OPTIONS A) 1/4 | B) 2/3 | C) 3/4 | D) 5/6
 
-### MA-13-011 · APP · Find a conditional probability from given probabilities by its definition · T-13-01 · 6 question(s)
-skeleton: probability of both events, or of the given event, found first where it is not given, by adding the probabilities of its outcomes or from the other conditional probability (1/2 to 1, where printed); conditional probability as the probability of both events over that of the given event (1/2, where printed); evaluated (1/2 to 1)
+### MA-13-011 · APP · Find a conditional probability by its definition from the probabilities of events · T-13-01 · 7 question(s)
+skeleton: probability of both events, and of the given event, found first where not given, by adding the probabilities of its outcomes or from the other conditional probability (1/2 to 1 each, where printed); conditional probability as the probability of both events over that of the given event (1/2, where printed); evaluated (1/2 to 1)
+- 2025-6542-Q29A · 3m · conf M · (a) Consider the experiment of tossing a coin. If the coin shows head, toss it again; but if it shows a tail, then throw a die. Find the conditional probability of the event A : 'the die shows a number greater than 3' given that B : 'there is at least one tail'. · LINES Let A : The die shows a number greater than 3 and B : There~ [1] / P(B) = P(HT, T1, T2, T3, T4, T5, T6) = 1/4 + 6/12 = 3/4 [1] / P(A|B) = P(B n A)/P(B) = (1/4)/(3/4) = 1/3 [1]
 - 2025-6543-Q29B-ii · 1m · conf H · (b) In a city, a survey was conducted among residents about their preferred mode of commuting. It was found that 50% people preferred using public transport, 35% preferred using a bicycle and 20% use both public transport and a bicycle. If a person is selected at random, find the probability that :~ · LINES (ii) P(B|T) = P(T n B)/P(T) [0.5] / = (20/100)/(50/100) = 2/5 [0.5]
 - 2025-6551-Q31A-ii · 3m · conf H [2 more] · (a) The probability that a student buys a colouring book is 0.7 and that she buys a box of colours is 0.2. The probability that she buys a colouring book, given that she buys a box of colours, is 0.3. Find the probability that the student : (ii) Buys a box of colours given that she buys the colouri~ · LINES (ii) P(B/A) = P(A n B)/P(A) = 0.06/0.7 = 3/35 or 0.086 (rou~ [1]
 - 2024-6541-Q38-ii · 1m · conf M [2 more] · (ii) Find P(G | H-bar) where G is the event of Jaspreet's selection and H-bar denotes the event that Rohit is not selected. · LINES (ii) P(G|H-bar) = P(G n H-bar)/P(H-bar) = 1/3 [1]
@@ -197,19 +198,22 @@ skeleton: probability of both events, or of the given event, found first where i
 skeleton: probability of the union by the addition rule (1); conditional probability of the complements as the probability of neither over one minus the probability of the given event (1/2); value (1/2)
 - 2026C-6571-Q25B · 2m · conf H [2 more] · (b) If P(A) = 3/8, P(B) = 1/2 and P(A n B) = 1/4, find P(bar(A)/bar(B)). · LINES (b) As, P(A U B) = (3 + 4 - 2)/8 = 5/8 [1] / So, P(bar(A)|bar(B)) = P(bar(A) n bar(B))/P(bar(B)) = (1 - ~ [0.5] / Thus, P(bar(A)|bar(B)) = (3/8)/(1/2) = 3/4 [0.5]
 
-### MA-13-013 · APP · Read a conditional probability, or its complement, from case data · T-13-01 · 8 question(s)
-skeleton: conditional probability read from the case data, or one minus the one read, evaluated (1)
+### MA-13-013 · APP · Read a conditional probability, or its complement, from case data · T-13-01 · 9 question(s)
+skeleton: conditional probability read from the case data, one minus the one read, or two read and added, evaluated (1 to 2)
 - 2026-6521-Q36-ii · 1m · conf H [2 more] · (ii) If a male person is selected, what is the probability that he will not be suffering from lung problems ? · LINES (ii) P(L'|M) = 1 - P(L|M) = 1 - 170/1000 = 83/100 [1]
 - 2026-6531-Q37-ii · 1m · conf H [2 more] · (ii) A student is selected at random from a group of dropout students. What is the probability that the student will not qualify the examination ? · LINES (ii) Probability that the selected student from the group o~ [1]
 - 2026-6551-Q37-i · 1m · conf H [2 more] · Find the probability that : (i) The person taking vaccine A_2 will get infected. · LINES (i) P (Person taking vaccine A_2 will be infected) = 45% or~ [1]
+- 2025-6541-Q36-i · 1m · conf M [2 more] · (i) What is the probability of a student not having misconception but still answers Bijoy in the test ? · LINES [tree diagram, p18: Total (100%) -> Misconception (40%): An~ [1]
 - 2024-6521-Q38-ii · 1m · conf M [2 more] · (ii) Find P(A|E_1) + P(A|E_2). · LINES (ii) P(A/E_1) + P(A/E_2) = 95/100 + 1 = 195/100 [1]
 - 2024-6551-Q38-ii · 4m · conf M [2 more] · (ii) Let A denotes (sic) the event of customer paying second month's bill in time, then find P(A|E_1) and P(A|E_2). · LINES (ii) P(A|E_1) = 0.8, P(A|E_2) = 0.4 [1]
 - 2023-6521-Q37-i · 1m · conf H [2 more] · (i) Find P(L/C) · LINES (i) P(L|C) = 17/100 [1]
 - 2023-6521-Q37-ii · 1m · conf H [2 more] · (ii) Find P(L-bar/A) · LINES (ii) P(L-bar|A) = 1 - P(L|A) = 1 - 24/100 = 76/100 or 19/25 [1]
 - 2023-6521-Q37B-iii · 2m · conf M [2 more] · (iii) (b) Find the probability that a randomly selected child is left handed given that exactly one of the parents is left handed. · LINES Or: Probability that a randomly selected child is left-hand~ [2]
 
-### MA-13-014 · APP · Find the probability of one group from the case data · T-13-01 · 7 question(s)
-skeleton: probability of the group from the counts or percentages of the case, evaluated (1)
+### MA-13-014 · APP · Find the probability of a single event from the case data · T-13-01 · 9 question(s)
+skeleton: probability of the event as the favourable count over the total, as the percentage read, or as one minus the probability given, evaluated (1 to 2)
+- 2026-6511-Q37A-ii · 2m · conf M [2 more] · (a) What is the probability that the person wins atleast (sic) Rs 2,00,000 ? · LINES Required probability = 3/100000 [2]
+- 2026-6511-Q37B-ii · 2m · conf M [2 more] · (b) What is the probability that the person does not win any amount ? · LINES Required probability = 1 - 6/100000 = 99994/100000 or 49997~ [2]
 - 2026-6521-Q36-i · 1m · conf H [2 more] · (i) What is the probability that selected person is a female ? · LINES Total number of smokers in the colony = 50, Number of male ~ [1]
 - 2026-6531-Q37-i · 1m · conf H [2 more] · (i) Find the probability that a student selected at random is a regular student. · LINES (i) Probability that a student selected at random is a regu~ [1]
 - 2024-6521-Q38-i · 1m · conf M [2 more] · (i) Find the probability that the airplane will not crash. · LINES (i) P(E_2) = 1 - 0.0000001 = 0.9999999 [1]
@@ -218,8 +222,8 @@ skeleton: probability of the group from the counts or percentages of the case, e
 - 2023-65B-Q38-i · 2m · conf M · (i) What is the probability that the number on the drawn card is greater than 4 ? · LINES S = {1, 2, 3, ..., 9, 10}; (i) P(getting number > 4) = P(5 ~ [1] / = 6/10 or 3/5 [1]
 - 2023C-65C1-Q36-i · 1m · conf H [2 more] · (i) Find the probability that the age of the selected student is a composite number. · LINES (i) P(age of selected student is a composite number) = P(ag~ [1]
 
-### MA-13-015 · APP · Use the addition rule for a union, only one or neither event · T-13-01 · 4 question(s)
-skeleton: events and their probabilities, with that of both, from the data (1/2 to 1 1/2); probability of the union by the addition rule, of only one as its probability minus that of both, or of neither as one minus the union, evaluated (1/2)
+### MA-13-015 · APP · Find the probability of a union, only one or neither event · T-13-01 · 4 question(s)
+skeleton: events and their probabilities, with that of both, from the data (1/2 to 1 1/2); probability of the union by the addition rule, of only one as its probability minus that of both, or of neither as one minus the union, evaluated (1/2); in 2023 main 65/1/1 Q36(iii)(b) the regions of the Venn diagram that make up the event added instead (1 1/2), evaluated (1/2)
 - 2025-6543-Q29B-i · 1m · conf H · (b) In a city, a survey was conducted among residents about their preferred mode of commuting. It was found that 50% people preferred using public transport, 35% preferred using a bicycle and 20% use both public transport and a bicycle. If a person is selected at random, find the probability that :~ · LINES Let T: Person uses public transport, B: Person uses a bicyc~ [0.5] / = 50/100 - 20/100 = 30/100 [0.5]
 - 2025-6543-Q29B-iii · 1m · conf H · (b) In a city, a survey was conducted among residents about their preferred mode of commuting. It was found that 50% people preferred using public transport, 35% preferred using a bicycle and 20% use both public transport and a bicycle. If a person is selected at random, find the probability that :~ · LINES (iii) P(T' n B') = 1 - P(T U B) = 1 - [P(T) + P(B) - P(T n ~ [0.5] / = 1 - 65/100 = 35/100 [0.5]
 - 2025-6571-Q25B · 2m · conf M [2 more] · (b) In a village of 8000 people, 3000 go out of the village to work and 4000 are women. It is noted that 30% of women go out of the village to work. What is the probability that a randomly chosen individual is either a woman or a person working outside the village ? · LINES (b) A = A randomly chosen person is a woman, B = A randomly~ [1.5] / Required probability = P(A u B) = P(A) + P(B) - P(A n B) = ~ [0.5]
@@ -229,13 +233,12 @@ skeleton: events and their probabilities, with that of both, from the data (1/2 
 skeleton: probability of the union written as given (1/2); exactly one as the union minus the intersection, so the intersection in terms of the givens (1); sum of the complements as two minus the sum of the probabilities (1); addition rule substituted to reach the result (1/2)
 - 2026-6511-Q31B · 3m · conf H [2 more] · The probability of simultaneous occurrence of atleast (sic) one of the two events X and Y is a. If the probability that exactly one of the events X, Y occurs is b, prove that P(X') + P(Y') = 2 - 2a + b. · LINES P(X U Y) = a [0.5] / P(X U Y) - P(X n Y) = b; hence, P(X n Y) = a - b [1] / P(X') + P(Y') = [1 - P(X)] + [1 - P(Y)] [1] / = 2 - [P(X) + P(Y)] = 2 - [P(X U Y) + P(X n Y)] = 2 - [a + ~ [0.5]
 
-### MA-13-017 · APP · Find the probability that two events both happen from a conditional probability · T-13-02 · 2 question(s)
+### MA-13-017 · APP · Find the probability that two events both happen from a conditional probability · T-13-02 · 1 question(s)
 skeleton: events defined with their given probabilities (1/2 + 1/2, where printed); probability of both as the probability of the given event times the conditional probability, evaluated (1)
-- 2025-6541-Q36-i · 1m · conf H [2 more] · (i) What is the probability of a student not having misconception but still answers Bijoy in the test ? · LINES [tree diagram, p18: Total (100%) -> Misconception (40%): An~ [1]
 - 2025-6551-Q31A-i · 3m · conf H [2 more] · (a) The probability that a student buys a colouring book is 0.7 and that she buys a box of colours is 0.2. The probability that she buys a colouring book, given that she buys a box of colours, is 0.3. Find the probability that the student : (i) Buys both the colouring book and the box of colours. · LINES Let A be the event of buying colouring book and B be the ev~ [0.5] / P(A) = 0.7, P(B) = 0.2, P(A/B) = 0.3 [0.5] / (i) P(A/B) = P(A n B)/P(B) => 0.3 = P(A n B)/0.2 => P(A n B~ [1]
 
-### MA-13-018 · APP · Combine independent events for exactly, at least or at most cases · T-13-03 · 25 question(s)
-skeleton: probability of success and of failure of each independent event (1/2 to 1, where printed); required probability as the sum of the products over the cases, or as one minus the product for the complementary case (1 to 2 1/2); value (1/2 to 1)
+### MA-13-018 · APP · Combine independent events for all, exactly, at least or at most cases · T-13-03 · 25 question(s)
+skeleton: probability of success and of failure of each independent event (1/2 to 1, where printed); required probability as one product when a single case fits (all or none), as the sum of the products over the cases, or as one minus the product for the complementary case (1 to 2 1/2); value (1/2 to 1, where marked on its own)
 - 2026-6511-Q37-iii · 1m · conf H [2 more] · (iii) In another jackpot, Rohan also bought a ticket having a prize money of Rs 5,00,000. The chances of winning the jackpot are 1 in 1,00,000. Find the probability that on exactly one of tickets he wins the jackpot. · LINES P(Exactly on one of the tickets Rohan wins the jackpot) = P~ [1]
 - 2026-6521-Q31A-i · 3m · conf H [2 more] · (a) The probability of hitting the target by a trained sniper is three times the probability of not hitting the target on a stormy day due to high wind speed. [figure] The sniper fired two shots on the target on a stormy day when wind speed was very high. Find the probability that (i) target is hit · LINES (i) Let probability of not hitting = p; Therefore Probabili~ [1] / Now, P(Target is hit) = 1 - P(bar(H) bar(H)) = 1 - (1/4) * ~ [1]
 - 2026-6521-Q31A-ii · 3m · conf H [2 more] · (a) The probability of hitting the target by a trained sniper is three times the probability of not hitting the target on a stormy day due to high wind speed. [figure] The sniper fired two shots on the target on a stormy day when wind speed was very high. Find the probability that (ii) atleast (sic~ · LINES (ii) P(at least one shot misses the target) = 1 - P(HH) = 1~ [1]
@@ -273,12 +276,11 @@ skeleton: probabilities of both events, from their outcomes listed where not giv
 - 2023C-65BC-Q31A-ii · 3m · conf M · (a) Let A and B be the events such that P(A) = 1/2, P(B) = 7/12 and P(not A or not B) = 1/4. Find whether A and B are (ii) independent. · LINES P(A) . P(B) = (1/2) . (7/12) = 7/24 != P(A intersection B),~ [1]
 - T2-2022-6551-Q06A · 2m · conf M [2 more] · (a) Events A and B are such that P(A) = 1/2, P(B) = 7/12 and P(bar(A) U bar(B)) = 1/4 (sic). Find whether the events A and B are independent or not. · LINES P(A) = 1/2, P(B) = 7/12, P(bar(A) U bar(B)) = 1/4; P(bar(A)~ [0.5] / P(A n B) = 1 - 1/4 = 3/4 (sic; 3/4 exceeds P(A) = 1/2, whic~ [0.5] / P(A) x P(B) = 1/2 x 7/12 = 7/24 [0.5] / P(A) x P(B) != P(A n B); therefore A and B are not independ~ [0.5]
 
-### MA-13-021 · MCQ · Find a conditional probability involving a complement (MCQ) · T-13-01 · 5 question(s)
+### MA-13-021 · MCQ · Find the conditional probability of one complement given another (MCQ) · T-13-01 · 4 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2026-6521-Q18 · 1m · conf H [2 more] · For two events A and B such that P(A) != 0 and P(B) != 1, P(A'/B') = · OPTIONS A) 1 - P(A/B) | B) 1 - P(A'/B) | C) (1 - P(A n B))/P(B') | D) (1 - P(A U B))/P(B')
 - 2025-6513-Q07 · 1m · conf H · Let M and N be two events such that P(M) = 0.6, P(N) = 0.2 and P(M intersection N) = 0.5, then P(M'/N') is · OPTIONS A) 7/8 | B) 2/5 | C) 1/2 | D) 2/3
 - 2025-6521-Q07 · 1m · conf H [2 more] · If E and F are two events such that P(E) > 0 and P(F) != 1, then P(bar(E)/bar(F)) is · OPTIONS A) P(bar(E))/P(bar(F)) | B) 1 - P(bar(E)/F) | C) 1 - P(E/F) | D) (1 - P(E U F))/P(bar(F))
-- 2025-6571-Q17 · 1m · conf M · If P(A) = 1/7, P(B) = 5/7 and P(A n B) = 4/7, then P(bar(A) | B) is : · OPTIONS A) 6/7 | B) 3/4 | C) 4/5 | D) 1/5
 - 2023-6532-Q10 · 1m · conf H · For any two events A and B, if P(A-bar) = 1/2, P(B-bar) = 2/3 and P(A n B) = 1/4, then P(A-bar/B-bar) equals : · OPTIONS A) 3/8 | B) 8/9 | C) 1/8 | D) 1/4
 
 ### MA-13-022 · MCQ · Combine the conditional probability formula with the addition rule (MCQ) · T-13-01 · 9 question(s)
@@ -385,7 +387,7 @@ skeleton: mean written as the sum of each value times its probability and set eq
 - 2025C-65S1-Q31B · 3m · conf M [2 more] · (b) The probability distribution of a random variable X is given below : X: 1, 2, 4, 2k, 3k, 5k; P(X): 1/2, 1/5, 3/25, 1/10, 1/25, 1/25. Find k, if E(X) = 2.94 and also find P(X <= 4). · LINES E(X) = 2.94 => 1(1/2) + 2(1/5) + 4(3/25) + 2k(1/10) + 3k(1/~ [1] / => k = 1.56/0.52 => k = 3 [1] / Now, P(X <= 4) = P(X = 1) + P(X = 2) + P(X = 4) = 1/2 + 1/5~ [0.5] / = 41/50 [0.5]
 
 ### MA-13-035 · APP · Find a probability from a given probability distribution · T-13-06 · 7 question(s)
-skeleton: required probability as one minus the probability of the excluded value, or the sum of the probabilities of the values asked (1/2); evaluated (1/2)
+skeleton: required probability as one minus the probability of the excluded value, or the sum of the probabilities of the values asked (1/2 to 1); evaluated (1/2 to 1); the two lines sometimes share one mark (1/2 or 1)
 - 2025-6542-Q29B-ii · 1m · conf H · (b) The probability distribution of a random variable X is given as : X: 1, 2, 3, 2 lambda, 3 lambda, 4 lambda; P(X): 11/30, 1/15, 1/10, 3/10, 1/15, 1/10. (ii) Find P(X > 1). · LINES (ii) P(X > 1) = 1 - P(X = 1) [0.5] / = 1 - 11/30 = 19/30 [0.5]
 - 2025-6543-Q29A-ii · 1m · conf H · (a) The probability distribution of a random variable X is given by : X: 0, 1, 2, 3; P(X): p, p/3, p/6, p/12. (ii) Calculate P(X >= 1). · LINES (ii) P(X >= 1) = 1 - P(X = 1) (sic; P(X >= 1) = 1 - P(X = 0~ [0.5] / = 1 - p/3 = 1 - 12/19 = 7/19 (sic; 1 - p/3 = 15/19; the pri~ [0.5]
 - 2024-6531-Q36B-iii · 2m · conf H [2 more] · (iii) (b) Find P(1 < X < 6). · LINES (iii) (b) P(1 < X < 6) = 4k + 9k + 8k + 10k [1] / = 31k = 31/44 (the first equation is printed with no mark o~ [1]
@@ -398,11 +400,6 @@ skeleton: required probability as one minus the probability of the excluded valu
 skeleton: each value the random variable can take listed (1)
 - 2026-6511-Q37-i · 1m · conf M [2 more] · (i) What are the possible amounts, the person can win ? · LINES Rs 300000, Rs 200000, Rs 50000 [1]
 - 2023C-65C1-Q36-ii · 1m · conf H [2 more] · (ii) Let X be the age of the selected student. What can be the value of X ? · LINES (ii) X can be 14, 15, 16, 17, 19 [1]
-
-### MA-13-037 · APP · Find the probability of a prize outcome from ticket counts · T-13-06 · 2 question(s)
-skeleton: number of favourable tickets over the number of tickets sold, or one minus the probability of winning a prize, evaluated (2)
-- 2026-6511-Q37A-ii · 2m · conf M [2 more] · (a) What is the probability that the person wins atleast (sic) Rs 2,00,000 ? · LINES Required probability = 3/100000 [2]
-- 2026-6511-Q37B-ii · 2m · conf M [2 more] · (b) What is the probability that the person does not win any amount ? · LINES Required probability = 1 - 6/100000 = 99994/100000 or 49997~ [2]
 
 ### MA-13-038 · MCQ · Find an unknown probability in a probability distribution (MCQ) · T-13-06 · 2 question(s)
 skeleton: correct option from the key (1); no working is marked
@@ -443,8 +440,9 @@ skeleton: regions of the Venn diagram added and set equal to the given probabili
 - 2023-6511-Q36-i · 1m · conf H [2 more] · (i) Find the value of x. · LINES (i) x + 0.21 = 0.44 => x = 0.23 [1]
 - 2023-6511-Q36-ii · 1m · conf H [2 more] · (ii) Find the value of y. · LINES (ii) 0.41 + y + 0.44 + 0.11 = 1 => y = 0.04 [1]
 
-### MA-13-048 · MCQ · Find a conditional probability by its definition from given probabilities (MCQ) · T-13-01 · 4 question(s)
+### MA-13-048 · MCQ · Find a conditional probability by its definition from given probabilities (MCQ) · T-13-01 · 5 question(s)
 skeleton: correct option from the key (1); no working is marked
+- 2025-6571-Q17 · 1m · conf M · If P(A) = 1/7, P(B) = 5/7 and P(A n B) = 4/7, then P(bar(A) | B) is : · OPTIONS A) 6/7 | B) 3/4 | C) 4/5 | D) 1/5
 - 2023-6511-Q12 · 1m · conf M [1 more] · If P(A/B) = 0.3, P(A) = 0.4 and P(B) = 0.8, then P(B/A) is equal to : · OPTIONS A) 0.6 | B) 0.3 | C) 0.06 | D) 0.4
 - 2023-6523-Q03 · 1m · conf M · If for two events A and B, P(A - B) = 1/5 and P(A) = 3/5, then P(B/A) is equal to · OPTIONS A) 1/2 | B) 3/5 | C) 2/5 | D) 2/3
 - 2023-6531-Q14 · 1m · conf H · If P(A n B) = 1/8 and P(A-bar) = 3/4, then P(B/A) is equal to : · OPTIONS A) 1/2 | B) 1/3 | C) 1/6 | D) 2/3

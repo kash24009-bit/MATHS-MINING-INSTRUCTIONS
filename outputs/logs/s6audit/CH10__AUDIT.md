@@ -58,7 +58,6 @@
 - look-alike: MA-10-008 'Find an unknown component from the magnitude of a vector (MCQ)' · MA-10-074 'Find the magnitude or the unit vector of a vector (MCQ)' (3 and 4 uses)
 - look-alike: MA-10-010 'Express the sides of a rectangle or parallelogram through its diagonal vectors' · MA-10-029 'Find the diagonal vectors of a parallelogram from its sides' (1 and 5 uses)
 - look-alike: MA-10-013 'Find a vector from its direction angles and its magnitude' · MA-10-047 'Find a vector from direction ratios and its projection on an axis' (4 and 1 uses)
-- look-alike: MA-10-014 'Find a vector from its direction angles and its magnitude (MCQ)' · MA-10-024 'Find an end point from a vector and its initial point (MCQ)' (3 and 2 uses)
 - look-alike: MA-10-017 'Find an unknown that makes three points collinear' · MA-10-021 'Find an unknown that makes two vector combinations collinear' (3 and 1 uses)
 - look-alike: MA-10-029 'Find the diagonal vectors of a parallelogram from its sides' · MA-10-049 'Find the area of a parallelogram from its diagonal vectors' (5 and 1 uses)
 - look-alike: MA-10-029 'Find the diagonal vectors of a parallelogram from its sides' · MA-10-088 'Find a parallelogram's diagonal unit vectors and its area from the diagonals' (5 and 1 uses)
@@ -72,8 +71,8 @@
 
 ## 4 Every code with every question on it (newest first; marks; [n more sets] = shuffles)
 
-### MA-10-001 · NUM · Find a vector of given magnitude along or opposite a given direction · T-10-01 · 6 question(s)
-skeleton: vector joining the two points, taken in the asked direction (1/2 to 1); its magnitude (1/2); unit vector scaled to the stated magnitude (1/2 to 1)
+### MA-10-001 · NUM · Find a length, unit vector or scaled vector along a direction · T-10-01 · 6 question(s)
+skeleton: vector joining the two points, taken in the asked direction (1/2 to 1, when points are given); its magnitude (1/2, or inside the next line); unit vector (1/2 to 1, unless only the magnitude is asked); scaled to the stated magnitude, with both signs when all the vectors are asked (1/2 to 1, when asked, or in one line with the unit vector)
 - 2026-6511-Q23 · 2m · conf H · Find the vector of magnitude 14 in the direction of vec(QP), where P and Q are the points (1, 3, 2) and (-1, 0, 8) respectively. · LINES vec(QP) = 2i^ + 3j^ - 6k^ [0.5] / |vec(QP)| = sqrt(4 + 9 + 36) = 7 [0.5] / The unit vector in the direction of vec(QP) = vec(QP)/|vec(~ [1]
 - 2025-6511-Q25B · 2m · conf H [2 more] · (b) Find a vector of magnitude 21 units in the direction opposite to that of vec(AB) where A and B are the points A(2, 1, 3) and B(8, -1, 0) respectively. · LINES vec(BA) = -6i^ + 2j^ + 3k^ [1] / Required unit vector of magnitude 21 = 21 x ((-6i^ + 2j^ + ~ [0.5] / = 3(-6i^ + 2j^ + 3k^) or -18i^ + 6j^ + 9k^ [0.5]
 - 2024-6541-Q37-i · 1m · conf M [2 more] · (i) How far is the star V from star A ? · LINES (i) vec(AV) = Position Vector of V - Position Vector of A =~ [0.5] / Thus, |vec(AV)| = sqrt(100 + 4 + 9) = sqrt(113) units [0.5]
@@ -82,7 +81,7 @@ skeleton: vector joining the two points, taken in the asked direction (1/2 to 1)
 - 2023-6511-Q22 · 2m · conf M [1 more] · Find all the vectors of magnitude 3 sqrt(3) which are collinear to vector i^ + j^ + k^. · LINES Unit vector along i^ + j^ + k^ is i^/sqrt(3) + j^/sqrt(3) +~ [1] / Required vectors are 3i^ + 3j^ + 3k^ and -3i^ - 3j^ - 3k^ (~ [0.5] / Required vectors are 3i^ + 3j^ + 3k^ and -3i^ - 3j^ - 3k^ (~ [0.5]
 
 ### MA-10-002 · NUM · Find a point dividing a segment internally or externally in a ratio · T-10-02 · 5 question(s)
-skeleton: ratio and kind of division found from the given lengths (1, or within the first point); position vector or coordinates by the section formula (1 for each point)
+skeleton: ratio and kind of division found from the given lengths, or the vector relation written with position vectors (1 to 1 1/2, or within the first point); position vector or coordinates by the section formula or from the relation (1/2 to 1 for each point); ratio of two lengths on the line (1, when asked)
 - 2025-6521-Q21B · 2m · conf H [2 more] · (b) If vec(alpha) and vec(beta) are position vectors of two points P and Q respectively, then find the position vector of a point R in QP produced such that QR = (3/2) QP. · LINES [line figure: R(vec(x)), P(vec(alpha)), Q(vec(beta)) in tha~ [1] / The Position vector of R = vec(x) = (vec(beta) - 3vec(alpha~ [1]
 - 2025-6551-Q25 · 2m · conf H [2 more] · A man needs to hang two lanterns on a straight wire whose end points have coordinates A (4, 1, -2) and B (6, 2, -3). Find the coordinates of the points where he hangs the lanterns such that these points trisect the wire AB. · LINES [figure, p9: segment A(4,1,-2) to B(6,2,-3) with points P a~ [1] / Q divides AB in the ratio 2:1 then, coordinate of point Q =~ [1]
 - 2025-6561-Q24A · 2m · conf H [2 more] · (a) If vec(a) and vec(b) are position vectors of point A and point B respectively, find the position vector of point C on BA produced such that BC = 3BA. · LINES (a) C divides BA in the ratio 3 : 2 externally (a segment w~ [1] / Required vector = vec(c) = (3vec(a) - 2vec(b))/(3 - 2) = 3v~ [1]
@@ -90,14 +89,14 @@ skeleton: ratio and kind of division found from the given lengths (1, or within 
 - 2023-6511-Q23A · 2m · conf M [2 more] · (a) Position vectors of the points A, B and C as shown in the figure below are vec(a), vec(b) and vec(c) respectively. [figure] If vec(AC) = (5/4) vec(AB), express vec(c) in terms of vec(a) and vec(b). · LINES (a) According to question, vec(c) - vec(a) = (5/4)(vec(b) -~ [1.5] / therefore vec(c) = 5 vec(b)/4 - vec(a)/4 [0.5]
 
 ### MA-10-003 · NUM · Find the angle between two vectors given in components · T-10-03 · 4 question(s)
-skeleton: cos theta as the dot product over the product of the magnitudes, with values (1 1/2); the angle as an inverse cosine (1/2)
+skeleton: vector joining two points (1/2, when the scheme writes it alone); cos theta as the dot product over the product of the magnitudes, with values, or a zero dot product (1 1/2, or 1 with its angle when three angles are asked); the angle as an inverse cosine or a right angle (1/2, or inside that line)
 - 2025-6511-Q25A · 2m · conf H [2 more] · (a) Two friends while flying kites from different locations, find the strings of their kites crossing each other. The strings can be represented by vectors vec(a) = 3i^ + j^ + 2k^ and vec(b) = 2i^ - 2j^ + 4k^. Determine the angle formed between the kite strings. Assume there is no slack in the stri~ · LINES Let the required angle between the kite strings be theta. T~ [1.5] / => theta = cos^-1 (12/sqrt(336)) or cos^-1 (3/sqrt(21)) [0.5]
 - 2024-6521-Q29 · 3m · conf M [1 more] · The position vectors of vertices of triangle ABC are A(2i^ - j^ + k^), B(i^ - 3j^ - 5k^) and C(3i^ - 4j^ - 4k^). Find all the angles of triangle ABC. · LINES cosA = (vec(AB).vec(AC))/(|vec(AB)||vec(AC)|) = ((-i^ - 2j^~ [1] / cosB = (vec(BA).vec(BC))/(|vec(BA)||vec(BC)|) = ((i^ + 2j^ ~ [1] / cosC = (vec(CB).vec(CA))/(|vec(CB)||vec(CA)|) = ((-2i^ + j^~ [1]
 - 2024-6541-Q37A-iii · 2m · conf H [2 more] · (iii) Find the measure of angle VDA. · LINES (iii) vec(DV) = -5i^ + 4j^ + 7k^ [0.5] / angle VDA = cos^-1 (vec(DV).vec(DA)/(|vec(DV)||vec(DA)|)) =~ [1.5]
 - 2024-65B-Q37A-iii · 2m · conf H · (iii) (a) Find the angle between vectors vec(AB) and vec(CD). · LINES (iii) (a) vec(AB). vec(CD) = 14 + 1 - 15 = 0 [1.5] / vec(AB) perpendicular to vec(CD) => theta = 90 deg [0.5]
 
 ### MA-10-004 · NUM · Find the area of a triangle or parallelogram using the cross product · T-10-04 · 8 question(s)
-skeleton: side vectors from the vertices (1/2 each, when vertices are given); cross product by the determinant (1/2 to 1); area as its magnitude, halved for a triangle (1/2 to 1)
+skeleton: side vectors from the vertices, or a missing side by the triangle law (1/2 each, when needed); cross product by the determinant (1/2 to 1 1/2); area as its magnitude, halved for a triangle (1/2 to 1, or cross product and area together for 1)
 - 2026-6513-Q24 · 2m · conf H · Using vectors, find the area of Delta ABC with vertices A(1, 2, 3), B(2, -1, 4) and C(4, 5, -1). · LINES vec(AB) = i^ - 3j^ + k^ [0.5] / vec(AC) = 3i^ + 3j^ - 4k^ [0.5] / vec(AB) x vec(AC) = det[[i^, j^, k^], [1, -3, 1], [3, 3, -4~ [0.5] / The required area = (1/2)|vec(AB) x vec(AC)| = (1/2)sqrt(27~ [0.5]
 - 2026-6551-Q24B · 2m · conf H [2 more] · (b) If A, B and C be three non-collinear points such that vec(AB) = i^ + 2j^ - k^ and vec(AC) = 2i^ - 3j^, then find the area of Delta ABC. · LINES Area of Delta ABC = (1/2) |vec(AB) x vec(AC)| = (1/2) |-3i^~ [1] / = sqrt(62)/2 [1]
 - 2026C-65B7-Q24B · 2m · conf H · (b) Find the area of a parallelogram whose adjacent sides are given by the vectors vec(a) = i^ - 2j^ + 3k^ and vec(b) = 2i^ - j^ + 4k^. · LINES (b) Here vec(a) x vec(b) = det[[i^, j^, k^], [1, -2, 3], [2~ [1] / Area of the parallelogram = |vec(a) x vec(b)| = sqrt(38) [1]
@@ -108,7 +107,7 @@ skeleton: side vectors from the vertices (1/2 each, when vertices are given); cr
 - T2-2022-65B5-Q09 · 3m · conf H · Using vectors, find the area of the triangle with vertices A(-1, 0, -2), B(0, 2, 1) and C(-1, 4, 1). · LINES Taking any two sides (say AB and AC), vec(AB) = i^ + 2j^ + ~ [1] / vec(AB) x vec(AC) = det[[i^, j^, k^], [1, 2, 3], [0, 4, 3]]~ [1] / Area of triangle = (1/2)|vec(AB) x vec(AC)| = (1/2) sqrt(36~ [1]
 
 ### MA-10-005 · NUM · Find a vector perpendicular to two vectors, of given length when asked · T-10-04 · 13 question(s)
-skeleton: the two vectors formed from the given points or sums (1/2 to 1, when needed); cross product by the determinant (1/2 to 1 1/2); its magnitude and the unit vector, scaled to the asked length (1/2 to 1 1/2, when a length is asked); the dot product of the unit vector with a third vector (1/2, when asked)
+skeleton: the two vectors formed from the given points or sums (1/2 to 1, when needed); cross product by the determinant (1/2 to 1 1/2, or 2 when nothing follows); its magnitude and the unit vector, scaled to the asked length (1/2 to 1 1/2, when a length is asked); the dot product of the unit vector with a third vector (1/2, when asked)
 - 2026-6541-Q25A · 2m · conf H [2 more] · (a) Let two rods placed on the ground be represented by vectors 4i^ - j^ + 3k^ and -2i^ + j^ - 2k^. Find a vector representing a flag-post of height 5 m that has to be erected perpendicular to both the rods. · LINES Let vec(a) = 4i^ - j^ + 3k^, vec(b) = -2i^ + j^ - 2k^; vec(~ [1] / Now, Required vector = 5 ((vec(a) x vec(b))/|vec(a) x vec(b~ [1]
 - 2026-65B-Q24 · 2m · conf H · Find a unit vector perpendicular to both of the vectors vec(AB) and vec(BC), where A, B and C are (3, -1, 2), (1, -1, -3) and (4, -3, 1), respectively. · LINES vec(AB) = -2i^ + 0j^ - 5k^, vec(BC) = 3i^ - 2j^ + 4k^ [0.5] / Now, vec(AB) x vec(BC) = det[[i^, j^, k^], [-2, 0, -5], [3,~ [1] / Thus, required unit vector = -(10/sqrt(165)) i^ - (7/sqrt(1~ [0.5]
 - 2025-6551-Q24A · 2m · conf H [2 more] · (a) Find a vector of magnitude 5 which is perpendicular to both the vectors 3i^ - 2j^ + k^ and 4i^ + 3j^ - 2k^. · LINES Let vec(a) = 3i^ - 2j^ + k^, vec(b) = 4i^ + 3j^ - 2k^; vec(~ [0.5] / |vec(a) x vec(b)| = sqrt(1^2 + 10^2 + 17^2) = sqrt(390) [0.5] / Unit vector n^ = (vec(a) x vec(b))/|vec(a) x vec(b)| = (1/s~ [0.5] / Therefore Required vector = (5/sqrt(390))(i^ + 10j^ + 17k^) [0.5]
@@ -124,7 +123,7 @@ skeleton: the two vectors formed from the given points or sums (1/2 to 1, when n
 - T2-2022C-65B6-Q09-i · 3m · conf M · For vectors vec(a) = i^ + 2j^ + 4k^, vec(b) = -2i^ + 3j^ + 2k^ and vec(c) = 2i^ + 2j^ + 3k^, determine (i) vec(b) x vec(c) · LINES vec(b) x vec(c) = det[[i^, j^, k^], [-2, 3, 2], [2, 2, 3]] ~ [1] / = 5i^ + 10j^ - 10k^ [0.5]
 
 ### MA-10-006 · PRF · Show that three given points form an isosceles triangle · T-10-02 · 2 question(s)
-skeleton: three side vectors from the position vectors (1); their magnitudes, two equal (1/2); conclusion, the sides forming a triangle (1/2)
+skeleton: side vectors from the position vectors, all three or the two that are equal (1); two equal magnitudes, and the triangle concluded isosceles, once with a check that the sides form a triangle (1/2 + 1/2, or 1 in one line)
 - 2026-6541-Q24 · 2m · conf H · If the position vectors of three points A, B and C are 3i^ + j^, 5i^ + 6j^ - 3k^ and 4j^ respectively, then show that they form an isosceles triangle. · LINES vec(AB) = 2i^ + 5j^ - 3k^, vec(BC) = -5i^ - 2j^ + 3k^, vec(~ [1] / Now, |vec(AB)| = |vec(BC)| = sqrt(38) units, |vec(CA)| = sq~ [0.5] / As, |vec(AB)| = |vec(BC)| & sum of two sides is greater tha~ [0.5]
 - 2023-6523-Q21 · 2m · conf H · If points A, B and C have position vectors 2i^, j^ and 2k^ respectively, then show that triangle ABC is an isosceles triangle. · LINES vec(BA) = 2i^ - j^; vec(BC) = 2k^ - j^ [1] / |vec(BA)| = |vec(BC)| = sqrt(5) => Delta ABC is an isoscele~ [1]
 
@@ -134,7 +133,7 @@ skeleton: correct option from the key (1); no working is marked
 - 2026-6551-Q16 · 1m · conf H [2 more] · If position vector vec(p) of a point (24, n) is such that |vec(p)| = 25, then the value of n is : · OPTIONS A) +/- 49 | B) +/- 5 | C) +/- 1 | D) +/- 7
 - 2025C-65BS-Q15 · 1m · conf M · The value of x for which x(i^ + j^ + k^) is a unit vector, is : · OPTIONS A) 1 | B) +/- sqrt(3) | C) +/- 1/(sqrt(3)) | D) +/- 3
 
-### MA-10-009 · MCQ · Find the angle a vector makes with a coordinate axis (MCQ) · T-10-01 · 2 question(s)
+### MA-10-009 · MCQ · Find direction cosines or an axis angle of a vector (MCQ) · T-10-01 · 2 question(s)
 skeleton: correct option from the key (1); no working is marked
 - SQP2627-041-Q14 · 1m · conf H · Angle made by the vector i^ + j^ + sqrt(2) k^ with positive direction of z-axis is · OPTIONS A) pi/6 | B) pi/4 | C) pi/3 | D) pi/2
 - 2026C-65B7-Q09 · 1m · conf H · If A(3, 5, 1) and B(1, 1, 5) are the end points of the vector vec(AB), then the direction cosines of vec(AB) are : · OPTIONS A) -2, -4, 4 | B) -1/3, -2/3, 2/3 | C) -1/2, -1, 1 | D) 1/3, 2/3, 2/3
@@ -163,7 +162,7 @@ skeleton: direction cosines from l^2 + m^2 + n^2 = 1, with the sign the question
 - 2025-6561-Q24B · 2m · conf H [2 more] · (b) Vector vec(r) is inclined at equal angles to the three axes x, y and z. If magnitude of vec(r) is 5 sqrt(3) units, then find vec(r). · LINES (b) Unit vector equally inclined along coordinate axes is i~ [1] / vec(r) = 5 sqrt(3)(i^/sqrt(3) + j^/sqrt(3) + k^/sqrt(3)) = ~ [1]
 - T2-2022-6541-Q04B · 2m · conf H [2 more] · (b) Find all the possible vectors of magnitude 5 sqrt(3) which are equally inclined to the coordinate axes. · LINES (b) Let the required vector be x i^ + x j^ + x k^ [0.5] / sqrt(3x^2) = 5 sqrt(3) [0.5] / x^2 = 25 => x = +-5 [0.5] / Required vectors are 5i^ + 5j^ + 5k^ or -5i^ - 5j^ - 5k^ [0.5]
 
-### MA-10-014 · MCQ · Find a vector from its direction angles and its magnitude (MCQ) · T-10-01 · 3 question(s)
+### MA-10-014 · MCQ · Use equal angles with the axes to find a vector (MCQ) · T-10-01 · 3 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2026-6521-Q14 · 1m · conf H [2 more] · Vector of magnitude 3 making equal angles with x and y axes and perpendicular to z axis is · OPTIONS A) i^ + 2*sqrt(2) j^ | B) 3k^ | C) (3*sqrt(2))/2 i^ + (3*sqrt(2))/2 j^ | D) sqrt(3) i^ + sqrt(3) j^ + sqrt(3) k^
 - 2024C-65S2-Q16 · 1m · conf M · A vector makes equal angles with positive directions of x, y and z axes. The direction cosines of the vector are : · OPTIONS A) 1/sqrt(3), 1/sqrt(3), 1/sqrt(3) | B) -1/sqrt(3), -1/sqrt(3), 1/sqrt(3) | C) -1/2, 1/2, -1/2 | D) 1/sqrt(6), 1/sqrt(6), -2/sqrt~
@@ -188,7 +187,7 @@ skeleton: correct option from the key (1); no working is marked
 skeleton: correct option from the key (1); no working is marked
 - 2026C-6571-Q20 · 1m · conf H [2 more] · Assertion (A): Points A(6, -7, 0), B(16, -19, -4) and C(1, -1, 2) are collinear. Reason (R): Three points A, B and C are collinear, when point C is the mid-point of line segment joining points A and B. · OPTIONS 
 
-### MA-10-020 · MCQ · Find an unknown that makes two vectors parallel (MCQ) · T-10-02 · 6 question(s)
+### MA-10-020 · MCQ · Use the condition for two vectors to be parallel (MCQ) · T-10-02 · 6 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2026-6541-Q16 · 1m · conf M [2 more] · If (3i^ - 2j^ + 5k^) x (4i^ + pj^ + qk^) = vec(0), then the values of p and q are : · OPTIONS A) p = -2/3, q = 5/3 | B) p = -8/3, q = 20/3 | C) p = 20/3, q = -8/3 | D) p = 0, q = 0
 - 2025-6512-Q02 · 1m · conf H · If vec(alpha) = i^ - 4j^ + 9k^ and vec(beta) = 2i^ - 8j^ + lambda k^ are two mutually parallel vectors, then lambda is equal to : · OPTIONS A) -18 | B) 18 | C) -34/9 | D) 34/9
@@ -205,12 +204,12 @@ skeleton: coefficients set proportional from the collinearity condition (1 1/2);
 skeleton: ratio taken as k : 1 and the section formula written (1); components equated (1); value of k and the ratio (1)
 - 2025-6511-Q29B · 3m · conf H [2 more] · (b) During a cricket match, the position of the bowler, the wicket keeper and the leg slip fielder are in a line given by vec(B) = 2i^ + 8j^, vec(W) = 6i^ + 12j^ and vec(F) = 12i^ + 18j^ respectively. Calculate the ratio in which the wicketkeeper divides the line segment joining the bowler and the ~ · LINES Let the wicket keeper divides the line segment in ratio k :~ [1] / => 6i^ + 12j^ = ((12k + 2)/(k + 1))i^ + ((18k + 8)/(k + 1))~ [1] / => k = 2/3; Hence, the required ratio is 2 : 3 [1]
 
-### MA-10-023 · MCQ · Find a missing coordinate of a point dividing a segment (MCQ) · T-10-02 · 2 question(s)
+### MA-10-023 · MCQ · Find the ratio or missing coordinate of a dividing point (MCQ) · T-10-02 · 2 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2025-6541-Q06 · 1m · conf H · If P is a point on the line segment joining (3, 6, -1) and (6, 2, -2) and y-coordinate of P is 4, then its z-coordinate is : · OPTIONS A) -3/2 | B) 0 | C) 1 | D) 3/2
 - 2023-6543-Q16 · 1m · conf M · The point (x, y, 0) on the xy-plane divides the line segment joining the points (1, 2, 3) and (3, 2, 1) in the ratio : · OPTIONS A) 1 : 2 internally | B) 2 : 1 internally | C) 3 : 1 internally | D) 3 : 1 externally
 
-### MA-10-024 · MCQ · Find an end point from a vector and its initial point (MCQ) · T-10-02 · 2 question(s)
+### MA-10-024 · MCQ · Link a vector to its initial and terminal points (MCQ) · T-10-02 · 2 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2025-6551-Q17 · 1m · conf H [2 more] · Let vec(a) be a position vector whose tip is the point (2, -3). If vec(AB) = vec(a), where coordinates of A are (-4, 5), then the coordinates of B are : · OPTIONS A) (-2, -2) | B) (2, -2) | C) (-2, 2) | D) (2, 2)
 - 2024-6511-Q15 · 1m · conf M [2 more] · The vector with terminal point A (2, -3, 5) and initial point B (3, -4, 7) is : · OPTIONS A) i^ - j^ + 2k^ | B) i^ + j^ + 2k^ | C) -i^ - j^ - 2k^ | D) -i^ + j^ - 2k^
@@ -229,7 +228,7 @@ skeleton: sum of the two side vectors (1); half of it as the median vector (1)
 skeleton: vertex taken as origin and the midpoint of the opposite side by the midpoint formula (1); median vector with values (1/2); its length (1/2)
 - 2026-6521-Q24 · 2m · conf H [2 more] · If vec(AB) = j^ + k^ and vec(AC) = 3i^ - j^ + 4k^ represent the two vectors along the sides AB and AC of Delta ABC, prove that the median vec(AD) = (vec(AB) + vec(AC))/2, where D is midpoint of BC. Hence, find the length of median AD. · LINES Considering A as the origin, vec(AB) and vec(AC) are p.v. o~ [1] / So, vec(AD) = ((j^ + k^) + (3i^ - j^ + 4k^))/2; vec(AD) = (~ [0.5] / |vec(AD)| = (1/2) sqrt(3^2 + 5^2) = sqrt(34)/2 [0.5]
 
-### MA-10-028 · MCQ · Find the length of a median from two side vectors (MCQ) · T-10-02 · 2 question(s)
+### MA-10-028 · MCQ · Find a median vector or its length from two sides (MCQ) · T-10-02 · 2 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2025-6541-Q11 · 1m · conf H [2 more] · If the sides AB and AC of triangle ABC are represented by vectors j^ + k^ and 3i^ - j^ + 4k^ respectively, then the length of the median through A on BC is : · OPTIONS A) 2 sqrt(2) units | B) sqrt(18) units | C) sqrt(34)/2 units | D) sqrt(48)/2 units
 - 2023-6531-Q12 · 1m · conf M [2 more] · In triangle ABC, vec(AB) = i^ + j^ + 2k^ and vec(AC) = 3i^ - j^ + 4k^. If D is mid-point of BC, then vector vec(AD) is equal to : · OPTIONS A) 4i^ + 6k^ | B) 2i^ - 2j^ + 2k^ | C) i^ - j^ + k^ | D) 2i^ + 3k^
@@ -251,7 +250,7 @@ skeleton: figure completed with the remaining paths drawn as vectors (1)
 - 2025-6571-Q36-i · 1m · conf H [2 more] · (i) Complete the given figure to explain their entire movement plan along the respective vectors. · LINES (i) The Complete figure of their entire movement plan is: [~ [1]
 
 ### MA-10-032 · NUM · Find a vector joining two points from their position vectors · T-10-02 · 2 question(s)
-skeleton: each vector as terminal minus initial position vector (1/2 each)
+skeleton: each vector as terminal minus initial position vector (1/2 each, or 1 for one vector with its direction ratios read off)
 - 2025-6571-Q36-ii · 1m · conf H [2 more] · (ii) Find vectors vec(AC) and vec(BC). · LINES (ii) vec(AC) = vec(OC) - vec(OA) = 4vec(a) - 2vec(b), vec(B~ [0.5] / (ii) vec(AC) = vec(OC) - vec(OA) = 4vec(a) - 2vec(b), vec(B~ [0.5]
 - 2024-65B-Q37-i · 1m · conf M · (i) Write the direction ratios of vector vec(AB). · LINES (i) vec(AB) = vec(b) - vec(a) = 2i^ - j^ + 3k^ therefore DR~ [1]
 
@@ -284,7 +283,7 @@ skeleton: square of the sum expanded by dot products, or the parallelogram law, 
 - T2-2022-6532-Q07B · 3m · conf H · If |vec(a)| = 3, |vec(b)| = 5, |vec(c)| = 4 and vec(a) + vec(b) + vec(c) = vec(0), then find the value of (vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a)). · LINES vec(a) + vec(b) + vec(c) = 0 gives |vec(a) + vec(b) + vec(c~ [0.5] / => |vec(a)|^2 + |vec(b)|^2 + |vec(c)| + 2vec(a).vec(b) + 2v~ [1] / => 9 + 25 + 16 + 2(vec(a).vec(b) + vec(b).vec(c) + vec(c).v~ [1] / => vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a) = -25 [0.5]
 - T2-2022C-6561-Q05 · 2m · conf H [2 more] · If vec(a), vec(b) and vec(c) are unit vectors such that vec(a) + vec(b) + vec(c) = vec(0), then find the value of vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a). · LINES |vec(a)| = |vec(b)| = |vec(c)| = 1; vec(a) + vec(b) + vec(c~ [1] / => 3 + 2(vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a)) = 0 [0.5] / => vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a) = -3/2 [0.5]
 
-### MA-10-036 · MCQ · Find a magnitude by expanding dot products of vector sums (MCQ) · T-10-03 · 4 question(s)
+### MA-10-036 · MCQ · Find a magnitude or dot product sum by expanding vector sums (MCQ) · T-10-03 · 4 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2026-6531-Q15 · 1m · conf H [2 more] · If (vec(a) + vec(b)).(vec(a) - vec(b)) = 198 and |vec(a)| = 10|vec(b)|, then · OPTIONS A) |vec(a)| = sqrt(2) | B) |vec(b)| = sqrt(2) | C) |vec(b)| = 10*sqrt(2) | D) |vec(a)| = 10/sqrt(2)
 - 2025-6551-Q18 · 1m · conf H [2 more] · The respective values of |vec(a)| and |vec(b)|, if given (vec(a) - vec(b)).(vec(a) + vec(b)) = 512 and |vec(a)| = 3|vec(b)|, are : · OPTIONS A) 48 and 16 | B) 3 and 1 | C) 24 and 8 | D) 6 and 2
@@ -334,7 +333,7 @@ skeleton: correct option from the key (1); no working is marked
 - 2025-6523-Q01 · 1m · conf H · If vec(p) and vec(q) are unit vectors, then which of the following values of vec(p).vec(q) is not possible ? · OPTIONS A) -1/2 | B) 1/sqrt(2) | C) sqrt(3)/2 | D) sqrt(3)
 - 2024-6521-Q08 · 1m · conf H [2 more] · For any two vectors vec(a) and vec(b), which of the following statements is always true ? · OPTIONS A) vec(a) . vec(b) >= |vec(a)| |vec(b)| | B) vec(a) . vec(b) = |vec(a)| |vec(b)| | C) vec(a) . vec(b) <= |vec(a)| |vec(b)| | D) v~
 
-### MA-10-043 · MCQ · Find the values that make the angle between vectors obtuse (MCQ) · T-10-03 · 2 question(s)
+### MA-10-043 · MCQ · Link the sign of a dot product to the angle (MCQ) · T-10-03 · 2 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2025-6522-Q01 · 1m · conf H · The values of x for which the angle between the vectors vec(a) = 2x^2 i^ + 4x j^ + k^ and vec(b) = 7i^ - 2j^ + x k^ is obtuse, is : · OPTIONS A) 0 or 1/2 | B) x > 1/2 | C) (0, 1/2) | D) [0, 1/2]
 - 2023-6541-Q13 · 1m · conf M [1 more] · If theta is the angle between two vectors vec(a) and vec(b), then vec(a) . vec(b) >= 0 only when : · OPTIONS A) 0 < theta < pi/2 | B) 0 <= theta <= pi/2 | C) 0 < theta < pi | D) 0 <= theta <= pi
@@ -381,7 +380,7 @@ skeleton: position vectors of the four points (1/2 + 1/2); opposite side vectors
 - 2026C-6571-Q35B · 5m · conf H [2 more] · (b) If points A(3, -1, 2), B(6, -3, 6), C(4, -3, 1) and D(1, -1, -3) are vertices of a quadrilateral ABCD, write the position vectors of A, B, C and D and show that ABCD represents a parallelogram. Also, find the area of the parallelogram ABCD. · LINES (b) Position vector of A = 3i^ - j^ + 2k^, Position vector ~ [0.5] / Position vector of C = 4i^ - 3j^ + k^, Position vector of D~ [0.5] / Now, vec(AB) = 3i^ - 2j^ + 4k^, vec(CD) = -3i^ + 2j^ - 4k^ ~ [1] / Also, |vec(CD)| = |vec(AB)|. As, AB and CD are parallel and~ [1] / Since, vec(AB) = 3i^ - 2j^ + 4k^, vec(BC) = -2i^ - 5k^; vec~ [1] / Area of Parallelogram = sqrt(100 + 49 + 16) = sqrt(165) [1]
 
 ### MA-10-053 · NUM · Find a vector perpendicular to two vectors with a dot product condition · T-10-04 · 2 question(s)
-skeleton: vector taken as a multiple of the cross product (1/2); cross product by the determinant (1/2); dot product condition solved for the scalar (1/2); the vector (1/2)
+skeleton: vector taken as a multiple of the cross product (1/2 to 1); cross product by the determinant (1/2); dot product condition solved for the scalar (1/2 to 1); the vector (1/2)
 - 2025C-65BS-Q24B · 2m · conf H · (b) Let vec(a) = 2i^ + 3j^ + 4k^, vec(b) = 4i^ - 3j^ + 9k^ and vec(c) = 3i^ - 2j^ + 6k^. Find a vector vec(d) which is perpendicular to both vec(a) and vec(b) and vec(c).vec(d) = 39. · LINES Vector vec(d) is perpendicular to both vec(a) and vec(b). S~ [0.5] / vec(a) x vec(b) = det[[i^, j^, k^], [2, 3, 4], [4, -3, 9]] ~ [0.5] / => vec(d) = lambda(39i^ - 2j^ - 18k^). As vec(c).vec(d) = 3~ [0.5] / => vec(d) = 3(39i^ - 2j^ - 18k^) = 117i^ - 6j^ - 54k^ [0.5]
 - 2024-6552-Q30 · 3m · conf H · Given vec(a) = 2i^ - j^ + k^, vec(b) = 3i^ - k^ and vec(c) = 2i^ + j^ - 2k^. Find a vector vec(d) which is perpendicular to both vec(a) and vec(b) and vec(c) . vec(d) = 3. · LINES Since vec(d) perpendicular to vec(a) and vec(d) perpendicul~ [1] / vec(d) = lambda(i^ + 5j^ + 3k^) [0.5] / vec(c).vec(d) = 3 => 2lambda + 5lambda - 6lambda = 3 => lam~ [1] / => vec(d) = 3i^ + 15j^ + 9k^ [0.5]
 
@@ -403,7 +402,7 @@ skeleton: correct option from the key (1); no working is marked
 - 2025-6561-Q19 · 1m · conf H [2 more] · Assertion (A): If |vec(a) x vec(b)|^2 + |vec(a) . vec(b)|^2 = 256 and |vec(b)| = 8, then |vec(a)| = 2. Reason (R): sin^2 theta + cos^2 theta = 1 and |vec(a) x vec(b)| = |vec(a)| |vec(b)| sin theta and vec(a) . vec(b) = |vec(a)| |vec(b)| cos theta. · OPTIONS 
 
 ### MA-10-056 · NUM · Find the angle and cross product magnitude from a dot product · T-10-04 · 3 question(s)
-skeleton: cos theta from the dot product and the magnitudes (1/2 to 1); sin theta or the angle (1/2); cross product magnitude or area as |a||b| sin theta (1/2 to 1)
+skeleton: cos theta from the dot product and the magnitudes (1/2 to 1); sin theta or the angle (1/2, or inside a neighbouring line); cross product magnitude or area as |a||b| sin theta (1/2 to 1)
 - 2025-6571-Q36A-iii · 2m · conf H [2 more] · (iii) (a) If vec(a) . vec(b) = 1, distance of O to A is 1 km and that from O to B is 2 km, then find the angle between vec(OA) and vec(OB). Also, find |vec(a) x vec(b)|. · LINES (iii) (a) we are given: |vec(a)| = 1, |vec(b)| = 2, assumin~ [1] / |vec(a) x vec(b)| = |vec(a)||vec(b)| sin theta = 1(2)(sqrt(~ [1]
 - 2025C-65S1-Q24B · 2m · conf H [2 more] · (b) vec(a) and vec(b) are two co-initial vectors forming the adjacent sides of a parallelogram such that |vec(a)| = 10, |vec(b)| = 2 and vec(a) . vec(b) = 12. Find the area of the parallelogram. · LINES Let theta is the angle between vec(a) and vec(b). vec(a) . ~ [0.5] / => (10)(2) cos theta = 12 => cos theta = 3/5 [0.5] / therefore sin theta = sqrt(1 - (3/5)^2) = 4/5 [0.5] / Now, area of parallelogram = |vec(a) x vec(b)| = |vec(a)||v~ [0.5]
 - T2-2022-65B5-Q03 · 2m · conf H · If |vec(a)| = 3, |vec(b)| = 2 sqrt(3) and vec(a).vec(b) = 6, then find the value of |vec(a) x vec(b)|. · LINES 6 = |vec(a)| |vec(b)| cos theta => 6 = 3 . 2 sqrt(3) . cos ~ [1] / |vec(a) x vec(b)| = |vec(a)| |vec(b)| sin theta = (3)(2 sqr~ [1]
@@ -498,7 +497,7 @@ skeleton: correct option from the key (1); no working is marked
 - 2023-6531-Q10 · 1m · conf H · If a vector makes an angle of pi/4 with the positive directions of both x-axis and y-axis, then the angle which it makes with positive z-axis is : · OPTIONS A) pi/4 | B) 3pi/4 | C) pi/2 | D) 0
 - 2023C-65BC-Q15 · 1m · conf H · If a unit vector vec(a) makes angles pi/3 with i^, pi/4 with j^ and an acute angle theta with k^, then the value of theta is : · OPTIONS A) pi/3 | B) pi/4 | C) pi/2 | D) pi/6
 
-### MA-10-077 · MCQ · Find a side diagonal or vertex by the addition laws (MCQ) · T-10-02 · 3 question(s)
+### MA-10-077 · MCQ · Find a side, diagonal sum or vertex by the addition laws (MCQ) · T-10-02 · 3 question(s)
 skeleton: correct option from the key (1); no working is marked
 - 2023-6522-Q05 · 1m · conf H · If in triangle ABC, vec(BA) = 2 vec(a) and vec(BC) = 3 vec(b), then vec(AC) is · OPTIONS A) 2 vec(a) + 3 vec(b) | B) 2 vec(a) - 3 vec(b) | C) 3 vec(b) - 2 vec(a) | D) -2 vec(a) - 3 vec(b)
 - 2023-6523-Q02 · 1m · conf M · The position vectors of three consecutive vertices of a parallelogram ABCD are A(4i^ + 2j^ - 6k^), B(5i^ - 3j^ + k^) and C(12i^ + 4j^ + 5k^). The position vector of D is given by · OPTIONS A) -3i^ - 5j^ - 10k^ | B) 21i^ + 3j^ | C) 11i^ + 9j^ - 2k^ | D) -11i^ - 9j^ + 2k^
