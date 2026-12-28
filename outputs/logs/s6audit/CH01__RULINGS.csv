@@ -1,0 +1,37 @@
+kind,codes,rows,ruling,reason
+member,MA-01-001 MA-01-002,2025-6561-Q28A-d2,move,"All three scoring lines are counterexamples ((1,1); (1,39) without (39,1); (11,19),(19,3) without (11,3)), the lines of 2023C-65BC-Q32A on 002; 001's skeleton only proves the properties; the verdict carries no mark of its own."
+member,MA-01-001 MA-01-002,2026C-6571-Q23,move,"Reflexive and symmetric proved, transitive broken by a counterexample triple that carries half the marks: the lines of 2024-6511-Q26A on 002; 001's skeleton has no counterexample line."
+member,MA-01-001 MA-01-002,2026C-6571-Q26A-d2,move,"The one scoring line is an element not related to itself, (1,1) not in R, which is 002's 'or one element that is not'; nothing on 001's skeleton (three proofs, then the conclusion) is scored."
+member,MA-01-002,2024C-65S2-Q32,keep,"Four of five marks are 002's three counterexample lines; the last mark (x <= x^2 solved for x) is the second demand Q-138 waits to split off, already ruled keep in the 2024 adjudication."
+member,MA-01-002,2025-6551-Q37A-iii,keep,"The listed pairs are what the three counterexamples are read from, as the scheme does unasked in 2026-65B-Q36B-iii; the test itself is 002's skeleton."
+member,MA-01-004,2024-6511-Q26B,keep,The one-one and onto lines are 004's; the first mark (two linear equations for a and b) is the extra demand listed in Q-138.
+member,MA-01-004,2024-6521-Q32A 2024-6533-Q33 2026-6533-Q33-d1,keep,"The set A, or the number a, is read off the range that 004's onto line already finds; no new method."
+member,MA-01-016,2026-6521-Q21A 2026-6521-Q21B 2025-65B-Q38-i 2025-65B-Q38-ii 2025C-65S1-Q37-ii 2023-6541-Q34B-d1 2023-6541-Q34B-d2 2023-65B-Q32B-d1 2023-65B-Q32B-d2,keep,"Each row scores one of the skeleton's two printed branches, one-one (5 rows) or onto (4 rows); mastering the skeleton answers every row; the same either-or shape as 002's single-property rows and MA-02-003, both kept by earlier reviews."
+member,MA-01-018,2025-6551-Q37B-iii 2026-6551-Q36-ii,keep,"Both are decided by 018's line, an element with no image or with two images; the pairs listed in the first are what shows the missing images."
+member,MA-01-014,2023-6511-Q21A,keep,"Because f is onto, B is its range: the images of 1 to 4 are found and collected, which is 014's range line."
+member,MA-01-022,2023-65B-Q32A,keep,"The roster form carries no mark of its own; the marks are the three proofs and the elements related to 7, 022's four lines."
+member,MA-01-011,2026C-6571-Q19,keep,"The claim judged is that a relation (here an intersection of two) is an equivalence relation, by the three properties; assertion-reason codes go by the concept tested."
+member,MA-01-015,2026-6533-Q33-d2,keep,"No printed line (full marks for attempting), but the demand is f(a) = 7 solved with the roots checked against the domain, 015's chain."
+identical,MA-01-001,2024-6521-Q32B 2024-6523-Q33B,keep,"Same code: a relation on N x N proved an equivalence relation, a - c = b - d in one and a/c = b/d in the other, with the same three lines (1 1/2, 1 1/2, 2)."
+used-once,MA-01-003,2024-6551-Q36A-iii,keep,Only written row that asks for the class alone: the set of lines parallel to a given line; 022 needs the whole proof before it.
+used-once,MA-01-006,SQP2627-041-Q32B,keep,The graph (1) and the check that the relation is a function (1) carry marks that no one-one and onto code has.
+used-once,MA-01-012,2025-6521-Q36A-iii,keep,Counts one-one functions by comparing the sizes of the two sets; no other written code counts them.
+used-once,MA-01-020,2025-6561-Q20,keep,"Domain of a sum as the intersection of two domains: algebra of functions, tested by no other code."
+used-once,MA-01-023,2024-6523-Q33A,keep,"After 004's two lines it solves f(x) = 3 for all its roots for a mark of its own, which no line of 004 covers (Q-138 row)."
+used-once,MA-01-025,2024-6541-Q19,keep,"Assertion on one property only, reflexive, tested by x + x being prime; 011 judges all three properties together."
+used-once,MA-01-026,2024-6532-Q08,keep,"Asks for the codomain, found as the range of x^2 + 1; 021 gives the codomain and asks for the type of function."
+used-once,MA-01-027,2023-6551-Q36-II,keep,"Counts all functions as codomain size to the power of domain size; 005 uses 2 to the power of the product, 012 compares sizes."
+used-once,MA-01-028,2023-6512-Q20,keep,Counts onto functions as all functions less the constant ones (2^5 - 2); no other assertion-reason code counts functions.
+used-once,MA-01-029,2023-6553-Q01,keep,"Puts each listed pair into the rule a = b - 2, b > 6; no other multiple-choice code tests membership."
+used-once,MA-01-030,2023-6553-Q06,keep,Evaluates |cos x| at a point; no other code asks for a value of a function (its topic is open as Q-180).
+look-alike,MA-01-005 MA-01-012,,different,005 counts relations as 2 to the power mn; 012 finds the number of one-one functions by comparing the sizes of the sets.
+look-alike,MA-01-005 MA-01-027,,different,"005 counts subsets of the product, 2 to the power mn; 027 counts one image per element, n to the power m."
+look-alike,MA-01-012 MA-01-027,,different,"012 needs distinct images, so none exist when the first set is larger; 027 allows repeats, n to the power m."
+close-wording,MA-01-001 MA-01-002,2 row pairs (PAIRS-CH01.csv),different,"001 proves all three properties in general and concludes an equivalence relation; 002 decides each property on its own, with a counterexample where one fails."
+close-wording,MA-01-001 MA-01-014,2 row pairs (PAIRS-CH01.csv),different,"001 proves reflexive, symmetric and transitive; 014 lists the pairs of the relation and reads off the domain and range."
+close-wording,MA-01-001 MA-01-016,1 row pairs (PAIRS-CH01.csv),different,001 tests three properties of a relation; 016 tests one-one or onto for a function by f(x1) = f(x2) or by solving y = f(x).
+close-wording,MA-01-001 MA-01-022,5 row pairs (PAIRS-CH01.csv),different,"022 adds the equivalence class of a given element, a line with its own mark (1) that 001 does not ask for."
+close-wording,MA-01-004 MA-01-014,4 row pairs (PAIRS-CH01.csv),different,"004 proves one-one and onto; 014 takes the function as given and finds its images, so its range."
+close-wording,MA-01-004 MA-01-016,10 row pairs (PAIRS-CH01.csv),different,"004 asks both properties and scores both; 016 asks one only, so the second property would be an extra marked result."
+close-wording,MA-01-004 MA-01-023,4 row pairs (PAIRS-CH01.csv),different,"023 adds f(x) = 3 solved for all its roots, a line with its own mark (1) that 004's skeleton does not hold."
+close-wording,MA-01-021 MA-01-026,1 row pairs (PAIRS-CH01.csv),different,"021 gives the codomain and asks for the type of function; 026 asks for the codomain, found as the range."

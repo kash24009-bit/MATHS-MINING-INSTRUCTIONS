@@ -1,109 +1,109 @@
 code_a,code_b,row_pairs,ruling,reason
-MA-03-002,MA-03-020,1,,
-MA-03-002,MA-03-024,2,,
-MA-03-002,MA-03-038,1,,
-MA-03-004,MA-03-024,1,,
-MA-03-004,MA-03-045,2,,
-MA-03-006,MA-03-032,1,,
-MA-03-008,MA-03-010,6,,
-MA-03-008,MA-03-015,9,,
-MA-03-008,MA-03-017,20,,
-MA-03-008,MA-03-021,1,,
-MA-03-008,MA-03-022,6,,
-MA-03-008,MA-03-025,3,,
-MA-03-008,MA-03-026,9,,
-MA-03-008,MA-03-029,6,,
-MA-03-008,MA-03-031,3,,
-MA-03-008,MA-03-035,6,,
-MA-03-008,MA-03-037,3,,
-MA-03-008,MA-03-042,20,,
-MA-03-008,MA-03-043,1,,
-MA-03-010,MA-03-017,8,,
-MA-03-010,MA-03-021,1,,
-MA-03-010,MA-03-026,2,,
-MA-03-010,MA-03-028,1,,
-MA-03-010,MA-03-029,10,,
-MA-03-010,MA-03-031,3,,
-MA-03-010,MA-03-035,4,,
-MA-03-010,MA-03-042,7,,
-MA-03-010,MA-03-043,1,,
-MA-03-012,MA-03-044,1,,
-MA-03-014,MA-03-017,1,,
-MA-03-014,MA-03-018,3,,
-MA-03-014,MA-03-028,2,,
-MA-03-015,MA-03-017,12,,
-MA-03-015,MA-03-021,3,,
-MA-03-015,MA-03-026,6,,
-MA-03-015,MA-03-037,3,,
-MA-03-015,MA-03-043,3,,
-MA-03-016,MA-03-041,4,,
-MA-03-017,MA-03-021,3,,
-MA-03-017,MA-03-022,4,,
-MA-03-017,MA-03-023,1,,
-MA-03-017,MA-03-025,3,,
-MA-03-017,MA-03-026,10,,
-MA-03-017,MA-03-027,1,,
-MA-03-017,MA-03-029,6,,
-MA-03-017,MA-03-031,7,,
-MA-03-017,MA-03-035,5,,
-MA-03-017,MA-03-037,3,,
-MA-03-017,MA-03-042,12,,
-MA-03-017,MA-03-043,3,,
-MA-03-017,MA-03-047,1,,
-MA-03-018,MA-03-021,1,,
-MA-03-018,MA-03-022,3,,
-MA-03-018,MA-03-026,3,,
-MA-03-018,MA-03-028,2,,
-MA-03-018,MA-03-034,1,,
-MA-03-019,MA-03-020,1,,
-MA-03-020,MA-03-024,1,,
-MA-03-020,MA-03-038,1,,
-MA-03-021,MA-03-023,2,,
-MA-03-021,MA-03-025,2,,
-MA-03-021,MA-03-026,2,,
-MA-03-021,MA-03-027,1,,
-MA-03-021,MA-03-031,1,,
-MA-03-021,MA-03-035,1,,
-MA-03-021,MA-03-037,1,,
-MA-03-021,MA-03-042,2,,
-MA-03-022,MA-03-025,2,,
-MA-03-022,MA-03-026,6,,
-MA-03-022,MA-03-027,2,,
-MA-03-022,MA-03-028,5,,
-MA-03-022,MA-03-034,2,,
-MA-03-022,MA-03-035,1,,
-MA-03-022,MA-03-042,3,,
-MA-03-023,MA-03-027,2,,
-MA-03-023,MA-03-042,1,,
-MA-03-023,MA-03-043,1,,
-MA-03-023,MA-03-047,1,,
-MA-03-024,MA-03-032,1,,
-MA-03-024,MA-03-038,1,,
-MA-03-025,MA-03-026,3,,
-MA-03-025,MA-03-027,2,,
-MA-03-025,MA-03-031,5,,
-MA-03-025,MA-03-035,3,,
-MA-03-025,MA-03-042,6,,
-MA-03-025,MA-03-043,2,,
-MA-03-026,MA-03-027,3,,
-MA-03-026,MA-03-029,2,,
-MA-03-026,MA-03-031,1,,
-MA-03-026,MA-03-035,1,,
-MA-03-026,MA-03-037,2,,
-MA-03-026,MA-03-042,4,,
-MA-03-026,MA-03-043,1,,
-MA-03-027,MA-03-028,2,,
-MA-03-027,MA-03-034,5,,
-MA-03-027,MA-03-035,2,,
-MA-03-027,MA-03-047,1,,
-MA-03-028,MA-03-029,6,,
-MA-03-028,MA-03-034,18,,
-MA-03-028,MA-03-036,1,,
-MA-03-028,MA-03-047,1,,
-MA-03-029,MA-03-042,2,,
-MA-03-029,MA-03-047,1,,
-MA-03-031,MA-03-035,5,,
-MA-03-031,MA-03-042,13,,
-MA-03-035,MA-03-036,1,,
-MA-03-035,MA-03-042,8,,
-MA-03-037,MA-03-043,1,,
+MA-03-002,MA-03-020,1,different,"002 has no product of matrices, only sums and multiples, before entries are equated; 020 multiplies three matrices with x in two of them and gets one quadratic."
+MA-03-002,MA-03-024,2,different,002 equates entries that are already sums and multiples; 024 must square the matrix first (1/2 to 1) and finds a scalar multiplying A or I.
+MA-03-002,MA-03-038,1,different,038 rests on A A^-1 = I (1) and a 3 x 3 product (1 1/2) before any entry is equated; 002 has neither.
+MA-03-004,MA-03-024,1,different,"Both square the matrix, but 004 only evaluates the combination; 024 has unknown scalars, equates entries and solves for them."
+MA-03-004,MA-03-045,2,different,"045 finds the cube as well, with 1 to 1 1/2 marks of its own; 004 stops at the square (2023 review)."
+MA-03-006,MA-03-032,1,different,006 solves a product equation for an unknown matrix; 032 transposes one matrix and subtracts.
+MA-03-008,MA-03-010,6,different,"008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 010 equates mirror entries, a_ij = a_ji, of a symmetric matrix."
+MA-03-008,MA-03-015,9,different,008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 015 looks at given numbers and names the type.
+MA-03-008,MA-03-017,20,different,"008 must multiply the matrices out before entries can be equated; 017 has only equal matrices, sums or multiples."
+MA-03-008,MA-03-021,1,different,008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 021 multiplies two given matrices with no unknown.
+MA-03-008,MA-03-022,6,different,"008 works out a product and solves for a letter; 022 needs only the orders of the factors, no entry."
+MA-03-008,MA-03-025,3,different,"008 multiplies two different matrices and takes every root of the equation; 025 squares a matrix with letters in it, where all entries must hold at once (a root is rejected in 2024-6553-Q05 and 2023-6551-Q04, a relation is left in 2026-6551-Q01)."
+MA-03-008,MA-03-026,9,different,"008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 026 works out powers of a given matrix and combines them, no unknown."
+MA-03-008,MA-03-029,6,different,008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 029 uses a_ij = -a_ji and a zero diagonal.
+MA-03-008,MA-03-031,3,different,008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation.
+MA-03-008,MA-03-035,6,different,008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 035 multiplies a relation in A by A^-1 to read the inverse.
+MA-03-008,MA-03-037,3,different,008 multiplies the matrices out and equates entries to solve for a letter inside one of them; 037 takes the reciprocal of each diagonal entry.
+MA-03-008,MA-03-042,20,different,"008's unknown stands inside a factor of the product; in 042 the matrix is all numbers, is squared, and the unknown is the scalar multiplying A or I."
+MA-03-008,MA-03-043,1,different,"008 solves for one letter, or a column of them, inside given matrices; 043 finds a whole 2 x 2 matrix, four unknown entries or an inverse on the right side."
+MA-03-010,MA-03-017,8,different,"010 gets its equations by setting a matrix equal to its own transpose; 017 is given the two matrices, or kI, to equate."
+MA-03-010,MA-03-021,1,different,"010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 021 multiplies two given matrices with no unknown."
+MA-03-010,MA-03-026,2,different,"010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 026 works out powers of a given matrix and combines them, no unknown."
+MA-03-010,MA-03-028,1,different,"010 solves for letters in one symmetric matrix of numbers; 028 has no entries and tests an expression, or both conditions together, by the transpose."
+MA-03-010,MA-03-029,10,different,"010 equates mirror entries, a_ij = a_ji; 029 uses a_ij = -a_ji and a zero diagonal, another defining condition."
+MA-03-010,MA-03-031,3,different,"010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation."
+MA-03-010,MA-03-035,4,different,"010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 035 multiplies a relation in A by A^-1 to read the inverse."
+MA-03-010,MA-03-042,7,different,"010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+MA-03-010,MA-03-043,1,different,"010 equates mirror entries, a_ij = a_ji, of a symmetric matrix; 043 finds a whole unknown matrix from a product equation."
+MA-03-012,MA-03-044,1,different,012 judges a type by its entry definition; 044 needs the transpose of the product B'AB.
+MA-03-014,MA-03-017,1,different,"014 states the entry condition of a type; 017 solves for a letter by equating a given matrix with another, here cos x = 1 and sin x = 0."
+MA-03-014,MA-03-018,3,different,014 recalls the entries a named type must have; 018 works out entries by putting i and j into a rule.
+MA-03-014,MA-03-028,2,different,014 is about the entries of one named type; 028 takes transposes of sums and products built from a matrix.
+MA-03-015,MA-03-017,12,different,015 names the type of a matrix of numbers; 017 equates entries and solves for letters.
+MA-03-015,MA-03-021,3,different,015 looks at given numbers and names the type; 021 multiplies two given matrices with no unknown.
+MA-03-015,MA-03-026,6,different,"015 looks at given numbers and names the type; 026 works out powers of a given matrix and combines them, no unknown."
+MA-03-015,MA-03-037,3,different,015 looks at given numbers and names the type; 037 takes the reciprocal of each diagonal entry.
+MA-03-015,MA-03-043,3,different,015 looks at given numbers and names the type; 043 finds a whole unknown matrix from a product equation.
+MA-03-016,MA-03-041,4,different,"016 raises the choices to the number of all entries; 041 must first count the free entries a scalar or symmetric matrix leaves, so 016's rule gives a wrong option."
+MA-03-017,MA-03-021,3,different,017 has no product: it equates the entries of two matrices already in sum or plain form; 021 multiplies two given matrices with no unknown.
+MA-03-017,MA-03-022,4,different,"017 has no product: it equates the entries of two matrices already in sum or plain form; 022 compares rows and columns only, no entry is worked out."
+MA-03-017,MA-03-023,1,different,017 solves for letters by equating entries; 023 finds a whole matrix by moving the others across a sum equal to O.
+MA-03-017,MA-03-025,3,different,025 must square the matrix before entries can be equated; 017 equates at once.
+MA-03-017,MA-03-026,10,different,"017 has no product: it equates the entries of two matrices already in sum or plain form; 026 works out powers of a given matrix and combines them, no unknown."
+MA-03-017,MA-03-027,1,different,"017 has no product: it equates the entries of two matrices already in sum or plain form; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+MA-03-017,MA-03-029,6,different,029 gets its equations from a_ij = -a_ji and a zero diagonal of one matrix; 017 equates two given matrices or a matrix with kI.
+MA-03-017,MA-03-031,7,different,"031 first adds the transpose, so that the off-diagonal entries cancel and the diagonal doubles; 017 equates the matrix as it stands."
+MA-03-017,MA-03-035,5,different,017 has no product: it equates the entries of two matrices already in sum or plain form; 035 multiplies a relation in A by A^-1 to read the inverse.
+MA-03-017,MA-03-037,3,different,017 has no product: it equates the entries of two matrices already in sum or plain form; 037 takes the reciprocal of each diagonal entry.
+MA-03-017,MA-03-042,12,different,042 squares the matrix and forms A^2 - kA - 5I before equating; 017 has no product.
+MA-03-017,MA-03-043,3,different,043 needs a product with four unknown entries or an inverse; 017 has only sums and multiples.
+MA-03-017,MA-03-047,1,different,017 has no product: it equates the entries of two matrices already in sum or plain form; 047 takes half of A - A' as the skew symmetric part.
+MA-03-018,MA-03-021,1,different,018 puts i and j into a rule for the entries; 021 multiplies two given matrices with no unknown.
+MA-03-018,MA-03-022,3,different,"018 puts i and j into a rule for the entries; 022 compares rows and columns only, no entry is worked out."
+MA-03-018,MA-03-026,3,different,"018 stops at the entries, or the transpose, that the rule gives; 026 goes on to square the matrix."
+MA-03-018,MA-03-028,2,different,018 puts i and j into a rule for the entries; 028 takes the transpose of an expression and compares it with plus or minus itself.
+MA-03-018,MA-03-034,1,different,018 puts i and j into a rule for the entries; 034 expands a product of sums keeping AB and BA apart.
+MA-03-019,MA-03-020,1,different,"019 only multiplies given matrices; 020 has an unknown, sets the product equal to O (1) and solves the quadratic (1)."
+MA-03-020,MA-03-024,1,different,"020 multiplies a row, a square and a column matrix with x inside; 024 squares one matrix and finds a scalar outside it."
+MA-03-020,MA-03-038,1,different,038 starts from A A^-1 = I and finds four unknowns in two 3 x 3 matrices; 020 gets one quadratic from a product equal to O.
+MA-03-021,MA-03-023,2,different,021 multiplies two given matrices with no unknown; 023 takes the matrix across a sum equal to O by adding entries.
+MA-03-021,MA-03-025,2,different,021 multiplies two matrices of numbers; 025 squares a matrix with letters and solves the equations its entries give.
+MA-03-021,MA-03-026,2,different,"021 multiplies two different matrices once; 026 works out powers (A^3, A^2023, a series) or a sum with the square, from how the square turns out."
+MA-03-021,MA-03-027,1,different,"021 multiplies two given matrices with no unknown; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+MA-03-021,MA-03-031,1,different,021 multiplies two given matrices with no unknown; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation.
+MA-03-021,MA-03-035,1,different,021 multiplies two given matrices with no unknown; 035 multiplies a relation in A by A^-1 to read the inverse.
+MA-03-021,MA-03-037,1,different,021 multiplies two given matrices with no unknown; 037 takes the reciprocal of each diagonal entry.
+MA-03-021,MA-03-042,2,different,021 stops at the product; 042 uses the square in an equation and solves for a scalar.
+MA-03-022,MA-03-025,2,different,"022 compares rows and columns only, no entry is worked out; 025 squares a matrix with letters in it and equates every entry."
+MA-03-022,MA-03-026,6,different,"022 compares rows and columns only, no entry is worked out; 026 works out powers of a given matrix and combines them, no unknown."
+MA-03-022,MA-03-027,2,different,"022 compares rows and columns only, no entry is worked out; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+MA-03-022,MA-03-028,5,different,"022 compares rows and columns only, no entry is worked out; 028 takes the transpose of an expression and compares it with plus or minus itself."
+MA-03-022,MA-03-034,2,different,"022 decides orders by conformability; 034 expands products of square matrices of one order, keeping AB and BA apart."
+MA-03-022,MA-03-035,1,different,"022 compares rows and columns only, no entry is worked out; 035 multiplies a relation in A by A^-1 to read the inverse."
+MA-03-022,MA-03-042,3,different,"022 compares rows and columns only, no entry is worked out; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation."
+MA-03-023,MA-03-027,2,different,"023 takes the matrix across a sum equal to O by adding entries; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+MA-03-023,MA-03-042,1,different,023 takes the matrix across a sum equal to O by adding entries; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation.
+MA-03-023,MA-03-043,1,different,"023 undoes an addition; 043 undoes a multiplication, by four unknown entries or an inverse."
+MA-03-023,MA-03-047,1,different,023 only moves given matrices across a sum; in 047 neither part is given and the skew symmetric one is (A - A')/2.
+MA-03-024,MA-03-032,1,different,"024 squares a matrix and solves for a scalar; 032 transposes and subtracts, with no unknown."
+MA-03-024,MA-03-038,1,different,"024 squares one matrix and finds a scalar multiplying it; 038 multiplies a matrix by its inverse, sets I and finds entries."
+MA-03-025,MA-03-026,3,different,025 has letters in the matrix and solves the equations from its square; 026 has only numbers and stops at the power or sum.
+MA-03-025,MA-03-027,2,different,"025 squares a matrix with letters in it and equates every entry; 027 replaces a power or product by a given relation such as A^2 = A, with no entries."
+MA-03-025,MA-03-031,5,different,025 multiplies the matrix by itself; 031 adds its transpose and solves 2 cos x = 1 or the like.
+MA-03-025,MA-03-035,3,different,025 squares a matrix with letters in it and equates every entry; 035 multiplies a relation in A by A^-1 to read the inverse.
+MA-03-025,MA-03-042,6,different,025's unknowns are entries inside the squared matrix; 042 squares a matrix of numbers and the unknown is the scalar multiplying A or I.
+MA-03-025,MA-03-043,2,different,025 equates the entries of a square of one matrix; 043 finds a whole second factor from a product.
+MA-03-026,MA-03-027,3,different,026 multiplies out a matrix of numbers; 027 has no entries and reduces powers by a given relation such as A^2 = A.
+MA-03-026,MA-03-029,2,different,"026 works out powers of a given matrix and combines them, no unknown; 029 uses a_ij = -a_ji and a zero diagonal."
+MA-03-026,MA-03-031,1,different,"026 works out powers of a given matrix and combines them, no unknown; 031 adds the transpose so that only the diagonal is left and solves a trigonometric equation."
+MA-03-026,MA-03-035,1,different,"026 works out powers of a given matrix and combines them, no unknown; 035 multiplies a relation in A by A^-1 to read the inverse."
+MA-03-026,MA-03-037,2,different,"026 works out powers of a given matrix and combines them, no unknown; 037 takes the reciprocal of each diagonal entry."
+MA-03-026,MA-03-042,4,different,026 evaluates a power or sum; 042 has an unknown scalar in the equation and equates entries to find it.
+MA-03-026,MA-03-043,1,different,"026 works out powers of a given matrix and combines them, no unknown; 043 finds a whole unknown matrix from a product equation."
+MA-03-027,MA-03-028,2,different,"027 replaces a power or product by a given relation such as A^2 = A, with no entries; 028 takes the transpose of an expression and compares it with plus or minus itself."
+MA-03-027,MA-03-034,5,different,"027 is given a relation (A^2 = A, AB = A) and substitutes it; 034 has none and only keeps the order of the products."
+MA-03-027,MA-03-035,2,different,027 lowers powers with the relation; 035 multiplies the relation by A^-1 to bring out the inverse.
+MA-03-027,MA-03-047,1,different,"027 replaces a power or product by a given relation such as A^2 = A, with no entries; 047 takes half of A - A' as the skew symmetric part."
+MA-03-028,MA-03-029,6,different,028 tests an expression in whole matrices by its transpose; 029 solves for letters in one matrix from opposite entries and a zero diagonal.
+MA-03-028,MA-03-034,18,different,028 needs (AB)' = B'A' and the sign it gives; 034 needs only the expansion with AB and BA kept apart.
+MA-03-028,MA-03-036,1,different,028 takes the transpose of an expression and compares it with plus or minus itself; 036 uses (kA)^-1 = (1/k) A^-1.
+MA-03-028,MA-03-047,1,different,028 decides the kind of a matrix or expression; 047 works out the entries of (A - A')/2.
+MA-03-029,MA-03-042,2,different,029 uses a_ij = -a_ji and a zero diagonal; 042 squares a matrix of numbers and finds the scalar that multiplies A or I in an equation.
+MA-03-029,MA-03-047,1,different,029 finds letters in a matrix already skew symmetric; 047 works out the part (A - A')/2 of any square matrix.
+MA-03-031,MA-03-035,5,different,031 adds the transpose so that only the diagonal is left and solves a trigonometric equation; 035 multiplies a relation in A by A^-1 to read the inverse.
+MA-03-031,MA-03-042,13,different,031 adds the transpose and solves for an angle; 042 squares the matrix and solves for a scalar.
+MA-03-035,MA-03-036,1,different,035 multiplies a relation such as A^2 - A + I = O by A^-1; 036 uses (kA)^-1 = (1/k) A^-1 with no relation.
+MA-03-035,MA-03-042,8,different,035 has no entries and multiplies the relation by A^-1 for the inverse; 042 squares a matrix of numbers to find a scalar in the relation.
+MA-03-037,MA-03-043,1,different,037 inverts a diagonal matrix by reciprocals; 043 finds a factor of a given product.
