@@ -1,0 +1,243 @@
+row_a,row_b,overlap,code_a,code_b,ruling,reason
+2023-6511-Q12,2025-6551-Q02,0.50,MA-13-048,MA-13-024,,
+2023-6511-Q12,2025-6571-Q17,0.50,MA-13-048,MA-13-021,,
+2023-6511-Q12,2025-6572-Q17,0.67,MA-13-048,MA-13-022,,
+2023-6511-Q12,2025C-65BS-Q18,0.50,MA-13-048,MA-13-022,,
+2023-6511-Q12,2026-6551-Q18,0.67,MA-13-048,MA-13-022,,
+2023-6511-Q12,2026C-6573-Q18,0.67,MA-13-048,MA-13-022,,
+2023-6511-Q12,2026C-65B7-Q18,1.00,MA-13-048,MA-13-022,,
+2023-6511-Q30A-i,2023-6511-Q36-i,1.00,MA-13-033,MA-13-047,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
+2023-6511-Q30A-i,2023-6511-Q36-ii,1.00,MA-13-033,MA-13-047,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
+2023-6511-Q30A-i,2023-6531-Q36B-iii,0.50,MA-13-033,MA-13-032,,
+2023-6511-Q30A-ii,2023-6511-Q36A-iii,1.00,MA-13-035,MA-13-011,,
+2023-6511-Q30A-ii,2023-6521-Q37-i,1.00,MA-13-035,MA-13-013,,
+2023-6511-Q30A-ii,2023-6521-Q37-ii,0.50,MA-13-035,MA-13-013,,
+2023-6511-Q30A-ii,2023-6521-Q37A-iii,1.00,MA-13-035,MA-13-005,,
+2023-6511-Q30A-ii,2024-6521-Q38-ii,1.00,MA-13-035,MA-13-013,,
+2023-6511-Q30A-ii,2024-6521-Q38A-iii,1.00,MA-13-035,MA-13-004,,
+2023-6511-Q30A-ii,2024-6521-Q38B-iii,1.00,MA-13-035,MA-13-005,,
+2023-6511-Q30A-iii,2023-6511-Q36-i,0.50,MA-13-032,MA-13-047,,
+2023-6511-Q30A-iii,2023-6511-Q36-ii,0.50,MA-13-032,MA-13-047,,
+2023-6511-Q30A-iii,2023-6531-Q36-i,0.50,MA-13-032,MA-13-033,,
+2023-6511-Q30A-iii,2024-6531-Q36-ii,0.50,MA-13-032,MA-13-033,,
+2023-6511-Q30A-iii,2024C-65S1-Q37-i,0.50,MA-13-032,MA-13-033,,
+2023-6511-Q30B,2023C-65BC-Q31A-ii,0.46,MA-13-051,MA-13-020,different,"[codes] independence tested by comparing the product / independence given, two equations x(1 - y) and (1 - x)y reduced to a quadratic with two pairs of answers"
+2023-6511-Q30B,2024-6511-Q31,0.89,MA-13-051,MA-13-043,,
+2023-6511-Q30B,T2-2022-6551-Q06A,0.67,MA-13-051,MA-13-020,different,"[codes] independence tested by comparing the product / independence given, two equations x(1 - y) and (1 - x)y reduced to a quadratic with two pairs of answers"
+2023-6511-Q36-i,2023-6531-Q36-i,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
+2023-6511-Q36-i,2023-6531-Q36B-iii,0.50,MA-13-047,MA-13-032,,
+2023-6511-Q36-i,2024-6531-Q36-ii,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
+2023-6511-Q36-i,2024C-65S1-Q37-i,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
+2023-6511-Q36-i,T2-2022C-6561-Q14-a,0.50,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
+2023-6511-Q36-ii,2023-6531-Q36-i,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
+2023-6511-Q36-ii,2023-6531-Q36B-iii,0.50,MA-13-047,MA-13-032,,
+2023-6511-Q36-ii,2024-6531-Q36-ii,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
+2023-6511-Q36-ii,2024C-65S1-Q37-i,1.00,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
+2023-6511-Q36-ii,T2-2022C-6561-Q14-a,0.50,MA-13-047,MA-13-033,different,"[codes] listed values or faces, their probabilities added to one / Venn diagram regions read first: x + 0.21 = P(C) = 0.44, a given event and not one (2023-6511-Q36-i); y from regions and P(C) making one"
+2023-6511-Q36A-iii,2023-6521-Q37-i,1.00,MA-13-011,MA-13-013,,
+2023-6511-Q36A-iii,2023-6521-Q37-ii,0.50,MA-13-011,MA-13-013,,
+2023-6511-Q36A-iii,2023-6521-Q37A-iii,1.00,MA-13-011,MA-13-005,,
+2023-6511-Q36A-iii,2023-6531-Q36-ii,1.00,MA-13-011,MA-13-035,,
+2023-6511-Q36A-iii,2024-6521-Q38-ii,1.00,MA-13-011,MA-13-013,,
+2023-6511-Q36A-iii,2024-6521-Q38A-iii,1.00,MA-13-011,MA-13-004,,
+2023-6511-Q36A-iii,2024-6521-Q38B-iii,1.00,MA-13-011,MA-13-005,,
+2023-6511-Q36A-iii,2024-6531-Q36B-iii,1.00,MA-13-011,MA-13-035,,
+2023-6521-Q30A-d1,2024-6553-Q31,0.63,MA-13-031,MA-13-006,different,"[codes] mean marked too, or the draws not independent trials / independent repeated trials, distribution alone: 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay in 006; the paired 031 rows have replacement and no mean in their demand"
+2023-6521-Q30A-d1,2025C-65BS-Q31A-i,0.47,MA-13-031,MA-13-002,different,"[codes] without replacement, one probability asked / with replacement, whole distribution of a count over repeated independent trials"
+2023-6521-Q30A-d1,T2-2022-6511-Q05,0.47,MA-13-031,MA-13-006,different,"[codes] mean marked too, or the draws not independent trials / independent repeated trials, distribution alone: 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay in 006; the paired 031 rows have replacement and no mean in their demand"
+2023-6521-Q30A-d2,2024-6553-Q31,0.63,MA-13-032,MA-13-006,different,"[codes] distribution built, values and probabilities marked (1/2 + 1 1/2) / mean alone from the finished distribution (2023-6521-Q30A-d2, its one line is the sum of x P(x))"
+2023-6521-Q30A-d2,2025C-65BS-Q31A-i,0.47,MA-13-032,MA-13-002,,
+2023-6521-Q30A-d2,T2-2022-6511-Q05,0.47,MA-13-032,MA-13-006,different,"[codes] distribution built, values and probabilities marked (1/2 + 1 1/2) / mean alone from the finished distribution (2023-6521-Q30A-d2, its one line is the sum of x P(x))"
+2023-6521-Q30A-d2,T2-2022C-65B6-Q04,0.55,MA-13-032,MA-13-031,different,"[codes] distribution built over repeated trials / mean alone from the finished distribution; 2023-6521-Q30A prints both demands, and its -d2 row holds only the mean"
+2023-6521-Q37-i,2023-6531-Q36-ii,1.00,MA-13-013,MA-13-035,,
+2023-6521-Q37-i,2024-6521-Q38A-iii,1.00,MA-13-013,MA-13-004,,
+2023-6521-Q37-i,2024-6521-Q38B-iii,1.00,MA-13-013,MA-13-005,,
+2023-6521-Q37-i,2024-6531-Q36B-iii,1.00,MA-13-013,MA-13-035,,
+2023-6521-Q37-ii,2023-6531-Q36-ii,0.50,MA-13-013,MA-13-035,,
+2023-6521-Q37-ii,2024-6521-Q38A-iii,0.50,MA-13-013,MA-13-004,,
+2023-6521-Q37-ii,2024-6521-Q38B-iii,0.50,MA-13-013,MA-13-005,,
+2023-6521-Q37-ii,2024-6531-Q36B-iii,0.50,MA-13-013,MA-13-035,,
+2023-6521-Q37-ii,2026C-6571-Q25B,0.67,MA-13-013,MA-13-012,,
+2023-6521-Q37A-iii,2023-6531-Q36-ii,1.00,MA-13-005,MA-13-035,,
+2023-6521-Q37A-iii,2024-6521-Q38-ii,1.00,MA-13-005,MA-13-013,,
+2023-6521-Q37A-iii,2024-6521-Q38A-iii,1.00,MA-13-005,MA-13-004,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2023-6521-Q37A-iii,2024-6531-Q36B-iii,1.00,MA-13-005,MA-13-035,,
+2023-6522-Q08,2023-6523-Q03,0.56,MA-13-023,MA-13-048,,
+2023-6522-Q08,2023-6533-Q05,0.70,MA-13-023,MA-13-028,,
+2023-6522-Q08,2023-6551-Q17,0.50,MA-13-023,MA-13-048,,
+2023-6522-Q08,2023-6552-Q18,0.78,MA-13-023,MA-13-028,,
+2023-6522-Q08,2024-6531-Q11,0.67,MA-13-023,MA-13-022,,
+2023-6522-Q08,2025-6511-Q07,0.80,MA-13-023,MA-13-028,,
+2023-6522-Q08,2025-6513-Q07,0.60,MA-13-023,MA-13-021,,
+2023-6522-Q08,2025-6521-Q07,0.78,MA-13-023,MA-13-021,,
+2023-6522-Q08,2025-6573-Q17,0.88,MA-13-023,MA-13-022,,
+2023-6522-Q08,2026-6521-Q18,0.56,MA-13-023,MA-13-021,,
+2023-6522-Q08,2026-6531-Q18,0.89,MA-13-023,MA-13-027,,
+2023-6522-Q08,2026C-6571-Q18,0.78,MA-13-023,MA-13-027,,
+2023-6523-Q03,2023-6532-Q10,0.56,MA-13-048,MA-13-021,,
+2023-6523-Q03,2023-6542-Q16,0.83,MA-13-048,MA-13-022,,
+2023-6523-Q03,2025-6511-Q07,0.45,MA-13-048,MA-13-028,,
+2023-6523-Q03,2026-6521-Q18,0.50,MA-13-048,MA-13-021,,
+2023-6523-Q03,2026-6531-Q18,0.50,MA-13-048,MA-13-027,,
+2023-6523-Q03,2026C-6572-Q18,0.67,MA-13-048,MA-13-022,,
+2023-6523-Q03,2026C-65B7-Q18,0.50,MA-13-048,MA-13-022,,
+2023-6531-Q14,2025-6551-Q02,0.75,MA-13-048,MA-13-024,,
+2023-6531-Q14,2025-6571-Q17,0.75,MA-13-048,MA-13-021,,
+2023-6531-Q14,2025-6572-Q17,0.50,MA-13-048,MA-13-022,,
+2023-6531-Q14,2026-6551-Q18,0.50,MA-13-048,MA-13-022,,
+2023-6531-Q14,2026C-6573-Q18,0.50,MA-13-048,MA-13-022,,
+2023-6531-Q14,2026C-65B7-Q18,0.75,MA-13-048,MA-13-022,,
+2023-6531-Q36-ii,2024-6521-Q38-ii,1.00,MA-13-035,MA-13-013,,
+2023-6531-Q36-ii,2024-6521-Q38A-iii,1.00,MA-13-035,MA-13-004,,
+2023-6531-Q36-ii,2024-6521-Q38B-iii,1.00,MA-13-035,MA-13-005,,
+2023-6531-Q36B-iii,2024-6531-Q36-ii,0.50,MA-13-032,MA-13-033,,
+2023-6531-Q36B-iii,2024C-65S1-Q37-i,0.50,MA-13-032,MA-13-033,,
+2023-6532-Q10,2023-6542-Q16,0.62,MA-13-021,MA-13-022,,
+2023-6532-Q10,2023-6551-Q17,0.67,MA-13-021,MA-13-048,,
+2023-6532-Q10,2026C-6572-Q18,0.50,MA-13-021,MA-13-022,,
+2023-6533-Q05,2024-6531-Q11,0.45,MA-13-028,MA-13-022,,
+2023-6533-Q05,2024-6551-Q18,0.67,MA-13-028,MA-13-023,,
+2023-6533-Q05,2025-6521-Q07,0.70,MA-13-028,MA-13-021,,
+2023-6533-Q05,2025-6573-Q17,0.60,MA-13-028,MA-13-022,,
+2023-6533-Q05,2026-6531-Q18,0.80,MA-13-028,MA-13-027,,
+2023-6533-Q05,2026-65B-Q16,0.67,MA-13-028,MA-13-023,,
+2023-6533-Q05,2026C-6571-Q18,0.89,MA-13-028,MA-13-027,,
+2023-6542-Q16,2023-6551-Q17,0.71,MA-13-022,MA-13-048,,
+2023-6542-Q16,2026-6521-Q18,0.57,MA-13-022,MA-13-021,,
+2023-6551-Q17,2026-6531-Q18,0.45,MA-13-048,MA-13-027,,
+2023-6551-Q17,2026C-6572-Q18,0.57,MA-13-048,MA-13-022,,
+2023-6552-Q18,2024-6531-Q11,0.67,MA-13-028,MA-13-022,,
+2023-6552-Q18,2024-6551-Q18,0.75,MA-13-028,MA-13-023,,
+2023-6552-Q18,2025-6513-Q07,0.60,MA-13-028,MA-13-021,,
+2023-6552-Q18,2025-6521-Q07,0.78,MA-13-028,MA-13-021,,
+2023-6552-Q18,2025-6573-Q17,0.88,MA-13-028,MA-13-022,,
+2023-6552-Q18,2026-6521-Q18,0.56,MA-13-028,MA-13-021,,
+2023-6552-Q18,2026-6531-Q18,0.89,MA-13-028,MA-13-027,,
+2023-6552-Q18,2026-65B-Q16,0.75,MA-13-028,MA-13-023,,
+2023-6552-Q18,2026C-6571-Q18,0.78,MA-13-028,MA-13-027,,
+2023-6552-Q18,SQP2627-041-Q18,0.50,MA-13-028,MA-13-010,,
+2023C-65BC-Q20,2024C-65S1-Q20,0.57,MA-13-030,MA-13-041,,
+2023C-65BC-Q31A-i,T2-2022-6511-Q04,0.50,MA-13-020,MA-13-011,different,"[codes] P(A and B) from one conditional probability, then divided to give the other / P(A and B) from the complements' union, then compared with the product (independent) or with zero (mutually exclusive)"
+2023C-65BC-Q31A-ii,T2-2022-6511-Q04,0.54,MA-13-020,MA-13-011,different,"[codes] P(A and B) from one conditional probability, then divided to give the other / P(A and B) from the complements' union, then compared with the product (independent) or with zero (mutually exclusive)"
+2023C-65BC-Q38-i,2025-6551-Q38-ii,0.45,MA-13-004,MA-13-005,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2023C-65BC-Q38-ii,2025-6521-Q37A-i,0.50,MA-13-005,MA-13-004,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2023C-65BC-Q38-ii,2025-6521-Q37B-i,0.50,MA-13-005,MA-13-004,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2023C-65C1-Q28A,2024-6552-Q31,0.54,MA-13-005,MA-13-004,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2023C-65C1-Q28A,2025C-65BS-Q31A-ii,0.47,MA-13-005,MA-13-002,different,"[codes] product of successive draws without replacement / backwards from the red ball to the box, Bayes' ratio over the total probability"
+2023C-65C1-Q28A,2026-6511-Q31A,0.59,MA-13-005,MA-13-004,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2023C-65C1-Q28A,T2-2022-6541-Q01,0.52,MA-13-005,MA-13-052,different,"[codes] cause sought from the later result, total probability in the denominator / later draws sought from the known first draw, denominator is P(first red) alone, no partition"
+2023C-65C1-Q28A,T2-2022-6542-Q06,0.57,MA-13-005,MA-13-004,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2023C-65C1-Q28A,T2-2022-6551-Q06B,0.53,MA-13-005,MA-13-018,different,"[codes] reverse probability of the box given the red ball, Bayes' ratio / independent draws from both boxes, products added over the cases, no condition"
+2023C-65C1-Q28A,T2-2022C-6561-Q04,0.47,MA-13-005,MA-13-004,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2023C-65C1-Q28A,T2-2022C-65B6-Q04,0.54,MA-13-005,MA-13-031,different,[codes] Bayes' ratio for one cause / distribution of a count in repeated independent draws
+2023C-65C1-Q36-i,T2-2022C-65B6-Q14-a,0.50,MA-13-014,MA-13-004,different,"[codes] sum over the groups of share times rate (T2-2022C-65B6-Q14-a: 60% and 40% with 5% and 10%) / the share of one group read off, one line, no rate used (2026-6531-Q37-i = 3/5)"
+2023C-65C1-Q36A-iii,2024-6551-Q31,0.45,MA-13-006,MA-13-044,,
+2023C-65C1-Q36A-iii,2025-6542-Q29B-ii,0.50,MA-13-006,MA-13-035,,
+2023C-65C1-Q36A-iii,2025C-65S1-Q31B,0.54,MA-13-006,MA-13-034,,
+2024-6511-Q31,T2-2022-6511-Q04,0.50,MA-13-043,MA-13-011,different,"[codes] events not independent, definition of conditional probability used both ways / independence given, addition rule with the product rule solved for the unknown"
+2024-6511-Q31,T2-2022-6551-Q06A,0.62,MA-13-043,MA-13-020,different,"[codes] independence tested, product compared with the intersection / independence given and used, addition rule solved for P(F), then one minus the intersection"
+2024-6521-Q38-ii,2024-6531-Q36B-iii,1.00,MA-13-013,MA-13-035,,
+2024-6521-Q38A-iii,2024-6531-Q36B-iii,1.00,MA-13-004,MA-13-035,,
+2024-6521-Q38B-iii,2024-6531-Q36B-iii,1.00,MA-13-005,MA-13-035,,
+2024-6531-Q11,2024-6551-Q18,0.62,MA-13-022,MA-13-023,,
+2024-6531-Q11,2025-6511-Q07,0.55,MA-13-022,MA-13-028,,
+2024-6531-Q11,2025-6513-Q07,0.88,MA-13-022,MA-13-021,,
+2024-6531-Q11,2025-6521-Q07,0.67,MA-13-022,MA-13-021,,
+2024-6531-Q11,2026-6521-Q18,0.62,MA-13-022,MA-13-021,,
+2024-6531-Q11,2026-6531-Q18,0.60,MA-13-022,MA-13-027,,
+2024-6531-Q11,2026-65B-Q16,0.62,MA-13-022,MA-13-023,,
+2024-6531-Q11,2026C-6571-Q18,0.50,MA-13-022,MA-13-027,,
+2024-6541-Q38-i,2025-6521-Q37A-i,0.45,MA-13-018,MA-13-004,different,"[codes] one bag or transfer is the unknown cause, weighted conditional probabilities added / one ball from each box, independent draws, P(both white) + P(both red) (T2-2022-6551-Q06B)"
+2024-6541-Q38-i,2025-6521-Q37B-i,0.45,MA-13-018,MA-13-004,different,"[codes] one bag or transfer is the unknown cause, weighted conditional probabilities added / one ball from each box, independent draws, P(both white) + P(both red) (T2-2022-6551-Q06B)"
+2024-6541-Q38-i,2026-6521-Q36-i,0.50,MA-13-018,MA-13-014,,
+2024-6551-Q18,2025-6511-Q07,0.60,MA-13-023,MA-13-028,,
+2024-6551-Q18,2025-6513-Q07,0.56,MA-13-023,MA-13-021,,
+2024-6551-Q18,2025-6521-Q07,0.75,MA-13-023,MA-13-021,,
+2024-6551-Q18,2025-6573-Q17,0.86,MA-13-023,MA-13-022,,
+2024-6551-Q18,2026-6521-Q18,0.50,MA-13-023,MA-13-021,,
+2024-6551-Q18,2026-6531-Q18,0.67,MA-13-023,MA-13-027,,
+2024-6551-Q18,2026C-6571-Q18,0.75,MA-13-023,MA-13-027,,
+2024-6552-Q31,2025C-65BS-Q31A-i,0.52,MA-13-004,MA-13-002,different,"[codes] one named draw sequence from one box, product of successive draws / unknown bag, P(colour) under each cause weighted and added (2025C-65BS-Q31A-ii against T2-2022-6542-Q06)"
+2024-6552-Q31,2025C-65BS-Q31A-ii,0.54,MA-13-004,MA-13-002,different,"[codes] one named draw sequence from one box, product of successive draws / unknown bag, P(colour) under each cause weighted and added (2025C-65BS-Q31A-ii against T2-2022-6542-Q06)"
+2024-6552-Q31,T2-2022-6541-Q01,0.58,MA-13-004,MA-13-052,different,"[codes] cause unknown, add over all causes / first draw given, divide P(both) by P(first draw)"
+2024-6552-Q31,T2-2022-6551-Q06B,0.61,MA-13-004,MA-13-018,different,"[codes] one bag or transfer is the unknown cause, weighted conditional probabilities added / one ball from each box, independent draws, P(both white) + P(both red) (T2-2022-6551-Q06B)"
+2024-6552-Q31,T2-2022-6553-Q13,0.47,MA-13-004,MA-13-005,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2024-6552-Q31,T2-2022C-65B6-Q04,0.50,MA-13-004,MA-13-031,different,"[codes] partition of causes, one probability / one bag with replacement, distribution of a count from products over the trials"
+2024-6553-Q31,T2-2022C-65B6-Q04,0.59,MA-13-006,MA-13-031,different,"[codes] mean marked too, or the draws not independent trials / independent repeated trials, distribution alone: 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay in 006; the paired 031 rows have replacement and no mean in their demand"
+2024C-65S1-Q20,2025-6541-Q19,0.47,MA-13-041,MA-13-030,,
+2024C-65S1-Q20,2026-65B-Q20,0.58,MA-13-041,MA-13-030,,
+2025-6511-Q07,2025-6513-Q07,0.50,MA-13-028,MA-13-021,,
+2025-6511-Q07,2025-6521-Q07,0.80,MA-13-028,MA-13-021,,
+2025-6511-Q07,2025-6573-Q17,0.70,MA-13-028,MA-13-022,,
+2025-6511-Q07,2026-6521-Q18,0.45,MA-13-028,MA-13-021,,
+2025-6511-Q07,2026-6531-Q18,0.90,MA-13-028,MA-13-027,,
+2025-6511-Q07,2026-65B-Q16,0.60,MA-13-028,MA-13-023,,
+2025-6511-Q07,2026C-6571-Q18,0.80,MA-13-028,MA-13-027,,
+2025-6513-Q07,2025-6573-Q17,0.67,MA-13-021,MA-13-022,,
+2025-6513-Q07,2026-6531-Q18,0.55,MA-13-021,MA-13-027,,
+2025-6513-Q07,2026-65B-Q16,0.56,MA-13-021,MA-13-023,,
+2025-6513-Q07,2026C-6571-Q18,0.45,MA-13-021,MA-13-027,,
+2025-6521-Q07,2025-6573-Q17,0.88,MA-13-021,MA-13-022,,
+2025-6521-Q07,2026-6531-Q18,0.70,MA-13-021,MA-13-027,,
+2025-6521-Q07,2026-65B-Q16,0.75,MA-13-021,MA-13-023,,
+2025-6521-Q07,2026C-6571-Q18,0.60,MA-13-021,MA-13-027,,
+2025-6521-Q37A-i,2026-6521-Q36-i,0.50,MA-13-004,MA-13-014,different,"[codes] sum over the groups of share times rate (T2-2022C-65B6-Q14-a: 60% and 40% with 5% and 10%) / the share of one group read off, one line, no rate used (2026-6531-Q37-i = 3/5)"
+2025-6521-Q37B-i,2026-6521-Q36-i,0.50,MA-13-004,MA-13-014,different,"[codes] sum over the groups of share times rate (T2-2022C-65B6-Q14-a: 60% and 40% with 5% and 10%) / the share of one group read off, one line, no rate used (2026-6531-Q37-i = 3/5)"
+2025-6542-Q29B-i,2025-6543-Q29A-i,0.60,MA-13-034,MA-13-033,,
+2025-6542-Q29B-i,2025-6543-Q29A-ii,0.88,MA-13-034,MA-13-035,,
+2025-6542-Q29B-i,2025-6543-Q29A-iii,0.64,MA-13-034,MA-13-032,,
+2025-6542-Q29B-ii,2025-6543-Q29A-i,0.60,MA-13-035,MA-13-033,,
+2025-6542-Q29B-ii,2025-6543-Q29A-iii,0.50,MA-13-035,MA-13-032,,
+2025-6542-Q29B-ii,2025C-65S1-Q31B,0.64,MA-13-035,MA-13-034,,
+2025-6543-Q29A-i,2025C-65S1-Q31B,0.50,MA-13-033,MA-13-034,,
+2025-6543-Q29A-ii,2025C-65S1-Q31B,0.55,MA-13-035,MA-13-034,,
+2025-6551-Q02,2025-6571-Q17,1.00,MA-13-024,MA-13-021,,
+2025-6551-Q02,2025-6572-Q17,0.67,MA-13-024,MA-13-022,,
+2025-6551-Q02,2025C-65BS-Q18,0.50,MA-13-024,MA-13-022,,
+2025-6551-Q02,2026-6551-Q18,0.67,MA-13-024,MA-13-022,,
+2025-6551-Q02,2026C-6573-Q18,0.67,MA-13-024,MA-13-022,,
+2025-6551-Q02,2026C-65B7-Q18,0.50,MA-13-024,MA-13-022,,
+2025-6551-Q38-i,T2-2022-6531-Q14-b,0.55,MA-13-004,MA-13-005,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2025-6571-Q17,2025-6572-Q17,0.67,MA-13-021,MA-13-022,,
+2025-6571-Q17,2025C-65BS-Q18,0.50,MA-13-021,MA-13-022,,
+2025-6571-Q17,2026-6551-Q18,0.67,MA-13-021,MA-13-022,,
+2025-6571-Q17,2026C-6573-Q18,0.67,MA-13-021,MA-13-022,,
+2025-6571-Q17,2026C-65B7-Q18,0.50,MA-13-021,MA-13-022,,
+2025-6573-Q17,2026-6521-Q18,0.62,MA-13-022,MA-13-021,,
+2025-6573-Q17,2026-6531-Q18,0.78,MA-13-022,MA-13-027,,
+2025-6573-Q17,2026-65B-Q16,0.86,MA-13-022,MA-13-023,,
+2025-6573-Q17,2026C-6571-Q18,0.67,MA-13-022,MA-13-027,,
+2025-65B-Q37-i,2026-6531-Q37-i,0.47,MA-13-004,MA-13-014,different,"[codes] sum over the groups of share times rate (T2-2022C-65B6-Q14-a: 60% and 40% with 5% and 10%) / the share of one group read off, one line, no rate used (2026-6531-Q37-i = 3/5)"
+2025-65B-Q37-i,2026-6531-Q37A-iii,0.50,MA-13-004,MA-13-005,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+2025C-65BS-Q31A-i,T2-2022-6511-Q05,0.48,MA-13-002,MA-13-006,different,"[codes] one probability of one stated outcome / every value of X listed and each probability found, table marked (T2-2022-6511-Q05 1/2 + 1 1/2)"
+2025C-65BS-Q31A-i,T2-2022-6541-Q01,0.45,MA-13-002,MA-13-052,different,"[codes] no condition, product of the successive draws is the answer / first draw given, P(both) over P(first) printed for 1 mark (T2-2022-6541-Q01 (1/35)/(3/7)) with the events defined for 1/2"
+2025C-65BS-Q31A-i,T2-2022-6551-Q06B,0.47,MA-13-002,MA-13-018,different,"[codes] second draw depends on the first, fraction taken from what is left / independent draws from two boxes, products of unchanged probabilities added over the cases"
+2025C-65BS-Q31A-ii,T2-2022-6511-Q05,0.45,MA-13-002,MA-13-006,different,"[codes] one probability of one stated outcome / every value of X listed and each probability found, table marked (T2-2022-6511-Q05 1/2 + 1 1/2)"
+2025C-65BS-Q31A-ii,T2-2022-6541-Q01,0.52,MA-13-002,MA-13-052,different,"[codes] no condition, product of the successive draws is the answer / first draw given, P(both) over P(first) printed for 1 mark (T2-2022-6541-Q01 (1/35)/(3/7)) with the events defined for 1/2"
+2025C-65BS-Q31A-ii,T2-2022-6542-Q06,0.47,MA-13-002,MA-13-004,different,"[codes] one named draw sequence from one box, product of successive draws / unknown bag, P(colour) under each cause weighted and added (2025C-65BS-Q31A-ii against T2-2022-6542-Q06)"
+2025C-65BS-Q31A-ii,T2-2022-6551-Q06B,0.48,MA-13-002,MA-13-018,different,"[codes] second draw depends on the first, fraction taken from what is left / independent draws from two boxes, products of unchanged probabilities added over the cases"
+2025C-65BS-Q31A-ii,T2-2022-6553-Q13,0.46,MA-13-002,MA-13-005,different,"[codes] product of successive draws without replacement / backwards from the red ball to the box, Bayes' ratio over the total probability"
+2025C-65BS-Q31B,T2-2022C-65B6-Q03,0.46,MA-13-031,MA-13-002,different,"[codes] without replacement, one probability asked / with replacement, whole distribution of a count over repeated independent trials"
+2025C-65S1-Q18,2026C-65B7-Q16,0.58,MA-13-029,MA-13-026,,
+2026-6511-Q31A,T2-2022-6541-Q01,0.46,MA-13-004,MA-13-052,different,"[codes] cause unknown, add over all causes / first draw given, divide P(both) by P(first draw)"
+2026-6511-Q31A,T2-2022-6551-Q06B,0.47,MA-13-004,MA-13-018,different,"[codes] one bag or transfer is the unknown cause, weighted conditional probabilities added / one ball from each box, independent draws, P(both white) + P(both red) (T2-2022-6551-Q06B)"
+2026-6511-Q31A,T2-2022C-65B6-Q04,0.47,MA-13-004,MA-13-031,different,"[codes] partition of causes, one probability / one bag with replacement, distribution of a count from products over the trials"
+2026-6511-Q37A-ii,2026-6521-Q36-i,0.50,MA-13-037,MA-13-014,,
+2026-6521-Q18,2026-6531-Q18,0.50,MA-13-021,MA-13-027,,
+2026-6521-Q18,2026-65B-Q16,0.50,MA-13-021,MA-13-023,,
+2026-6531-Q18,2026-65B-Q16,0.67,MA-13-027,MA-13-023,,
+2026-6531-Q18,SQP2627-041-Q18,0.47,MA-13-027,MA-13-010,,
+2026-6531-Q37-i,T2-2022C-65B6-Q14-a,0.50,MA-13-014,MA-13-004,different,"[codes] sum over the groups of share times rate (T2-2022C-65B6-Q14-a: 60% and 40% with 5% and 10%) / the share of one group read off, one line, no rate used (2026-6531-Q37-i = 3/5)"
+2026-65B-Q16,2026C-6571-Q18,0.75,MA-13-023,MA-13-027,,
+T2-2022-6511-Q05,T2-2022C-65B6-Q04,0.63,MA-13-006,MA-13-031,different,"[codes] mean marked too, or the draws not independent trials / independent repeated trials, distribution alone: 2024-6553-Q31 has a marked mean (1/2), T2-2022-6511-Q05 draws without replacement (3/5 x 2/4), so both stay in 006; the paired 031 rows have replacement and no mean in their demand"
+T2-2022-6531-Q05,T2-2022C-65B6-Q03,0.46,MA-13-031,MA-13-002,different,"[codes] without replacement, one probability asked / with replacement, whole distribution of a count over repeated independent trials"
+T2-2022-6541-Q01,T2-2022-6542-Q06,0.56,MA-13-052,MA-13-004,different,"[codes] cause unknown, add over all causes / first draw given, divide P(both) by P(first draw)"
+T2-2022-6541-Q01,T2-2022-6551-Q06B,0.58,MA-13-052,MA-13-018,different,"[codes] independent draws from two boxes, products added / dependent draws from one bag with the first given, ratio of P(both) to P(first)"
+T2-2022-6541-Q01,T2-2022C-6561-Q04,0.52,MA-13-052,MA-13-004,different,"[codes] cause unknown, add over all causes / first draw given, divide P(both) by P(first draw)"
+T2-2022-6541-Q01,T2-2022C-65B6-Q04,0.48,MA-13-052,MA-13-031,different,"[codes] with replacement, distribution of a count / without replacement, one conditional probability given the first draw"
+T2-2022-6542-Q06,T2-2022-6551-Q06B,0.59,MA-13-004,MA-13-018,different,"[codes] one bag or transfer is the unknown cause, weighted conditional probabilities added / one ball from each box, independent draws, P(both white) + P(both red) (T2-2022-6551-Q06B)"
+T2-2022-6542-Q06,T2-2022-6553-Q13,0.46,MA-13-004,MA-13-005,different,"[codes] forward, P(event) as the sum over the causes / backward, P(cause given the event) as one product over that sum (2025-6551-Q38-i against T2-2022-6531-Q14-b)"
+T2-2022-6542-Q06,T2-2022C-65B6-Q04,0.54,MA-13-004,MA-13-031,different,"[codes] partition of causes, one probability / one bag with replacement, distribution of a count from products over the trials"
+T2-2022-6551-Q06B,T2-2022-6553-Q13,0.47,MA-13-018,MA-13-005,different,"[codes] reverse probability of the box given the red ball, Bayes' ratio / independent draws from both boxes, products added over the cases, no condition"
+T2-2022-6551-Q06B,T2-2022C-6561-Q04,0.48,MA-13-018,MA-13-004,different,"[codes] one bag or transfer is the unknown cause, weighted conditional probabilities added / one ball from each box, independent draws, P(both white) + P(both red) (T2-2022-6551-Q06B)"
+T2-2022-6551-Q06B,T2-2022C-65B6-Q04,0.50,MA-13-018,MA-13-031,different,"[codes] one probability, cases of independent draws added / every value of a count with its probability, table marked"
