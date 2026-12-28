@@ -1,0 +1,39 @@
+instance_id,code,method,nearest_other_code,why_not
+T2-2022-6521-Q04,MA-13-001,pairs with a 3 and even sum counted; ratio over even sums,MA-13-011,no probabilities given; outcomes of two dice are counted
+T2-2022-6531-Q06A,MA-13-001,pairs with sum 7 and a 5 counted; ratio over sum 7,MA-13-011,no probabilities given; outcomes of two dice are counted
+T2-2022-6541-Q01,MA-13-052,"all three red over first red, both without replacement",MA-13-001,"both-event probability is a product of draws, not listed outcomes"
+T2-2022-6543-Q03,MA-13-001,orders of three people counted; both over given event,MA-13-052,orders are counted; no successive draws from a bag
+T2-2022-65B5-Q05,MA-13-001,outcomes of three coins counted; both over at least one head,MA-13-018,a condition is given; not a complement of independent events
+T2-2022C-6561-Q14-b,MA-13-011,face probabilities added for both and given event; ratio,MA-13-001,"die is biased, so faces cannot be counted as equally likely"
+T2-2022-6511-Q04,MA-13-011,both events from the given conditional probability; divided by the other,MA-13-017,"goes on to the reverse conditional probability, marked 1"
+T2-2022C-6561-Q03,MA-13-002,multiples counted; product of two draws without replacement,MA-13-018,draws without replacement are not independent
+T2-2022C-65B6-Q03,MA-13-002,"two draws without replacement, red pair plus black pair",MA-13-018,draws without replacement are not independent; no scheme lines
+T2-2022-6521-Q05,MA-13-018,one minus product of the two failures,MA-13-015,"union found by independence, not from a given intersection"
+T2-2022-6521-Q14-b,MA-13-018,one minus probability of no head in three tosses,MA-13-031,"one probability asked, not the whole distribution"
+T2-2022-6531-Q06B,MA-13-018,one minus product of the two misses,MA-13-015,"union found by independence, not from a given intersection"
+T2-2022-6541-Q14-a,MA-13-018,"each one's success times the other's failure, added",MA-13-050,MCQ code; this is a written part with marked lines
+T2-2022-6541-Q14-b,MA-13-018,product of the two independent probabilities,MA-13-009,MCQ code; this is a written part with marked lines
+T2-2022-6551-Q06B,MA-13-018,"both white plus both red, one draw from each box",MA-13-002,"draws come from two boxes, so they are independent"
+T2-2022-6551-Q06A,MA-13-020,intersection from the complements' union; compared with product,MA-13-003,probabilities are given; no sample space is listed
+T2-2022-6531-Q14-a,MA-13-004,three causes; total probability of germination,MA-13-005,"asks the total probability only, not a cause"
+T2-2022-6542-Q06,MA-13-004,two bags as causes; total probability of red,MA-13-018,"one bag is chosen first, so cases carry a cause's probability"
+T2-2022-65B5-Q14-a,MA-13-004,disease or not as causes; total probability of positive,MA-13-005,"asks the total probability only, not a cause"
+T2-2022C-6561-Q04,MA-13-004,colour transferred as cause; total probability of white,MA-13-002,two cases of the transfer added; the second bag changes
+T2-2022C-65B6-Q14-a,MA-13-004,boys and girls as causes; total probability of high score,MA-13-014,share of the group comes from two conditional rates
+T2-2022-6511-Q12,MA-13-005,lost card ace or not; Bayes' theorem on two aces,MA-13-052,asks an earlier cause from what was observed later
+T2-2022-6512-Q12,MA-13-005,doublet or not; report as event; Bayes' theorem,MA-13-011,the event's probability needs the total over both causes
+T2-2022-6531-Q14-b,MA-13-005,one cause's product over the total found in (a),MA-13-011,cause's product comes from its conditional rate; Bayes' line printed
+T2-2022-6551-Q11,MA-13-005,priors from ratio; complements as conditional probabilities; Bayes' theorem,MA-13-004,"asks one cause given the event, not the total"
+T2-2022-6552-Q13,MA-13-005,three machines as causes; Bayes' theorem on defective,MA-13-004,"asks one cause given the event, not the total"
+T2-2022-6553-Q13,MA-13-005,two boxes as causes; Bayes' theorem on red,MA-13-004,"asks one cause given the event, not the total"
+T2-2022-65B5-Q14-b,MA-13-005,one cause's product over the total found in (a),MA-13-011,cause's product comes from its conditional rate; Bayes' line printed
+T2-2022C-65B6-Q14-b,MA-13-005,girls' product over the total found in (a),MA-13-011,cause's product comes from its conditional rate
+T2-2022-6511-Q05,MA-13-006,values listed; products without replacement; distribution table,MA-13-031,draws without replacement are not repeated independent trials
+T2-2022-6521-Q14-a,MA-13-031,tails in two tosses; products of independent trials; table,MA-13-006,"repeated independent trials, no mean asked"
+T2-2022-6531-Q05,MA-13-031,spades in two draws with replacement; products; table,MA-13-006,"repeated independent trials, no mean asked"
+T2-2022-65B5-Q06,MA-13-006,values listed; ratios of combinations; distribution table,MA-13-031,draws without replacement are not repeated independent trials
+T2-2022C-65B6-Q04,MA-13-031,white balls in two draws with replacement; products; table,MA-13-006,"repeated independent trials, no mean asked"
+T2-2022-6541-Q02-b,MA-13-053,chance of a tail worked back from the distribution; compared,MA-13-031,goes from the distribution back to one toss
+T2-2022-6541-Q02-a,MA-13-033,sum of the probabilities equals one; solve for K,MA-13-044,"no mean given; one unknown, one equation"
+T2-2022-6551-Q03,MA-13-054,probabilities in one unknown from equal multiples; sum one; table,MA-13-033,writing all in one unknown and the table are marked
+T2-2022C-6561-Q14-a,MA-13-033,sum of the face probabilities equals one; solve for K,MA-13-047,"a table of a die's faces, not a Venn diagram"
