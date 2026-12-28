@@ -1,0 +1,9 @@
+instance_id,code,reason
+T2-2022-6511-Q06,MA-11-050,"point-to-plane distance formula with lambda set equal to 2 sqrt 2, modulus gives both values of the unknown"
+T2-2022-6513-Q08,MA-11-052,"general point of the line and intercept form of the plane through three axis points; point put in, parameter solved, crossing point"
+T2-2022-6521-Q06,MA-11-044,"Cartesian line through two points, known z put in, the ratio gives the asked y-coordinate"
+T2-2022-6523-Q13,MA-11-051,"line through two points, general point, y = 0 for the zx-plane gives the parameter, crossing point"
+T2-2022-6541-Q10B,MA-11-005,"join of fixed points dotted with the cross product of directions shown zero, so the lines meet and are not skew; the scalar product line of this skeleton, not direction ratios and general points (007)"
+T2-2022-6541-Q11,MA-11-048,"family of planes through the intersection, distance from the origin set to 1, both multiples solved, both planes written"
+T2-2022-6551-Q05,MA-11-039,"squares of the direction cosines add to one, each cos 2 angle rewritten by the double angle formula, sum -1"
+T2-2022C-6561-Q10A,MA-11-011,"parallel lines: join of fixed points crossed with the common direction, modulus over the modulus of the direction"

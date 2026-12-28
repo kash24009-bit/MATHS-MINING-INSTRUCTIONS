@@ -1,0 +1,108 @@
+code_a,code_b,row_pairs,ruling,reason
+MA-11-001,MA-11-002,1,,
+MA-11-001,MA-11-019,1,,
+MA-11-002,MA-11-006,10,,
+MA-11-002,MA-11-008,1,different,"direction known, line equation written through the point / two directions set proportional and solved for unknown coordinates, no equation written"
+MA-11-002,MA-11-009,2,different,direction read off a vector or the join of two points / direction found from perpendicularity to two lines (cross product or two equations)
+MA-11-002,MA-11-011,5,different,line equation is the whole answer / join of points crossed with the common direction over its modulus; 2023-6511-Q34A writes the line first (1 + 1) but its last 3 marks are the parallel-lines distance
+MA-11-002,MA-11-019,6,,
+MA-11-002,MA-11-021,5,different,point given / point must be found first by equating the general points of two lines (2 1/2 to 3 marks)
+MA-11-002,MA-11-030,1,different,direction from the join of two points / direction from l^2 + m^2 + n^2 = 1 with equal angles
+MA-11-002,MA-11-034,1,,
+MA-11-002,MA-11-044,4,different,stops at the equation of the line / known coordinate put back in the equation to find another coordinate (T2-2022-6521-Q06 1/2 + 1/2)
+MA-11-003,MA-11-004,55,different,cos theta from the scalar product of the directions / scalar product of the join with the cross product over the modulus of the cross product
+MA-11-003,MA-11-005,4,different,"cos theta from the direction ratios alone / general points equated, or the join with the cross product shown zero, needs the fixed points"
+MA-11-003,MA-11-011,23,different,cos theta from the scalar product of the directions / join crossed with the common direction over its modulus
+MA-11-003,MA-11-022,1,,
+MA-11-003,MA-11-028,2,,
+MA-11-004,MA-11-005,6,move?,"The codes stay two: distance formula worked out / meeting tested or point found. 2023C-65BC-Q35A (004) to 005: its lines are a_2 - a_1 (1), b_1 x b_2 (1), their scalar product = 1 != 0 (2), 'Lines are not intersecting' (1); no shortest distance is asked or printed. The same chain line by line as T2-2022-6541-Q10B on 005 (skew or not: 1/2, 1 1/2, scalar product = 0 1/2, verdict 1/2), only the verdict differs"
+MA-11-004,MA-11-006,1,,
+MA-11-004,MA-11-009,1,,
+MA-11-004,MA-11-010,2,,
+MA-11-004,MA-11-011,93,different,"skew: join dotted with b_1 x b_2 over |b_1 x b_2| / parallel: b_1 x b_2 = 0, so join crossed with b over |b|; every listed row sits on the side its directions call for"
+MA-11-004,MA-11-021,1,,
+MA-11-004,MA-11-028,13,different,"distance computed from known lines / formula set equal to a given distance, both signs of the modulus, solved for p"
+MA-11-004,MA-11-047,1,different,"distance between two lines by the cross product / family of planes P1 + lambda P2, point put in"
+MA-11-004,MA-11-053,2,different,"distance between two lines by the cross product / general point put in the plane, then distance between two points"
+MA-11-005,MA-11-006,1,,
+MA-11-005,MA-11-008,1,,
+MA-11-005,MA-11-010,2,different,"determinant of join and directions shown zero, or general points equated / direction vectors alone compared for a common multiple"
+MA-11-005,MA-11-011,5,different,general points equated for the common point / join crossed with the common direction over its modulus (the lines never meet)
+MA-11-005,MA-11-020,3,,
+MA-11-005,MA-11-022,1,different,"join dotted with the cross product of the directions, needs the fixed points / scalar product of the two directions shown zero"
+MA-11-005,MA-11-029,1,,
+MA-11-005,MA-11-031,1,,
+MA-11-005,MA-11-046,1,different,"two general points equated for the meeting point / plane by determinant, then the point-to-plane distance formula"
+MA-11-005,MA-11-053,4,different,"two lines: two parameters from equated coordinates, third equation checked / line and plane: one parameter from the plane's equation; 2025-6541-Q30 has no plane, so it cannot sit on 053, though its last 1/2 (distance from the point found) is not in 005's skeleton"
+MA-11-006,MA-11-009,1,,
+MA-11-006,MA-11-019,22,,
+MA-11-006,MA-11-020,11,different,"perpendicularity (sum of products zero, linear) fixes the parameter / distance set to a given length, a quadratic, two points"
+MA-11-006,MA-11-029,1,,
+MA-11-006,MA-11-046,1,different,"point to a line: foot by perpendicularity or join crossed with b over |b| / point to a plane: plane by determinant, then its distance formula"
+MA-11-006,MA-11-049,10,different,"foot unknown, found on a line by perpendicularity / foot given, join to it is the normal, plane written"
+MA-11-006,MA-11-050,1,different,"point to a line, distance by foot or cross product / point-to-plane formula set equal to a given distance and solved for lambda, both signs"
+MA-11-006,MA-11-053,4,different,"perpendicularity fixes the parameter / the plane's equation fixes the parameter, then distance between two points"
+MA-11-006,MA-11-054,1,different,"perpendicular distance to a line / line drawn parallel to a given line, met with a plane, slant distance"
+MA-11-006,MA-11-055,9,different,"foot on a line: join's direction ratios dotted with the line's set to zero / foot on a plane: line along the normal, its general point put in the plane"
+MA-11-008,MA-11-011,2,,
+MA-11-008,MA-11-022,1,,
+MA-11-008,MA-11-052,1,different,direction ratios set proportional / general point of a line put in the intercept form of a plane
+MA-11-009,MA-11-019,1,,
+MA-11-009,MA-11-021,7,,
+MA-11-009,MA-11-022,1,,
+MA-11-009,MA-11-029,10,,
+MA-11-009,MA-11-030,1,,
+MA-11-009,MA-11-032,2,,
+MA-11-009,MA-11-040,5,,
+MA-11-009,MA-11-044,3,different,"direction from perpendicularity to two lines / direction from two points, then a known coordinate put in"
+MA-11-009,MA-11-047,3,different,"line: direction perpendicular to two lines / plane: family P1 + lambda P2, point put in"
+MA-11-010,MA-11-022,2,,
+MA-11-010,MA-11-027,2,,
+MA-11-011,MA-11-021,1,,
+MA-11-011,MA-11-028,6,different,"parallel-lines distance, |(a_2 - a_1) x b|/|b|, computed / skew-lines formula set equal to a given distance and solved for the unknown"
+MA-11-011,MA-11-044,1,different,distance by the cross product is the last 3 marks of 5 / known coordinate put in the line for another coordinate
+MA-11-011,MA-11-053,2,different,"join crossed with the common direction over its modulus / general point put in the plane, distance between two points"
+MA-11-013,MA-11-015,17,,
+MA-11-013,MA-11-026,1,,
+MA-11-013,MA-11-042,5,,
+MA-11-014,MA-11-023,2,,
+MA-11-014,MA-11-026,2,,
+MA-11-015,MA-11-026,1,,
+MA-11-017,MA-11-026,4,,
+MA-11-019,MA-11-020,1,,
+MA-11-019,MA-11-055,1,different,"perpendicularity to a line gives the foot, then mid-point gives the image / line along the plane's normal met with the plane gives the foot"
+MA-11-020,MA-11-046,2,different,"general point's distance set to a given length, quadratic / plane by determinant, then point-to-plane distance"
+MA-11-020,MA-11-048,1,different,"general point of a line, distance between points, quadratic / family of planes, plane's distance from the origin set to a value"
+MA-11-020,MA-11-050,4,different,"distance between two points along a line, quadratic in the parameter / point-to-plane formula with a modulus, two signs"
+MA-11-020,MA-11-053,7,different,"distance given, parameter from a quadratic / plane given, parameter from a linear equation, distance found at the end"
+MA-11-020,MA-11-054,4,different,"distance given, parameter from a quadratic / parallel line drawn through the point and met with the plane, distance found at the end"
+MA-11-021,MA-11-029,4,,
+MA-11-021,MA-11-034,1,,
+MA-11-021,MA-11-044,2,different,"two lines' general points equated for the point, then a line through it / one line through two points, known coordinate put in"
+MA-11-021,MA-11-047,2,different,"point of intersection of two lines found, then a line / family of planes P1 + lambda P2, no point of intersection found"
+MA-11-022,MA-11-027,1,,
+MA-11-022,MA-11-031,2,,
+MA-11-022,MA-11-032,2,,
+MA-11-023,MA-11-035,3,,
+MA-11-028,MA-11-029,1,,
+MA-11-028,MA-11-031,1,,
+MA-11-029,MA-11-031,1,,
+MA-11-029,MA-11-032,1,,
+MA-11-029,MA-11-044,2,different,"meeting point of two lines, then direction perpendicular to both / line through two points, known coordinate put in"
+MA-11-029,MA-11-047,5,different,"meeting point of two lines and a perpendicular direction / family of planes P1 + lambda P2, point put in"
+MA-11-036,MA-11-037,3,,
+MA-11-040,MA-11-046,1,different,"direction perpendicular to two lines, distance to a line |join x b|/|b| / plane by determinant, distance to a plane |d|/|n|"
+MA-11-046,MA-11-050,1,different,"plane found first by the determinant, distance then computed / plane given, distance given, unknown solved from both signs"
+MA-11-046,MA-11-053,3,different,"plane from three points, perpendicular distance formula / line met with a given plane, distance between two points"
+MA-11-046,MA-11-054,1,different,"plane from three points, perpendicular distance / plane given, distance along a parallel line through the point"
+MA-11-047,MA-11-048,1,different,"same family of planes, but the multiple comes from a point put in (linear) / from distance to the origin set to 1, squared, both values and two planes"
+MA-11-047,MA-11-051,1,different,"family of planes, point put in for the multiple / line through two points, general point put in the plane"
+MA-11-047,MA-11-052,1,different,"family of planes, point put in for the multiple / plane by intercepts, line's general point put in it"
+MA-11-047,MA-11-053,3,different,"family of planes, point put in for the multiple / line met with a given plane, then distance between two points"
+MA-11-049,MA-11-055,1,different,"foot given: join is the normal, plane written / plane given: line along the normal met with it, foot found"
+MA-11-050,MA-11-053,2,different,"perpendicular distance formula set to a value, unknown solved / line met with the plane, distance between two points computed"
+MA-11-050,MA-11-054,1,different,"perpendicular distance formula set to a value, unknown solved / distance along a parallel line met with the plane"
+MA-11-051,MA-11-052,3,different,"line made from two points (1), plane given / line given, plane made from its three intercepts, a new form"
+MA-11-051,MA-11-053,2,different,"line made from two points (1), stops at the crossing point / line given, distance from a point to the crossing point carries the last 1"
+MA-11-052,MA-11-053,1,different,"plane made from its intercepts, stops at the crossing point / plane given, distance to the crossing point carries the last 1"
+MA-11-053,MA-11-054,3,different,the given line is met with the plane / a new line through the point parallel to the given one (1) is met with the plane
