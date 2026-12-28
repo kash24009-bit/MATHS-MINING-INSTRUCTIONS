@@ -1,4 +1,4 @@
-# MAT-S6-VERIFICATION · Mathematics (041) · S6 pattern sorting, batches B04 (12 and 14 Dec 2026) B05 (2024, 14 Dec 2026) and B06 (2023, 21 Dec 2026)
+# MAT-S6-VERIFICATION · Mathematics (041) · S6 pattern sorting, batches B04 (12 and 14 Dec 2026) B05 (2024, 14 Dec 2026), B06 (2023, 21 Dec 2026) and B07 (2022, the five-year audit and the twist map, 28 Dec 2026)
 
 Written by outputs/tools/mat_s6_verification.py from the proof files in outputs/logs/s6check and the committed part files. Each sorted unit got the per-unit check of her plan (step C): the tool and gate checks, coverage, a blind 10% sample (at least 8; all rows when 8 or fewer) with the fixed seed 20261212, every disagreement ruled by MAT-10's pattern test.
 
@@ -94,7 +94,49 @@ Same columns and the same per-unit check (MAT-2023-PROMPT.md step C). Each chapt
 | S6-REVIEW-2023-3 | review, chapters 11-13 | - | - | - | - | - | - | 0 | 1 | - | 6 of 6 · PASS |
 | S6-REVIEW-2023-3B | widens MA-11-006 after the merge | - | - | - | - | - | - | 0 | 0 | - | 3 of 3 · PASS |
 | **Totals 2023** | 27 units | 597 | 597 | 1076 | 104 | 101 of 104 (97.1%) | 3 | 3 | 49 | 48 / 3 | 280 of 280 |
-| **Totals, all sorted years** | 71 units | 2427 | 2428 | 4401 | 358 | 349 of 358 (97.5%) | 9 | 4 | 107 | 96 / 6 | 732 of 732 |
+
+## The 2022 units and the audit's change units, batch B07 (28 Dec 2026)
+
+Same columns and the same per-unit check (MAT-2022-PROMPT.md step C1). Chapter 08 was sampled twice: the first blind reader had seen codes before its file was on disk, so a second clean sample with a new seed was read; both results are kept (S6-CH08-2022__SEED1-* and __BLIND.csv).
+
+| unit | what | sheet rows | decided | CLASSIFY rows | sample | agreement | disagreements | fixes | ERRATA | members / mismatches | checks |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| S6-FOLLOW-2022 | group follow (one word-for-word repeat) | 1 | 1 | 1 | - | - | - | 0 | 0 | - | 2 of 2 · PASS |
+| S6-CH07-2022 | chapter 07 | 48 | 48 | 85 | 8 | 8 of 8 (100.0%) | 0 | 0 | 0 | - | 13 of 13 · PASS |
+| S6-CH08-2022 | chapter 08 | 19 | 19 | 31 | 8 | 8 of 8 (100.0%) | 0 | 0 | 0 | - | 13 of 13 · PASS |
+| S6-CH09-2022 | chapter 09 | 31 | 31 | 54 | 8 | 8 of 8 (100.0%) | 0 | 0 | 0 | - | 13 of 13 · PASS |
+| S6-CH10-2022 | chapter 10 | 31 | 31 | 55 | 8 | 8 of 8 (100.0%) | 0 | 0 | 0 | - | 13 of 13 · PASS |
+| S6-CH11-2022 | chapter 11 | 39 | 39 | 77 | 8 | 8 of 8 (100.0%) | 0 | 0 | 0 | - | 13 of 13 · PASS |
+| S6-CH13-2022 | chapter 13 | 38 | 38 | 83 | 8 | 8 of 8 (100.0%) | 0 | 0 | 0 | - | 13 of 13 · PASS |
+| S6-AUDIT-2022 | the five-year audit's changes, all chapters | - | - | - | - | - | - | 0 | 170 | - | 7 of 7 · PASS |
+| S6-WORDING-2022-1 | wording after the audit, chapters 01-05 | - | - | - | - | - | - | 0 | 0 | - | 5 of 5 · PASS |
+| S6-WORDING-2022-2 | wording after the audit, chapters 06-09 | - | - | - | - | - | - | 0 | 0 | - | 5 of 5 · PASS |
+| S6-WORDING-2022-3 | wording after the audit, chapters 10-13 | - | - | - | - | - | - | 0 | 0 | - | 5 of 5 · PASS |
+| **Totals 2022** | 11 units | 207 | 207 | 386 | 48 | 48 of 48 (100.0%) | 0 | 0 | 170 | 0 / 0 | 102 of 102 |
+| **Totals, all sorted years** | 82 units | 2634 | 2635 | 4787 | 406 | 397 of 406 (97.8%) | 9 | 4 | 277 | 96 / 6 | 834 of 834 |
+
+## The five-year audit (2022 to 2026 and the sample paper) and the twist map, chapter by chapter
+
+Audit: a fresh reader read every question on every code of the chapter; every change it proposed went to a second reader, and only what MAT-10 §3 requires was changed, through ERRATA. Twist map: the shapes of every pattern asked in two or more board years; a second reader labelled a blind sample.
+
+Columns: rulings on file (CH<nn>__RULINGS.csv) · row pairs of close wording with different codes when listed, all ruled (PAIRS-CH<nn>.csv; a few share one code since the changes, so the final check counts those that still differ) · pattern changes accepted / refused · rows whose code changed · wording changes taken (accepted or amended) / refused · patterns on the twist map · shapes · blind labels agreed at once · twist proof.
+
+| chapter | rulings | pairs ruled | changes accepted | refused | rows changed | wordings taken | refused | patterns mapped | shapes | blind agreement | proof |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 01 | 36 | 31 | 3 | 0 | 9 | 3 | 0 | 16 | 58 | 11 of 13 | PASS |
+| 02 | 26 | 123 | 0 | 0 | 0 | 1 | 0 | 13 | 46 | 11 of 11 | PASS |
+| 03 | 149 | 390 | 0 | 2 | 0 | 8 | 0 | 30 | 87 | 15 of 16 | PASS |
+| 04 | 96 | 404 | 1 | 2 | 6 | 8 | 3 | 22 | 68 | 12 of 13 | PASS |
+| 05 | 210 | 784 | 4 | 0 | 11 | 20 | 1 | 31 | 138 | 19 of 23 | PASS |
+| 06 | 49 | 43 | 3 | 0 | 9 | 9 | 0 | 25 | 117 | 23 of 24 | PASS |
+| 07 | 247 | 9569 | 6 | 1 | 19 | 18 | 0 | 26 | 129 | 33 of 33 | PASS |
+| 08 | 56 | 1089 | 1 | 0 | 3 | 7 | 0 | 10 | 43 | 9 of 9 | PASS |
+| 09 | 54 | 2216 | 1 | 0 | 6 | 7 | 0 | 15 | 79 | 17 of 21 | PASS |
+| 10 | 261 | 372 | 0 | 1 | 0 | 22 | 1 | 39 | 112 | 15 of 17 | PASS |
+| 11 | 195 | 494 | 4 | 1 | 7 | 16 | 0 | 25 | 104 | 18 of 20 | PASS |
+| 12 | 28 | 366 | 2 | 1 | 9 | 9 | 0 | 14 | 48 | 12 of 12 | PASS |
+| 13 | 119 | 242 | 4 | 1 | 11 | 8 | 2 | 29 | 115 | 22 of 26 | PASS |
+| **All** | 1526 | 16123 | 29 | 9 | 90 | 136 | 7 | 295 | 1144 | 217 of 238 | |
 
 Notes
 - The S6-B0-PILOT row is step B (the 58 classify rows already in the vault, checked before any new sorting).
@@ -103,11 +145,13 @@ Notes
 - Chapter 12 decided one row beyond its sheet: the optional visually-impaired alternative of the sample paper's Q25 (the tool and the gate accept it; check_s6 counts it apart).
 - 2024: S6-GFIX-04 re-decided the row the chapter 04 reader found on a wrong code (its own blind check is in its proof); S6-GFIX-13 applied chapter 13's FIX ruling; S6-GFIX-09B applied the mismatches of S6-MEMBERS-2024; the B units only widen a merged code's name. The 2024 proofs of the units without a sheet are written by s6_extra_proof_2024.py.
 - 2023: the GFIX units apply the three blind rulings (chapters 05, 08, 11), one group member the chapter 09 reader found, and the three members S6-MEMBERS-2023 found WRONG (G0010's 2024 leader moved with its identical 2023 repeat); the B and C units widen a kept code or re-code rows after a review merge. The 2023 proofs of the units without a sheet are written by s6_extra_proof_2023.py.
+- 2022: the audit's leader decisions are in S6-AUDIT-2022__DECISIONS.csv; the three wording units change names, asks and skeletons only. The proofs of the 2022 units without a sheet are written by s6_extra_proof_2022.py.
 - The totals add each unit's own column, so rows re-decided by S6-FOLLOW-2025, S6-GFIX-09 and S6-REVIEW-3 count again. The rows of the vault, each sorted once, are the coverage below.
 
 Coverage (mat_s6.py coverage):
 
 ```
+  2022: 386 rows, 386 classified, 0 to go
   2023: 1076 rows, 1076 classified, 0 to go
   2024: 994 rows, 994 classified, 0 to go
   2025: 1243 rows, 1243 classified, 0 to go
@@ -118,18 +162,19 @@ Coverage (mat_s6.py coverage):
 ## The final proof check (mat_final_check.py)
 
 ```
-PASS | every question reference in the teacher files exists in INSTANCES (1055 references; missing 0)
+PASS | every question reference in the teacher files exists in INSTANCES (1064 references; missing 0)
 PASS | every reference is a row sorted under its pattern (0 not)
-PASS | every case reference in the overview exists in CASES (249 listed, 249 in CASES, missing 0)
-PASS | each pattern listed exactly once (491 in the teacher files, 491 in INSTRUCTOR-TIERS.csv, repeated 0)
+PASS | every case reference in the overview exists in CASES (269 listed, 269 in CASES, missing 0)
+PASS | each pattern listed exactly once (492 in the learning order and 26 apart in the teacher files, 518 in INSTRUCTOR-TIERS.csv, repeated 0)
+PASS | the patterns on DELETED or VERIFY-DEL topics stand outside the learning order, and only they (26 such patterns, 0 in the order)
 PASS | years asked, difficulty, chapter and tier of every pattern match INSTRUCTOR-TIERS.csv (0 differ)
 PASS | patterns numbered 1, 2, 3 in the tool's learning order within each chapter (0 out of order)
-PASS | the overview's sort counts equal INSTRUCTOR-REPORT.md's tables (11 of 11 equal)
+PASS | the overview's sort counts are INSTRUCTOR-REPORT.md's less the 26 patterns of deleted topics (12 of 12 equal)
 PASS | the overview's patterns per chapter equal INSTRUCTOR-TIERS.csv (13 chapters, 0 differ)
-PASS | size caps met: 14 chapter files for 13 chapters, each under 25 KB (largest 25188 bytes), overview under 10 KB (6363 bytes)
+PASS | size caps met: 27 chapter files for 13 chapters, each under 25 KB (largest 25466 bytes), overview under 10 KB (7307 bytes)
 PASS | INSTRUCTOR-RUN.json is byte for byte the file analyse wrote, before and after the teacher edition
 PASS | INSTRUCTOR-RUN.json fingerprints hold: 18 outputs and 7 vault inputs unchanged (0 changed)
-PASS | every S6 unit has its __PROOF.md (50 units, 0 without)
+PASS | every S6 unit has its __PROOF.md (82 units, 0 without)
 PASS | every S6 proof reads PASS (0 not)
 PASS | the 65/6/3 mini check is saved (4 files in logs/doublecheck/B04, report present, PROGRESS line ticked)
 PASS | 2024: every paper saved with check-paper PASS 38/38, 80/80 (19 of 19 papers)
@@ -137,7 +182,7 @@ PASS | 2024: 19 of 20 schemes saved; open 1, each with no question paper in the 
 PASS | 2024 year check saved and ticked (values compared 1987, mismatches 49, real errors fixed 1)
 PASS | 2024 S6 sorting and S7 derive ticked in PROGRESS
 PASS | mining_instructor.py check: 11 of 11 lines pass
-PASS | check_teacher.py recount: 6 of 6 lines pass
+PASS | check_teacher.py recount: 8 of 8 lines pass
 PASS | 2023: every paper saved with check-paper PASS 38/38, 80/80 (20 of 20 papers)
 PASS | 2023: 20 of 20 schemes saved
 PASS | 2023 year check saved and ticked (values compared 4039, mismatches 145, real errors fixed 0; FIX-14 for the queued -21x rows)
@@ -147,7 +192,23 @@ PASS | 2023 S6 sorting, S7 derive and S8 year-close ticked in PROGRESS (S6, S7, 
 PASS | pyqkit year-close 2023: 10 of 10 lines pass
 PASS | 2023 S6: every blind disagreement ruled with an existing page-image crop (3 of 3)
 PASS | 2023 S6: 13 chapter units, each blind re-sorted (13 found; blind 101 of 104 agree; every disagreement ruled on the page image in the unit's ADJUDICATE file)
+PASS | 2022: every paper saved with check-paper PASS 14/14, 40/40 (20 of 20 papers, 386 rows)
+PASS | 2022: 19 of 19 schemes saved (755 printed scoring lines)
+PASS | 2022: no PRINTED line on 65/B/6, which has no scheme (0 printed; 42 TRANSFERRED, 20 INFERRED)
+PASS | 2022 year check saved and ticked (values compared 2008, mismatches 115, real errors fixed 0)
+PASS | 2022: every row coded to a VERIFIED code (386 of 386)
+PASS | format group of every row matches its code (2022: 386 of 386; all years: 4845 of 4845)
+PASS | every plane question on T-11-D1 and out of the learning order (38 rows on 11 plane patterns, 0 of them in the order; 5 more rows on T-11-D1 ask only whether two lines are coplanar, no plane named: under MA-11-005 by the audit's written ruling, Q-185, 0 without a ruling)
+PASS | every repeated question carries one set of codes (23 repeated word for word, 22 without 2022, 0 with different sets)
+PASS | no unruled pair of close wording with different codes (16018 pairs, 0 unruled)
+PASS | every audit chapter has its rulings file, and every item in it a ruling with a reason (13 of 13 files, 13 of 13 checks pass, 1526 rulings)
+PASS | every twist row's instance_ids exist and carry its code (1144 shapes of 295 patterns, 4252 rows named; wrong 0, named twice 0)
+PASS | twist map: 13 of 13 blind proofs PASS (217 of 238 agreed at once, 21 ruled), 13 chapter pages, 0 over 25 KB
+PASS | D2 test: 42 of 42 still read 4 of 4, 0 named with their audit ruling, 0 unexplained
+PASS | 2022 S6: 6 chapter units, each blind re-sorted (48 of 48 agree)
+PASS | closed: 2022 (10 of 10), 2023 (10 of 10), 2025 (10 of 10), 2026 (10 of 10)
+PASS | 2024 stays open for one reason: MARKING SCHEME 65(B) 2024 Comptt.pdf is NEW (its question paper is not supplied, Q-140)
 PASS | pyqkit validate: 16/16 checks pass
-PASS | S6 coverage: 5 years, rows still to sort 0
-FINAL: PASS (31 of 31 lines pass)
+PASS | S6 coverage: 6 years, rows still to sort 0
+FINAL: PASS (48 of 48 lines pass)
 ```

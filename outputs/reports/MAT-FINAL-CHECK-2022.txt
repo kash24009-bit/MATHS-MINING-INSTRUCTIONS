@@ -1,0 +1,49 @@
+PASS | every question reference in the teacher files exists in INSTANCES (1064 references; missing 0)
+PASS | every reference is a row sorted under its pattern (0 not)
+PASS | every case reference in the overview exists in CASES (269 listed, 269 in CASES, missing 0)
+PASS | each pattern listed exactly once (492 in the learning order and 26 apart in the teacher files, 518 in INSTRUCTOR-TIERS.csv, repeated 0)
+PASS | the patterns on DELETED or VERIFY-DEL topics stand outside the learning order, and only they (26 such patterns, 0 in the order)
+PASS | years asked, difficulty, chapter and tier of every pattern match INSTRUCTOR-TIERS.csv (0 differ)
+PASS | patterns numbered 1, 2, 3 in the tool's learning order within each chapter (0 out of order)
+PASS | the overview's sort counts are INSTRUCTOR-REPORT.md's less the 26 patterns of deleted topics (12 of 12 equal)
+PASS | the overview's patterns per chapter equal INSTRUCTOR-TIERS.csv (13 chapters, 0 differ)
+PASS | size caps met: 27 chapter files for 13 chapters, each under 25 KB (largest 25466 bytes), overview under 10 KB (7307 bytes)
+PASS | INSTRUCTOR-RUN.json is byte for byte the file analyse wrote, before and after the teacher edition
+PASS | INSTRUCTOR-RUN.json fingerprints hold: 18 outputs and 7 vault inputs unchanged (0 changed)
+PASS | every S6 unit has its __PROOF.md (82 units, 0 without)
+PASS | every S6 proof reads PASS (0 not)
+PASS | the 65/6/3 mini check is saved (4 files in logs/doublecheck/B04, report present, PROGRESS line ticked)
+PASS | 2024: every paper saved with check-paper PASS 38/38, 80/80 (19 of 19 papers)
+PASS | 2024: 19 of 20 schemes saved; open 1, each with no question paper in the vault (65/B/S)
+PASS | 2024 year check saved and ticked (values compared 1987, mismatches 49, real errors fixed 1)
+PASS | 2024 S6 sorting and S7 derive ticked in PROGRESS
+PASS | mining_instructor.py check: 11 of 11 lines pass
+PASS | check_teacher.py recount: 8 of 8 lines pass
+PASS | 2023: every paper saved with check-paper PASS 38/38, 80/80 (20 of 20 papers)
+PASS | 2023: 20 of 20 schemes saved
+PASS | 2023 year check saved and ticked (values compared 4039, mismatches 145, real errors fixed 0; FIX-14 for the queued -21x rows)
+PASS | 2023 year check: rows checked per paper stated for 20 papers; each of the 5 scans re-read more (35 rows) than any born-digital paper (at most 31)
+PASS | 2023 year check sample includes both VI papers (2) and the compartment series (3 papers)
+PASS | 2023 S6 sorting, S7 derive and S8 year-close ticked in PROGRESS (S6, S7, S8)
+PASS | pyqkit year-close 2023: 10 of 10 lines pass
+PASS | 2023 S6: every blind disagreement ruled with an existing page-image crop (3 of 3)
+PASS | 2023 S6: 13 chapter units, each blind re-sorted (13 found; blind 101 of 104 agree; every disagreement ruled on the page image in the unit's ADJUDICATE file)
+PASS | 2022: every paper saved with check-paper PASS 14/14, 40/40 (20 of 20 papers, 386 rows)
+PASS | 2022: 19 of 19 schemes saved (755 printed scoring lines)
+PASS | 2022: no PRINTED line on 65/B/6, which has no scheme (0 printed; 42 TRANSFERRED, 20 INFERRED)
+PASS | 2022 year check saved and ticked (values compared 2008, mismatches 115, real errors fixed 0)
+PASS | 2022: every row coded to a VERIFIED code (386 of 386)
+PASS | format group of every row matches its code (2022: 386 of 386; all years: 4845 of 4845)
+PASS | every plane question on T-11-D1 and out of the learning order (38 rows on 11 plane patterns, 0 of them in the order; 5 more rows on T-11-D1 ask only whether two lines are coplanar, no plane named: under MA-11-005 by the audit's written ruling, Q-185, 0 without a ruling)
+PASS | every repeated question carries one set of codes (23 repeated word for word, 22 without 2022, 0 with different sets)
+PASS | no unruled pair of close wording with different codes (16018 pairs, 0 unruled)
+PASS | every audit chapter has its rulings file, and every item in it a ruling with a reason (13 of 13 files, 13 of 13 checks pass, 1526 rulings)
+PASS | every twist row's instance_ids exist and carry its code (1144 shapes of 295 patterns, 4252 rows named; wrong 0, named twice 0)
+PASS | twist map: 13 of 13 blind proofs PASS (217 of 238 agreed at once, 21 ruled), 13 chapter pages, 0 over 25 KB
+PASS | D2 test: 42 of 42 still read 4 of 4, 0 named with their audit ruling, 0 unexplained
+PASS | 2022 S6: 6 chapter units, each blind re-sorted (48 of 48 agree)
+PASS | closed: 2022 (10 of 10), 2023 (10 of 10), 2025 (10 of 10), 2026 (10 of 10)
+PASS | 2024 stays open for one reason: MARKING SCHEME 65(B) 2024 Comptt.pdf is NEW (its question paper is not supplied, Q-140)
+PASS | pyqkit validate: 16/16 checks pass
+PASS | S6 coverage: 6 years, rows still to sort 0
+FINAL: PASS (48 of 48 lines pass)

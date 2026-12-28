@@ -36,6 +36,13 @@ WHAT_2023 = {"S6-FOLLOW-2023": "group follow (repeats copy the earlier leader)",
              "S6-REVIEW-2023-2": "review, chapters 06-10", "S6-REVIEW-2023-2B": "widens MA-10-060 after the merge",
              "S6-REVIEW-2023-2C": "two re-codes (Q-183, 2024C-65S2-Q14)", "S6-REVIEW-2023-3": "review, chapters 11-13",
              "S6-REVIEW-2023-3B": "widens MA-11-006 after the merge"}
+ORDER_2022 = ["S6-FOLLOW-2022", "S6-CH07-2022", "S6-CH08-2022", "S6-CH09-2022", "S6-CH10-2022", "S6-CH11-2022", "S6-CH13-2022",
+              "S6-AUDIT-2022", "S6-WORDING-2022-1", "S6-WORDING-2022-2", "S6-WORDING-2022-3"]
+WHAT_2022 = {"S6-FOLLOW-2022": "group follow (one word-for-word repeat)", "S6-AUDIT-2022": "the five-year audit's changes, all chapters",
+             "S6-WORDING-2022-1": "wording after the audit, chapters 01-05", "S6-WORDING-2022-2": "wording after the audit, chapters 06-09",
+             "S6-WORDING-2022-3": "wording after the audit, chapters 10-13"}
+AUD = os.path.join(R, "logs", "s6audit")
+TWI = os.path.join(R, "logs", "s6twists")
 WHAT = {"S6-B0-PILOT": "step B: the 58 rows sorted at Batch 0", "S6-FOLLOW-2025": "group follow (members copy the leader)",
         "S6-GFIX-09": "re-decided the chapter 09 members", "S6-MEMBERS-01-10": "member check, chapters 01-10",
         "S6-MEMBERS-11-13": "member check, chapters 11-13", "S6-REVIEW-1": "review, chapters 01-05",
@@ -109,6 +116,39 @@ def build(order, what, errata):
     return rows, tot
 
 
+def rd(p):
+    with open(p, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def audit_table():
+    """One line per chapter of the five-year audit and of the twist map, counted from their files."""
+    second = rd(os.path.join(AUD, "SECOND-RULINGS.csv"))
+    ins = {r["instance_id"]: r["chapter"] for r in K.table("/home/claude/vault", "l1/INSTANCES.csv")}
+    ch_rows = rd(os.path.join(AUD, "CHANGED-ROWS.csv"))
+    k0 = "instance_id" if "instance_id" in ch_rows[0] else list(ch_rows[0])[0]
+    words = [r for n in "123" for r in rd(os.path.join(AUD, f"WORDING-RULINGS-S6-WORDING-2022-{n}.csv"))]
+    tw = rd(os.path.join(R, "reports", "MAT-TWISTS.csv"))
+    out, tot = [], [0] * 11
+    for i in range(1, 14):
+        c = f"{i:02d}"
+        rul = rd(os.path.join(AUD, f"CH{c}__RULINGS.csv"))
+        pairs = rd(os.path.join(AUD, f"PAIRS-CH{c}.csv"))
+        s2 = [r for r in second if r["chapter"] == c]
+        w = [r for r in words if r["chapter"] == c and r["n"].isdigit()]
+        t = [r for r in tw if r["code"][3:5] == c]
+        px = open(os.path.join(TWI, f"CH{c}__PROOF.md"), encoding="utf-8").read()
+        m = re.search(r"blind sample (\d+) · agreed at once (\d+)", px)
+        v = [len(rul), len(pairs), sum(r["verdict"] == "accept" for r in s2), sum(r["verdict"] == "refuse" for r in s2),
+             sum(ins[r[k0]] == c for r in ch_rows), sum(not r["verdict"].startswith("refuse") for r in w), sum(r["verdict"].startswith("refuse") for r in w),
+             len({r["code"] for r in t}), len(t), int(m.group(1)), int(m.group(2))]
+        tot = [a + b for a, b in zip(tot, v)]
+        fmt = lambda v: " | ".join(str(x) for x in v[:9]) + f" | {v[10]} of {v[9]}"
+        out.append(f"| {c} | {fmt(v)} | {'FAIL' if re.search(r'^- FAIL', px, re.M) else 'PASS'} |")
+    out.append(f"| **All** | {fmt(tot)} | |")
+    return out
+
+
 def total_row(label, n, tot):
     pct = f"{100 * tot['agree'] / tot['sample']:.1f}%" if tot["sample"] else "-"
     return (f"| **{label}** | {n} units | {tot['sheet']} | {tot['decided']} | {tot['cls']} | {tot['sample']} | "
@@ -124,11 +164,13 @@ def main():
     total24 = total_row("Totals 2024", len(ORDER_2024), tot24)
     rows23, tot23 = build(ORDER_2023, WHAT_2023, errata)
     total23 = total_row("Totals 2023", len(ORDER_2023), tot23)
-    both = {k: tot[k] + tot24[k] + tot23[k] for k in tot}
-    total_all = total_row("Totals, all sorted years", len(ORDER) + len(ORDER_2024) + len(ORDER_2023), both)
+    rows22, tot22 = build(ORDER_2022, WHAT_2022, errata)
+    total22 = total_row("Totals 2022", len(ORDER_2022), tot22)
+    both = {k: tot[k] + tot24[k] + tot23[k] + tot22[k] for k in tot}
+    total_all = total_row("Totals, all sorted years", len(ORDER) + len(ORDER_2024) + len(ORDER_2023) + len(ORDER_2022), both)
     cov = subprocess.run([sys.executable, "/mnt/project/mat_s6.py", "coverage"], capture_output=True, text=True, cwd="/home/claude").stdout.rstrip()
     fc = subprocess.run([sys.executable, os.path.join(R, "tools", "mat_final_check.py")], capture_output=True, text=True).stdout.strip()
-    out = ["# MAT-S6-VERIFICATION · Mathematics (041) · S6 pattern sorting, batches B04 (12 and 14 Dec 2026) B05 (2024, 14 Dec 2026) and B06 (2023, 21 Dec 2026)", "",
+    out = ["# MAT-S6-VERIFICATION · Mathematics (041) · S6 pattern sorting, batches B04 (12 and 14 Dec 2026) B05 (2024, 14 Dec 2026), B06 (2023, 21 Dec 2026) and B07 (2022, the five-year audit and the twist map, 28 Dec 2026)", "",
            "Written by outputs/tools/mat_s6_verification.py from the proof files in outputs/logs/s6check and the committed part files. "
            "Each sorted unit got the per-unit check of her plan (step C): the tool and gate checks, coverage, a blind 10% sample "
            "(at least 8; all rows when 8 or fewer) with the fixed seed 20261212, every disagreement ruled by MAT-10's pattern test.", "",
@@ -146,7 +188,19 @@ def main():
            "Same columns and the same per-unit check (MAT-2023-PROMPT.md step C). Each chapter unit's blind 10% sample is in its proof; "
            "every disagreement was ruled on a page-image crop (copies in outputs/logs/crops-2023/) and written by an S6-GFIX unit.", "",
            "| unit | what | sheet rows | decided | CLASSIFY rows | sample | agreement | disagreements | fixes | ERRATA | members / mismatches | checks |",
-           "|---|---|---|---|---|---|---|---|---|---|---|---|"] + rows23 + [total23, total_all, "",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|"] + rows23 + [total23, "",
+           "## The 2022 units and the audit's change units, batch B07 (28 Dec 2026)", "",
+           "Same columns and the same per-unit check (MAT-2022-PROMPT.md step C1). Chapter 08 was sampled twice: the first blind reader had seen codes before its file was "
+           "on disk, so a second clean sample with a new seed was read; both results are kept (S6-CH08-2022__SEED1-* and __BLIND.csv).", "",
+           "| unit | what | sheet rows | decided | CLASSIFY rows | sample | agreement | disagreements | fixes | ERRATA | members / mismatches | checks |",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|"] + rows22 + [total22, total_all, "",
+           "## The five-year audit (2022 to 2026 and the sample paper) and the twist map, chapter by chapter", "",
+           "Audit: a fresh reader read every question on every code of the chapter; every change it proposed went to a second reader, and only what "
+           "MAT-10 §3 requires was changed, through ERRATA. Twist map: the shapes of every pattern asked in two or more board years; a second reader labelled a blind sample.", "",
+           "Columns: rulings on file (CH<nn>__RULINGS.csv) · row pairs of close wording with different codes when listed, all ruled (PAIRS-CH<nn>.csv; a few share one code since the changes, so the final check counts those that still differ) · pattern changes accepted / refused · "
+           "rows whose code changed · wording changes taken (accepted or amended) / refused · patterns on the twist map · shapes · blind labels agreed at once · twist proof.", "",
+           "| chapter | rulings | pairs ruled | changes accepted | refused | rows changed | wordings taken | refused | patterns mapped | shapes | blind agreement | proof |",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|"] + audit_table() + ["",
            "Notes",
            "- The S6-B0-PILOT row is step B (the 58 classify rows already in the vault, checked before any new sorting).",
            "- The S6-FOLLOW-2025 rows were group members given their leader's code; S6-GFIX-09 re-decided them (blind-checked) and the member check confirmed them (its proof lists each row).",
@@ -158,6 +212,8 @@ def main():
            "- 2023: the GFIX units apply the three blind rulings (chapters 05, 08, 11), one group member the chapter 09 reader found, and the three "
            "members S6-MEMBERS-2023 found WRONG (G0010's 2024 leader moved with its identical 2023 repeat); the B and C units widen a kept code or re-code "
            "rows after a review merge. The 2023 proofs of the units without a sheet are written by s6_extra_proof_2023.py.",
+           "- 2022: the audit's leader decisions are in S6-AUDIT-2022__DECISIONS.csv; the three wording units change names, asks and skeletons only. "
+           "The proofs of the 2022 units without a sheet are written by s6_extra_proof_2022.py.",
            "- The totals add each unit's own column, so rows re-decided by S6-FOLLOW-2025, S6-GFIX-09 and S6-REVIEW-3 count again. The rows of the vault, each sorted once, are the coverage below.",
            "", "Coverage (mat_s6.py coverage):", "", "```", cov, "```",
            "", "## The final proof check (mat_final_check.py)", "", "```", fc, "```", ""]
@@ -166,6 +222,7 @@ def main():
     print(total)
     print(total24)
     print(total23)
+    print(total22)
     print(total_all)
     print(fc.splitlines()[-1])
 
