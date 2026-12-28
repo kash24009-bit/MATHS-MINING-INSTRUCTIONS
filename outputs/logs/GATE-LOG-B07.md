@@ -607,3 +607,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-28T12:42:08Z | checkpoint | S6 audit: chapters 07, 08, 09, 12 read, rulings and proposals on file
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B07-20261228-1242-29741r.json
+
+## 2026-12-28T13:08:35Z | checkpoint | S6 audit: chapters 10, 11, 13 read, rulings and proposals on file
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B07-20261228-1308-29741r.json

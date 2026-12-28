@@ -1,96 +1,96 @@
 code_a,code_b,row_pairs,ruling,reason
-MA-11-001,MA-11-002,1,,
-MA-11-001,MA-11-019,1,,
-MA-11-002,MA-11-006,10,,
+MA-11-001,MA-11-002,1,different,"001 reads ratios and a point off a given equation; 002 goes the other way, from a point and a direction to the equation."
+MA-11-001,MA-11-019,1,different,001 rewrites one equation in standard form; 019 finds a foot by perpendicularity and doubles past it to the image.
+MA-11-002,MA-11-006,10,different,"002: point and direction known, equation written; 006: foot found from a general point and a zero sum of products, and the perpendicular's equation comes after it."
 MA-11-002,MA-11-008,1,different,"direction known, line equation written through the point / two directions set proportional and solved for unknown coordinates, no equation written"
 MA-11-002,MA-11-009,2,different,direction read off a vector or the join of two points / direction found from perpendicularity to two lines (cross product or two equations)
 MA-11-002,MA-11-011,5,different,line equation is the whole answer / join of points crossed with the common direction over its modulus; 2023-6511-Q34A writes the line first (1 + 1) but its last 3 marks are the parallel-lines distance
-MA-11-002,MA-11-019,6,,
+MA-11-002,MA-11-019,6,different,"The -d2 rows on 002 only join two known points, A and A' (1); 019 finds A' by foot and mid-point."
 MA-11-002,MA-11-021,5,different,point given / point must be found first by equating the general points of two lines (2 1/2 to 3 marks)
 MA-11-002,MA-11-030,1,different,direction from the join of two points / direction from l^2 + m^2 + n^2 = 1 with equal angles
-MA-11-002,MA-11-034,1,,
+MA-11-002,MA-11-034,1,different,002: line through a given point parallel to a given line; 034: the point is first found as the image of P in the mirror line.
 MA-11-002,MA-11-044,4,different,stops at the equation of the line / known coordinate put back in the equation to find another coordinate (T2-2022-6521-Q06 1/2 + 1/2)
 MA-11-003,MA-11-004,55,different,cos theta from the scalar product of the directions / scalar product of the join with the cross product over the modulus of the cross product
 MA-11-003,MA-11-005,4,different,"cos theta from the direction ratios alone / general points equated, or the join with the cross product shown zero, needs the fixed points"
 MA-11-003,MA-11-011,23,different,cos theta from the scalar product of the directions / join crossed with the common direction over its modulus
-MA-11-003,MA-11-022,1,,
-MA-11-003,MA-11-028,2,,
-MA-11-004,MA-11-005,6,move?,"The codes stay two: distance formula worked out / meeting tested or point found. 2023C-65BC-Q35A (004) to 005: its lines are a_2 - a_1 (1), b_1 x b_2 (1), their scalar product = 1 != 0 (2), 'Lines are not intersecting' (1); no shortest distance is asked or printed. The same chain line by line as T2-2022-6541-Q10B on 005 (skew or not: 1/2, 1 1/2, scalar product = 0 1/2, verdict 1/2), only the verdict differs"
-MA-11-004,MA-11-006,1,,
-MA-11-004,MA-11-009,1,,
-MA-11-004,MA-11-010,2,,
+MA-11-003,MA-11-022,1,different,"003 computes the full cosine, scalar product over magnitudes; 022 only sets the scalar product to zero and solves for the unknown."
+MA-11-003,MA-11-028,2,different,"003: angle from the directions alone; 028: distance formula with a cross product set equal to a value, solved for p."
+MA-11-004,MA-11-005,6,move,"The codes stay two: 004 divides by |b_1 x b_2| for a distance, 005 tests the meeting or finds the point. 2023C-65BC-Q35A goes from 004 to 005: a_2 - a_1 (1), b_1 x b_2 (1), scalar product = 1 != 0 (2), 'Lines are not intersecting' (1), no distance; T2-2022-6541-Q10B on 005 prints the same lines, 1/2, 1 1/2, scalar product 0 (1/2), verdict (1/2) (CHANGES n 1)."
+MA-11-004,MA-11-006,1,different,004: distance of two skew lines by the cross product of their directions; 006: foot of a perpendicular on one line by a zero sum of products.
+MA-11-004,MA-11-009,1,different,"Both cross the two directions; 004 then dots it with the join over its modulus, 009 takes it as the direction of a line through a given point."
+MA-11-004,MA-11-010,2,different,004 needs the fixed points and the cross product; 010 only compares the two direction vectors for a common multiple.
 MA-11-004,MA-11-011,93,different,"skew: join dotted with b_1 x b_2 over |b_1 x b_2| / parallel: b_1 x b_2 = 0, so join crossed with b over |b|; every listed row sits on the side its directions call for"
-MA-11-004,MA-11-021,1,,
+MA-11-004,MA-11-021,1,different,"004: distance of lines that do not meet; 021: meeting point by two parameters, then a line through it."
 MA-11-004,MA-11-028,13,different,"distance computed from known lines / formula set equal to a given distance, both signs of the modulus, solved for p"
 MA-11-004,MA-11-047,1,different,"distance between two lines by the cross product / family of planes P1 + lambda P2, point put in"
 MA-11-004,MA-11-053,2,different,"distance between two lines by the cross product / general point put in the plane, then distance between two points"
-MA-11-005,MA-11-006,1,,
-MA-11-005,MA-11-008,1,,
+MA-11-005,MA-11-006,1,different,"005: two lines, coordinates equated for two parameters; 006: a point and one line, one parameter from perpendicularity. 2025-6561-Q30A of the listed pair leaves 006 for 011 (CHANGES n 2)."
+MA-11-005,MA-11-008,1,different,005 shows two joins meet by a determinant with the fixed points; 008 sets the ratios of two parallel joins proportional and solves for coordinates.
 MA-11-005,MA-11-010,2,different,"determinant of join and directions shown zero, or general points equated / direction vectors alone compared for a common multiple"
 MA-11-005,MA-11-011,5,different,general points equated for the common point / join crossed with the common direction over its modulus (the lines never meet)
-MA-11-005,MA-11-020,3,,
+MA-11-005,MA-11-020,3,different,"005: point fixed by a second line, two linear equations, any distance computed at the end; 020: point fixed by a given distance, a quadratic with two answers."
 MA-11-005,MA-11-022,1,different,"join dotted with the cross product of the directions, needs the fixed points / scalar product of the two directions shown zero"
-MA-11-005,MA-11-029,1,,
-MA-11-005,MA-11-031,1,,
+MA-11-005,MA-11-029,1,different,005 stops at the meeting point; 029 adds a direction perpendicular to both lines and the line through the point (1 + 1).
+MA-11-005,MA-11-031,1,different,031 first solves for p from perpendicularity (1); 005 has no unknown.
 MA-11-005,MA-11-046,1,different,"two general points equated for the meeting point / plane by determinant, then the point-to-plane distance formula"
 MA-11-005,MA-11-053,4,different,"two lines: two parameters from equated coordinates, third equation checked / line and plane: one parameter from the plane's equation; 2025-6541-Q30 has no plane, so it cannot sit on 053, though its last 1/2 (distance from the point found) is not in 005's skeleton"
-MA-11-006,MA-11-009,1,,
-MA-11-006,MA-11-019,22,,
+MA-11-006,MA-11-009,1,different,"006: foot on a line from one zero sum of products in the parameter; 009: direction from two zero sums or a cross product, then an equation."
+MA-11-006,MA-11-019,22,different,"Same foot; 019 goes on to the image by the mid-point (1/2 to 1 1/2), which 006 never asks."
 MA-11-006,MA-11-020,11,different,"perpendicularity (sum of products zero, linear) fixes the parameter / distance set to a given length, a quadratic, two points"
-MA-11-006,MA-11-029,1,,
+MA-11-006,MA-11-029,1,different,"006: one line and a point off it, foot by perpendicularity; 029: meeting point of two lines, then a direction perpendicular to both."
 MA-11-006,MA-11-046,1,different,"point to a line: foot by perpendicularity or join crossed with b over |b| / point to a plane: plane by determinant, then its distance formula"
 MA-11-006,MA-11-049,10,different,"foot unknown, found on a line by perpendicularity / foot given, join to it is the normal, plane written"
 MA-11-006,MA-11-050,1,different,"point to a line, distance by foot or cross product / point-to-plane formula set equal to a given distance and solved for lambda, both signs"
 MA-11-006,MA-11-053,4,different,"perpendicularity fixes the parameter / the plane's equation fixes the parameter, then distance between two points"
 MA-11-006,MA-11-054,1,different,"perpendicular distance to a line / line drawn parallel to a given line, met with a plane, slant distance"
 MA-11-006,MA-11-055,9,different,"foot on a line: join's direction ratios dotted with the line's set to zero / foot on a plane: line along the normal, its general point put in the plane"
-MA-11-008,MA-11-011,2,,
-MA-11-008,MA-11-022,1,,
+MA-11-008,MA-11-011,2,different,"008: ratios of two joins set proportional for unknown coordinates; 011: parallel lines known, join crossed with b over |b|."
+MA-11-008,MA-11-022,1,different,"008: parallel, ratios proportional; 022: perpendicular, sum of products zero."
 MA-11-008,MA-11-052,1,different,direction ratios set proportional / general point of a line put in the intercept form of a plane
-MA-11-009,MA-11-019,1,,
-MA-11-009,MA-11-021,7,,
-MA-11-009,MA-11-022,1,,
-MA-11-009,MA-11-029,10,,
-MA-11-009,MA-11-030,1,,
-MA-11-009,MA-11-032,2,,
-MA-11-009,MA-11-040,5,,
+MA-11-009,MA-11-019,1,different,"009: direction perpendicular to two lines; 019: foot on one line, then the image by the mid-point."
+MA-11-009,MA-11-021,7,different,"009: point given, direction found by perpendicularity; 021: direction or second point given, point found as the meeting of two lines."
+MA-11-009,MA-11-022,1,different,"009: two zero sums solved for a direction, then a line; 022: one zero sum solved for a single unknown."
+MA-11-009,MA-11-029,10,different,009 is given its point; 029 finds it first by equating general points (2 1/2 to 3 marks).
+MA-11-009,MA-11-030,1,different,"009: direction from perpendicularity to two lines; 030: direction from equal or stated angles with the axes, squares of the cosines adding to one."
+MA-11-009,MA-11-032,2,different,032 first solves for k from the lines being perpendicular to each other (1); 009's two lines are fully known.
+MA-11-009,MA-11-040,5,different,"Same line; 040 adds its distance from the origin by the cross product over |b| (1), a formula 009 does not use."
 MA-11-009,MA-11-044,3,different,"direction from perpendicularity to two lines / direction from two points, then a known coordinate put in"
 MA-11-009,MA-11-047,3,different,"line: direction perpendicular to two lines / plane: family P1 + lambda P2, point put in"
-MA-11-010,MA-11-022,2,,
-MA-11-010,MA-11-027,2,,
-MA-11-011,MA-11-021,1,,
+MA-11-010,MA-11-022,2,different,"010: ratios compared for proportion, parallel or not; 022: sum of products set to zero, perpendicular."
+MA-11-010,MA-11-027,2,different,010 compares two given direction vectors (1); 027 writes both lines from points (1 + 1) and shows a zero sum of products (1).
+MA-11-011,MA-11-021,1,different,"011: lines that never meet, distance by the cross product; 021: lines that meet, point by two parameters, then a line."
 MA-11-011,MA-11-028,6,different,"parallel-lines distance, |(a_2 - a_1) x b|/|b|, computed / skew-lines formula set equal to a given distance and solved for the unknown"
 MA-11-011,MA-11-044,1,different,distance by the cross product is the last 3 marks of 5 / known coordinate put in the line for another coordinate
 MA-11-011,MA-11-053,2,different,"join crossed with the common direction over its modulus / general point put in the plane, distance between two points"
-MA-11-013,MA-11-015,17,,
-MA-11-013,MA-11-026,1,,
-MA-11-013,MA-11-042,5,,
-MA-11-014,MA-11-023,2,,
-MA-11-014,MA-11-026,2,,
-MA-11-015,MA-11-026,1,,
-MA-11-017,MA-11-026,4,,
-MA-11-019,MA-11-020,1,,
+MA-11-013,MA-11-015,17,different,"013 starts from an equation, standard form and then ratios over their magnitude; 015 starts from angles or cosines and uses the squares adding to one. The two angle rows differ the same way: 2024-6551-Q16 from an equation, 2024-6521-Q18 from two angles."
+MA-11-013,MA-11-026,1,different,013 reads ratios off one equation; 026 finds a direction perpendicular to two lines.
+MA-11-013,MA-11-042,5,different,"013 puts a given equation in standard form; 042 has no equation, only the axis's own direction."
+MA-11-014,MA-11-023,2,different,014: ratios proportional; 023: scalar product zero.
+MA-11-014,MA-11-026,2,different,014: an unknown ratio from proportion; 026: a whole direction perpendicular to two given ones.
+MA-11-015,MA-11-026,1,move,"The codes stay two: squares of the cosines adding to one, against a direction perpendicular to two lines. 2023-6512-Q07 goes from 015 to 026: perpendicular to the x-axis and the z-axis, the given of 2024C-65S3-Q17, with the same answer, the y-axis direction (CHANGES n 3)."
+MA-11-017,MA-11-026,4,different,"017: direction stated, a parallel line, an axis or two points; 026: direction perpendicular to two lines must be found first."
+MA-11-019,MA-11-020,1,different,"019: parameter from perpendicularity, linear, then the mid-point; 020: parameter from a given distance, a quadratic."
 MA-11-019,MA-11-055,1,different,"perpendicularity to a line gives the foot, then mid-point gives the image / line along the plane's normal met with the plane gives the foot"
 MA-11-020,MA-11-046,2,different,"general point's distance set to a given length, quadratic / plane by determinant, then point-to-plane distance"
 MA-11-020,MA-11-048,1,different,"general point of a line, distance between points, quadratic / family of planes, plane's distance from the origin set to a value"
 MA-11-020,MA-11-050,4,different,"distance between two points along a line, quadratic in the parameter / point-to-plane formula with a modulus, two signs"
 MA-11-020,MA-11-053,7,different,"distance given, parameter from a quadratic / plane given, parameter from a linear equation, distance found at the end"
 MA-11-020,MA-11-054,4,different,"distance given, parameter from a quadratic / parallel line drawn through the point and met with the plane, distance found at the end"
-MA-11-021,MA-11-029,4,,
-MA-11-021,MA-11-034,1,,
+MA-11-021,MA-11-029,4,different,"021: stated direction or a second point; 029: direction solved from perpendicularity to both lines, a marked line 021 has not."
+MA-11-021,MA-11-034,1,different,"021: point from two lines meeting; 034: point as the image of P in a line, by foot and mid-point."
 MA-11-021,MA-11-044,2,different,"two lines' general points equated for the point, then a line through it / one line through two points, known coordinate put in"
 MA-11-021,MA-11-047,2,different,"point of intersection of two lines found, then a line / family of planes P1 + lambda P2, no point of intersection found"
-MA-11-022,MA-11-027,1,,
-MA-11-022,MA-11-031,2,,
-MA-11-022,MA-11-032,2,,
-MA-11-023,MA-11-035,3,,
-MA-11-028,MA-11-029,1,,
-MA-11-028,MA-11-031,1,,
-MA-11-029,MA-11-031,1,,
-MA-11-029,MA-11-032,1,,
+MA-11-022,MA-11-027,1,different,022 reads ratios of two given lines and solves for an unknown; 027 must write both equations from points (1 + 1).
+MA-11-022,MA-11-031,2,different,022 stops at the unknown; 031 goes on to the meeting point by general points (3 marks).
+MA-11-022,MA-11-032,2,different,022 stops at the unknown; 032 goes on to the cross product of the directions and a line (3 marks).
+MA-11-023,MA-11-035,3,different,"023: angle known to be a right angle, zero scalar product solved for lambda; 035: angle unknown, full cosine with magnitudes."
+MA-11-028,MA-11-029,1,different,"028: scalar triple product set to a value for an unknown constant; 029: meeting point by parameters, then a line perpendicular to both."
+MA-11-028,MA-11-031,1,different,"028: unknown from the join dotted with the cross product; 031: unknown from the two directions' scalar product zero, then the meeting point."
+MA-11-029,MA-11-031,1,different,"029: no unknown, ends with a line perpendicular to both; 031: unknown first, ends with the meeting point."
+MA-11-029,MA-11-032,1,different,"029: point found as the meeting of the lines; 032: point given, k found from the lines being perpendicular."
 MA-11-029,MA-11-044,2,different,"meeting point of two lines, then direction perpendicular to both / line through two points, known coordinate put in"
 MA-11-029,MA-11-047,5,different,"meeting point of two lines and a perpendicular direction / family of planes P1 + lambda P2, point put in"
-MA-11-036,MA-11-037,3,,
+MA-11-036,MA-11-037,3,different,036 judges parallel lines by proportional ratios; 037 judges the equation of one line through two points.
 MA-11-040,MA-11-046,1,different,"direction perpendicular to two lines, distance to a line |join x b|/|b| / plane by determinant, distance to a plane |d|/|n|"
 MA-11-046,MA-11-050,1,different,"plane found first by the determinant, distance then computed / plane given, distance given, unknown solved from both signs"
 MA-11-046,MA-11-053,3,different,"plane from three points, perpendicular distance formula / line met with a given plane, distance between two points"
