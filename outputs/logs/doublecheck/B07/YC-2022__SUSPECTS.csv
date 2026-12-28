@@ -1,0 +1,64 @@
+instance_id,paper_id,file_id,source_page,check,detail
+T2-2022-6521-Q06,T2-2022-6521,FL-506735cc32,5,text-layer,numbers not found in the page text: -2
+T2-2022-6521-Q10A,T2-2022-6521,FL-506735cc32,5,text-layer,numbers not found in the page text: -2 -7
+T2-2022-6521-Q11,T2-2022-6521,FL-506735cc32,7,text-layer,numbers not found in the page text: -1 -10 -5
+T2-2022-6521-Q14-a,T2-2022-6521,FL-506735cc32,7,text-layer,numbers not found in the page text: -2022 6521
+T2-2022-6521-Q14-b,T2-2022-6521,FL-506735cc32,7,text-layer,numbers not found in the page text: -2022 6521
+T2-2022-6541-Q03,T2-2022-6541,FL-960e96e9e7,3,text-layer,numbers not found in the page text: -1 -2 -3
+T2-2022-6541-Q14-a,T2-2022-6541,FL-960e96e9e7,7,text-layer,numbers not found in the page text: -2022 6541
+T2-2022-6541-Q14-b,T2-2022-6541,FL-960e96e9e7,7,text-layer,numbers not found in the page text: -2022 6541
+T2-2022C-6561-Q10B,T2-2022C-6561,FL-39ce777e9c,5,text-layer,numbers not found in the page text: -1 -2 -8
+T2-2022C-6561-Q14-a,T2-2022C-6561,FL-39ce777e9c,7,text-layer,numbers not found in the page text: -2022 6561
+T2-2022C-6561-Q14-b,T2-2022C-6561,FL-39ce777e9c,7,text-layer,numbers not found in the page text: -2022 6561
+T2-2022-6522-Q05,T2-2022-6522,FL-1aba1aeb2c,5,text-layer,numbers not found in the page text: -2
+T2-2022-6522-Q07A,T2-2022-6522,FL-1aba1aeb2c,5,text-layer,numbers not found in the page text: -2 -7
+T2-2022-6522-Q10,T2-2022-6522,FL-1aba1aeb2c,5,text-layer,numbers not found in the page text: -1
+T2-2022-6522-Q12,T2-2022-6522,FL-1aba1aeb2c,7,text-layer,numbers not found in the page text: -1 -10 -5
+T2-2022-6522-Q14-a,T2-2022-6522,FL-1aba1aeb2c,7,text-layer,numbers not found in the page text: -2022 6521
+T2-2022-6522-Q14-b,T2-2022-6522,FL-1aba1aeb2c,7,text-layer,numbers not found in the page text: -2022 6521
+T2-2022-6523-Q01,T2-2022-6523,FL-b7e7ad8ca2,3,text-layer,numbers not found in the page text: -2
+T2-2022-6523-Q08A,T2-2022-6523,FL-b7e7ad8ca2,5,text-layer,numbers not found in the page text: -2 -7
+T2-2022-6523-Q14-a,T2-2022-6523,FL-b7e7ad8ca2,7,text-layer,numbers not found in the page text: -2022 6521
+T2-2022-6523-Q14-b,T2-2022-6523,FL-b7e7ad8ca2,7,text-layer,numbers not found in the page text: -2022 6521
+T2-2022-6542-Q01,T2-2022-6542,FL-18f0c5f8ab,3,text-layer,numbers not found in the page text: -1 -2 -3
+T2-2022-6542-Q14-a,T2-2022-6542,FL-18f0c5f8ab,7,text-layer,numbers not found in the page text: -2022 6541
+T2-2022-6542-Q14-b,T2-2022-6542,FL-18f0c5f8ab,7,text-layer,numbers not found in the page text: -2022 6541
+T2-2022-6543-Q05,T2-2022-6543,FL-740f47fe36,5,text-layer,numbers not found in the page text: -1 -2 -3
+T2-2022-6543-Q11,T2-2022-6543,FL-740f47fe36,7,text-layer,numbers not found in the page text: -3
+T2-2022-6543-Q14-a,T2-2022-6543,FL-740f47fe36,7,text-layer,numbers not found in the page text: -2022 6541
+T2-2022-6543-Q14-b,T2-2022-6543,FL-740f47fe36,7,text-layer,numbers not found in the page text: -2022 6541
+T2-2022C-6562-Q07B,T2-2022C-6562,FL-2ad75f8590,5,text-layer,numbers not found in the page text: -1 -2 -8
+T2-2022C-6562-Q14-a,T2-2022C-6562,FL-2ad75f8590,7,text-layer,numbers not found in the page text: -2022 6561
+T2-2022C-6562-Q14-b,T2-2022C-6562,FL-2ad75f8590,7,text-layer,numbers not found in the page text: -2022 6561
+T2-2022C-6563-Q08B,T2-2022C-6563,FL-0b0cfac5fc,5,text-layer,numbers not found in the page text: -1 -2 -8
+T2-2022C-6563-Q14-a,T2-2022C-6563,FL-0b0cfac5fc,7,text-layer,numbers not found in the page text: -2022 6561
+T2-2022C-6563-Q14-b,T2-2022C-6563,FL-0b0cfac5fc,7,text-layer,numbers not found in the page text: -2022 6561
+T2-2022-65B5-Q09,T2-2022-65B5,FL-953d46c8cb,5,text-layer,numbers not found in the page text: -1 -2
+T2-2022-65B5-Q10B,T2-2022-65B5,FL-953d46c8cb,5,text-layer,numbers not found in the page text: -1 -2 -5
+T2-2022-65B5-Q13,T2-2022-65B5,FL-953d46c8cb,7,text-layer,numbers not found in the page text: -2 -3 -4
+T2-2022-6531-Q14-a,T2-2022-6531,FL-68fdf36878,7,scheme,"lines add up to 3, printed 2"
+T2-2022-6531-Q14-b,T2-2022-6531,FL-68fdf36878,7,scheme,"lines add up to 1, printed 2"
+T2-2022-6512-Q03,T2-2022-6512,FL-cab167dd23,3,scheme,a shuffle with its own scoring lines
+T2-2022-6512-Q06,T2-2022-6512,FL-cab167dd23,3,scheme,a shuffle with its own scoring lines
+T2-2022-6512-Q07,T2-2022-6512,FL-cab167dd23,5,scheme,a shuffle with its own scoring lines
+T2-2022-6512-Q11,T2-2022-6512,FL-cab167dd23,5,scheme,a shuffle with its own scoring lines
+T2-2022-6513-Q02,T2-2022-6513,FL-018ed8fb4e,3,scheme,a shuffle with its own scoring lines
+T2-2022-6522-Q07B,T2-2022-6522,FL-1aba1aeb2c,5,scheme,a shuffle with its own scoring lines
+T2-2022-6522-Q12,T2-2022-6522,FL-1aba1aeb2c,7,scheme,a shuffle with its own scoring lines
+T2-2022-6523-Q07A,T2-2022-6523,FL-b7e7ad8ca2,5,scheme,a shuffle with its own scoring lines
+T2-2022-6532-Q09,T2-2022-6532,FL-4111b9625d,5,scheme,a shuffle with its own scoring lines
+T2-2022-6532-Q10A,T2-2022-6532,FL-4111b9625d,5,scheme,a shuffle with its own scoring lines
+T2-2022-6533-Q08A-d2,T2-2022-6533,FL-92056467d3,5,scheme,a shuffle with its own scoring lines
+T2-2022-6533-Q09A,T2-2022-6533,FL-92056467d3,5,scheme,a shuffle with its own scoring lines
+T2-2022-6542-Q05,T2-2022-6542,FL-18f0c5f8ab,5,scheme,a shuffle with its own scoring lines
+T2-2022-6553-Q12B,T2-2022-6553,FL-c0aaec00ef,7,scheme,a shuffle with its own scoring lines
+T2-2022-6553-Q14-a,T2-2022-6553,FL-c0aaec00ef,7,scheme,a shuffle with its own scoring lines
+T2-2022C-6563-Q02A,T2-2022C-6563,FL-0b0cfac5fc,3,scheme,a shuffle with its own scoring lines
+T2-2022C-6563-Q06,T2-2022C-6563,FL-0b0cfac5fc,5,scheme,a shuffle with its own scoring lines
+T2-2022C-6563-Q08A,T2-2022C-6563,FL-0b0cfac5fc,5,scheme,a shuffle with its own scoring lines
+T2-2022-65B5-Q14-a,T2-2022-65B5,FL-953d46c8cb,7,scheme,"lines add up to 3, printed 2"
+T2-2022-65B5-Q14-b,T2-2022-65B5,FL-953d46c8cb,7,scheme,"lines add up to 1, printed 2"
+T2-2022-6531-Q14-a,T2-2022-6531,FL-68fdf36878,7,lint-scheme-sum,"lines add up to 3, printed 2"
+T2-2022-6531-Q14-b,T2-2022-6531,FL-68fdf36878,7,lint-scheme-sum,"lines add up to 1, printed 2"
+T2-2022-65B5-Q14-a,T2-2022-65B5,FL-953d46c8cb,7,lint-scheme-sum,"lines add up to 3, printed 2"
+T2-2022-65B5-Q14-b,T2-2022-65B5,FL-953d46c8cb,7,lint-scheme-sum,"lines add up to 1, printed 2"

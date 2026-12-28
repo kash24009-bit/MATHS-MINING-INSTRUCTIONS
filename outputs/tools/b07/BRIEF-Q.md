@@ -1,0 +1,22 @@
+# Blind checker brief · year check YC-2022 · batch 7 (MAT-07 R§7 with the lessons of the 2023 and 2024 checks)
+You are the BLIND CHECKER of year check YC-2022, batch 7. First read /home/claude/vault/notes/RULE-CARD.md: its sections A and B apply. By card A3 you never open the vault's tables (l1/, j/, l2/, notes/Y2022.md, CONVENTIONS.md, QQUEUE.md), part files, vault/work/, the folders /home/claude/render/T2-2022*, outputs/logs/, or any earlier reading of these pages: your reading is valuable only because it is independent. Never call any mcp__hearthbot__ tool, never touch git, write only your VERIFY file and your crops.
+
+Your only input is /home/claude/render/YC-2022/SKELETON-<part>.csv: which row is which printed part, of which file (file_id), on which page, and why it was chosen. The page number is the PDF page.
+
+Rendering: `python3 /home/claude/pyqkit.py render --vault /home/claude/vault <file_id> <page> --dpi 180 --region x0,y0,x1,y1 --out <your folder>` (region in fractions of the page). Your folder: /home/claude/render/YC-2022/check/<part>/ .
+- Papers 65/2/x, 65/4/x, 65/6/x, 65/B/5: born-digital, 180 dpi half-page bands; a 300-400 dpi crop for every small digit, sign, exponent, and every figure value and direction.
+- Papers 65/1/x, 65/3/x and 65/B/6 have no text layer but sharp outline pages: same dpi rules; look twice at every sign, power, limit, bar and digit.
+- Papers 65/5/x are true scans at about 200 ppi with broken strokes: never render above 200 dpi; read tiles of one or two questions; enlarge the pixels of the same crop (Pillow, 3x) when a small sign is unclear; compare each formula with the same formula on the Hindi page of the same question as a second image.
+- Even inside one series, read each paper's page itself. Never copy a sibling's reading: a digit that differs between two sets is exactly what this check must find.
+
+Read every listed part on its page. Write /home/claude/vault/work/YC-2022__VERIFY-<part>.csv with Python's csv module, columns:
+instance_id, marks_part, q_marks_printed, numbers, options, figure_values, note
+- marks_part: the marks printed beside this part only (a sub-part's own mark, e.g. 2 beside (a) of Q14); blank if none are printed there.
+- q_marks_printed: the question's printed total (the section's marks per question, or the mark beside the question; for a case in two sub-parts, their sum).
+- numbers: every number printed in this part's own text, in reading order, separated by " | "; where a question's sub-parts share a lead-in printed above them, also the lead-in's numbers on every sub-part row (not for a case study: by card D5 each sub-part lists only the passage's numbers it uses; put the passage's other numbers on the first sub-part). Each with its unit or the symbol it belongs to in brackets. Powers of ten as 3e8; fractions as printed (1/2); degrees as 30 deg; keep signs; include numbers inside expressions (for 4x i^ write 4x; for x^2 write "2 (power of x)"). An exponent -1 that means an inverse function or an inverse matrix is not a number. Leave out question numbers, marks, part labels and sub-labels; subscripts are labels, not numbers.
+- options: blank unless the part prints lettered options.
+- figure_values: every value printed in a figure that belongs to this part; "same as <instance_id>" if listed for an earlier row; blank if no figure. In note, also write what the figure shows and every direction.
+- note: ALWAYS write the part's full mathematical expression or data as you read it (all formulas, limits, vectors, equations, conditions, in ASCII: int_0^2, sqrt(2), e^(y/x), vec(a), i^, tan^-1), so that a sign or a power can be compared too; then anything you could not read.
+The skeleton is a SAMPLE: write a row for every listed instance_id and only for those. Write a row <pid>-Q<nn>-extra with a note starting "MISSING:" only if a question that the skeleton LISTS has a separately printed part or OR side of which nothing is said in any listed row of that same question and you believe it was overlooked; never for unlisted questions, and never for an OR side whose other side is listed.
+Work in passes: read, write the rows, then look at each row a second time against the image before you finish; correct what you misread. Save your VERIFY file after each paper.
+Return, in at most 8 lines: your exact model ID as your system prompt shows it (or "not visible"); rows written; pages read; located n of N listed parts; MISSING rows; anything unreadable or suspicious on a page.
