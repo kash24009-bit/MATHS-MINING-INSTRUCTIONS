@@ -241,19 +241,19 @@
   }
  },
  "inputs": {
-  "instructor/INSTRUCTOR-CALIBRATION.md": "07534caf493a03dcaeae05e37f8949cab122b93b0e21fb4b0f004072933bbe91",
-  "instructor/INSTRUCTOR-REPORT.md": "38b3a60e0683975c739f6ae2728facde9db2e8eb515f9bbe23a2145dc65a8086",
-  "instructor/INSTRUCTOR-RUN.json": "54770a6fa8fffaee8d9094dbc55d4945c2e46ffd93183ae5d5a19ffa60cc1b37",
+  "instructor/INSTRUCTOR-CALIBRATION.md": "4d07ddfe2e7972c3b110bd56bb4e7b60d6569de64c62b8e2cf7a6733706ecdb2",
+  "instructor/INSTRUCTOR-REPORT.md": "f9c3967605f5189cf84b8f948136eff9ba71c688fd0a3804376f0e8a6c3c14e0",
+  "instructor/INSTRUCTOR-RUN.json": "8fe45b970feafa16fd7ad417feb824223a5e0a0af8bbfedf362b40be561e849a",
   "instructor/INSTRUCTOR-TIERS.csv": "a9a96187d31afe327b48c05738e3945866e5c19cc2c154e46582d0795d38cf07",
   "j/CLASSIFY.csv": "adba236181b670aff5a3cfd9124acf6c3844a56fca965a5239de81e6cd65b055",
   "j/REGISTRY.csv": "4068798891f1a64f1cdcdbfc5062cd031f5b5647747a9223ad3398d2c6feb224",
   "j/SYLLABUS.csv": "d8682bd9d973179281f9eff4f9be45ad7a296d7ce0ac3ca5fc5ea0fd31b459b1",
   "l1/CASES.csv": "46a8124d92482ecd8f7c55ea2598aa8e7043f0d2e94a0423176a1887c91a5bc1",
-  "l1/ERRATA.csv": "46133f8b20462ce0deb2b28eb82eb966fd60bdff704a1a685ade03e1812f2dec",
+  "l1/ERRATA.csv": "c831b154a1825def6fa03277bcb854674a907cf0cf29d86bdb9ac0a23a5ca27e",
   "l1/INSTANCES.csv": "b7bf631e29c93df7e13a85e78b1c08777e18ee62a19f63d8a5313d4c761c5d22"
  },
- "instructor_run_sha256_after": "54770a6fa8fffaee8d9094dbc55d4945c2e46ffd93183ae5d5a19ffa60cc1b37",
- "instructor_run_sha256_before": "54770a6fa8fffaee8d9094dbc55d4945c2e46ffd93183ae5d5a19ffa60cc1b37",
+ "instructor_run_sha256_after": "8fe45b970feafa16fd7ad417feb824223a5e0a0af8bbfedf362b40be561e849a",
+ "instructor_run_sha256_before": "8fe45b970feafa16fd7ad417feb824223a5e0a0af8bbfedf362b40be561e849a",
  "patterns": {
   "MA-01-001": {
    "chapter": "01",

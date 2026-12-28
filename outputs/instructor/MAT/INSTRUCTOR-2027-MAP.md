@@ -1,4 +1,4 @@
-# The 2027 paper as the evidence predicts it · Mathematics (041) · vault batch B07 · board years 2022, 2023, 2024, 2025, 2026 · years closed: 2023 · PREVIEW (not every year is closed)
+# The 2027 paper as the evidence predicts it · Mathematics (041) · vault batch B07 · board years 2022, 2023, 2024, 2025, 2026 · years closed: 2023, 2022, 2026, 2025 · PREVIEW (not every year is closed)
 _TOOL OUTPUT - regenerate with mining_instructor.py analyse; never edit by hand_
 
 This is the menu (which skills, in which section, at what marks), not the wording. Chance = how often patterns with this score came back (backtested on 2024, 2025, 2026).
