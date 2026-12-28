@@ -1,9 +1,9 @@
 code_a,code_b,row_pairs,ruling,reason
 MA-07-002,MA-07-003,90,different,"odd power peeled off and cos x = t / no t: identity (3x formula, angle written as difference, product to sum) carries the first mark"
-MA-07-002,MA-07-004,50,move?,"2024-6541-Q25 (004) to 002: its lines are x^3(1 - 1/x^2), t = 1 - 1/x^2, (1/2) int dt/t, log, with no partial fractions; the same chain as T2-2022-6523-Q06B (002). The codes stay two: substitution / partial fractions"
+MA-07-002,MA-07-004,50,move,"2024-6541-Q25 (004) to 002: x^3(1 - 1/x^2), t = 1 - 1/x^2, (1/2) int dt/t, no partial fractions, as T2-2022-6523-Q06B (002). The codes stay two: a substitution to a power or 1/t / partial fractions with constants"
 MA-07-002,MA-07-005,71,different,"t takes the integrand to a power or log form / product needs by parts; 2025-6523-Q22 uses t = x^2 only to reach int t e^t, by parts carries it"
 MA-07-002,MA-07-006,136,different,t turns it into 1/t or a power / e^x with f + f' spotted (2023-6552-Q28B and log x = t rows still end on f + f')
-MA-07-002,MA-07-007,226,move?,"2023-6521-Q28 and 2023-6531-Q28 (002) to 007: e^(2x) = t gives int dt/(t^2 - 1), log x = t gives int dt/sqrt(4 - t^2), special formula applied, as T2-2022-6521-Q02B and 2024-6522-Q22 (007); 2025-6542-Q34A (002) ends the same way, int dt/(1 + t^2) = tan^-1 t. The codes stay two: power or 1/t form / special quadratic formula"
+MA-07-002,MA-07-007,226,move,"2023-6521-Q28, 2023-6531-Q28, 2025-6542-Q34A, SQP2627-041-Q21A and T2-2022-6512-Q09A (002) to 007: their last marked integrals are 1/(t^2 - 1), 1/sqrt(4 - t^2), 1/(1 + t^2), 1/(t^2 + 1) and 1/(t^2 - 3^2). The codes stay two: ends on a power, a sine or 1/t / ends on a special integral of a quadratic or its root"
 MA-07-002,MA-07-008,96,different,x^3 + x splits into two separate substitutions / numerator fitted to A(derivative) + B and the square completed
 MA-07-002,MA-07-009,11,different,"one substitution gives a power, sine or 1/t integral / surd denominator rationalised to powers, then limits"
 MA-07-002,MA-07-010,57,different,limits carried through a substitution / f even stated and doubled; 2025-6542-Q34A is ruled at block 002-007
@@ -11,7 +11,7 @@ MA-07-002,MA-07-021,19,different,"one substitution gives a power, sine or 1/t in
 MA-07-002,MA-07-022,55,different,"one substitution gives a power, sine or 1/t integral / repeated factor: partial fractions with a squared-factor term, integrated as a power"
 MA-07-002,MA-07-023,133,different,"x^3(1 + 4/x^2) taken out, t gives 1/t, no fractions in the scheme (T2-2022-6523-Q06B) / A, B, C found, logs and tan^-1"
 MA-07-002,MA-07-024,88,different,"t with its differential gives 1/t / x^2 = t without a differential, only to find A and B, then tan^-1 in x"
-MA-07-002,MA-07-025,133,move?,"2023-6531-Q29A (025) to 002: sin x = t, then t^3(3/t^2 - 4), z = 3/t^2 - 4, int dz/z, log; no partial fractions line is marked, 025 marks them; the same device as T2-2022-6523-Q06B (002). The codes stay two: substitution only / substitution then partial fractions"
+MA-07-002,MA-07-025,133,move,"2023-6531-Q29A (025) to 002: sin x = t, z = 3/t^2 - 4, int dz/z, no partial-fractions line. The codes stay two: substitution alone / substitution, then partial fractions with constants"
 MA-07-002,MA-07-026,19,different,"one substitution gives a power, sine or 1/t integral / half-angle split, one part by parts, the leftover integrals cancel"
 MA-07-002,MA-07-027,49,different,t alone finishes it / after t an inverse trig function is left and needs by parts
 MA-07-002,MA-07-028,110,different,"one substitution gives a power, sine or 1/t integral / interval split where the modulus changes sign, each piece integrated"
@@ -46,7 +46,7 @@ MA-07-004,MA-07-024,40,different,"fractions in x, logs / fractions in x^2 = t, b
 MA-07-004,MA-07-025,57,different,"fractions at once in x / substitution with its differential must come first, result put back in x"
 MA-07-004,MA-07-026,8,different,"distinct linear factors: partial fractions, logs only / half-angle split, one part by parts, the leftover integrals cancel"
 MA-07-004,MA-07-027,16,different,"distinct linear factors: partial fractions, logs only / substitution or identity clears the inverse trig function, then by parts"
-MA-07-004,MA-07-028,1,,
+MA-07-004,MA-07-028,1,different,"partial fractions, or the bracket x^2 - 1 taken out, for an indefinite integral / interval split where x^4 - x changes sign, modulus removed, powers between limits; only the letters x(x^2 - 1) and x^4 - x look alike"
 MA-07-005,MA-07-006,61,different,"by parts carried out (twice for e^x sin 2x, I solved for) / f and f' identified, e^x f written down"
 MA-07-005,MA-07-007,102,different,"by parts, a quadratic form only as leftover / no by parts: square plus constant and its formula straight away"
 MA-07-005,MA-07-008,43,different,"by parts, u and v chosen / numerator = A(derivative of the quadratic) + B, then two integrals"
@@ -89,67 +89,67 @@ MA-07-007,MA-07-027,59,different,t gives the special form directly / t leaves an
 MA-07-007,MA-07-028,98,different,"square plus or minus a constant, then a special formula (sin^-1, tan^-1, log) / interval split where the modulus changes sign, each piece integrated"
 MA-07-007,MA-07-029,189,different,special formula on the given integrand / x to a + b - x and adding first; tan^-1 is only the tail in T2-2022-6542-Q12
 MA-07-007,MA-07-033,24,different,"square plus or minus a constant, then a special formula (sin^-1, tan^-1, log) / x to a + b - x once, new integrand integrated directly, nothing added"
-MA-07-008,MA-07-009,9,,
-MA-07-008,MA-07-010,12,,
-MA-07-008,MA-07-021,18,,
-MA-07-008,MA-07-022,45,,
+MA-07-008,MA-07-009,9,different,"numerator = A(derivative of the quadratic) + B, then two integrals / difference of two roots rationalised, plain powers between limits"
+MA-07-008,MA-07-010,12,different,"numerator fitted to A(derivative) + B, square completed, indefinite / rationalised, then the odd part is 0 and the even part doubled over symmetric limits"
+MA-07-008,MA-07-021,18,different,"already linear over a quadratic root, A and B found / root of a quotient must first be rationalised (1) to reach it, and one part can be sec^-1; no A and B line"
+MA-07-008,MA-07-022,45,different,"quadratic that does not factorise, square completed, logarithm and tan^-1 / factorised denominator with a repeated factor, three constants, a power term"
 MA-07-008,MA-07-023,116,different,"one irreducible quadratic: A(derivative) + B / linear times quadratic: A, B, C by partial fractions first"
 MA-07-008,MA-07-024,72,different,"numerator = A(derivative of the quadratic) + B, then two integrals / x^2 = t for the fractions only, back to x, tan^-1 of each part"
 MA-07-008,MA-07-025,85,different,"numerator = A(derivative of the quadratic) + B, then two integrals / true substitution with its differential, then partial fractions in t"
-MA-07-008,MA-07-026,4,,
-MA-07-008,MA-07-027,26,,
+MA-07-008,MA-07-026,4,different,"numerator fitted to the derivative of a quadratic / half angles, x times cosec^2 or sec^2 by parts, the leftover integrals cancel"
+MA-07-008,MA-07-027,26,different,"numerator = A(derivative) + B, no by parts / inverse trigonometric function cleared by a substitution or identity, then by parts"
 MA-07-008,MA-07-029,12,different,"numerator = A(derivative of the quadratic) + B, then two integrals / x to a + b - x, the two forms added to give 2I"
 MA-07-008,MA-07-033,6,different,"numerator = A(derivative of the quadratic) + B, then two integrals / x to a + b - x once, new integrand integrated directly, nothing added"
-MA-07-009,MA-07-010,2,,
-MA-07-009,MA-07-021,2,,
-MA-07-009,MA-07-022,5,,
+MA-07-009,MA-07-010,2,different,"roots rationalised, powers between limits, no property / rationalised only to split into an even and an odd part, the odd one 0"
+MA-07-009,MA-07-021,2,different,"difference of roots of linear terms becomes a sum of powers / root of a quotient becomes linear over a quadratic root, special forms follow"
+MA-07-009,MA-07-022,5,different,"rationalise, integrate powers between limits / partial fractions with a squared-factor term, indefinite"
 MA-07-009,MA-07-023,13,different,"surd denominator rationalised to powers, then limits / partial fractions A/linear + (Bx + C)/quadratic, logs and tan^-1"
 MA-07-009,MA-07-024,8,different,"surd denominator rationalised to powers, then limits / x^2 = t for the fractions only, back to x, tan^-1 of each part"
 MA-07-009,MA-07-025,9,different,"surd denominator rationalised to powers, then limits / true substitution with its differential, then partial fractions in t"
-MA-07-009,MA-07-027,3,,
+MA-07-009,MA-07-027,3,different,"rationalise, integrate powers between limits / clear the inverse trigonometric function, then by parts"
 MA-07-009,MA-07-029,2,different,"surd denominator rationalised to powers, then limits / x to a + b - x, the two forms added to give 2I"
 MA-07-009,MA-07-033,1,different,"surd denominator rationalised to powers, then limits / x to a + b - x once, new integrand integrated directly, nothing added"
-MA-07-010,MA-07-021,2,,
+MA-07-010,MA-07-021,2,different,"symmetric limits: the odd part is 0 by the property and only sin^-1 is integrated / no limits: both parts are integrated, the root and the logarithm or sec^-1"
 MA-07-010,MA-07-025,21,different,"symmetry of the interval / sin x or e^x = t, then partial fractions; the 010 row 2026C-6573-Q32 is ruled at block 010-029"
 MA-07-010,MA-07-026,6,different,"even/odd (or 0 to 2a) symmetry halves or kills the integral / half-angle split, one part by parts, the leftover integrals cancel"
 MA-07-010,MA-07-027,15,different,"symmetry of the interval / t, then by parts; the 010 row 2026C-6573-Q32 is ruled at block 010-029"
 MA-07-010,MA-07-028,145,different,"symmetric limits: f even, doubled, |x| = x, one integral / sign change inside or limits not symmetric: split and integrate each piece"
-MA-07-010,MA-07-029,191,move?,"2026C-6573-Q32 (010) to 029, the weaker case: line 1 is odd = 0 and even doubled, but lines 2 to 6 are x to pi - x, the forms added, cos x = t, tan^-1; 2023-6532-Q31 opens with the same even step and sits on 029. The codes stay two: symmetry / property and adding"
+MA-07-010,MA-07-029,191,move,"2026C-6573-Q32 (010) to 029: 4 of 5 marks are x to pi - x, the forms added, cos x = t, tan^-1, as 2025-6572-Q32B; its even step is on 029 already in 2023-6532-Q31. The codes stay two: even, odd or 0 to 2a symmetry / replace by the sum of limits less x and add"
 MA-07-010,MA-07-033,16,different,"f(-x) tested, odd part 0, even part doubled / x to a + b - x once turns a root or power of (a - x) into powers of x"
-MA-07-012,MA-07-015,1,,
-MA-07-012,MA-07-016,66,,
-MA-07-012,MA-07-017,68,,
-MA-07-012,MA-07-018,47,,
-MA-07-012,MA-07-019,36,,
-MA-07-012,MA-07-020,53,,
-MA-07-016,MA-07-017,134,,
-MA-07-016,MA-07-018,123,,
-MA-07-016,MA-07-019,60,,
-MA-07-016,MA-07-020,118,,
-MA-07-016,MA-07-031,1,,
-MA-07-017,MA-07-018,62,,
-MA-07-017,MA-07-019,42,,
-MA-07-017,MA-07-020,61,,
-MA-07-018,MA-07-019,33,,
-MA-07-018,MA-07-020,60,,
-MA-07-019,MA-07-020,162,,
-MA-07-021,MA-07-022,10,,
+MA-07-012,MA-07-015,1,different,t = 1/x and the coefficient of 2^(1/x) read off / a power function integrated and its constant fixed by a given value of f
+MA-07-012,MA-07-016,66,different,"a new variable with its differential (x^2, sqrt(x), log x, x^4 + 1) / the integrand itself simplified by an identity or a law of logarithms, no new variable; 2024C-65S2-Q11 uses e^(3 log x) = x^3 only to reach x^4 + 1 = t"
+MA-07-012,MA-07-017,68,different,"after the substitution a power, a sine, an exponential or 1/t is left / after it a special form of a quadratic or its root, sin^-1, tan^-1 or its logarithm (the same line as 002 and 007)"
+MA-07-012,MA-07-018,47,different,"substitution, log x = t gives 1/t^2 / the sum seen as the derivative of a product, x/log x, e^x tan x, x sin(log x)"
+MA-07-012,MA-07-019,36,different,"an indefinite result or its coefficient, by substitution / the number a definite integral gives, or a limit or constant that makes it so, by any antiderivative"
+MA-07-012,MA-07-020,53,different,"substitution carried out to an antiderivative / no antiderivative: odd is 0, even doubles, or x to a + b - x"
+MA-07-016,MA-07-017,134,different,identity or law of logarithms to basic integrals / a square plus or minus a constant and its special formula
+MA-07-016,MA-07-018,123,different,integrand simplified term by term / kept whole and seen as e^x(f + f') or another product's derivative; 2026C-6573-Q13 uses identities only to show f + f'
+MA-07-016,MA-07-019,60,different,"an indefinite form chosen after an identity / a value, or an unknown limit or constant, of a definite integral"
+MA-07-016,MA-07-020,118,different,"identity, then a basic antiderivative / a property of definite integrals and no antiderivative; 2023-6551-Q11 is ruled at block 019-020"
+MA-07-016,MA-07-031,1,different,"e^(-3 log x) is x^-3 by a law of logarithms, then a power / log x itself, by parts with 1 as the second function"
+MA-07-017,MA-07-018,62,different,"special form of a quadratic after e^-x or x^4 = t / e^(-x)(f - f') seen as a derivative, no substitution"
+MA-07-017,MA-07-019,42,different,"which special function results (sin^-1, tan^-1, logarithm) and its factor / the value between limits, whatever the antiderivative; 019's special-form rows ask for a number or a limit"
+MA-07-017,MA-07-020,61,different,"a special formula applied / a property used, no formula; 2023-6551-Q11 is ruled at block 019-020"
+MA-07-018,MA-07-019,33,different,"a product's derivative recognised / an antiderivative put between limits; the one definite row of 018, 2025-6513-Q03, still turns on e^x[1/(1 + x) - 1/(1 + x)^2]"
+MA-07-018,MA-07-020,60,different,"a product's derivative recognised / odd, even or sum-of-limits property, no antiderivative"
+MA-07-019,MA-07-020,162,move,"2023-6551-Q11 (020) to 019: x - 2 is negative on [-1, 1], the integrand is -1, the value -2, no property needed. The codes stay two: an antiderivative between limits / a property (odd, even, 0 to 2a, a + b - x) that saves or replaces the integration"
+MA-07-021,MA-07-022,10,different,"root of a quotient rationalised to a quadratic root / rational function with a repeated factor, partial fractions"
 MA-07-021,MA-07-023,26,different,"root of a quotient rationalised to linear over sqrt(quadratic), then split / partial fractions A/linear + (Bx + C)/quadratic, logs and tan^-1"
 MA-07-021,MA-07-024,15,different,"root of a quotient rationalised to linear over sqrt(quadratic), then split / x^2 = t for the fractions only, back to x, tan^-1 of each part"
 MA-07-021,MA-07-025,17,different,"root of a quotient rationalised to linear over sqrt(quadratic), then split / true substitution with its differential, then partial fractions in t"
-MA-07-021,MA-07-027,5,,
+MA-07-021,MA-07-027,5,different,"root of a quotient rationalised, special forms / sin^-1 of such a root cleared by x = a tan^2 t, then by parts"
 MA-07-021,MA-07-029,2,different,"root of a quotient rationalised to linear over sqrt(quadratic), then split / x to a + b - x, the two forms added to give 2I"
 MA-07-021,MA-07-033,1,different,"root of a quotient rationalised to linear over sqrt(quadratic), then split / x to a + b - x once, new integrand integrated directly, nothing added"
 MA-07-022,MA-07-023,65,different,"(x + a)^2: constants only, a power term / irreducible x^2 + a^2: Bx + C, a tan^-1 term"
 MA-07-022,MA-07-024,40,different,"repeated linear factor, fractions in x / x^2 = t, two quadratics, tan^-1"
 MA-07-022,MA-07-025,60,different,fractions at once in x with a squared term / substitution with its differential first
-MA-07-022,MA-07-026,10,,
-MA-07-022,MA-07-027,15,,
+MA-07-022,MA-07-026,10,different,"algebraic fraction, constants over a repeated factor / half angles, by parts, cancelling integrals"
+MA-07-022,MA-07-027,15,different,"partial fractions, a power term and logarithms / substitution or identity on an inverse trigonometric function, then by parts"
 MA-07-023,MA-07-024,104,different,"linear factor present: A, B, C in x / x^2 only: t = x^2, two constants, tan^-1 of each"
 MA-07-023,MA-07-025,150,different,"fractions in x with Bx + C / 2x dx or e^x dx = dt first, then two constants and logs"
 MA-07-023,MA-07-026,22,different,"partial fractions A/linear + (Bx + C)/quadratic, logs and tan^-1 / half-angle split, one part by parts, the leftover integrals cancel"
 MA-07-023,MA-07-027,41,different,"partial fractions A/linear + (Bx + C)/quadratic, logs and tan^-1 / substitution or identity clears the inverse trig function, then by parts"
-MA-07-023,MA-07-028,2,,
+MA-07-023,MA-07-028,2,different,"partial fractions A and Bx + C, logarithms and tan^-1 / interval split at the zeros of x^4 - x, powers between limits"
 MA-07-024,MA-07-025,96,different,"x^2 = t with no dx change, back to x for tan^-1 / 2x dx = dt is a real substitution, logs in t"
 MA-07-024,MA-07-026,16,different,"x^2 = t for the fractions only, back to x, tan^-1 of each part / half-angle split, one part by parts, the leftover integrals cancel"
 MA-07-024,MA-07-027,24,different,"x^2 = t for the fractions only, back to x, tan^-1 of each part / substitution or identity clears the inverse trig function, then by parts"
@@ -159,7 +159,7 @@ MA-07-025,MA-07-028,14,different,"true substitution with its differential, then 
 MA-07-025,MA-07-029,81,different,"t then partial fractions, no property / x to a - x and adding first; any t comes after 2I"
 MA-07-025,MA-07-033,2,different,"true substitution with its differential, then partial fractions in t / x to a + b - x once, new integrand integrated directly, nothing added"
 MA-07-026,MA-07-027,8,different,"half-angle split with cancelling / inverse trig cleared by t, then by parts, nothing cancels"
-MA-07-026,MA-07-028,4,,
+MA-07-026,MA-07-028,4,different,"half angles, by parts, the leftover integrals cancel / sin and cos integrated as they stand once the modulus is removed by splitting the interval"
 MA-07-026,MA-07-029,26,different,"half-angle split, one part by parts, the leftover integrals cancel / x to a + b - x, the two forms added to give 2I"
 MA-07-027,MA-07-028,51,different,"substitution or identity clears the inverse trig function, then by parts / interval split where the modulus changes sign, each piece integrated"
 MA-07-027,MA-07-029,92,different,"substitution or identity clears the inverse trig function, then by parts / x to a + b - x, the two forms added to give 2I"

@@ -1,5 +1,5 @@
 code_a,code_b,row_pairs,ruling,reason
-MA-08-001,MA-08-002,129,move?,"T2-2022C-65B6-Q12B (002; no scheme) is y^2 = 4x cut by ordinates: 2 int_1^4 2 sqrt(x) dx, a power antiderivative, the chain of 2026C-6571-Q33A (001: 2 int_0^2 sqrt(y) dy) and of A_2 in 2024-6521-Q35 (001, kept by ruling in S6-CH08-r1059). Same chain on 002: 2023-6541-Q33 and shuffle 2023-6543-Q34 (2 int_0^a 2 sqrt(ax) dx). Move these three to 001, or all such parabola rows to 002. The codes stay two: power integral between limits / root of a^2 - x^2 with its sin^-1 antiderivative"
+MA-08-001,MA-08-002,129,move,"2023-6541-Q33 and T2-2022C-65B6-Q12B (002) to 001: 2 int_0^a 2 sqrt(ax) dx and 2 int_1^4 2 sqrt(x) dx end on x^(3/2), the lines of 2026C-6571-Q33A and of A_2 in 2024-6521-Q35 (001). The codes stay two: power antiderivative between limits / root of a^2 - x^2 with its sin^-1 antiderivative"
 MA-08-001,MA-08-004,103,different,"one function integrated to an axis between given limits / meeting points solved first, then upper minus lower between them"
 MA-08-001,MA-08-005,60,different,"one integral, region on one side of the axis / axis crossing found, two integrals, the part below taken positive"
 MA-08-001,MA-08-007,28,different,"one integral of a given function / modulus opened on each side of its corner, two integrals added"
@@ -25,15 +25,15 @@ MA-08-005,MA-08-008,25,different,"one line or curve split at its axis crossing w
 MA-08-005,MA-08-009,11,different,"split at the axis crossing, area asked / area given, unknown constant solved from the equated integral"
 MA-08-005,MA-08-017,16,different,"one line against the x-axis between ordinates, sign change at its crossing / three side lines, vertices solved, integrals added and subtracted"
 MA-08-005,MA-08-018,6,different,"split at the axis crossing with a sign change / modulus opened at its corner, line minus modulus in two parts"
-MA-08-006,MA-08-011,18,,
-MA-08-006,MA-08-013,1,,
+MA-08-006,MA-08-011,18,different,"area below the axis counted positive, split at a sign change where there is one / region above the axis or beside it, one power integral"
+MA-08-006,MA-08-013,1,different,"value of an area with a part below the axis / integral for a shaded region recognised, nothing evaluated"
 MA-08-007,MA-08-008,7,different,"one modulus function opened on each side of its corner / two separate curves, their meeting point solved, area split there"
 MA-08-007,MA-08-009,3,different,"modulus opened, area asked / area given, unknown constant solved from the equated integral"
-MA-08-007,MA-08-017,5,,
+MA-08-007,MA-08-017,5,different,"modulus opened at its corner, two integrals down to the x-axis added / vertices or side equations of three sides found, integrals added and the lowest side's subtracted"
 MA-08-008,MA-08-009,5,different,"meeting point numeric, area asked / same split set up in m, then equated to the given area and solved for m (2023-6531-Q33)"
-MA-08-008,MA-08-017,5,,
+MA-08-008,MA-08-017,5,different,"two curves, one meeting point, two integrals down to the axis added / three sides, vertices or side equations found, integrals added and the lowest side's subtracted"
 MA-08-008,MA-08-018,2,different,"each part under its own curve down to the x-axis / modulus opened, each part is the line minus the modulus"
 MA-08-009,MA-08-017,1,different,"area given, unknown slope solved / three side lines known, vertices solved, area asked"
-MA-08-011,MA-08-012,1,,
-MA-08-011,MA-08-013,7,,
+MA-08-011,MA-08-012,1,different,"power antiderivative of a line or parabola between limits / quarter of a circle, root of 4 - x^2 with sin^-1 or the circle's formula"
+MA-08-011,MA-08-013,7,different,"area worked out to a number / strips read from the region and the right integral with its limits chosen, not evaluated"
 MA-08-017,MA-08-018,1,different,"three given lines, vertices solved, integrals under the sides / modulus opened into two arms, line minus modulus on each side of the corner"
