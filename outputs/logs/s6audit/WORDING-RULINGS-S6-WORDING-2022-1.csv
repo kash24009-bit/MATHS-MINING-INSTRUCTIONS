@@ -1,0 +1,56 @@
+chapter,n,code,cell,verdict,reason
+01,4,MA-01-001,traps,accept,"Second ruling 01 n 2 accepted: 2026C-6571-Q23 and its note are on 002, and no row left on 001 prints a trap."
+01,5,MA-01-002,traps,amend,"Second ruling 01 n 2 accepted, so the printed note belongs here; the other printed alternative, any other counterexample (2023-6511-Q32), is added."
+01,6,MA-01-015,skeleton+asks_you_to,amend,"Skeleton as proposed; ""the element"" in asks_you_to is false for the same row, which keeps both roots."
+01,own,MA-01-001,skeleton,amend,The cell gives the 5-mark split only; four of the 12 origins left carry 2 or 3 marks (2026-6541-Q26B 1/2 + 1 + 1 + 1/2) and five pay 2 for transitive.
+01,own,MA-01-002,asks_you_to+skeleton,amend,"Gained 9 rows that ask whether R is an equivalence relation, and several rows ask one or two properties only, so ""each property"" is not true of them; the 1 + 1 + 1 split fits only the 3-mark rows (six origins carry 5 marks, up to 2 for transitive)."
+02,1,MA-02-004,skeleton+asks_you_to,amend,"Skeleton as proposed; ""over its domain"" in asks_you_to is false for the same two rows, drawn on a given part of the domain."
+03,3,MA-03-002,skeleton,amend,"Present cell false for 2026C-6571-Q21; the proposed one still adds up to 3 on it (1 for the entries, then 1 for each unknown), where the scheme pays 1 for each unknown, equation and roots together."
+03,4,MA-03-008,traps,accept,"Two keys are printed and the question holds a (sic) factor, so the present cell is false."
+03,5,MA-03-012,name+asks_you_to,accept,"2024-6531-Q19 is about every scalar matrix, no matrix given; the new cells hold for all three origins."
+03,6,MA-03-018,asks_you_to,amend,"Present cell false for both rows; the proposed one offers ""a matrix"", which no row asks (three ask the transpose)."
+03,7,MA-03-026,asks_you_to,amend,"Present cell false for 2024-6541-Q03; the proposed ""and the identity"" is false for A + A^2 (2025C-65S1-Q01)."
+03,8,MA-03-028,asks_you_to,accept,"The seven rows start from any square matrix, ask the condition or the matrix that is both; the new cell covers all 14 origins."
+03,9,MA-03-034,asks_you_to,accept,"Three of the four rows give the expansion and ask the condition, one asks which statements hold; true for all seven origins."
+03,10,MA-03-043,asks_you_to,accept,X stands on the left of the given matrix in 2023C-65C1-Q15; true for both origins.
+03,extra,MA-03-007,asks_you_to+skeleton,amend,"03 n 1 (split) was refused, so 2024-6531-Q38B-iii stays: no matrix is printed, 30(3000) + 20(4000) (1), Rs 1,70,000 (1)."
+03,own,MA-03-008,asks_you_to,amend,"2023-6542-Q01 asks for 2x + y - z, not one entry."
+03,extra,MA-03-025,name+asks_you_to,amend,"03 n 2 (split) was refused, so 2024-6521-Q17 stays: k in F(kx) comes from the square matched to the same matrix; three of the four origins ask an unknown, not a relation, so the name is widened too."
+04,4,MA-04-039,skeleton+asks_you_to,accept,2023-6511-Q33A asks no determinant and pays the law (1/2) and |A| (1) apart; true for both origins.
+04,5,MA-04-022,name+asks_you_to+skeleton,accept,2024-6531-Q38-ii asks consistency; true for all three origins.
+04,6,MA-04-010,name+asks_you_to,accept,Only the sample paper gives a product; the others link |adj A| and |A| one way or the other.
+04,7,MA-04-023,asks_you_to,accept,In the three rows the matrix is given and the product or its determinant asked; true for all eight origins.
+04,8,MA-04-030,skeleton,accept,The inverse line carries 1 in four rows and the cofactors 2 1/2 in one; the last clause covers the two case rows gained by 04 n 1 at 2 marks.
+04,9,MA-04-031,skeleton,refuse,Only odd halves: in both rows the adjoint and inverse line gives up 1/2 that a neighbouring line gains; the steps and their order are the cell's own.
+04,10,MA-04-032,skeleton,refuse,"Only an odd half: the product carries 2 1/2 for 2 in one origin of five, every other line fits, and the plan is the same."
+04,11,MA-04-020,skeleton,refuse,"Only an odd half: the line of 2023-6552-Q26-d2 is paid 1 + 1/2 inside a 3-mark question, and the plan (determinant equal to zero, then the equation) is the same."
+04,12,MA-04-004,traps,accept,"The scheme prints the alternative for this sub-part as for 022 and 029, so ""No trap printed"" alone leaves out an accepted answer."
+04,13,MA-04-013,asks_you_to,accept,"Six rows give a stated number or a non-zero determinant, two ask the set; true for all 16 origins."
+04,14,MA-04-015,asks_you_to,accept,"Four rows ask an entry, a constant or a relation; true for all ten origins."
+04,extra,MA-04-014,asks_you_to,amend,"04 n 3 (split) was refused, so 2025C-65S1-Q03 stays: cos 75 cos 15 - sin 75 sin 15 needs cos (A + B). A diagonal matrix is covered by ""given determinant""."
+04,extra,MA-04-029,name+asks_you_to+skeleton,amend,"04 n 2 (split) was refused, so 2024C-65S1-Q38-i (1 + 1) and 2023C-65BC-Q36-i (1 for the pair) stay: the equations alone, no matrix."
+04,own,MA-04-030,asks_you_to,amend,"Gained the case rows 2024-6531-Q38A-iii and 2024C-65S1-Q38-ii, whose equations come from a situation, not given."
+05,5,MA-05-002,skeleton,accept,"Second ruling 05 n 4 accepted, so the modulus clause stands; the 2023 compartment rows pay 1 for the limits at one point. True for all four origins."
+05,6,MA-05-004,skeleton+traps+asks_you_to,amend,"Skeleton and trap as proposed; asks_you_to is false for 2025-65B-Q22A too, which uses no left or right derivative."
+05,7,MA-05-005,skeleton,amend,"Present cell false for the two rows that start by rewriting; ""where it holds a modulus or an inverse function"" is false for 2024-6523-Q28B and 2026C-6571-Q27, which hold one and are not rewritten."
+05,8,MA-05-006,asks_you_to+skeleton,accept,2025-6572-Q28 and 2025C-65BS-Q22B make no substitution; true for all seven origins.
+05,9,MA-05-007,skeleton,accept,Four rows pay 1/2 for rewriting first and two pay 2 and 2 + 2 for differentiating; true for all twelve origins.
+05,10,MA-05-009,skeleton,accept,Two rows are a single power; after 05 n 2 took the equations in both variables away it is true for all twelve origins left.
+05,11,MA-05-016,name+asks_you_to+skeleton,accept,Four of the seven origins give no point; true for all seven.
+05,12,MA-05-018,asks_you_to+skeleton+traps,accept,"x sin(1/x) uses a bounded factor, and two rows give the value no line of its own; the (sic) is printed in 65/5/3 Q21A."
+05,13,MA-05-019,asks_you_to,accept,x^2 sin(1/x) and a rationalised root are neither standard nor factorised; true for all origins.
+05,14,MA-05-021,asks_you_to+name,amend,"asks_you_to as proposed; the name is false for 2023-6551-Q07, which asks where the function is continuous."
+05,15,MA-05-023,asks_you_to,amend,"Present cell false for the two rows that ask a derivative at a point; the proposed sentence drops continuity, which eight of the 14 origins ask with it, and reads unclearly."
+05,16,MA-05-026,skeleton,accept,"2024-6521-Q22A pays 1 for opening the modulus, then 1/2 + 1/2; true for all five origins."
+05,17,MA-05-028,skeleton+traps,accept,2023-6551-Q27A joins the lines at 1 + 1 + 1 and prints the note on the cosine substitution.
+05,18,MA-05-030,asks_you_to,accept,sin^-1(2x sqrt(1 - x^2)) reduces to 2 sin^-1 x; true for all four origins.
+05,19,MA-05-033,skeleton,accept,"Two of the three origins carry 3 marks, where the 5-mark split would plan the answer wrongly."
+05,20,MA-05-035,asks_you_to+skeleton,accept,"2025-6561-Q22A differentiates one function directly in the other, with no ratio; true for all four origins."
+05,21,MA-05-037,asks_you_to+skeleton,accept,"Three rows solve for y and use the quotient rule, no dy/dx to collect; true for all ten origins."
+05,22,MA-05-038,asks_you_to,accept,"One row asks the second derivative itself, one the relation in a parameter; true for all five origins."
+05,23,MA-05-040,skeleton+asks_you_to+traps,amend,"Skeleton as proposed; the proposed asks_you_to is false for 2023C-65BC-Q23, which clears nothing (logarithms). The compartment paper of the trap is named in full."
+05,24,MA-05-043,skeleton,refuse,"Only an odd half: 2024C-65S1-Q27A pays the same 1 + 1 + 1/2 + 1/2 in two joined lines (2 + 1), and the 2-mark row 2023-65B-Q22 differs by 1/2 on the first line and has the same steps."
+05,25,MA-05-044,skeleton,accept,"In 2023-6521-Q25B the equal derivatives have no mark of their own, a whole mark less than the cell gives."
+05,own,MA-05-002,asks_you_to,amend,Gained 2024-6531-Q26B; in three of the four origins the value at the meeting point is given apart from the pieces and must be equated too.
+05,own,MA-05-009,asks_you_to,amend,"Lost its rows in both variables; in ten of the twelve origins left y is a sum or difference, or a function of a sum, where logarithms of both sides cannot be taken."
+05,own,MA-05-019,traps,amend,"The question of 2024-65B-Q05 holds a (sic) and its scheme prints no right option, which ""No trap printed"" hides."

@@ -1,0 +1,20 @@
+kind,codes,rows
+used-once,MA-03-009,SQP2627-041-Q26
+used-once,MA-03-020,2025-6563-Q26
+used-once,MA-03-032,2026C-65B7-Q21B
+used-once,MA-03-033,2026-6541-Q19
+used-once,MA-03-037,2025-6511-Q01
+used-once,MA-03-038,2024-6511-Q32B
+used-once,MA-03-039,2024C-65S1-Q26B
+used-once,MA-03-040,2024-6511-Q02
+used-once,MA-03-044,2024-6521-Q19
+used-once,MA-03-047,2023-6521-Q02
+look-alike,MA-03-008 MA-03-025,
+look-alike,MA-03-008 MA-03-043,
+look-alike,MA-03-010 MA-03-029,
+look-alike,MA-03-016 MA-03-041,
+look-alike,MA-03-025 MA-03-043,
+look-alike,MA-03-029 MA-03-047,
+look-alike,MA-03-035 MA-03-036,
+look-alike,MA-03-035 MA-03-037,
+look-alike,MA-03-036 MA-03-037,

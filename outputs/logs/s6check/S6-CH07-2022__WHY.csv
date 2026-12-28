@@ -1,0 +1,49 @@
+instance_id,code,method,nearest_other_code,why_not
+T2-2022-6521-Q02A,MA-07-003,"triple-angle then double-angle identity, standard antiderivatives",MA-07-002,no substitution anywhere in the lines
+T2-2022C-6563-Q10,MA-07-003,"product of sines to difference of cosines, integrate",MA-07-005,"the product is removed by an identity, not by parts"
+T2-2022-6511-Q03A,MA-07-014,"function as integral, identity and integrate, constant from given value",MA-07-003,the given value fixing the constant carries its own mark
+T2-2022-6511-Q09A,MA-07-002,"x as sixth power, divide, integrate powers and logarithm",MA-07-025,"long division after substitution, no partial fractions"
+T2-2022-6512-Q09A,MA-07-002,"split numerator, logarithm by substitution, x squared as t, standard logarithm",MA-07-008,no A and B; the denominator is not a quadratic in x
+T2-2022-6523-Q06A,MA-07-002,"cot x as t, power of t integrated, back to x",MA-07-003,"substitution scores, no identity splits the integrand"
+T2-2022-6541-Q08A,MA-07-025,"exponential as t, partial fractions of two linear factors, logarithms",MA-07-002,after the substitution partial fractions are still needed
+T2-2022C-6561-Q08,MA-07-003,"angle written as difference plus constant, expanded, split, integrated",MA-07-002,"expansion identity carries the marks, no substitution line"
+T2-2022C-65B6-Q02A,MA-07-007,"fourth power as t, standard inverse sine (no printed lines)",MA-07-002,"the end is a special standard form, as 2024-6522-Q22"
+T2-2022-6511-Q09B,MA-07-025,"sine as t with new limits, partial fractions, logarithms",MA-07-004,a substitution comes first and carries marks
+T2-2022-6521-Q08B,MA-07-004,"factorise quadratic, partial fractions, two logarithms",MA-07-008,"scheme uses partial fractions, not derivative plus constant"
+T2-2022-6523-Q06B,MA-07-002,"x cubed taken out, bracket as t, logarithm",MA-07-023,scheme prints no partial fractions
+T2-2022-6531-Q12A,MA-07-024,"x squared as t for fractions only, two inverse tangents",MA-07-025,no differential; the parts go back to x squared
+T2-2022-6551-Q10B,MA-07-025,"x squared as t with differential, partial fractions, logarithms",MA-07-024,"2x dx becomes dt, so logarithms, not inverse tangents"
+T2-2022-65B5-Q11,MA-07-023,"linear plus quadratic partial fractions, logarithms and inverse tangent",MA-07-004,the quadratic factor needs a linear numerator
+T2-2022C-6561-Q12B,MA-07-025,"exponential as t, partial fractions, two logarithms",MA-07-004,a substitution comes first and carries a mark
+T2-2022C-65B6-Q11,MA-07-004,"two linear factors, partial fractions, logarithms (no printed lines)",MA-07-023,both factors are linear
+T2-2022-6511-Q03B,MA-07-006,"log x as t, exponential times function plus derivative",MA-07-005,no line integrates by parts
+T2-2022-6521-Q08A,MA-07-005,"by parts with one as second function, logarithm, limits",MA-07-027,nothing to simplify before the parts
+T2-2022-6541-Q06,MA-07-005,by parts twice between limits,MA-07-006,not a function plus its derivative as printed
+T2-2022-6551-Q10A,MA-07-005,"by parts twice, integral returns, solve for it",MA-07-006,the integral returns; no function plus derivative form
+T2-2022-65B5-Q01B,MA-07-006,"numerator split, function plus derivative times exponential",MA-07-005,no line integrates by parts
+T2-2022C-6561-Q12A,MA-07-027,"sine as t, then inverse tangent by parts",MA-07-005,a substitution comes first and carries a mark
+T2-2022C-6562-Q09,MA-07-005,"by parts with one as second function, root term",MA-07-027,nothing to simplify before the parts
+T2-2022C-65B6-Q02B,MA-07-006,"numerator split, function plus derivative (no printed lines)",MA-07-005,the same split as 65/B Q1(b)
+T2-2022-6521-Q02B,MA-07-007,"exponential as t, new limits, standard inverse tangent",MA-07-002,the end is a special standard form of a quadratic
+T2-2022-6531-Q01,MA-07-007,"complete the square, standard inverse tangent",MA-07-008,numerator is a constant
+T2-2022-6531-Q12B,MA-07-007,"complete the square, standard root integral, limits",MA-07-009,"needs the special root formula, not rationalising"
+T2-2022-6551-Q01,MA-07-007,"complete the square under the root, inverse sine",MA-07-008,numerator is a constant
+T2-2022-65B5-Q01A,MA-07-007,"complete the square under the root, inverse sine",MA-07-008,numerator is a constant
+T2-2022-6511-Q13,MA-07-029,"x to pi minus x, add, half-angle form integrated",MA-07-010,"the two forms are added, no even or odd split"
+T2-2022-6512-Q09B,MA-07-010,"expand, even parts doubled, odd part zero, integrate",MA-07-029,no sum of limits step
+T2-2022-6521-Q12,MA-07-033,"x to one minus x, powers split, integrated directly",MA-07-029,the two forms are never added
+T2-2022-6531-Q07,MA-07-029,"x to two pi minus x, add, integrate one",MA-07-033,the two forms are added
+T2-2022-6532-Q08,MA-07-028,"signs on three intervals, moduli removed, parts integrated",MA-07-010,limits are not symmetric
+T2-2022-6533-Q10,MA-07-010,"even function, doubled over half, moduli drop, integrate",MA-07-028,"scheme marks the even property, not a split"
+T2-2022-6541-Q08B,MA-07-028,"split at three, moduli removed, parts integrated",MA-07-010,no symmetry used
+T2-2022-6541-Q13,MA-07-029,"log laws, x to complement, add, log of constant",MA-07-010,the two forms are added
+T2-2022-6542-Q12,MA-07-029,"x to pi minus x, add, halve range, tangent form",MA-07-010,first the two forms are added to remove x
+T2-2022-6543-Q11,MA-07-029,"x to minus x by property, add, integrate power",MA-07-010,the integrand is neither even nor odd
+T2-2022-6551-Q07,MA-07-033,"x to quarter pi minus x, simplify, integrate directly",MA-07-029,the two forms are never added
+T2-2022-6552-Q10,MA-07-029,"sine and cosine form, x to complement, add",MA-07-033,the two forms are added
+T2-2022-6553-Q09,MA-07-029,"x to four minus x, add, integrate one",MA-07-033,the two forms are added
+T2-2022-65B5-Q07,MA-07-028,"split where cosine changes sign, integrate parts",MA-07-010,no symmetry used
+T2-2022C-6561-Q01,MA-07-029,"sine and cosine form, x to complement, add",MA-07-033,the two forms are added
+T2-2022C-6562-Q04,MA-07-033,"x to five minus x, powers split, integrated directly",MA-07-029,the two forms are never added
+T2-2022C-6563-Q03,MA-07-029,"log of quotient split, property makes parts equal, zero",MA-07-033,"nothing is integrated; the forms cancel, as 2025-6522-Q22"
+T2-2022C-65B6-Q07,MA-07-028,"split at minus two, integrate two parts (no printed lines)",MA-07-010,the integrand is not even

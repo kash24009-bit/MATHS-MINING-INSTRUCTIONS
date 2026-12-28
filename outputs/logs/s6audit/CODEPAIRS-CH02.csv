@@ -1,0 +1,15 @@
+code_a,code_b,row_pairs,ruling,reason
+MA-02-001,MA-02-002,66,different,"001 replaces inverses of standard numbers by their principal values; 002 holds a trigonometric value of an angle outside the principal branch, which must be brought inside it or worked out first."
+MA-02-001,MA-02-009,7,different,001 works numbers to a number; 009 rewrites an expression in x by an identity or a substitution to an angle in x.
+MA-02-001,MA-02-010,14,different,001 names the standard angle; 010 has no standard angle and uses an identity such as sec^2 = 1 + tan^2.
+MA-02-002,MA-02-009,6,different,002 brings a numerical angle into the principal branch; 009 rewrites an algebraic or trigonometric argument in x by an identity or a substitution.
+MA-02-002,MA-02-010,5,different,002 brings a numerical angle into the principal branch; 010 uses a square identity on a non-standard inverse value.
+MA-02-003,MA-02-004,2,different,003 finds a domain or range as an interval; 004 is a drawn graph marked on its own.
+MA-02-003,MA-02-013,3,different,"013 adds an equation, the function set equal to a given angle and solved for x, for two marks that 003 does not ask for."
+MA-02-005,MA-02-006,1,different,"005 asks for the set of values (domain, range or branch); 006 asks for the value at one standard number."
+MA-02-005,MA-02-008,4,different,005 solves an inequality for the domain or shifts the branch; 008 brings an angle outside the branch into it.
+MA-02-006,MA-02-008,6,different,006 takes principal values of standard numbers; 008 has an inverse of a trigonometric value whose angle lies outside the branch.
+MA-02-007,MA-02-016,3,different,007 names one inverse function from its own graph; 016 uses the mirror image in the line y = x of a function and its inverse.
+MA-02-008,MA-02-011,1,different,008 brings an angle into the principal branch; 011 uses the half-angle identity on an inverse value that is not standard.
+MA-02-015,MA-02-017,1,different,"015 judges a claim on a domain, range or branch; 017 judges the principal value at one standard number."
+MA-02-015,MA-02-018,4,different,"015 judges a claim on a domain, range or branch; 018 judges a value that needs an angle outside the branch brought into it."

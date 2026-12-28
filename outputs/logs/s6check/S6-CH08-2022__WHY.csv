@@ -1,0 +1,20 @@
+instance_id,code,method,nearest_other_code,why_not
+T2-2022-6511-Q11A,MA-08-004,"ellipse arc minus line between their two meeting points, integrate",MA-08-002,a line cuts the ellipse; upper minus lower needed
+T2-2022-6511-Q11B,MA-08-005,"line cuts x-axis at -1; split there, minus sign below axis",MA-08-001,part of the region lies below the x-axis
+T2-2022-6513-Q13A,MA-08-001,one integral of x squared between the given ordinates,MA-08-005,curve never goes below the x-axis; no split
+T2-2022-6513-Q13B,MA-08-008,meeting point x = 1; area under line plus area under arc,MA-08-004,"a sum split at the meeting point, not upper minus lower"
+T2-2022-6521-Q13A,MA-08-004,"circle arc minus line between their two meeting points, integrate",MA-08-002,a line cuts the circle; upper minus lower needed
+T2-2022-6521-Q13B,MA-08-009,"area as integral holding a, equate to given area, solve",MA-08-002,area is given; the constant a is the unknown
+T2-2022-6531-Q11,MA-08-004,"solve for meeting points, integrate line minus parabola",MA-08-001,both boundaries are functions; the x-axis is no boundary
+T2-2022-6532-Q12,MA-08-008,meeting point root 3; area under line plus area under arc,MA-08-004,"a sum split at the meeting point, not upper minus lower"
+T2-2022-6533-Q13,MA-08-001,one integral of root x between the given lines,MA-08-002,x-axis is a boundary; no doubling by symmetry
+T2-2022-6541-Q07,MA-08-004,"meeting points -1 and 2, integrate line minus parabola",MA-08-008,"one integral of a difference, no split of the region"
+T2-2022-6542-Q07,MA-08-004,"meeting points 0 and 1, integrate root x minus line",MA-08-008,"one integral of a difference, no split of the region"
+T2-2022-6543-Q07,MA-08-009,"line minus parabola from 0 to m equals given area, solve",MA-08-004,area is given; the slope m is the unknown
+T2-2022-6551-Q12,MA-08-018,"open modulus at corner, line minus modulus on each side, add",MA-08-007,modulus is the lower boundary; limits must be found
+T2-2022-65B5-Q12A,MA-08-002,"y from ellipse, twice one integral by symmetry between ordinates",MA-08-001,both halves of the ellipse counted by symmetry
+T2-2022-65B5-Q12B,MA-08-004,"meeting points 0 and 1, integral of line minus parabola",MA-08-008,"one difference of integrals, no split of the region"
+T2-2022C-6561-Q07A,MA-08-004,"circle arc minus line between their two meeting points, integrate",MA-08-002,a line cuts the circle; upper minus lower needed
+T2-2022C-6561-Q07B,MA-08-001,one integral of 2 root x from 0 to 3,MA-08-002,x-axis is a boundary; no doubling by symmetry
+T2-2022C-65B6-Q12A,MA-08-002,no scheme; as 65B5-Q12A: twice one integral of the ellipse,MA-08-001,no x-axis printed; both halves by symmetry
+T2-2022C-65B6-Q12B,MA-08-002,no scheme; twice one integral of 2 root x between ordinates,MA-08-001,"no x-axis printed, so both branches bound the region"

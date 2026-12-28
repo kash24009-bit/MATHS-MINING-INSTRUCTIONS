@@ -1,0 +1,53 @@
+chapter,n,code,cell,verdict,reason
+06,4,MA-06-003,asks_you_to+skeleton,amend,"Present cells false for the five rows and the three gained ones; the skeleton as proposed, the sentence reworded because ""show, or decide ... that"" reads badly."
+06,5,MA-06-005,asks_you_to+skeleton,accept,"Two origins find a minimum and two ask no value; true for all five origins, the gained case row included."
+06,6,MA-06-026,asks_you_to+skeleton,amend,"Skeleton as proposed; ""written from its earlier parts"" is false for 2026-6531-Q36B-iii and 2024-6541-Q36-i, which write the function from the case itself."
+06,7,MA-06-004,skeleton,accept,2024-6511-Q22 finds no critical point; true for both origins.
+06,8,MA-06-009,asks_you_to,accept,Five of the six origins have no parameter and four of them ask where the function increases; true for all six.
+06,9,MA-06-011,name+asks_you_to+skeleton,accept,"2024-6541-Q36-ii compares with the present price, not a maximum; true for all three origins."
+06,10,MA-06-012,asks_you_to,amend,"Present cell false for the two cylinder rows; the proposed one has ""from the given ones"", and the ladder and sphere rows give one rate only."
+06,11,MA-06-013,name+skeleton,accept,Two rows end in a constant rate and two pay a mark for a second formula; true for all six origins.
+06,12,MA-06-016,asks_you_to,amend,"Present cell false for the six rows; ""the rate of the variable"" in the proposed one is false for the two tank rows, which give the rate of the volume."
+06,own,MA-06-002,asks_you_to+skeleton,amend,"Gained 2023-6531-Q37B-iii, whose answer is that the function is neither, with no interval asked; the split for its 3-mark questions was missing."
+06,own,MA-06-003,name,amend,"Gained three rows on the whole domain, where a point is left out, so ""on an interval"" is false for them."
+06,own,MA-06-004,asks_you_to,amend,"The words ""find critical points"" are false for 2024-6511-Q22, the same row as n 7."
+06,own,MA-06-013,asks_you_to,amend,"2026-6551-Q26 and 2025-6513-Q28 end in a constant rate, which does not depend on the radius."
+07,8,MA-07-002,asks_you_to+skeleton,amend,"Started from the current row (first_instance and note already changed); the skeleton as proposed but for one phrase; no row left needs a cosine and three integrate one over t + 1, y + 1 or 1 + z, not one over the variable."
+07,9,MA-07-003,skeleton,accept,Seven of the ten origins use another identity than a half or double angle; true for all ten.
+07,10,MA-07-004,asks_you_to+skeleton,accept,"One row divides first and gets x, one factorises, one pays 2 + 2; true for the four origins left."
+07,11,MA-07-005,skeleton,accept,A substitution comes first in one row and by parts again in another; true for the nine origins left after the split.
+07,12,MA-07-006,skeleton,accept,Four rows pay for a substitution first; true for all fifteen origins.
+07,13,MA-07-007,skeleton,amend,"As proposed, with the split and a part integrated first as a logarithm added for T2-2022-6512-Q09A, gained by the second ruling; checked against all 30 origins."
+07,14,MA-07-008,skeleton,amend,"As proposed, but ""divided first (1)"" read as a step of every question, and only 2023-6542-Q26 has it; ""where there is one"" added."
+07,15,MA-07-010,skeleton,accept,The present cell is the sample paper's question only; true for the nine origins left.
+07,16,MA-07-014,skeleton,accept,The two 2-mark rows do not fit 1 + 1 + 1/2 + 1/2; true for all three origins.
+07,17,MA-07-016,asks_you_to,accept,2023-6531-Q06 is a power of 2; true for all 27 origins.
+07,18,MA-07-022,skeleton,accept,Three of the five origins carry 3 marks and the cell gives the 5-mark split only.
+07,19,MA-07-023,skeleton,amend,"As proposed, with ""where there is one"" added to the division, which only 2023-6551-Q28B has."
+07,20,MA-07-024,asks_you_to+skeleton,amend,"Present cell false for 2023C-65C1-Q31; the denominator has factors in x squared, not ""quadratics in x squared"", and the constants carry up to 1 1/2 (2025-6571-Q32A, 2024-6511-Q28A)."
+07,21,MA-07-025,skeleton,accept,One row ends in a value between limits and one pays 2 for the integration; true for the thirteen origins left.
+07,22,MA-07-026,skeleton,accept,By parts and the cancelling are one line of 1 in both origins.
+07,23,MA-07-027,skeleton,accept,One row has no new variable and by parts carries up to 3 marks; true for all eight origins.
+07,24,MA-07-028,skeleton,accept,2025-6543-Q34A pays 3 for by parts before the value; true for all 19 origins.
+07,25,MA-07-029,skeleton,amend,"As proposed, but int_0^pi halved to 0 to pi/2 (2026-6531-Q27) is the 0 to 2a property, not the even one; added."
+07,extra,MA-07-020,asks_you_to,amend,"07 n 6 was refused, so 2023-6551-Q11 stays: the sign of a modulus between the limits; ""unknown"" added for the two rows that ask k."
+07,own,MA-07-002,traps,amend,"The scheme of 2025-6542-Q34B prints that the function is not integrable because of a printing error and allows full marks for every attempt; ""No trap printed"" alone hides it."
+07,own,MA-07-014,asks_you_to,amend,"""Often by a substitution"" is true of no origin: none of the three schemes prints one."
+07,own,MA-07-016,name,amend,"""Identities or log laws"" is false for the row of n 17, which needs the exponent law."
+07,own,MA-07-027,asks_you_to,amend,"""A trigonometric substitution"" is false for 2024-6521-Q31, which puts x^(3/2) = t."
+07,own,MA-07-029,asks_you_to,amend,In T2-2022C-6563-Q03 the equal parts cancel and no two forms are added.
+08,2,MA-08-001,asks_you_to+skeleton,accept,Three origins and the two gained ones double the integral by symmetry; true for all 16 origins.
+08,3,MA-08-002,name+asks_you_to+skeleton,amend,"08 n 1 was accepted, so no parabola is left; as proposed, with the equation line at up to 1 1/2 (SQP2627-041-Q34A-VI, its first instance, 1/2 + 1)."
+08,4,MA-08-004,asks_you_to+skeleton,amend,"Present cells false for the two rows; ""upper minus lower"" in the proposed ones is false for 2023-6551-Q29, integrated in y."
+08,5,MA-08-005,name+asks_you_to+skeleton,accept,In 2025-6562-Q33 the whole region is below the axis and nothing is split; true for all eight origins.
+08,6,MA-08-006,name,accept,The region of 2026-6551-Q12 is wholly below the axis.
+08,7,MA-08-008,name+asks_you_to+skeleton,accept,2023-6542-Q32 is cut in strips along y; true for all six origins.
+08,8,MA-08-011,asks_you_to,amend,"Present cell leaves out the doubling that four rows need; ""area of a curve against an axis"" put back to ""between a curve and an axis""."
+09,2,MA-09-006,skeleton+traps,accept,"09 n 1 was accepted, so the last clause stands; true for all 14 origins, the two case rows included; both (sic) slips are printed."
+09,3,MA-09-004,asks_you_to+skeleton,accept,Two rows put x = vy and end in x/y; true for all 30 origins.
+09,4,MA-09-010,asks_you_to+skeleton+traps,accept,"The cell gives the split of the sample paper only and a demand no question makes; true for all 16 origins, and the alternative is printed."
+09,5,MA-09-012,asks_you_to+skeleton,accept,2024-6531-Q37-ii asks the second constant and no time; true for all four origins.
+09,6,MA-09-009,asks_you_to,accept,"Five origins ask the order alone or the degree alone, two of them with no degree defined."
+09,7,MA-09-020,traps,accept,The printed key stands beside a condition that no solution meets; the vault marks it as a doubtful key.
+09,8,MA-09-011,skeleton,accept,Two rows are linear in x and one needs a substitution; true for all 21 origins.
+09,own,MA-09-009,traps,amend,"The scheme of 2023-6551-Q12 prints that the question has an error and gives 1 mark for an attempt; ""No trap printed"" alone hides it."

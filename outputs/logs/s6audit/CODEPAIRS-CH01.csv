@@ -1,0 +1,9 @@
+code_a,code_b,row_pairs,ruling,reason
+MA-01-001,MA-01-002,4,different,"001 proves all three properties in general and concludes an equivalence relation; 002 decides each property on its own, with a counterexample where one fails."
+MA-01-001,MA-01-014,2,different,"001 proves reflexive, symmetric and transitive; 014 lists the pairs of the relation and reads off the domain and range."
+MA-01-001,MA-01-016,1,different,001 tests three properties of a relation; 016 tests one-one or onto for a function by f(x1) = f(x2) or by solving y = f(x).
+MA-01-001,MA-01-022,5,different,"022 adds the equivalence class of a given element, a line with its own mark (1) that 001 does not ask for."
+MA-01-004,MA-01-014,4,different,"004 proves one-one and onto; 014 takes the function as given and finds its images, so its range."
+MA-01-004,MA-01-016,10,different,"004 asks both properties and scores both; 016 asks one only, so the second property would be an extra marked result."
+MA-01-004,MA-01-023,4,different,"023 adds f(x) = 3 solved for all its roots, a line with its own mark (1) that 004's skeleton does not hold."
+MA-01-021,MA-01-026,1,different,"021 gives the codomain and asks for the type of function; 026 asks for the codomain, found as the range."

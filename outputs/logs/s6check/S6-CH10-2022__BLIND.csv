@@ -1,0 +1,9 @@
+instance_id,code,reason
+T2-2022-6513-Q06,MA-10-039,"(a+b).(a-b) set to 0, expanded to |a|^2-|b|^2=0 with values, solved for y: dot product of combinations zero, then the unknown component"
+T2-2022-6521-Q07,MA-10-089,"diagonals written as sum and difference of sides, added then subtracted for the two sides, area as half |d1 x d2|: line for line the skeleton of sides and area from diagonals"
+T2-2022-6531-Q03,MA-10-067,"vector b+c formed, then (b+c).a/|a| with values, then its value: projection of one vector on another, nothing solved back"
+T2-2022-6531-Q09A-d1,MA-10-029,"one diagonal as the sum of the two sides (1), then the unit vector along it (1); the area is the other sub-part, so not the combined diagonal-unit-vectors-and-area code"
+T2-2022-6541-Q04B,MA-10-013,"vector taken with equal components x, magnitude sqrt(3x^2) set to the given value, x solved, both signs written: the equal-angles branch of the skeleton"
+T2-2022-6551-Q08A,MA-10-087,"equality of magnitudes squared, expanded by the dot product, b^2 cancelled and the rest written as (a+2b).a=0, perpendicular concluded"
+T2-2022-6552-Q09A,MA-10-005,"n perpendicular to a and b so n = a x b/|a x b|, determinant, unit vector, then its dot product with a third vector: the last branch of the skeleton"
+T2-2022C-65B6-Q09-i,MA-10-005,"only the cross product b x c by the determinant is asked; that is the central line of this code with no length and no dot product asked, no new idea; the dot with a third vector (093) is not part of this sub-part"

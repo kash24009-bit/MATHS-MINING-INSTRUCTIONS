@@ -1,0 +1,5 @@
+instance_id,map_twist,blind_twist,final,reason
+2023-65B-Q06,extra-step,straight,extra-step,"the name only differentiates by the chain rule; dy/dx at x = 1 is one step more, and 7 of the pattern's 14 questions ask a value: half, not most"
+2025C-65BS-Q22A,reversed,straight,straight,"the limit is evaluated as usual and equated with the printed value 3; finding the constant that gives continuity is the pattern's own purpose, as in its MCQ twin 2023-65B-Q07"
+2026-6521-Q22,extra-step,straight,straight,"the value at a given parameter is asked in 7 of the pattern's 13 questions, so it is the usual form here"
+2026-6532-Q24,extra-step,straight,straight,"the value at a given parameter is asked in 7 of the pattern's 13 questions, so it is the usual form here"

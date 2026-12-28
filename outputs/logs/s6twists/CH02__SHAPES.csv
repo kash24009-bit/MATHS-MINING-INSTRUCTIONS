@@ -1,0 +1,47 @@
+code,shape,given,asked,twist,instance_ids
+MA-02-001,Trig function of a difference,"sin, cos or tan of a difference of two standard inverse values",The value,straight,2026-6511-Q25B 2026-6512-Q25B 2026-6513-Q23B
+MA-02-001,Trig and inverse functions nested,A trig function of a standard angle inside an inverse function,The value,straight,2026-6531-Q23A 2025-6511-Q22 2024-6521-Q21A 2023-6553-Q22
+MA-02-001,Sum or difference of standard inverses,"Two or three inverse functions of standard values, added or subtracted",The value,straight,2025-65B-Q21 2025C-65S1-Q21A 2024-6511-Q38-ii 2024-6541-Q21B 2024-65B-Q21A 2024C-65S1-Q21 2023-6531-Q24A 2023-65B-Q21A
+MA-02-001,"Value given, find the constant k",sin^-1[k tan(2 cos^-1(sqrt(3)/2))] = pi/3,The value of k,reversed,2024-6551-Q21
+MA-02-001,"Two expressions a and b, add","a and b, each a sum or difference of two standard inverses",The value of a + b,extra-step,2024-6552-Q21
+MA-02-002,One inverse of its own function,"sin^-1(sin A) or cos^-1(cos A), A outside the principal branch",The value,straight,2025-6512-Q24 2023-6541-Q21B
+MA-02-002,Trig function of such an inverse,sin or tan of an inverse of a trig value,The value,straight,2026-6551-Q21 2026-6552-Q21 2026-6553-Q21
+MA-02-002,"Sum, each inverse of its own function","sin^-1(sin A), cos^-1(cos B) and tan^-1(tan C) added",The value of the sum,straight,2026-65B-Q26A 2026C-65B7-Q26
+MA-02-002,Sum mixed with standard inverses,Inverses of trig values added to inverses of standard numbers,The value of the sum,straight,2026-6541-Q21 2024-6523-Q22A 2024C-65S2-Q21 2024C-65S3-Q21 2023-6511-Q21B 2023-6521-Q21A
+MA-02-003,"Square inside, find the domain",sin^-1 or cos^-1 of an expression in x^2,The domain,straight,2025-6551-Q21 2025-6553-Q21 2025-6561-Q21 2024-65B-Q21B 2023-6541-Q21A
+MA-02-003,"Root inside sin^-1, find the domain",sin^-1 sqrt(x - 1),The domain,straight,2025-6541-Q23B
+MA-02-003,"Linear inside sec^-1, find the domain",sec^-1(2x + 1),The domain,straight,2025-6552-Q21
+MA-02-003,Domain and range both asked,One inverse function of x or of an expression in x,The domain and the range,straight,2024-6511-Q38B-iii 2024-6521-Q21B 2024-6523-Q22B 2023-6551-Q21
+MA-02-003,"Inverse scaled and shifted, find range",A multiple of sin^-1 or cos^-1 with a constant added or subtracted,The range,straight,2026-6522-Q32-d2 2026-6523-Q33-d2
+MA-02-003,"Domain cut short, find range","sin^-1 x or cos^-1 x on part of [-1, 1] only",The range on that part,condition-changed,2023-6521-Q21B-d2 2023-6531-Q24B-d2
+MA-02-004,"Whole principal branch, draw graph",sin^-1 x or cos^-1 x on its whole domain,The graph of the principal branch,straight,2024-6511-Q38A-iii 2023-6552-Q21
+MA-02-004,"Part of the branch, draw graph","sin^-1 x or cos^-1 x on part of [-1, 1] only",The graph on that part,condition-changed,2023-6521-Q21B-d1 2023-6531-Q24B-d1
+MA-02-005,"Linear inside, choose the domain","sin^-1, cos^-1 or sec^-1 of a linear expression in x",The domain,straight,SQP2627-041-Q02 2026-6531-Q01 2026-6532-Q12 2026-6533-Q05 2025C-65S1-Q02 2023C-65BC-Q01
+MA-02-005,"Square inside, choose the domain",sin^-1(2x^2 - 3),The domain,straight,2025-6543-Q01
+MA-02-005,"Equation in y, choose its limits",An equation such as 2 cos^-1 x = y or tan^-1 x = 3y,The interval in which y lies,straight,2026-6511-Q01 2026-6512-Q12 2026-6513-Q05
+MA-02-005,"Plain cos^-1 x, recall the interval",cos^-1 x,"Its domain, or its principal branch",straight,2025-6542-Q01 2023-65B-Q01
+MA-02-005,Inverse plus a trig function,f(x) = cos^-1 x + sin x,The domain of f,combined,2025-6571-Q02
+MA-02-005,"Domain cut short, choose the range",y = sin^-1 x with -1 <= x <= 0,The range of y,condition-changed,2025-6521-Q05
+MA-02-005,"Four branches, choose the wrong statement","Four inverse functions, each with a domain and principal branch",The one not correctly defined,straight,2026-6551-Q03
+MA-02-006,Single inverse of a negative value,cot^-1 or cos^-1 of one negative standard value,The principal value,straight,2025-6551-Q07 2025C-65S3-Q01
+MA-02-006,Sum or difference of standard inverses,"Two or three inverse functions of standard values, added or subtracted",The value,straight,2026-6541-Q03 2026C-6571-Q07 2026C-6573-Q07 2025-6561-Q05
+MA-02-006,Trig of angle plus an inverse,sin or cos of a known angle plus one standard inverse,The value,straight,2025-6523-Q05 2023-6551-Q02
+MA-02-006,"Nested, half the inner angle",cot^-1(2 cos((1/2) sin^-1(sqrt(3)/2))),The value,straight,SQP2627-041-Q03
+MA-02-007,"Principal branch drawn, four inverse options",The graph of one principal branch; options are four plain inverse functions,Which function the graph shows,straight,2026-6541-Q01 2026-6542-Q01 2026-6543-Q01 2025-6571-Q01 2025-6572-Q01 2025-6573-Q01
+MA-02-007,"Other branches drawn, trig functions among options",A graph with branches beyond the principal; options mix functions and inverses,Which function the graph shows,straight,2025-6562-Q03 2025-6563-Q03
+MA-02-007,Shifted cos^-1 graph,"A cos^-1 curve moved up by pi; options stretch, flip or shift cos^-1",Which function the graph shows,straight,SQP2627-041-Q01
+MA-02-008,Inverse of its own function,"sin^-1(sin A) or cos^-1(cos A), A outside the principal branch",The value,straight,2026C-6571-Q04 2026C-6572-Q03 2025-6541-Q01
+MA-02-008,sin^-1 of a cosine,sin^-1(cos(43pi/5)),The principal value,disguised,2025-6522-Q05
+MA-02-009,Fraction in sin and cos,tan^-1 of a fraction in sin and cos of x or 2x,The simplest form,straight,2026-6511-Q25A 2024-6541-Q21A 2023C-65C1-Q22A
+MA-02-009,Root of an expression in cos 2x,"cot^-1 or sin^-1 of a root holding 1 + cos 2x, x acute",The simplest form,straight,2026-6512-Q25A 2026-6513-Q23A
+MA-02-009,"Algebraic fraction, one inverse",sin^-1(x/sqrt(1 + x^2)),The simplest form,straight,2025-6541-Q23A
+MA-02-009,Two cos^-1 terms in x added,"cos^-1 x + cos^-1[x/2 + sqrt(3 - 3x^2)/2], 1/2 <= x <= 1","The simplest form, a constant",straight,2024-6553-Q21
+MA-02-009,"Simplified form printed, prove it","tan^-1 sqrt(x) = (1/2) cos^-1((1 - x)/(1 + x)), x in [0, 1]",Prove the statement,proof-asked,2025C-65S1-Q21B
+MA-02-010,Two squared trig functions of inverses,"Two squared trig functions, each of a non-standard inverse value, added",The value,straight,2025C-65BS-Q21 2024-6531-Q21 2024-6532-Q24 2024-6533-Q22
+MA-02-014,Another branch of a named inverse,"cos^-1 x or sin^-1 x, named in the question or its case",One range other than the principal value branch,straight,2026-6521-Q34-d2 2024-6511-Q38-i
+MA-02-015,Claim resting on the domain,A claim that rests on the domain of cos^-1 or sec^-1; a reason,"Judge the claim, the reason, and whether it explains",straight,2025-6571-Q20 2024-6551-Q19
+MA-02-015,"Range of a scaled, shifted inverse",Claimed range of 2 sin^-1 x + 3pi/2; reason states a branch,"Judge the claim, the reason, and whether it explains",straight,2023-6511-Q19
+MA-02-015,Maximum of a squared inverse,Claimed maximum of (cos^-1 x)^2; reason states a branch,"Judge the claim, the reason, and whether it explains",extra-step,2023-6521-Q19
+MA-02-015,Range of two inverses added,Claimed range of sin^-1 x + 2 cos^-1 x; reason states a branch,"Judge the claim, the reason, and whether it explains",disguised,2023-6531-Q19
+MA-02-015,Claim on which inverses exist,Claim: every trig function has an inverse over its whole domain; a reason,"Judge the claim, the reason, and whether it explains",straight,2023-6541-Q19
+MA-02-017,One standard inverse value claimed,Claimed value of one sec^-1 or cot^-1 of a standard number; a reason,"Judge the claim, the reason, and whether it explains",straight,2024-65B-Q19 2023C-65C1-Q19

@@ -1,0 +1,9 @@
+instance_id,code,reason
+T2-2022-6512-Q09B,MA-07-010,"square expanded; even terms doubled over 0 to pi, odd 12 sin x term zero; even/odd property scores"
+T2-2022-6521-Q08B,MA-07-004,"denominator factorised (x+1)(x+2), partial fractions with constants, each part a logarithm plus C"
+T2-2022-6531-Q12B,MA-07-007,"completes the square to sqrt(9-(x+2)^2), applies special standard root integral, then limits"
+T2-2022-6532-Q08,MA-07-028,"signs of x^3-x found, interval split at 0 and 1, moduli removed, each part integrated"
+T2-2022-6533-Q10,MA-07-010,"f(x) stated even, 2 times integral 0 to pi/2, |x| becomes x, integrated; even property scores"
+T2-2022-6553-Q09,MA-07-029,"x replaced by 4-x, two forms added to 2I = int 1 dx = 2, I = 1"
+T2-2022C-6562-Q04,MA-07-033,"x replaced by 5-x, integrand becomes 5 sqrt x - x^(3/2), integrated directly, forms not added"
+T2-2022C-6562-Q09,MA-07-005,"by parts with 1 as second function, remaining integral by substitution, result plus C"

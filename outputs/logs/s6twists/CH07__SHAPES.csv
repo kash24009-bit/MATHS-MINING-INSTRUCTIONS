@@ -1,0 +1,130 @@
+code,shape,given,asked,twist,instance_ids
+MA-07-002,Different roots of x mixed,"1/(x^(1/2) + x^(1/3)), or sqrt(x)/(1 + sqrt(x^(3/2)))",The integral,straight,2026-6531-Q26A 2025-6543-Q26 T2-2022-6511-Q09A
+MA-07-002,Function with its derivative beside it,"sec^3 (3x + 2) tan (3x + 2), its cosec form, or sin sqrt(x)/sqrt(x)","The integral, once between limits",straight,2026C-65B7-Q23 2024-65B-Q25 2024-6511-Q23B
+MA-07-002,x times root of a linear,x sqrt(1 + 2x),The integral,straight,2024-6511-Q23A
+MA-07-002,Odd power of sin or cos,"sin^3 x cos^4 x, or sqrt(sin x) cos^5 x","The integral, once between limits",straight,2025C-65BS-Q27A 2023-6541-Q28B
+MA-07-002,Root of cot over sin cos,sqrt(cot x)/(sin x cos x),The integral,straight,T2-2022-6523-Q06A
+MA-07-002,Hidden sec^2 or cosec^2,1 over a product of sin and cos that holds a root,"The integral, once between limits",disguised,2025-6511-Q28B 2023-6521-Q26B
+MA-07-002,Power of x taken out first,"1/(x(x^2 - 1)), 1/(x(x^2 + 4)) or (x - x^3)^(1/3)/x^4","The integral, once between limits",disguised,2024-6541-Q25 2023-6543-Q27A T2-2022-6523-Q06B
+MA-07-002,e^(4x) above and below,(e^(4x) - 1)/(e^(4x) + 1),The integral,disguised,2024-6521-Q24
+MA-07-002,Triple angle in the denominator,cos x/sin 3x,The integral,disguised,2023-6531-Q29A
+MA-07-002,Log in the power of e,cos^3 x e^(log sin x),The integral,disguised,2024-6551-Q24A
+MA-07-002,"Misprint, no answer exists",sqrt(x^2 + 1)[log(x^2 + 1) - 2 log x]/x^2,The integral; the scheme gives every attempt full marks,other,2025-6542-Q34B
+MA-07-003,Product of two different angles,"sin 2x cos 3x, or sin 2x sin 3x","The integral, once between limits",straight,2024-6531-Q23A T2-2022C-6563-Q10
+MA-07-003,Square of sin x + cos x,"cos 2x/(sin x + cos x)^2, or sqrt(1 + sin 2x)","The integral, once between limits",straight,2025-6512-Q30A 2025-6521-Q22
+MA-07-003,1 over sin x + cos x,1/(sin x + cos x) from 0 to pi/4,Its value,straight,2024-6531-Q29B
+MA-07-003,Fraction with 1 + cot x,1/(1 + cot x),The integral,straight,2023-65B-Q26
+MA-07-003,Half angles needed,cos x/(1 + cos x + sin x),The integral,straight,2025-6542-Q28
+MA-07-003,Letters inside the angles,"1/(cos(x - a) cos(x - b)), or sin x/sin(x - 2a)",The integral,straight,2023-6511-Q31B T2-2022C-6561-Q08
+MA-07-003,Triple angle over single angle,sin 3x/sin x,The integral,straight,T2-2022-6521-Q02A
+MA-07-004,Linear factors already printed,A linear over two or three printed linear factors,The integral,straight,2025-6513-Q27A T2-2022C-65B6-Q11
+MA-07-004,Denominator still to be factorised,2x/(x^2 + 3x + 2),The integral,straight,T2-2022-6521-Q08B
+MA-07-004,"Improper fraction, divide first",(x^3 - 1)/(x^3 - x),The integral,extra-step,2024C-65S1-Q24A
+MA-07-005,x times an inverse function,"x tan^-1 x or x sin^-1 x, from 0 to 1",Its value,straight,2026-6511-Q26 2026-6512-Q30
+MA-07-005,Inverse function on its own,"tan^-1 x from 0 to 1, or sin^-1 x","The integral, once between limits",straight,T2-2022-6521-Q08A T2-2022C-6562-Q09
+MA-07-005,Log of a quadratic,"log(1 + x^2), or x^2 times the log of x^2 + or - 1","The integral, once between limits",straight,2026-6513-Q26 2024-6523-Q27 2023-6531-Q29B
+MA-07-005,"x^2 times e^x, parts twice",x^2 e^x from 0 to 1,Its value,straight,T2-2022-6541-Q06
+MA-07-005,"Substitution first, then parts",2x^3 e^(x^2),The integral,combined,2025-6523-Q22
+MA-07-006,"Rational function, split the top",e^x times a linear over a power of a linear,The integral,straight,2026-65B-Q23 2024-65B-Q28B 2023C-65BC-Q27 T2-2022-65B5-Q01B T2-2022C-65B6-Q02B
+MA-07-006,Fraction in sin and cos,e^x times a fraction such as (1 - sin x)/(1 - cos x),"The integral, three times between limits",straight,2025-6541-Q28 2024-6512-Q32A 2024-6531-Q29A 2023-6522-Q31 2023-65B-Q27A
+MA-07-006,"Both terms printed, derivative first",e^x [1/(1 + x^2)^(3/2) + x/sqrt(1 + x^2)],The integral,straight,2024-6541-Q27B
+MA-07-006,Power of e is not x,"e^(2x), e^(x^2) or e^(cot^-1 x) times a function","The integral, once between limits",combined,2023-6521-Q27 2023-6541-Q27A 2023-6552-Q28B
+MA-07-006,"No e printed, only log x",(log x - 3)/(log x)^4,The integral,combined,T2-2022-6511-Q03B
+MA-07-007,1 over quadratic or its root,"1 over a quadratic in x, or over its root","The integral, once between limits",straight,2026-6551-Q27B 2024-6551-Q24B T2-2022-6531-Q01 T2-2022-6551-Q01 T2-2022-65B5-Q01A
+MA-07-007,Root of a quadratic itself,The root of a quadratic in x; once found from an ellipse,"The integral, once between limits",straight,2026-6521-Q37-ii 2025C-65S1-Q27A 2023C-65BC-Q28B T2-2022-6531-Q12B
+MA-07-007,"Quadratic in e^x, log x, sin x","A quadratic in e^x, log x or sin x, with that function's derivative","The integral, once between limits",straight,2026C-65B7-Q28A 2024-6521-Q27B 2024-6532-Q26 2023-6532-Q26 2023-6541-Q28A 2023C-65C1-Q29 2023C-65C2-Q26 T2-2022-6521-Q02B
+MA-07-007,Square of a higher power,"x^4, x^6 or x^8 plus or minus a number below","The integral, once between limits",straight,SQP2627-041-Q21A 2024-6522-Q22 T2-2022-6512-Q09A T2-2022C-65B6-Q02A
+MA-07-007,sin and cos over sin 2x,"sin x and cos x added or subtracted above, sin 2x below","The integral, three times between limits",disguised,SQP2627-041-Q21B 2026C-6571-Q32 2024-6511-Q33A 2024-6512-Q32B
+MA-07-007,Root tan plus root cot,sqrt(tan x) + sqrt(cot x),The integral,disguised,2025-6523-Q33
+MA-07-007,Divide by a power of cos,"sin x cos x/(cos^4 x + sin^4 x), or 1/(cos x sqrt(cos 2x))","The integral, once between limits",disguised,2025-6542-Q34A 2024C-65S1-Q28A
+MA-07-007,Two exponential factors multiplied,"1/((e^x + e^-x)(e^x - e^-x)), with limits",Its value,disguised,2023-6521-Q28
+MA-07-007,x log x under the root,1/sqrt(4x^2 - (x log x)^2) from 1 to e,Its value,disguised,2023-6531-Q28
+MA-07-008,Linear over root of quadratic,A linear over the root of a quadratic,The integral,straight,2026-6521-Q26 2026-6522-Q30 2026-6523-Q27 2026-65B-Q27A 2024-6541-Q28 2024C-65S1-Q28B 2023-6523-Q27A
+MA-07-008,Linear over the quadratic,(x + 3)/(x^2 + 4x + 5),The integral,straight,2026-6531-Q28B
+MA-07-008,"x^2 above, divide first",x^2/(x^2 + 6x + 12),The integral,extra-step,2023-6542-Q26
+MA-07-010,"Two integrals, show them related","I_1 and I_2, both even, limits -a to a",Show that I_1 - 4I_2 = 0,proof-asked,2026-6511-Q28
+MA-07-010,"Root of quotient, rationalise first","sqrt((a - x)/(a + x)) from -a to a, a a letter or 2",Its value,disguised,SQP2627-041-Q33 2024-6521-Q27A
+MA-07-010,"0 to pi, twice 0 to pi/2",1/(a^2 cos^2 x + b^2 sin^2 x) from 0 to pi,Its value,straight,2025-6541-Q34B
+MA-07-010,"Odd part goes, even part stays","An odd and an even part together, limits -a to a",Its value,straight,2024-6513-Q34B T2-2022-6512-Q09B
+MA-07-010,Whole function is odd,cos x log((1 + x)/(1 - x)) from -1/2 to 1/2,"Its value, which is 0",straight,2024-6542-Q25
+MA-07-010,Whole function is even,"cos 2x/(1 + cos 2x), or sin |x| + cos |x|; opposite limits",Its value,straight,2023-6552-Q28A T2-2022-6533-Q10
+MA-07-012,"Answer printed, find its coefficient","An integral and its answer, one coefficient left as a letter",The coefficient,straight,SQP2627-041-Q12 2026-6511-Q08 2025-6511-Q10
+MA-07-012,"Trig of sqrt(x), over sqrt(x)","cos, cot or tan^2 of sqrt(x), over sqrt(x)",The integral,straight,2025C-65S1-Q10 2025C-65S2-Q12 2025C-65S3-Q13
+MA-07-012,Power with its derivative beside it,"x sin^3 x^2 cos x^2, or 1/(x(log x)^2)",The integral,straight,2026C-65B7-Q06 2024-6551-Q11
+MA-07-012,x^3 hidden as e^(3 log x),e^(3 log x) (x^4 + 1)^-1,The integral,disguised,2024C-65S2-Q11
+MA-07-014,"Rewrite the derivative, then integrate","F'(x) as 1/(e^x + 1), 1/sqrt(2x - x^2) or sec^4 x/cosec^4 x; one value",F(x),straight,2026-6521-Q28 2024-6531-Q23B T2-2022-6511-Q03A
+MA-07-015,"Powers of x, value at 1",f'(x) in powers of x; f(1),f(x),straight,2025-6561-Q10 2025C-65S1-Q11 2023-6522-Q01
+MA-07-015,Letters in the derivative,f'(x) = ax + b; f(0) = 0,f(x),straight,2023-6521-Q05
+MA-07-016,sin^2 times cos^2 below,1 or cos 2x over sin^2 times cos^2 of one angle,The integral,straight,2026-65B-Q08 2025-6522-Q03 2025-6552-Q11 2024-65B-Q14 2023-65B-Q08 2023C-65C1-Q11
+MA-07-016,1 + cos or 1 - cos,"1 + cos or 1 - cos of x or 2x, often under a root",The integral,straight,2026-6522-Q01 2026-6551-Q10 2026-6552-Q10 2026-6553-Q10 2023-6513-Q14
+MA-07-016,Root of 1 + sin,"sqrt(1 + sin x), or sqrt(1 + sin 2x) on [0, pi/4]",The integral,straight,2025-6551-Q11 2024-6523-Q12
+MA-07-016,sec x and tan x below,"1/(sec x + tan x), or sec x/(sec x - tan x)",The integral,straight,2026-6523-Q12 2023-6551-Q10
+MA-07-016,Turned into sec^2 or cosec^2,"(1 - 2 sin x)/cos^2 x, or cot^2 x",The integral,straight,2025-6512-Q03 2023C-65BC-Q11
+MA-07-016,"1 and tan x, above and below","(1 + tan x)/(1 - tan x), or (tan x - 1)/(tan x + 1)",The integral,straight,2023-6512-Q01 2023-6521-Q13 2023-6522-Q09
+MA-07-016,"Double angle above, a factor cancels",cos 2x with a constant above; cos x or sin x with one below,The integral,straight,2025-6541-Q14 2025-6553-Q11 2023-6531-Q07
+MA-07-016,e to a multiple of log,"e^(5 log x), e^(-3 log x), or a quotient of such terms",The integral,straight,2025-6543-Q14 2025-6571-Q12 2023-6541-Q08
+MA-07-016,Number to a power of x,2^(x + 2),The integral,straight,2023-6531-Q06
+MA-07-017,"Number minus square, under root","1/sqrt(25 - 16x^2), or 1/sqrt(9 - 4x^2)",The integral,straight,2026-6541-Q09 2024-6552-Q12
+MA-07-017,"Quadratic, complete the square",1 over a quadratic in x,The integral,straight,2026-65B-Q09 2025C-65BS-Q10
+MA-07-017,Exponential over its own square,"e^x, a^x or e^(-x) above, its square below",The integral,straight,2025-6571-Q14 2025-6572-Q14 2025-6573-Q14
+MA-07-017,"Exponential below, nothing above","1/(2^x + 2^-x), or 1/sqrt(e^(-2x) - 1)",The integral,disguised,2026-6531-Q10 2026-6532-Q03
+MA-07-017,Square of sin x or x^4,"cos x/sqrt(sin^2 x + 1), or 2x^3/(4 + x^8)",The integral,straight,2026-6533-Q14 2025-65B-Q11
+MA-07-018,e^x times a rational function,e^x times a linear over a power of a linear,The integral,straight,2025-6561-Q11 2025-65B-Q12 2024C-65S1-Q12
+MA-07-018,e^x times sin and cos,"e^x (cos x - sin x), or e^x (2 + sin 2x)/(1 + cos 2x)",The integral,straight,2026C-6573-Q13 2025-6542-Q14
+MA-07-018,"Functions of log x, no e","1/(log x) - 1/(log x)^2, or sin (log x) + cos (log x)",The integral,straight,2026C-6571-Q13 2026C-6572-Q13
+MA-07-018,Power of e is -x,e^(-x) (x + 1)/x^2,The integral,straight,2023-6533-Q16
+MA-07-018,"One integral given, find another",int_0^1 e^x/(1 + x) dx = alpha,"int_0^1 e^x/(1 + x)^2 dx, in alpha",extra-step,2025-6513-Q03
+MA-07-019,Unknown in the upper limit,"An integral from 0 to a or 2a, and what it equals",a,straight,2026-6521-Q09 2025-6552-Q12 2024-6512-Q18 2024-6522-Q18 2023-6541-Q09
+MA-07-019,Unknown inside the integrand,A quadratic with k in it; its integral from 0 to 1 is 0,k,straight,2026-6553-Q11 2026C-6571-Q12
+MA-07-019,Unknown in the printed answer,An integral and its answer with k in it,k,straight,2026-6541-Q10 2026C-6571-Q16
+MA-07-019,Inequality in place of a value,int_0^a x dx <= a/2 + 6,The range of a,condition-changed,2025-6523-Q03
+MA-07-019,"1 over linear, negative inside","1/x from -5 to -1, or 1/(3x - 4) from 0 to 1",Its value,straight,2026-6551-Q11 2026-6552-Q11
+MA-07-019,Standard form of a quadratic,"1/sqrt(9 - x^2), sqrt(4 - x^2) or 1/(5 + 2x + x^2), with limits",Its value,straight,2024-6541-Q08 2023-6532-Q03 2023C-65BC-Q12
+MA-07-019,"Substitution, then the limits","cos x e^(sin x), 2x/(5x^2 + 1), cot x cosec^2 x or 1/(e^x + e^-x)",Its value,straight,2025-6541-Q15 2025-6551-Q12 2025-6553-Q12 2024-6552-Q11
+MA-07-019,Standard trig or exponential,"sin 2x, sin 3x, sec^2 (x - pi/6), tan^2 (t/3) or e^(2x) + x",Its value,straight,2024-6543-Q08 2023-6511-Q06 2023-6542-Q09 2023-6552-Q11 2023C-65C1-Q02
+MA-07-019,"log x, by parts",log x from 1 to e,Its value,straight,2024-6553-Q12
+MA-07-020,"Odd function, opposite limits","An odd function such as x|x|, limits -a to a",Its value,straight,2026-6511-Q09 2025C-65BS-Q11 2024-6551-Q12 2024C-65S1-Q11 2023-65B-Q09
+MA-07-020,"Modulus of x, even function",|x| or 1 - |x| from -1 to 1,"Its value, or an equal form",straight,2026-6531-Q11 2024-6542-Q08
+MA-07-020,Modulus over the same expression,|x|/x or |x - 2|/(x - 2) from -1 to 1,Its value,straight,2025-6511-Q03 2023-6551-Q11
+MA-07-020,"General f, choose the property","A function f, once with f(2a - x) = f(x)","The true property, or an equal form",straight,2025-6521-Q03 2025-6571-Q13 2024-6511-Q06
+MA-07-020,Unnamed odd f times cos^3 x,f odd; f(x) cos^3 x from -pi/2 to pi/2,Its value,straight,2024-6513-Q12
+MA-07-020,"Odd g, limits 0 to 2a",g odd; the limits are not -2a to 2a,An equal form of the integral,condition-changed,2024-6532-Q12
+MA-07-020,"Integral is 0, find why",int_(-a)^a f(x) dx = 0,The condition on f,reversed,2024-6531-Q06
+MA-07-020,Multiple of a shorter interval,An integral of x^2 or cos^2 x written with k times a shorter one,k,straight,2024-6553-Q11 2023-6523-Q04
+MA-07-020,Swap when limits add to pi/2,"log tan x, or (sin x - cos x)/(1 + sin x cos x)","Its value, which is 0",straight,2024-6521-Q06 2024C-65S3-Q11 2023-6533-Q17
+MA-07-021,Root of a quotient alone,sqrt((x + 2)/(x - 2)),The integral,straight,2026-6511-Q27A
+MA-07-021,1/x in front of the root,(1/x) sqrt((x + a)/(x - a)),The integral,straight,2025-6521-Q31
+MA-07-022,Squared linear factor times another,A linear or quadratic over (squared linear)(linear),The integral,straight,2025-6561-Q32A 2025-6573-Q32A 2024-6542-Q28 2024-6551-Q28B 2023-6541-Q26
+MA-07-023,"Linear times quadratic, proper fraction","A number, linear or quadratic over (linear)(x^2 + a number)",The integral,straight,2026-6541-Q32A 2026-65B-Q27B 2025-6521-Q33 2025-6522-Q33 2025-6572-Q32A 2025-65B-Q27A 2025C-65S2-Q26B 2023-6543-Q26 2023-65B-Q28 2023C-65BC-Q28A 2023C-65C3-Q29 T2-2022-65B5-Q11
+MA-07-023,"x^4 above, divide first",x^4/((x - 1)(x^2 + 1)),The integral,extra-step,2023-6551-Q28B
+MA-07-024,"Two factors, x^2 plus a number","x^2 or x^2 + 1 over two factors in x^2, no odd powers",The integral,straight,2026-6511-Q27B 2026C-65B7-Q28B 2025-6571-Q32A 2024-6511-Q28A 2024-6531-Q28 2023-6513-Q28 T2-2022-6531-Q12A
+MA-07-024,x^2 itself is a factor,(2x^2 + 1)/(x^2 (x^2 + 4)),The integral,straight,2023C-65C1-Q31
+MA-07-025,"2x above, factors in x^2","2x over two factors, each x^2 and a number",The integral,straight,2025-6551-Q27A 2024-6543-Q25 2024-65B-Q27 T2-2022-6551-Q10B
+MA-07-025,"cos x above, factors in sin",cos x over two linear factors in sin x,"The integral, once between limits",straight,2026-6531-Q28A T2-2022-6511-Q09B
+MA-07-025,sin and cos mixed below,cos x or sin x a factor above; both sin and cos below,The integral,straight,2025-6541-Q34A 2024-6513-Q34A
+MA-07-025,"Two angles below, nothing above",1/(sin x + sin 2x),The integral,disguised,2025-6543-Q34B
+MA-07-025,Root of x as variable,"sqrt(x) above or below, with two more factors below",The integral,straight,2024-6533-Q30 2023-6511-Q27
+MA-07-025,Fraction in e^x,"1/(e^x + 1), or e^x/((e^x + 1)(e^x + 3))",The integral,straight,T2-2022-6541-Q08A T2-2022C-6561-Q12B
+MA-07-026,x and sin x above,"(x - sin x)/(1 - cos x), or (x + sin x)/(1 + cos x)",The integral,straight,2026-6551-Q27A 2025-6511-Q28A
+MA-07-027,Inverse of a fraction in x,"tan^-1 ((1 - x)/(1 + x)), or sin^-1 sqrt(x/(a + x))",The integral,straight,2026-6531-Q26B 2025-6513-Q33
+MA-07-027,Inverse over the power 3/2,"x tan^-1 x/(1 + x^2)^(3/2), or sin^-1 x/(1 - x^2)^(3/2)","The integral, once between limits",straight,2026-6541-Q32B 2023-6522-Q30B
+MA-07-027,tan^-1 of sin x,tan^-1 (sin x) times sin 2x or cos x,"The integral, twice from 0 to pi/2",straight,2024-6511-Q33B 2023-6551-Q33 T2-2022C-6561-Q12A
+MA-07-027,sin^-1 of a power of x,x^2 sin^-1 (x^(3/2)),The integral,straight,2024-6521-Q31
+MA-07-028,One linear modulus,"|x + 2|, limits on both sides of -2",Its value,straight,2024-65B-Q28A 2024C-65S1-Q24B T2-2022C-65B6-Q07
+MA-07-028,Two or three moduli added,"A sum of two or three linear moduli, with limits",Its value,straight,2026C-65B7-Q29 2025-6513-Q27B 2025-6551-Q27B 2025-65B-Q27B 2025C-65S2-Q26A 2024-6511-Q28B 2023-6543-Q27B 2023C-65C1-Q26B T2-2022-6541-Q08B
+MA-07-028,Modulus of a polynomial,"|x^3 - x| or |x^4 - x|, with limits",Its value,straight,2025C-65BS-Q27B 2023-6522-Q30A T2-2022-6532-Q08
+MA-07-028,Modulus of a trig function,"|sin x - cos x| or |cos 3x|, with limits",Its value,straight,2023-6512-Q30 T2-2022-65B5-Q07
+MA-07-028,Modulus inside sin and cos,sin |x| + cos |x| from -pi/6 to pi/2,Its value,straight,2026-6521-Q27B
+MA-07-028,"Product inside, by parts too",|x cos pi x| from 0 to 3/2,Its value,combined,2025-6543-Q34A
+MA-07-029,Fraction adds to a constant,"A fraction whose terms swap, such as sqrt(x) and sqrt(4 - x)",Its value,straight,2026-6521-Q27A 2025-6512-Q30B 2024-6551-Q28A 2023-6531-Q27 2023-6551-Q28A T2-2022-6531-Q07 T2-2022-6552-Q10 T2-2022-6553-Q09 T2-2022C-6561-Q01
+MA-07-029,"Even powers, interval halved first","sin^n/(sin^n + cos^n), n = 2026 or 100, interval of length pi",Its value,combined,2026-6531-Q27 2023-6532-Q31
+MA-07-029,Odd part dropped first,2x(1 + sin x)/(1 + cos^2 x) from -pi to pi,Its value,combined,2026C-6573-Q32
+MA-07-029,"Exponential below, limits -a to a","1 plus 2^x, 5^x, 9^x or e^x below; limits -a to a",Its value,straight,2026-6532-Q31 2023-6523-Q27B 2023-6541-Q27B T2-2022-6543-Q11
+MA-07-029,"sin^2 x above, adds to 1","sin^2 x over 1 + sin 2x, or 1 + sin x cos x",Its value,straight,2026-6533-Q28 2026C-6572-Q32
+MA-07-029,"x in front, 0 to pi","x times a fraction in trig functions, 0 to pi",Its value,straight,2026-65B-Q29 2025-6571-Q32B 2025-6572-Q32B 2025C-65S1-Q27B 2023-6552-Q32 2023C-65BC-Q29 T2-2022-6511-Q13 T2-2022-6542-Q12
+MA-07-029,"x in front, shorter interval","x times a fraction in trig functions, 0 to pi/2 or pi/4",Its value,straight,2025-6561-Q32B 2025-6573-Q32B 2024-6541-Q27A 2023C-65C1-Q26A T2-2022-6522-Q13
+MA-07-029,Log of 1 + tan x,log(1 + tan x) from 0 to pi/4,Its value,straight,2023-6521-Q26A 2023-6533-Q28 2023-65B-Q27B
+MA-07-029,Two logs of sin and cos,"A difference of two logs of sin and cos, 0 to pi/2",Its value,straight,2023-6511-Q26 T2-2022-6541-Q13
+MA-07-029,The two forms cancel,"log(3/x - 1), 1 to 2, or sin 2px/sin x, 0 to pi","Its value, which is 0",straight,2025-6522-Q22 T2-2022C-6563-Q03
+MA-07-034,e^x times a sine,"e^x sin x from 0 to pi/2, or e^x sin 2x","The integral, once between limits",straight,2023-6511-Q31A T2-2022-6551-Q10A
+MA-07-034,Cube of sec,sec^3 t,The integral,straight,2024-6543-Q28

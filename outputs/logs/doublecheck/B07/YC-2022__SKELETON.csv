@@ -1,0 +1,258 @@
+instance_id,q_no,side,part,section,q_type,has_figure,case_id,vi_alt,file_id,source_page,why
+T2-2022-6513-Q01,1,,,A,NUM,n,,,FL-018ed8fb4e,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q02,2,,,A,APP,n,,,FL-018ed8fb4e,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q03,3,,,A,NUM,n,,,FL-018ed8fb4e,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q04A,4,A,,A,NUM,n,,,FL-018ed8fb4e,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q04B,4,B,,A,NUM,n,,,FL-018ed8fb4e,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q05,5,,,A,NUM,n,,,FL-018ed8fb4e,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q06,6,,,A,NUM,n,,,FL-018ed8fb4e,3,sample
+T2-2022-6513-Q07A,7,A,,B,NUM,n,,,FL-018ed8fb4e,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q07B,7,B,,B,NUM,n,,,FL-018ed8fb4e,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q08,8,,,B,NUM,n,,,FL-018ed8fb4e,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q09,9,,,B,NUM,n,,,FL-018ed8fb4e,5,sample
+T2-2022-6513-Q10A,10,A,,B,PRF,n,,,FL-018ed8fb4e,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q10B,10,B,,B,NUM,n,,,FL-018ed8fb4e,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q11,11,,,C,APP,n,,,FL-018ed8fb4e,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q12,12,,,C,NUM,n,,,FL-018ed8fb4e,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q13A,13,A,,C,NUM,n,,,FL-018ed8fb4e,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q13B,13,B,,C,NUM,n,,,FL-018ed8fb4e,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q14-i,14,,i,C,CON,y,CS-T2-2022-6513-Q14,,FL-018ed8fb4e,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6513-Q14-ii,14,,ii,C,NUM,y,CS-T2-2022-6513-Q14,,FL-018ed8fb4e,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-6563-Q03,3,,,A,NUM,n,,,FL-0b0cfac5fc,3,sample
+T2-2022C-6563-Q07,7,,,B,NUM,n,,,FL-0b0cfac5fc,5,sample
+T2-2022C-6563-Q08B,8,B,,B,NUM,n,,,FL-0b0cfac5fc,5,text-layer
+T2-2022C-6563-Q14-a,14,,a,C,NUM,y,CS-T2-2022C-6563-Q14,,FL-0b0cfac5fc,7,text-layer
+T2-2022C-6563-Q14-b,14,,b,C,APP,y,CS-T2-2022C-6563-Q14,,FL-0b0cfac5fc,7,text-layer
+T2-2022C-65B6-Q01,1,,,A,NUM,n,,,FL-138c1beae0,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q02A,2,A,,A,NUM,n,,,FL-138c1beae0,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q02B,2,B,,A,NUM,n,,,FL-138c1beae0,3,sample
+T2-2022C-65B6-Q03,3,,,A,APP,n,,,FL-138c1beae0,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q04,4,,,A,APP,n,,,FL-138c1beae0,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q05,5,,,A,NUM,n,,,FL-138c1beae0,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q06,6,,,A,NUM,n,,,FL-138c1beae0,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q07,7,,,B,NUM,n,,,FL-138c1beae0,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q08A,8,A,,B,NUM,n,,,FL-138c1beae0,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q08B,8,B,,B,NUM,n,,,FL-138c1beae0,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q09-i,9,,i,B,NUM,n,,,FL-138c1beae0,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q09-ii,9,,ii,B,NUM,n,,,FL-138c1beae0,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q10A,10,A,,B,NUM,n,,,FL-138c1beae0,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q10B,10,B,,B,NUM,n,,,FL-138c1beae0,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q11,11,,,C,NUM,n,,,FL-138c1beae0,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q12A,12,A,,C,NUM,n,,,FL-138c1beae0,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q12B,12,B,,C,NUM,n,,,FL-138c1beae0,7,sample
+T2-2022C-65B6-Q13,13,,,C,NUM,n,,,FL-138c1beae0,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q14-a,14,,a,C,APP,n,CS-T2-2022C-65B6-Q14,,FL-138c1beae0,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-65B6-Q14-b,14,,b,C,APP,n,CS-T2-2022C-65B6-Q14,,FL-138c1beae0,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6542-Q01,1,,,A,NUM,n,,,FL-18f0c5f8ab,3,text-layer
+T2-2022-6542-Q10,10,,,B,PRF,n,,,FL-18f0c5f8ab,5,sample
+T2-2022-6542-Q12,12,,,C,NUM,n,,,FL-18f0c5f8ab,7,sample
+T2-2022-6542-Q14-a,14,,a,C,APP,y,CS-T2-2022-6542-Q14,,FL-18f0c5f8ab,7,text-layer
+T2-2022-6542-Q14-b,14,,b,C,APP,y,CS-T2-2022-6542-Q14,,FL-18f0c5f8ab,7,text-layer
+T2-2022-6522-Q05,5,,,A,NUM,n,,,FL-1aba1aeb2c,5,text-layer
+T2-2022-6522-Q06,6,,,A,NUM,n,,,FL-1aba1aeb2c,5,sample
+T2-2022-6522-Q07A,7,A,,B,NUM,n,,,FL-1aba1aeb2c,5,text-layer
+T2-2022-6522-Q10,10,,,B,NUM,n,,,FL-1aba1aeb2c,5,text-layer
+T2-2022-6522-Q12,12,,,C,NUM,n,,,FL-1aba1aeb2c,7,text-layer
+T2-2022-6522-Q13,13,,,C,NUM,n,,,FL-1aba1aeb2c,7,sample
+T2-2022-6522-Q14-a,14,,a,C,APP,y,CS-T2-2022-6522-Q14,,FL-1aba1aeb2c,7,text-layer
+T2-2022-6522-Q14-b,14,,b,C,APP,y,CS-T2-2022-6522-Q14,,FL-1aba1aeb2c,7,text-layer
+T2-2022C-6562-Q07B,7,B,,B,NUM,n,,,FL-2ad75f8590,5,text-layer
+T2-2022C-6562-Q08,8,,,B,NUM,n,,,FL-2ad75f8590,5,sample
+T2-2022C-6562-Q11,11,,,C,NUM,n,,,FL-2ad75f8590,7,sample
+T2-2022C-6562-Q14-a,14,,a,C,NUM,y,CS-T2-2022C-6562-Q14,,FL-2ad75f8590,7,text-layer
+T2-2022C-6562-Q14-b,14,,b,C,APP,y,CS-T2-2022C-6562-Q14,,FL-2ad75f8590,7,text-layer
+T2-2022-6551-Q01,1,,,A,NUM,n,,,FL-327acb1572,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q02,2,,,A,NUM,n,,,FL-327acb1572,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q03,3,,,A,NUM,n,,,FL-327acb1572,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q04,4,,,A,NUM,n,,,FL-327acb1572,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q05,5,,,A,NUM,n,,,FL-327acb1572,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q06A,6,A,,A,CON,n,,,FL-327acb1572,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q06B,6,B,,A,APP,n,,,FL-327acb1572,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q07,7,,,B,NUM,n,,,FL-327acb1572,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q08A,8,A,,B,PRF,n,,,FL-327acb1572,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q08B,8,B,,B,PRF,n,,,FL-327acb1572,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q09,9,,,B,NUM,n,,,FL-327acb1572,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q10A,10,A,,B,NUM,n,,,FL-327acb1572,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q10B,10,B,,B,NUM,n,,,FL-327acb1572,5,sample
+T2-2022-6551-Q11,11,,,C,APP,n,,,FL-327acb1572,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q12,12,,,C,NUM,n,,,FL-327acb1572,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q13A,13,A,,C,NUM,n,,,FL-327acb1572,7,sample
+T2-2022-6551-Q13B,13,B,,C,NUM,n,,,FL-327acb1572,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q14-a,14,,a,C,NUM,y,CS-T2-2022-6551-Q14,,FL-327acb1572,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6551-Q14-b,14,,b,C,NUM,y,CS-T2-2022-6551-Q14,,FL-327acb1572,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022C-6561-Q07A,7,A,,B,NUM,n,,,FL-39ce777e9c,5,sample
+T2-2022C-6561-Q09,9,,,B,NUM,n,,,FL-39ce777e9c,5,sample
+T2-2022C-6561-Q10B,10,B,,B,NUM,n,,,FL-39ce777e9c,5,text-layer
+T2-2022C-6561-Q14-a,14,,a,C,NUM,y,CS-T2-2022C-6561-Q14,,FL-39ce777e9c,7,text-layer
+T2-2022C-6561-Q14-b,14,,b,C,APP,y,CS-T2-2022C-6561-Q14,,FL-39ce777e9c,7,text-layer
+T2-2022-6532-Q01,1,,,A,NUM,n,,,FL-4111b9625d,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q02,2,,,A,NUM,n,,,FL-4111b9625d,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q03,3,,,A,APP,n,,,FL-4111b9625d,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q04A,4,A,,A,APP,n,,,FL-4111b9625d,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q04B,4,B,,A,APP,n,,,FL-4111b9625d,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q05,5,,,A,NUM,n,,,FL-4111b9625d,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q06,6,,,A,NUM,n,,,FL-4111b9625d,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q07A,7,A,,B,PRF,n,,,FL-4111b9625d,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q07B,7,B,,B,NUM,n,,,FL-4111b9625d,5,sample
+T2-2022-6532-Q08,8,,,B,NUM,n,,,FL-4111b9625d,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q09,9,,,B,PRF,n,,,FL-4111b9625d,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q10A,10,A,,B,NUM,n,,,FL-4111b9625d,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q10B,10,B,,B,NUM,n,,,FL-4111b9625d,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q11A,11,A,,C,NUM,n,,,FL-4111b9625d,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q11B,11,B,,C,NUM,n,,,FL-4111b9625d,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q12,12,,,C,NUM,n,,,FL-4111b9625d,7,sample
+T2-2022-6532-Q13,13,,,C,NUM,n,,,FL-4111b9625d,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q14-a,14,,a,C,APP,y,CS-T2-2022-6532-Q14,,FL-4111b9625d,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6532-Q14-b,14,,b,C,APP,y,CS-T2-2022-6532-Q14,,FL-4111b9625d,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6521-Q06,6,,,A,NUM,n,,,FL-506735cc32,5,text-layer
+T2-2022-6521-Q08A,8,A,,B,NUM,n,,,FL-506735cc32,5,sample
+T2-2022-6521-Q10A,10,A,,B,NUM,n,,,FL-506735cc32,5,text-layer
+T2-2022-6521-Q11,11,,,C,NUM,n,,,FL-506735cc32,7,text-layer
+T2-2022-6521-Q12,12,,,C,NUM,n,,,FL-506735cc32,7,sample
+T2-2022-6521-Q14-a,14,,a,C,APP,y,CS-T2-2022-6521-Q14,,FL-506735cc32,7,text-layer
+T2-2022-6521-Q14-b,14,,b,C,APP,y,CS-T2-2022-6521-Q14,,FL-506735cc32,7,text-layer
+T2-2022-6552-Q01,1,,,A,NUM,n,,,FL-5a078d9a73,3,sample
+T2-2022-6552-Q02,2,,,A,NUM,n,,,FL-5a078d9a73,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q03,3,,,A,NUM,n,,,FL-5a078d9a73,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q04A,4,A,,A,CON,n,,,FL-5a078d9a73,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q04B,4,B,,A,APP,n,,,FL-5a078d9a73,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q05,5,,,A,NUM,n,,,FL-5a078d9a73,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q06,6,,,A,NUM,n,,,FL-5a078d9a73,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q07A,7,A,,B,NUM,n,,,FL-5a078d9a73,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q07B,7,B,,B,NUM,n,,,FL-5a078d9a73,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q08,8,,,B,NUM,n,,,FL-5a078d9a73,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q09A,9,A,,B,NUM,n,,,FL-5a078d9a73,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q09B,9,B,,B,NUM,n,,,FL-5a078d9a73,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q10,10,,,B,NUM,n,,,FL-5a078d9a73,5,sample
+T2-2022-6552-Q11A,11,A,,C,NUM,n,,,FL-5a078d9a73,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q11B,11,B,,C,NUM,n,,,FL-5a078d9a73,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q12,12,,,C,NUM,n,,,FL-5a078d9a73,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q13,13,,,C,APP,n,,,FL-5a078d9a73,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q14-a,14,,a,C,NUM,y,CS-T2-2022-6552-Q14,,FL-5a078d9a73,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6552-Q14-b,14,,b,C,NUM,y,CS-T2-2022-6552-Q14,,FL-5a078d9a73,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q01,1,,,A,NUM,n,,,FL-6072791cf7,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q02,2,,,A,NUM,n,,,FL-6072791cf7,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q03A,3,A,,A,NUM,n,,,FL-6072791cf7,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q03B,3,B,,A,NUM,n,,,FL-6072791cf7,3,sample
+T2-2022-6511-Q04,4,,,A,NUM,n,,,FL-6072791cf7,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q05,5,,,A,APP,n,,,FL-6072791cf7,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q06,6,,,A,NUM,n,,,FL-6072791cf7,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q07A,7,A,,B,PRF,n,,,FL-6072791cf7,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q07B,7,B,,B,NUM,n,,,FL-6072791cf7,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q08,8,,,B,NUM,n,,,FL-6072791cf7,5,sample
+T2-2022-6511-Q09A,9,A,,B,NUM,n,,,FL-6072791cf7,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q09B,9,B,,B,NUM,n,,,FL-6072791cf7,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q10,10,,,B,NUM,n,,,FL-6072791cf7,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q11A,11,A,,C,NUM,n,,,FL-6072791cf7,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q11B,11,B,,C,NUM,n,,,FL-6072791cf7,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q12,12,,,C,APP,n,,,FL-6072791cf7,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q13,13,,,C,NUM,n,,,FL-6072791cf7,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6511-Q14-i,14,,i,C,CON,y,CS-T2-2022-6511-Q14,,FL-6072791cf7,7,direction
+T2-2022-6511-Q14-ii,14,,ii,C,NUM,y,CS-T2-2022-6511-Q14,,FL-6072791cf7,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q01,1,,,A,NUM,n,,,FL-68fdf36878,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q02,2,,,A,NUM,n,,,FL-68fdf36878,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q03,3,,,A,NUM,n,,,FL-68fdf36878,3,sample
+T2-2022-6531-Q04,4,,,A,NUM,n,,,FL-68fdf36878,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q05,5,,,A,APP,n,,,FL-68fdf36878,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q06A,6,A,,A,APP,n,,,FL-68fdf36878,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q06B,6,B,,A,APP,n,,,FL-68fdf36878,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q07,7,,,B,NUM,n,,,FL-68fdf36878,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q08A,8,A,,B,NUM,n,,,FL-68fdf36878,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q08B,8,B,,B,NUM,n,,,FL-68fdf36878,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q09A-d1,9,A,d1,B,NUM,n,,,FL-68fdf36878,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q09A-d2,9,A,d2,B,NUM,n,,,FL-68fdf36878,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q09B,9,B,,B,NUM,n,,,FL-68fdf36878,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q10,10,,,B,PRF,n,,,FL-68fdf36878,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q11,11,,,C,NUM,n,,,FL-68fdf36878,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q12A,12,A,,C,NUM,n,,,FL-68fdf36878,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q12B,12,B,,C,NUM,n,,,FL-68fdf36878,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q13,13,,,C,NUM,n,,,FL-68fdf36878,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6531-Q14-a,14,,a,C,APP,y,CS-T2-2022-6531-Q14,,FL-68fdf36878,7,sample
+T2-2022-6531-Q14-b,14,,b,C,APP,y,CS-T2-2022-6531-Q14,,FL-68fdf36878,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6543-Q03,3,,,A,APP,n,,,FL-740f47fe36,3,sample
+T2-2022-6543-Q05,5,,,A,NUM,n,,,FL-740f47fe36,5,text-layer
+T2-2022-6543-Q07,7,,,B,NUM,n,,,FL-740f47fe36,5,sample
+T2-2022-6543-Q11,11,,,C,NUM,n,,,FL-740f47fe36,7,text-layer
+T2-2022-6543-Q14-a,14,,a,C,APP,y,CS-T2-2022-6543-Q14,,FL-740f47fe36,7,text-layer
+T2-2022-6543-Q14-b,14,,b,C,APP,y,CS-T2-2022-6543-Q14,,FL-740f47fe36,7,text-layer
+T2-2022-6533-Q01,1,,,A,NUM,n,,,FL-92056467d3,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q02,2,,,A,NUM,n,,,FL-92056467d3,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q03,3,,,A,NUM,n,,,FL-92056467d3,3,sample
+T2-2022-6533-Q04,4,,,A,APP,n,,,FL-92056467d3,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q05,5,,,A,NUM,n,,,FL-92056467d3,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q06A,6,A,,A,APP,n,,,FL-92056467d3,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q06B,6,B,,A,APP,n,,,FL-92056467d3,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q07,7,,,B,NUM,n,,,FL-92056467d3,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q08A-d1,8,A,d1,B,NUM,n,,,FL-92056467d3,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q08A-d2,8,A,d2,B,NUM,n,,,FL-92056467d3,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q08B,8,B,,B,NUM,n,,,FL-92056467d3,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q09A,9,A,,B,NUM,n,,,FL-92056467d3,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q09B,9,B,,B,NUM,n,,,FL-92056467d3,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q10,10,,,B,NUM,n,,,FL-92056467d3,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q11,11,,,C,NUM,n,,,FL-92056467d3,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q12A,12,A,,C,NUM,n,,,FL-92056467d3,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q12B,12,B,,C,NUM,n,,,FL-92056467d3,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q13,13,,,C,NUM,n,,,FL-92056467d3,7,sample
+T2-2022-6533-Q14-a,14,,a,C,APP,y,CS-T2-2022-6533-Q14,,FL-92056467d3,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6533-Q14-b,14,,b,C,APP,y,CS-T2-2022-6533-Q14,,FL-92056467d3,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-65B5-Q01A,1,A,,A,NUM,n,,,FL-953d46c8cb,3,sample
+T2-2022-65B5-Q03,3,,,A,NUM,n,,,FL-953d46c8cb,3,vi-extra (MAT-2022-PROMPT B)
+T2-2022-65B5-Q04,4,,,A,NUM,n,,,FL-953d46c8cb,3,vi-extra (MAT-2022-PROMPT B)
+T2-2022-65B5-Q05,5,,,A,APP,n,,,FL-953d46c8cb,3,sample
+T2-2022-65B5-Q08A,8,A,,B,NUM,n,,,FL-953d46c8cb,5,vi-extra (MAT-2022-PROMPT B)
+T2-2022-65B5-Q08B,8,B,,B,NUM,n,,,FL-953d46c8cb,5,vi-extra (MAT-2022-PROMPT B)
+T2-2022-65B5-Q09,9,,,B,NUM,n,,,FL-953d46c8cb,5,text-layer
+T2-2022-65B5-Q10B,10,B,,B,NUM,n,,,FL-953d46c8cb,5,text-layer
+T2-2022-65B5-Q12A,12,A,,C,NUM,n,,,FL-953d46c8cb,7,vi-extra (MAT-2022-PROMPT B)
+T2-2022-65B5-Q13,13,,,C,NUM,n,,,FL-953d46c8cb,7,text-layer
+T2-2022-65B5-Q14-a,14,,a,C,APP,n,CS-T2-2022-65B5-Q14,,FL-953d46c8cb,7,vi-extra (MAT-2022-PROMPT B)
+T2-2022-65B5-Q14-b,14,,b,C,APP,n,CS-T2-2022-65B5-Q14,,FL-953d46c8cb,7,vi-extra (MAT-2022-PROMPT B)
+T2-2022-6541-Q02-a,2,,a,A,NUM,n,,,FL-960e96e9e7,3,sample
+T2-2022-6541-Q03,3,,,A,NUM,n,,,FL-960e96e9e7,3,text-layer
+T2-2022-6541-Q07,7,,,B,NUM,n,,,FL-960e96e9e7,5,sample
+T2-2022-6541-Q14-a,14,,a,C,APP,y,CS-T2-2022-6541-Q14,,FL-960e96e9e7,7,text-layer
+T2-2022-6541-Q14-b,14,,b,C,APP,y,CS-T2-2022-6541-Q14,,FL-960e96e9e7,7,text-layer
+T2-2022-6523-Q01,1,,,A,NUM,n,,,FL-b7e7ad8ca2,3,text-layer
+T2-2022-6523-Q08A,8,A,,B,NUM,n,,,FL-b7e7ad8ca2,5,text-layer
+T2-2022-6523-Q10,10,,,B,NUM,n,,,FL-b7e7ad8ca2,5,sample
+T2-2022-6523-Q13,13,,,C,NUM,n,,,FL-b7e7ad8ca2,7,sample
+T2-2022-6523-Q14-a,14,,a,C,APP,y,CS-T2-2022-6523-Q14,,FL-b7e7ad8ca2,7,text-layer
+T2-2022-6523-Q14-b,14,,b,C,APP,y,CS-T2-2022-6523-Q14,,FL-b7e7ad8ca2,7,text-layer
+T2-2022-6553-Q01,1,,,A,NUM,n,,,FL-c0aaec00ef,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q02,2,,,A,NUM,n,,,FL-c0aaec00ef,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q03A,3,A,,A,CON,n,,,FL-c0aaec00ef,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q03B,3,B,,A,APP,n,,,FL-c0aaec00ef,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q04,4,,,A,NUM,n,,,FL-c0aaec00ef,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q05,5,,,A,NUM,n,,,FL-c0aaec00ef,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q06,6,,,A,NUM,n,,,FL-c0aaec00ef,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q07A,7,A,,B,PRF,n,,,FL-c0aaec00ef,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q07B,7,B,,B,PRF,n,,,FL-c0aaec00ef,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q08A,8,A,,B,NUM,n,,,FL-c0aaec00ef,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q08B,8,B,,B,NUM,n,,,FL-c0aaec00ef,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q09,9,,,B,NUM,n,,,FL-c0aaec00ef,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q10,10,,,B,NUM,n,,,FL-c0aaec00ef,5,sample
+T2-2022-6553-Q11,11,,,C,NUM,n,,,FL-c0aaec00ef,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q12A,12,A,,C,NUM,n,,,FL-c0aaec00ef,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q12B,12,B,,C,NUM,n,,,FL-c0aaec00ef,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q13,13,,,C,APP,n,,,FL-c0aaec00ef,7,sample
+T2-2022-6553-Q14-a,14,,a,C,NUM,y,CS-T2-2022-6553-Q14,,FL-c0aaec00ef,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6553-Q14-b,14,,b,C,NUM,y,CS-T2-2022-6553-Q14,,FL-c0aaec00ef,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q01A,1,A,,A,NUM,n,,,FL-cab167dd23,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q01B,1,B,,A,NUM,n,,,FL-cab167dd23,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q02,2,,,A,NUM,n,,,FL-cab167dd23,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q03,3,,,A,APP,n,,,FL-cab167dd23,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q04,4,,,A,NUM,n,,,FL-cab167dd23,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q05,5,,,A,NUM,n,,,FL-cab167dd23,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q06,6,,,A,NUM,n,,,FL-cab167dd23,3,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q07,7,,,B,NUM,n,,,FL-cab167dd23,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q08A,8,A,,B,PRF,n,,,FL-cab167dd23,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q08B,8,B,,B,NUM,n,,,FL-cab167dd23,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q09A,9,A,,B,NUM,n,,,FL-cab167dd23,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q09B,9,B,,B,NUM,n,,,FL-cab167dd23,5,sample
+T2-2022-6512-Q10,10,,,B,NUM,n,,,FL-cab167dd23,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q11,11,,,C,NUM,n,,,FL-cab167dd23,5,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q12,12,,,C,APP,n,,,FL-cab167dd23,7,sample
+T2-2022-6512-Q13A,13,A,,C,NUM,n,,,FL-cab167dd23,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q13B,13,B,,C,NUM,n,,,FL-cab167dd23,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q14-i,14,,i,C,CON,y,CS-T2-2022-6512-Q14,,FL-cab167dd23,7,image-only-extra (MAT-2022-PROMPT B)
+T2-2022-6512-Q14-ii,14,,ii,C,NUM,y,CS-T2-2022-6512-Q14,,FL-cab167dd23,7,image-only-extra (MAT-2022-PROMPT B)

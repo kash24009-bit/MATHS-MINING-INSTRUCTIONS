@@ -1,0 +1,21 @@
+instance_id,twist,reason
+2023-6541-Q25B-d2,extra-step,"Same equations of the line, but a point on it is asked, beyond direction cosines or ratios"
+2025C-65BS-Q25,extra-step,"Direction ratios asked and also a point on the line, with its own half mark"
+T2-2022-65B5-Q10A,straight,Two skew lines given in parameter form; shortest distance asked by the usual formula
+2025C-65BS-Q35B,proof-asked,"That the lines intersect is printed to be shown, where the usual form checks whether they do"
+T2-2022-6511-Q14-i,disguised,"Asks whether the lines are coplanar; must be reread as meeting, or zero shortest distance"
+2023-6551-Q30A,straight,Point and line in symmetric form given; only the foot of the perpendicular asked
+2023-65B-Q35B,extra-step,"After the foot, the perpendicular distance is also asked, with its own mark"
+2024-6541-Q35A,combined,"Second line given only by a point; its parallel-line equation is formed first, with its own mark"
+2026C-6571-Q36B-iii,straight,"Both paths printed as line equations, directions proportional; distance between parallel lines asked"
+T2-2022C-6561-Q10A,straight,Two parallel lines in vector form given; distance between them asked
+2026-6521-Q20,straight,"Assertion-reason on whether 1, 1, 1 can be direction cosines, the pattern's usual form"
+2026C-65B7-Q20,straight,"Assertion-reason on direction cosines from three given angles, the pattern's usual form"
+2024-6521-Q16,straight,Cartesian line not in standard form given; direction ratios of a parallel vector asked
+2024-6551-Q16,extra-step,"Line equation given; its angle with the Y-axis asked, one step past the direction cosine"
+2024-65B-Q09,straight,Equations 6x - 2 = 3y + 1 = 2z - 2 given; direction ratios asked after standard form
+2023-6541-Q17,straight,Three equal direction cosines 1/a given; a asked from squares adding to one
+2025-6521-Q06,straight,Two angles with the axes given; third asked from squares of cosines adding to one
+2025-6571-Q35B-d1,straight,Point and line given; image of the point asked through the foot as mid-point
+2026-65B-Q25,straight,Point and line in vector form given; image of the point asked
+2023-6511-Q34B,combined,"Line's equation through A and B asked first with its own mark, then points 14 units away"

@@ -1,0 +1,2 @@
+n,op,from_code,to_code,rows,reason,test_point
+1,registry,MA-02-004,MA-02-004,2023-6521-Q21B-d1 2023-6531-Q24B-d1,"False for these rows: the graph is drawn on a given part of the domain ([-1, 0]; [-1/sqrt(2), 1/sqrt(2)]) for 1 mark. New skeleton cell: correct graph of the function on its principal value branch, between the end points of its domain or of the interval given (2, or 1 where the range is asked as well)",5 skeleton

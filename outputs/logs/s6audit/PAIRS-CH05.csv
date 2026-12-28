@@ -1,0 +1,785 @@
+row_a,row_b,overlap,code_a,code_b,ruling,reason
+2023-6511-Q13,2023-6531-Q15,0.71,MA-05-020,MA-05-012,different,"[codes] 012 needs equal slopes at the join, which decides k in 2023-6531-Q15 where every k gives continuity; 020 equates the pieces' values only."
+2023-6511-Q13,2023-65B-Q07,0.75,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-6511-Q13,2024-6541-Q07,0.50,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-6511-Q13,2024-65B-Q05,0.50,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-6511-Q13,2025-6561-Q06,0.50,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-6511-Q13,2026-6531-Q07,0.86,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-6511-Q13,2026-65B-Q06,0.71,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-6511-Q13,SQP2627-041-Q10,0.45,MA-05-020,MA-05-013,different,[codes] 013 solves 4x^3 > x^4 by signs; 020 equates two pieces at a join.
+2023-6511-Q24,2023-6513-Q25,0.67,MA-05-005,MA-05-010,different,[codes] 005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+2023-6511-Q24,2023-6523-Q25A,0.60,MA-05-005,MA-05-040,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023-6511-Q24,2023-6543-Q21,0.75,MA-05-005,MA-05-007,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2023-6511-Q24,2023-6551-Q22A,0.50,MA-05-005,MA-05-004,different,"[codes] 004 finds two one-sided limits of a difference quotient and compares them; 005 differentiates one formula by the chain rule, with no point to test."
+2023-6511-Q24,2024C-65S3-Q27A,0.60,MA-05-005,MA-05-040,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023-6511-Q24,2025-6511-Q32A,0.60,MA-05-005,MA-05-033,different,"[codes] 005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+2023-6511-Q24,2025-6521-Q29A,0.80,MA-05-005,MA-05-040,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023-6511-Q24,2025-6521-Q29B,0.60,MA-05-005,MA-05-032,different,"[codes] 005 differentiates an explicit function; 032 is paid for squaring, factorising and rejecting x = y before y is explicit."
+2023-6511-Q24,2025C-65BS-Q33B,1.00,MA-05-005,MA-05-040,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023-6511-Q24,2026-6551-Q33A,0.50,MA-05-005,MA-05-007,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2023-6511-Q38-i,2023-6543-Q37B-iii,0.50,MA-05-049,MA-05-026,different,"[codes] 026 differentiates the piece that holds at a point; 049 puts a point into the curve for a constant, with no derivative."
+2023-6511-Q38-i,2024-6513-Q22B,0.50,MA-05-049,MA-05-007,different,"[codes] 007 differentiates an equation; 049 puts a point into a curve and solves for a constant, with no derivative."
+2023-6511-Q38-i,2024-6521-Q22A,0.60,MA-05-049,MA-05-026,different,"[codes] 026 differentiates the piece that holds at a point; 049 puts a point into the curve for a constant, with no derivative."
+2023-6511-Q38-i,2024-6522-Q25B,0.50,MA-05-049,MA-05-011,different,[codes] 011 differentiates twice; 049 puts a point into the curve and solves for a constant.
+2023-6511-Q38-i,2025C-65BS-Q22A,0.50,MA-05-049,MA-05-018,different,[codes] 018 evaluates a limit to find a constant; 049 puts a point into a polynomial.
+2023-6511-Q38-ii,2023-6531-Q25A,0.50,MA-05-011,MA-05-009,different,[codes] 009 is a first derivative through a logarithm; 011 is a second derivative of a function the ordinary rules handle.
+2023-6511-Q38-ii,2023-6541-Q36B-iii,0.50,MA-05-011,MA-05-026,different,[codes] 011 needs a second derivative of one formula; 026 needs a first derivative of the piece that holds.
+2023-6511-Q38-ii,2024-6522-Q30B,1.00,MA-05-011,MA-05-007,different,[codes] 007 collects a first derivative from an equation; 011 differentiates an explicit function twice.
+2023-6511-Q38-ii,2024-6551-Q26A,0.50,MA-05-011,MA-05-037,different,[codes] 011 differentiates an explicit function twice; 037 takes logarithms of an equation in x and y for a first derivative.
+2023-6511-Q38-ii,2026-6521-Q38-i,0.50,MA-05-011,MA-05-026,different,[codes] 011 needs a second derivative of one formula; 026 needs a first derivative of the piece that holds.
+2023-6511-Q38-ii,2026-6521-Q38-ii,1.00,MA-05-011,MA-05-026,different,[codes] 011 needs a second derivative of one formula; 026 needs a first derivative of the piece that holds.
+2023-6511-Q38-ii,2026-6531-Q21,0.50,MA-05-011,MA-05-010,different,"[codes] 010 divides two parameter derivatives, once; 011 differentiates an explicit function twice."
+2023-6511-Q38-ii,2026-6531-Q36-ii,1.00,MA-05-011,MA-05-005,different,[codes] 005 stops at the first derivative; 011 differentiates again and puts both into a relation or a value.
+2023-6512-Q09,2023-65B-Q07,0.55,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-6512-Q09,2024-6541-Q07,0.50,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-6512-Q09,2025-6542-Q04,0.45,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-6512-Q09,2026-6531-Q07,0.45,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-6513-Q04,2024-6531-Q04,0.50,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2023-6513-Q04,2026C-65B7-Q04,1.00,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2023-6513-Q25,2023-6543-Q21,0.50,MA-05-010,MA-05-007,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2023-6513-Q25,2024-6521-Q22B,0.50,MA-05-010,MA-05-005,different,[codes] 005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+2023-6513-Q25,2024-6553-Q27,0.50,MA-05-010,MA-05-040,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2023-6513-Q25,2025-6521-Q29A,0.57,MA-05-010,MA-05-040,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2023-6513-Q25,2025C-65BS-Q33B,0.67,MA-05-010,MA-05-040,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2023-6513-Q25,2026C-6573-Q27,0.62,MA-05-010,MA-05-005,different,[codes] 005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+2023-6521-Q15,2024-6531-Q04,0.50,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2023-6521-Q15,2026C-65B7-Q04,1.00,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2023-6521-Q16,2023-6541-Q07,0.50,MA-05-031,MA-05-027,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2023-6521-Q16,2023-65B-Q06,0.75,MA-05-031,MA-05-027,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2023-6521-Q16,2023C-65C1-Q14,0.50,MA-05-031,MA-05-048,different,[codes] 031 has no variable exponent and needs no logarithm; 048 must take logarithms of both sides before it collects dy/dx.
+2023-6521-Q16,2023C-65C3-Q15,0.50,MA-05-031,MA-05-027,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2023-6521-Q16,2024C-65S3-Q07,0.67,MA-05-031,MA-05-047,different,[codes] 031 differentiates an equation in x and y directly; 047 takes the logarithm of an explicit x^x.
+2023-6521-Q16,2025-6541-Q04,0.50,MA-05-031,MA-05-038,different,[codes] 031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+2023-6521-Q16,2026-6532-Q01,1.00,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2023-6521-Q16,2026-65B-Q07,0.60,MA-05-031,MA-05-030,different,[codes] 030 reduces an inverse expression by an identity; 031 differentiates an equation in x and y and collects dy/dx.
+2023-6521-Q25A,2024-6511-Q21B,0.75,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023-6521-Q25A,2024-6511-Q27A,1.00,MA-05-040,MA-05-033,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2023-6521-Q25A,2024-6512-Q24A,0.60,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6521-Q25A,2024-6521-Q22B,0.50,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023-6521-Q25A,2024-6522-Q30A,0.67,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023-6521-Q25A,2024-6531-Q22A,0.50,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023-6521-Q25A,2024-6541-Q22B,0.50,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023-6521-Q25A,2024-6551-Q26B,1.00,MA-05-040,MA-05-033,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2023-6521-Q25A,2024C-65S1-Q27A,0.50,MA-05-040,MA-05-043,different,[codes] 040 differentiates a cleared first derivative again; 043 inverts dx/dy for a first derivative.
+2023-6521-Q25A,2024C-65S2-Q27B,0.50,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023-6521-Q25A,2025-6511-Q32A,0.75,MA-05-040,MA-05-033,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2023-6521-Q25A,2025-6521-Q29B,0.75,MA-05-040,MA-05-032,different,[codes] 032 ends at a first derivative after factorising; 040 differentiates a cleared first derivative again.
+2023-6521-Q25A,2025C-65S1-Q22,0.67,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6521-Q25A,2026C-6572-Q27,0.75,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023-6521-Q25B,2023C-65C3-Q23,0.50,MA-05-044,MA-05-002,different,"[codes] 002 equates limits only; 044 also equates the left and right derivatives at the join, and that second law fixes the second constant."
+2023-6523-Q25A,2024-6511-Q21B,0.60,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023-6523-Q25A,2024-6511-Q27A,0.75,MA-05-040,MA-05-033,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2023-6523-Q25A,2024-6512-Q24A,0.50,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6523-Q25A,2024-6521-Q22B,0.67,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023-6523-Q25A,2024-6522-Q30A,0.50,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023-6523-Q25A,2024-6551-Q26B,0.75,MA-05-040,MA-05-033,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2023-6523-Q25A,2025-6511-Q32A,1.00,MA-05-040,MA-05-033,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2023-6523-Q25A,2025-6521-Q25A,0.60,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023-6523-Q25A,2025-6521-Q29B,1.00,MA-05-040,MA-05-032,different,[codes] 032 ends at a first derivative after factorising; 040 differentiates a cleared first derivative again.
+2023-6523-Q25A,2025-65B-Q33B,0.50,MA-05-040,MA-05-011,different,"[codes] 011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two; second reader agreed"
+2023-6523-Q25A,2025C-65S1-Q22,0.50,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6523-Q25A,2026C-6572-Q27,1.00,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023-6523-Q25A,SQP2627-041-Q22,0.50,MA-05-040,MA-05-015,different,[codes] 015 is given dy/dx = 0 and proves y; 040 differentiates a cleared first derivative again to a second order relation.
+2023-6531-Q15,2023-6552-Q09,0.50,MA-05-012,MA-05-023,different,[codes] 012 solves for a constant from the two slopes; 023 has no unknown and judges a modulus or step function.
+2023-6531-Q15,2023-65B-Q07,0.56,MA-05-012,MA-05-019,different,[codes] 012 needs equal one-sided derivatives as well as continuity; 019 needs one limit equal to the value.
+2023-6531-Q15,2023C-65BC-Q08,0.56,MA-05-012,MA-05-020,different,"[codes] 012 needs equal slopes at the join, which decides k in 2023-6531-Q15 where every k gives continuity; 020 equates the pieces' values only."
+2023-6531-Q15,2026-6531-Q07,0.62,MA-05-012,MA-05-019,different,[codes] 012 needs equal one-sided derivatives as well as continuity; 019 needs one limit equal to the value.
+2023-6531-Q15,2026-65B-Q06,0.50,MA-05-012,MA-05-019,different,[codes] 012 needs equal one-sided derivatives as well as continuity; 019 needs one limit equal to the value.
+2023-6531-Q15,SQP2627-041-Q10,0.45,MA-05-012,MA-05-013,different,[codes] 012 equates values and slopes at a join to find constants; 013 solves an inequality between x^4 and its derivative.
+2023-6531-Q16,2023-6551-Q08,0.75,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6531-Q16,2023C-65BC-Q09,0.50,MA-05-027,MA-05-030,different,[codes] 027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+2023-6531-Q16,2023C-65C1-Q14,0.50,MA-05-027,MA-05-048,different,[codes] 027 has an explicit y; 048 takes logarithms of both sides of (cos x)^y = (cos y)^x and collects dy/dx.
+2023-6531-Q16,2024-6523-Q01,0.67,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2023-6531-Q16,2024-6533-Q02,0.67,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6531-Q16,2024-6552-Q07,0.50,MA-05-027,MA-05-031,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2023-6531-Q16,2024C-65S1-Q07,0.50,MA-05-027,MA-05-046,different,[codes] 027 has one formula in x; 046 has x and y in a parameter and takes the ratio of derivatives.
+2023-6531-Q16,2025-6541-Q04,0.50,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6531-Q16,2025-6561-Q08,0.75,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6531-Q16,2025-65B-Q09,0.75,MA-05-027,MA-05-030,different,[codes] 027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+2023-6531-Q16,2025C-65S3-Q08,0.75,MA-05-027,MA-05-039,different,[codes] 027 is a first derivative through layers; 039 is a second derivative in a parameter with the factor dt/dx.
+2023-6531-Q16,2026-6531-Q08,0.67,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2023-6531-Q16,2026-6533-Q12,0.67,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2023-6531-Q16,2026-6541-Q07,0.50,MA-05-027,MA-05-019,different,[codes] 019 evaluates a limit and equates it to the value; 027 differentiates layer by layer.
+2023-6531-Q16,2026-65B-Q07,0.60,MA-05-027,MA-05-030,different,[codes] 027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+2023-6531-Q25A,2023-6541-Q22,0.67,MA-05-009,MA-05-007,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2023-6531-Q25A,2024-6522-Q30B,0.50,MA-05-009,MA-05-007,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2023-6531-Q25A,2024-6523-Q28B,0.50,MA-05-009,MA-05-005,different,"[codes] 005 meets constant powers and constant bases; 009 has x in both base and exponent, so a logarithm is taken before anything is differentiated."
+2023-6531-Q25A,2024C-65S1-Q22A,0.50,MA-05-009,MA-05-040,different,"[codes] 009 ends at the first derivative of a variable power; 040 differentiates a first derivative relation again, as in 2023C-65BC-Q23."
+2023-6531-Q25A,2024C-65S1-Q22B,0.67,MA-05-009,MA-05-037,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2023-6531-Q25A,2024C-65S2-Q27A,0.50,MA-05-009,MA-05-006,different,[codes] 006 substitutes to remove an inverse function; 009 takes the logarithm of a function raised to a function.
+2023-6531-Q25A,2025-6511-Q21B,0.50,MA-05-009,MA-05-007,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2023-6531-Q25A,2025-6561-Q22B,0.67,MA-05-009,MA-05-037,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2023-6531-Q25A,2025-6571-Q23B,0.50,MA-05-009,MA-05-007,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2023-6531-Q25A,2026-6511-Q21B,0.50,MA-05-009,MA-05-007,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2023-6531-Q25A,2026-6521-Q22,0.50,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2023-6531-Q25A,2026-6521-Q38-ii,0.50,MA-05-009,MA-05-026,different,[codes] 009 takes the logarithm of a variable power; 026 picks a piece or a modulus branch and differentiates it by rule.
+2023-6531-Q25A,2026-6531-Q36-ii,0.50,MA-05-009,MA-05-005,different,"[codes] 005 meets constant powers and constant bases; 009 has x in both base and exponent, so a logarithm is taken before anything is differentiated."
+2023-6531-Q25A,2026-6532-Q24,0.67,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2023-6531-Q25A,2026-6541-Q28A,0.67,MA-05-009,MA-05-007,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2023-6531-Q25A,2026-65B-Q37-i,0.67,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2023-6531-Q25A,2026-65B-Q37-ii,0.50,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2023-6531-Q25B,2023-6553-Q21B,0.50,MA-05-010,MA-05-016,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6531-Q25B,2024-6511-Q27B,0.57,MA-05-010,MA-05-009,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2023-6531-Q25B,2024-6523-Q28B,0.57,MA-05-010,MA-05-005,different,[codes] 005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+2023-6531-Q25B,2024-6551-Q27,0.50,MA-05-010,MA-05-016,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6531-Q25B,2024C-65S1-Q22A,0.57,MA-05-010,MA-05-040,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2023-6531-Q25B,2024C-65S2-Q27A,0.57,MA-05-010,MA-05-006,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2023-6531-Q25B,2025-6511-Q21B,0.57,MA-05-010,MA-05-007,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2023-6531-Q25B,2025-6511-Q32B,0.67,MA-05-010,MA-05-016,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6531-Q25B,2025C-65BS-Q22B,0.57,MA-05-010,MA-05-006,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2023-6531-Q25B,2025C-65BS-Q33A,0.50,MA-05-010,MA-05-006,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2023-6531-Q25B,2026-6513-Q35,0.50,MA-05-010,MA-05-016,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6531-Q25B,2026-6531-Q30,0.71,MA-05-010,MA-05-037,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2023-6541-Q06,2024-6531-Q04,0.50,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2023-6541-Q06,2026C-65B7-Q04,1.00,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2023-6541-Q07,2023-6551-Q08,0.75,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6541-Q07,2023C-65BC-Q09,0.50,MA-05-027,MA-05-030,different,[codes] 027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+2023-6541-Q07,2023C-65C1-Q14,0.50,MA-05-027,MA-05-048,different,[codes] 027 has an explicit y; 048 takes logarithms of both sides of (cos x)^y = (cos y)^x and collects dy/dx.
+2023-6541-Q07,2024-6533-Q02,0.67,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6541-Q07,2024-6552-Q07,1.00,MA-05-027,MA-05-031,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2023-6541-Q07,2024C-65S1-Q07,0.50,MA-05-027,MA-05-046,different,[codes] 027 has one formula in x; 046 has x and y in a parameter and takes the ratio of derivatives.
+2023-6541-Q07,2024C-65S3-Q07,0.67,MA-05-027,MA-05-047,different,[codes] 027 has constant powers; 047 has x in base and exponent and needs a logarithm.
+2023-6541-Q07,2025-6541-Q04,1.00,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6541-Q07,2026-6531-Q08,0.67,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2023-6541-Q07,2026-6532-Q01,0.50,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2023-6541-Q07,2026-65B-Q07,0.60,MA-05-027,MA-05-030,different,[codes] 027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+2023-6541-Q22,2024-6511-Q27B,0.75,MA-05-007,MA-05-009,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2023-6541-Q22,2024-6511-Q36-ii,0.50,MA-05-007,MA-05-005,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2023-6541-Q22,2024-65B-Q22B,0.50,MA-05-007,MA-05-037,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2023-6541-Q22,2024C-65S1-Q22A,0.75,MA-05-007,MA-05-040,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6541-Q22,2024C-65S1-Q22B,1.00,MA-05-007,MA-05-037,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2023-6541-Q22,2024C-65S2-Q27A,0.75,MA-05-007,MA-05-006,different,[codes] 006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+2023-6541-Q22,2025-6561-Q22B,1.00,MA-05-007,MA-05-037,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2023-6541-Q22,2025C-65BS-Q33A,0.60,MA-05-007,MA-05-006,different,[codes] 006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+2023-6541-Q22,2025C-65S1-Q33A,0.50,MA-05-007,MA-05-009,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2023-6541-Q22,2026-6531-Q30,0.60,MA-05-007,MA-05-037,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2023-6541-Q22,2026-6532-Q24,0.50,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2023-6541-Q22,2026-65B-Q37-i,1.00,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2023-6541-Q22,2026-65B-Q37-ii,0.75,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2023-6541-Q36B-iii,2024-6522-Q30B,0.50,MA-05-026,MA-05-007,different,[codes] 007 collects dy/dx from an equation; 026 picks the piece that holds and differentiates it by rule.
+2023-6541-Q36B-iii,2026-6531-Q21,1.00,MA-05-026,MA-05-010,different,[codes] 010 divides dy/dt by dx/dt; 026 picks the piece that holds and differentiates it.
+2023-6541-Q36B-iii,2026-6531-Q36-ii,0.50,MA-05-026,MA-05-005,different,"[codes] 005 has one formula everywhere; 026 must first choose the piece, or the sign of a modulus, that holds at the point."
+2023-6541-Q36B-iii,2026-6532-Q24,0.67,MA-05-026,MA-05-010,different,[codes] 010 divides dy/dt by dx/dt; 026 picks the piece that holds and differentiates it.
+2023-6541-Q36B-iii,2026-65B-Q37-ii,0.50,MA-05-026,MA-05-010,different,[codes] 010 divides dy/dt by dx/dt; 026 picks the piece that holds and differentiates it.
+2023-6542-Q07,2023C-65BC-Q09,0.50,MA-05-027,MA-05-030,different,[codes] 027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+2023-6542-Q07,2024-6533-Q02,0.67,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6542-Q07,2024-6552-Q07,0.50,MA-05-027,MA-05-031,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2023-6542-Q07,2025-6541-Q04,0.50,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6542-Q07,2025-6561-Q08,0.75,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6542-Q07,2026-6531-Q08,0.67,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2023-6543-Q21,2023-6551-Q22A,0.60,MA-05-007,MA-05-004,different,[codes] 004 compares left and right derivatives at a point; 007 differentiates an equation in x and y and collects dy/dx.
+2023-6543-Q21,2024-6521-Q26B,0.67,MA-05-007,MA-05-005,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2023-6543-Q21,2024-6553-Q27,0.50,MA-05-007,MA-05-040,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6543-Q21,2024C-65S3-Q27A,0.75,MA-05-007,MA-05-040,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6543-Q21,2025-6521-Q29A,0.60,MA-05-007,MA-05-040,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6543-Q21,2025C-65BS-Q33B,0.75,MA-05-007,MA-05-040,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6543-Q21,2026C-6571-Q22B,0.50,MA-05-007,MA-05-041,different,[codes] 007 stops at dy/dx; 041 differentiates it again and puts dy/dx back in (1/2 + 1/2).
+2023-6543-Q37B-iii,2024-6513-Q22B,0.50,MA-05-026,MA-05-007,different,[codes] 007 collects dy/dx from an equation; 026 picks the piece that holds and differentiates it by rule.
+2023-6543-Q37B-iii,2024-6522-Q25B,0.50,MA-05-026,MA-05-011,different,[codes] 011 needs a second derivative of one formula; 026 needs a first derivative of the piece that holds.
+2023-6543-Q37B-iii,2026-6531-Q21,0.67,MA-05-026,MA-05-010,different,[codes] 010 divides dy/dt by dx/dt; 026 picks the piece that holds and differentiates it.
+2023-6543-Q37B-iii,2026-6532-Q24,0.50,MA-05-026,MA-05-010,different,[codes] 010 divides dy/dt by dx/dt; 026 picks the piece that holds and differentiates it.
+2023-6551-Q06,2024-6511-Q13,0.60,MA-05-047,MA-05-027,different,[codes] 027 has constant powers; 047 has x in base and exponent and needs a logarithm.
+2023-6551-Q06,2024-6521-Q13,0.75,MA-05-047,MA-05-029,different,[codes] 029 is one standard derivative; 047 takes the logarithm of x^x.
+2023-6551-Q06,2024-6531-Q14,1.00,MA-05-047,MA-05-036,different,[codes] 036 divides derivatives of two exponentials with constant bases; 047 has x in base and exponent and takes a logarithm.
+2023-6551-Q06,2024-6532-Q02,1.00,MA-05-047,MA-05-036,different,[codes] 036 divides derivatives of two exponentials with constant bases; 047 has x in base and exponent and takes a logarithm.
+2023-6551-Q08,2023C-65C1-Q14,0.75,MA-05-038,MA-05-048,different,[codes] 038 needs a second derivative of a given function; 048 takes logarithms of an equation in x and y for a first derivative.
+2023-6551-Q08,2024-6523-Q01,0.50,MA-05-038,MA-05-029,different,[codes] 029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+2023-6551-Q08,2024-6552-Q07,0.75,MA-05-038,MA-05-031,different,[codes] 031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+2023-6551-Q08,2024C-65S1-Q07,0.67,MA-05-038,MA-05-046,different,[codes] 038 needs a second derivative; 046 stops at (dy/dt)/(dx/dt).
+2023-6551-Q08,2024C-65S3-Q07,0.50,MA-05-038,MA-05-047,different,[codes] 038 needs a second derivative by ordinary rules; 047 is a first derivative of x^x by logarithms.
+2023-6551-Q08,2025-65B-Q09,0.60,MA-05-038,MA-05-030,different,[codes] 030 reduces an inverse expression and differentiates once; 038 needs a second derivative.
+2023-6551-Q08,2025C-65S3-Q08,0.60,MA-05-038,MA-05-039,different,[codes] 038 differentiates y twice in x or uses a relation without the parameter; 039 needs d/dt(dy/dx) . dt/dx at a value of t.
+2023-6551-Q08,2026-6531-Q08,0.50,MA-05-038,MA-05-029,different,[codes] 029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+2023-6551-Q08,2026-6533-Q12,0.50,MA-05-038,MA-05-029,different,[codes] 029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+2023-6551-Q08,2026-65B-Q07,0.80,MA-05-038,MA-05-030,different,[codes] 030 reduces an inverse expression and differentiates once; 038 needs a second derivative.
+2023-6551-Q08,2026C-6572-Q14,0.60,MA-05-038,MA-05-031,different,[codes] 031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+2023-6551-Q08,2026C-65B7-Q05,0.60,MA-05-038,MA-05-027,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023-6551-Q22A,2024C-65S3-Q27A,0.50,MA-05-004,MA-05-040,different,[codes] 004 compares two one-sided derivatives at a point; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6551-Q22A,2025C-65BS-Q33B,0.50,MA-05-004,MA-05-040,different,[codes] 004 compares two one-sided derivatives at a point; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023-6551-Q22B,2023C-65C1-Q23,0.50,MA-05-018,MA-05-002,different,[codes] 002 reads each piece's limit by putting the point in and equates them; 018 must work out a 0/0 limit by factorising or sin h/h before it has anything to equate.
+2023-6551-Q22B,2024-6531-Q26B,0.45,MA-05-018,MA-05-002,different,[codes] 002 reads each piece's limit by putting the point in and equates them; 018 must work out a 0/0 limit by factorising or sin h/h before it has anything to equate.
+2023-6551-Q27A,2024-65B-Q22A,0.50,MA-05-028,MA-05-006,different,[codes] 006 ends when one reduced expression is differentiated; 028 needs a second expression in the same variable and the ratio of the two derivatives (1/2 to 1).
+2023-6551-Q27A,2025-6561-Q27A,0.60,MA-05-028,MA-05-006,different,[codes] 006 ends when one reduced expression is differentiated; 028 needs a second expression in the same variable and the ratio of the two derivatives (1/2 to 1).
+2023-6551-Q27A,2025-65B-Q22B,0.50,MA-05-028,MA-05-005,different,[codes] 005 differentiates one function in x; 028 reduces two inverse expressions by a substitution and divides their derivatives.
+2023-6551-Q27A,2025-65B-Q33A,0.60,MA-05-028,MA-05-009,different,[codes] 009 takes the logarithm of a variable power; 028 reduces two inverse expressions by one substitution and divides.
+2023-6551-Q27B,2023-65B-Q22,0.50,MA-05-011,MA-05-043,different,[codes] 011 differentiates an explicit function twice; 043 inverts dx/dy to reach a first derivative.
+2023-6551-Q27B,2024-6512-Q24A,0.50,MA-05-011,MA-05-007,different,[codes] 007 collects a first derivative from an equation; 011 differentiates an explicit function twice.
+2023-6551-Q27B,2024-65B-Q26,0.56,MA-05-011,MA-05-016,different,[codes] 011 differentiates y twice in x; 016 differentiates dy/dx in t and must multiply by dt/dx.
+2023-6551-Q27B,2026C-65B7-Q33,0.50,MA-05-011,MA-05-040,different,"[codes] 011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two; second reader agreed"
+2023-6551-Q27B,SQP2627-041-Q22,0.50,MA-05-011,MA-05-015,different,[codes] 011 differentiates an explicit function twice; 015 uses dy/dx = 0 in an implicit equation to find y.
+2023-6552-Q09,2026C-65B7-Q04,0.67,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2023-6553-Q21A,2023C-65C1-Q23,0.70,MA-05-018,MA-05-002,different,[codes] 002 reads each piece's limit by putting the point in and equates them; 018 must work out a 0/0 limit by factorising or sin h/h before it has anything to equate.
+2023-6553-Q21B,2024-6522-Q25B,0.57,MA-05-016,MA-05-011,different,[codes] 011 differentiates y twice in x; 016 differentiates dy/dx in t and must multiply by dt/dx.
+2023-6553-Q21B,2024-6523-Q28B,0.50,MA-05-016,MA-05-005,different,[codes] 005 is one derivative in x; 016 differentiates a parametric dy/dx again in t and multiplies by dt/dx.
+2023-6553-Q21B,2024C-65S1-Q22A,0.50,MA-05-016,MA-05-040,different,"[codes] 016 works out d/dt(dy/dx) . dt/dx and stops at it; 040 clears dy/dx of its denominator and differentiates the product, never finding the second derivative alone."
+2023-6553-Q21B,2024C-65S2-Q27A,0.50,MA-05-016,MA-05-006,different,[codes] 006 reduces and differentiates once; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+2023-6553-Q21B,2024C-65S3-Q27B,0.60,MA-05-016,MA-05-009,different,[codes] 009 takes the logarithm of a variable power; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+2023-6553-Q21B,2025C-65BS-Q22B,0.50,MA-05-016,MA-05-006,different,[codes] 006 reduces and differentiates once; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+2023-6553-Q21B,2026-6521-Q22,0.80,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6553-Q21B,2026-6522-Q25,0.60,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6553-Q21B,2026-6523-Q23,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6553-Q21B,2026-6531-Q30,0.67,MA-05-016,MA-05-037,different,[codes] 016 differentiates a parametric ratio again and multiplies by dt/dx; 037 takes logarithms of an equation in x and y for a first derivative.
+2023-6553-Q21B,2026-6532-Q24,0.60,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6553-Q21B,2026-6533-Q22,0.83,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6553-Q21B,2026-65B-Q37-ii,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6553-Q21B,2026-65B-Q37A-iii,1.00,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-6553-Q21B,2026-65B-Q37B-iii,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2023-65B-Q06,2024C-65S3-Q07,0.50,MA-05-027,MA-05-047,different,[codes] 027 has constant powers; 047 has x in base and exponent and needs a logarithm.
+2023-65B-Q06,2026-6532-Q01,0.75,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2023-65B-Q06,2026-65B-Q07,0.50,MA-05-027,MA-05-030,different,[codes] 027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+2023-65B-Q07,2023C-65BC-Q08,1.00,MA-05-019,MA-05-020,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023-65B-Q22,2024-6512-Q24A,0.67,MA-05-043,MA-05-007,different,"[codes] 007 differentiates in x and collects dy/dx; 043 writes x as a function of y, finds dx/dy by the quotient rule and inverts it."
+2023-65B-Q22,2024-6521-Q26A,0.83,MA-05-043,MA-05-010,different,"[codes] 010 differentiates x and y in a parameter; 043 has no parameter, writes x in terms of y and inverts dx/dy."
+2023-65B-Q22,2024-65B-Q26,0.71,MA-05-043,MA-05-016,different,[codes] 016 is a second derivative in a parameter; 043 is a first derivative found as the reciprocal of dx/dy.
+2023-65B-Q22,2025-6551-Q23B,0.80,MA-05-043,MA-05-011,different,[codes] 011 differentiates an explicit function twice; 043 inverts dx/dy to reach a first derivative.
+2023-65B-Q22,2026-6511-Q34,0.60,MA-05-043,MA-05-040,different,[codes] 040 differentiates a cleared first derivative again; 043 inverts dx/dy for a first derivative.
+2023-65B-Q22,2026-6512-Q32,0.71,MA-05-043,MA-05-016,different,[codes] 016 is a second derivative in a parameter; 043 is a first derivative found as the reciprocal of dx/dy.
+2023-65B-Q22,2026-6551-Q22B,0.50,MA-05-043,MA-05-011,different,[codes] 011 differentiates an explicit function twice; 043 inverts dx/dy to reach a first derivative.
+2023-65B-Q22,2026C-65B7-Q33,0.67,MA-05-043,MA-05-040,different,[codes] 040 differentiates a cleared first derivative again; 043 inverts dx/dy for a first derivative.
+2023-65B-Q22,SQP2627-041-Q22,0.67,MA-05-043,MA-05-015,different,"[codes] 015 also passes through dx/dy, but its paid end (1) sets dy/dx to zero and solves for y; 043 ends at the stated dy/dx."
+2023C-65BC-Q06,2023C-65BC-Q09,0.75,MA-05-027,MA-05-030,different,[codes] 027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+2023C-65BC-Q06,2024-6533-Q02,0.50,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023C-65BC-Q06,2025-6543-Q04,0.60,MA-05-027,MA-05-034,different,[codes] 027 differentiates a natural logarithm of an inner function; 034 changes a base that holds x and finds the function is constant.
+2023C-65BC-Q06,2025-6561-Q08,0.60,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2023C-65BC-Q06,2025-65B-Q08,0.50,MA-05-027,MA-05-031,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2023C-65BC-Q06,2026-6531-Q08,0.50,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2023C-65BC-Q08,2024-6541-Q07,0.55,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023C-65BC-Q08,2024-65B-Q05,0.55,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023C-65BC-Q08,2025-6542-Q04,0.50,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023C-65BC-Q08,2026-6531-Q07,0.67,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023C-65BC-Q08,2026-65B-Q06,0.56,MA-05-020,MA-05-019,different,"[codes] 019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+2023C-65BC-Q09,2024-6533-Q02,0.67,MA-05-030,MA-05-038,different,[codes] 030 reduces an inverse expression and differentiates once; 038 needs a second derivative.
+2023C-65BC-Q09,2024-6552-Q07,0.50,MA-05-030,MA-05-031,different,[codes] 030 reduces an inverse expression by an identity; 031 differentiates an equation in x and y and collects dy/dx.
+2023C-65BC-Q09,2025-6541-Q04,0.50,MA-05-030,MA-05-038,different,[codes] 030 reduces an inverse expression and differentiates once; 038 needs a second derivative.
+2023C-65BC-Q09,2025-65B-Q08,0.67,MA-05-030,MA-05-031,different,[codes] 030 reduces an inverse expression by an identity; 031 differentiates an equation in x and y and collects dy/dx.
+2023C-65BC-Q09,2026-6531-Q08,0.67,MA-05-030,MA-05-029,different,"[codes] 029 uses the standard derivative at once; 030 must first turn the expression into the inverse function of a sine, cosine or tangent of an angle."
+2023C-65BC-Q09,2026C-65B7-Q05,0.75,MA-05-030,MA-05-027,different,[codes] 027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+2023C-65BC-Q23,2024-6511-Q21B,0.50,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023C-65BC-Q23,2024-6511-Q27A,0.67,MA-05-040,MA-05-033,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2023C-65BC-Q23,2024-6522-Q30A,1.00,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023C-65BC-Q23,2024-6531-Q22A,0.67,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023C-65BC-Q23,2024-6541-Q22B,0.67,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023C-65BC-Q23,2024-6551-Q26B,0.67,MA-05-040,MA-05-033,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2023C-65BC-Q23,2024C-65S1-Q27A,0.67,MA-05-040,MA-05-043,different,[codes] 040 differentiates a cleared first derivative again; 043 inverts dx/dy for a first derivative.
+2023C-65BC-Q23,2024C-65S2-Q27B,0.67,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023C-65BC-Q23,2025-6511-Q32A,0.50,MA-05-040,MA-05-033,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2023C-65BC-Q23,2025-6521-Q25A,0.50,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2023C-65BC-Q23,2025-6521-Q29B,0.50,MA-05-040,MA-05-032,different,[codes] 032 ends at a first derivative after factorising; 040 differentiates a cleared first derivative again.
+2023C-65BC-Q23,2025-6551-Q23B,0.50,MA-05-040,MA-05-011,different,"[codes] 011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two; second reader agreed"
+2023C-65BC-Q23,2025C-65S1-Q22,1.00,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2023C-65BC-Q23,2026C-6572-Q27,0.50,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2023C-65C1-Q14,2024-6523-Q01,0.67,MA-05-048,MA-05-029,different,[codes] 029 is one standard derivative; 048 takes logarithms of an equation in x and y and collects dy/dx.
+2023C-65C1-Q14,2024-6552-Q07,0.50,MA-05-048,MA-05-031,different,[codes] 031 has no variable exponent and needs no logarithm; 048 must take logarithms of both sides before it collects dy/dx.
+2023C-65C1-Q14,2024C-65S1-Q07,0.50,MA-05-048,MA-05-046,different,[codes] 046 divides dy/dt by dx/dt; 048 takes logarithms of an equation in x and y and collects dy/dx.
+2023C-65C1-Q14,2024C-65S3-Q07,0.67,MA-05-048,MA-05-047,different,"[codes] 047 has an explicit y, so its logarithm gives dy/dx at once; 048 has y in an exponent and inside a cosine and must collect dy/dx from both sides."
+2023C-65C1-Q14,2025-6541-Q04,0.50,MA-05-048,MA-05-038,different,[codes] 038 needs a second derivative of a given function; 048 takes logarithms of an equation in x and y for a first derivative.
+2023C-65C1-Q14,2026-6532-Q01,0.50,MA-05-048,MA-05-029,different,[codes] 029 is one standard derivative; 048 takes logarithms of an equation in x and y and collects dy/dx.
+2023C-65C1-Q14,2026-6533-Q12,0.67,MA-05-048,MA-05-029,different,[codes] 029 is one standard derivative; 048 takes logarithms of an equation in x and y and collects dy/dx.
+2023C-65C1-Q14,2026-65B-Q07,0.60,MA-05-048,MA-05-030,different,[codes] 030 reduces an inverse expression by an identity; 048 takes logarithms of an equation in x and y.
+2023C-65C1-Q14,2026C-6572-Q14,0.75,MA-05-048,MA-05-031,different,[codes] 031 has no variable exponent and needs no logarithm; 048 must take logarithms of both sides before it collects dy/dx.
+2023C-65C2-Q01,2024-6541-Q06,0.50,MA-05-014,MA-05-036,different,[codes] 014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+2023C-65C2-Q01,2024-6543-Q06,0.50,MA-05-014,MA-05-036,different,[codes] 014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+2023C-65C2-Q01,2024-6551-Q08,0.57,MA-05-014,MA-05-036,different,[codes] 014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+2023C-65C2-Q01,2026-6551-Q08,0.71,MA-05-014,MA-05-030,different,[codes] 014 needs two reduced expressions and the ratio of their derivatives; 030 reduces one and differentiates it in x.
+2023C-65C3-Q15,2026-6532-Q01,0.50,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2024-6511-Q13,2024-6521-Q13,0.50,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2024-6511-Q13,2024-6531-Q14,0.60,MA-05-027,MA-05-036,different,[codes] 027 differentiates with respect to x; 036 divides two derivatives to get one function in another.
+2024-6511-Q13,2024-6532-Q02,0.60,MA-05-027,MA-05-036,different,[codes] 027 differentiates with respect to x; 036 divides two derivatives to get one function in another.
+2024-6511-Q21B,2024-6511-Q27A,0.75,MA-05-005,MA-05-033,different,"[codes] 005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+2024-6511-Q21B,2024-6512-Q24A,0.50,MA-05-005,MA-05-007,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2024-6511-Q21B,2024-6522-Q30A,0.50,MA-05-005,MA-05-037,different,[codes] 005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+2024-6511-Q21B,2024-6551-Q26B,0.75,MA-05-005,MA-05-033,different,"[codes] 005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+2024-6511-Q21B,2025-6511-Q32A,0.60,MA-05-005,MA-05-033,different,"[codes] 005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+2024-6511-Q21B,2025-6521-Q29B,0.60,MA-05-005,MA-05-032,different,"[codes] 005 differentiates an explicit function; 032 is paid for squaring, factorising and rejecting x = y before y is explicit."
+2024-6511-Q21B,2025-65B-Q33B,0.50,MA-05-005,MA-05-011,different,[codes] 005 stops at the first derivative; 011 differentiates again and puts both into a relation or a value.
+2024-6511-Q21B,2025C-65S1-Q22,0.50,MA-05-005,MA-05-007,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2024-6511-Q27A,2024-6512-Q24A,0.60,MA-05-033,MA-05-007,different,[codes] 007 differentiates term by term; 033 changes both variables to angles and uses sum to product formulas (1 1/2 to 3 1/2 marks) before any derivative.
+2024-6511-Q27A,2024-6521-Q22B,0.50,MA-05-033,MA-05-005,different,"[codes] 005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+2024-6511-Q27A,2024-6522-Q30A,0.67,MA-05-033,MA-05-037,different,[codes] 033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+2024-6511-Q27A,2024-6523-Q28A,0.50,MA-05-033,MA-05-040,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2024-6511-Q27A,2024-6531-Q22A,0.50,MA-05-033,MA-05-037,different,[codes] 033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+2024-6511-Q27A,2024-6541-Q22B,0.50,MA-05-033,MA-05-037,different,[codes] 033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+2024-6511-Q27A,2024C-65S1-Q27A,0.50,MA-05-033,MA-05-043,different,[codes] 033 changes both variables to angles; 043 solves for x in terms of y and inverts dx/dy.
+2024-6511-Q27A,2024C-65S2-Q27B,0.50,MA-05-033,MA-05-037,different,[codes] 033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+2024-6511-Q27A,2025-6521-Q29B,0.75,MA-05-033,MA-05-032,different,"[codes] 032 squares, factorises and rejects x = y to make y explicit; 033 puts sines for x and y and uses sum to product formulas, and never makes y explicit."
+2024-6511-Q27A,2025C-65S1-Q22,0.67,MA-05-033,MA-05-007,different,[codes] 007 differentiates term by term; 033 changes both variables to angles and uses sum to product formulas (1 1/2 to 3 1/2 marks) before any derivative.
+2024-6511-Q27A,2026-6511-Q34,0.50,MA-05-033,MA-05-040,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2024-6511-Q27A,2026C-6572-Q27,0.75,MA-05-033,MA-05-005,different,"[codes] 005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+2024-6511-Q27B,2024-6521-Q22A,0.50,MA-05-009,MA-05-026,different,[codes] 009 takes the logarithm of a variable power; 026 picks a piece or a modulus branch and differentiates it by rule.
+2024-6511-Q27B,2024-6523-Q28B,0.60,MA-05-009,MA-05-005,different,"[codes] 005 meets constant powers and constant bases; 009 has x in both base and exponent, so a logarithm is taken before anything is differentiated."
+2024-6511-Q27B,2024C-65S1-Q22A,0.60,MA-05-009,MA-05-040,different,"[codes] 009 ends at the first derivative of a variable power; 040 differentiates a first derivative relation again, as in 2023C-65BC-Q23."
+2024-6511-Q27B,2024C-65S1-Q22B,0.75,MA-05-009,MA-05-037,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024-6511-Q27B,2024C-65S2-Q27A,0.60,MA-05-009,MA-05-006,different,[codes] 006 substitutes to remove an inverse function; 009 takes the logarithm of a function raised to a function.
+2024-6511-Q27B,2025-6511-Q21B,1.00,MA-05-009,MA-05-007,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2024-6511-Q27B,2025-6561-Q22B,0.75,MA-05-009,MA-05-037,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024-6511-Q27B,2025-6571-Q23B,0.60,MA-05-009,MA-05-007,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2024-6511-Q27B,2025C-65BS-Q33A,0.80,MA-05-009,MA-05-006,different,[codes] 006 substitutes to remove an inverse function; 009 takes the logarithm of a function raised to a function.
+2024-6511-Q27B,2026-6531-Q30,0.50,MA-05-009,MA-05-037,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024-6511-Q27B,2026-6541-Q28A,0.75,MA-05-009,MA-05-007,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2024-6511-Q27B,2026-65B-Q37-i,0.75,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024-6511-Q27B,2026-65B-Q37-ii,0.60,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024-6511-Q27B,2026-65B-Q37B-iii,0.57,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024-6511-Q36-ii,2024-65B-Q22B,0.50,MA-05-005,MA-05-037,different,[codes] 005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+2024-6511-Q36-ii,2024C-65S1-Q22B,0.50,MA-05-005,MA-05-037,different,[codes] 005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+2024-6511-Q36-ii,2025-6561-Q22B,0.50,MA-05-005,MA-05-037,different,[codes] 005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+2024-6511-Q36-ii,2025C-65S1-Q33A,0.50,MA-05-005,MA-05-009,different,"[codes] 005 meets constant powers and constant bases; 009 has x in both base and exponent, so a logarithm is taken before anything is differentiated."
+2024-6511-Q36-ii,2026-6541-Q28A,0.50,MA-05-005,MA-05-007,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2024-6511-Q36-ii,2026-65B-Q37-i,0.50,MA-05-005,MA-05-010,different,[codes] 005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+2024-6512-Q24A,2024-6521-Q26A,0.57,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2024-6512-Q24A,2024-6531-Q26A,0.57,MA-05-007,MA-05-043,different,"[codes] 007 differentiates in x and collects dy/dx; 043 writes x as a function of y, finds dx/dy by the quotient rule and inverts it."
+2024-6512-Q24A,2024-6551-Q26B,0.60,MA-05-007,MA-05-033,different,[codes] 007 differentiates term by term; 033 changes both variables to angles and uses sum to product formulas (1 1/2 to 3 1/2 marks) before any derivative.
+2024-6512-Q24A,2024-65B-Q26,0.50,MA-05-007,MA-05-016,different,[codes] 007 collects dy/dx from an equation in x and y; 016 differentiates a parametric dy/dx in t and multiplies by dt/dx.
+2024-6512-Q24A,2024C-65S1-Q27A,0.60,MA-05-007,MA-05-043,different,"[codes] 007 differentiates in x and collects dy/dx; 043 writes x as a function of y, finds dx/dy by the quotient rule and inverts it."
+2024-6512-Q24A,2025-6511-Q32A,0.50,MA-05-007,MA-05-033,different,[codes] 007 differentiates term by term; 033 changes both variables to angles and uses sum to product formulas (1 1/2 to 3 1/2 marks) before any derivative.
+2024-6512-Q24A,2025-6521-Q29B,0.50,MA-05-007,MA-05-032,different,"[codes] 007 differentiates the equation as it stands and collects dy/dx; 032 must square, factorise and reject x = y (2 of 3 marks) before it differentiates an explicit y."
+2024-6512-Q24A,2025-6551-Q23B,0.80,MA-05-007,MA-05-011,different,[codes] 007 collects a first derivative from an equation; 011 differentiates an explicit function twice.
+2024-6512-Q24A,2026-6511-Q34,0.60,MA-05-007,MA-05-040,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2024-6512-Q24A,2026-6512-Q32,0.50,MA-05-007,MA-05-016,different,[codes] 007 collects dy/dx from an equation in x and y; 016 differentiates a parametric dy/dx in t and multiplies by dt/dx.
+2024-6512-Q24A,2026-6523-Q23,0.50,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2024-6512-Q24A,2026-6551-Q22B,0.50,MA-05-007,MA-05-011,different,[codes] 007 collects a first derivative from an equation; 011 differentiates an explicit function twice.
+2024-6512-Q24A,2026C-6572-Q27,0.50,MA-05-007,MA-05-005,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2024-6513-Q01,2024-6523-Q01,0.50,MA-05-046,MA-05-029,different,[codes] 029 is one standard derivative; 046 divides dy/dt by dx/dt.
+2024-6513-Q01,2024-6533-Q02,0.50,MA-05-046,MA-05-038,different,[codes] 038 needs a second derivative; 046 stops at (dy/dt)/(dx/dt).
+2024-6513-Q01,2024-6542-Q06,1.00,MA-05-046,MA-05-031,different,[codes] 031 has one equation in x and y; 046 has two in a parameter and divides their derivatives.
+2024-6513-Q01,2024C-65S3-Q07,0.50,MA-05-046,MA-05-047,different,[codes] 046 divides dy/dt by dx/dt; 047 takes the logarithm of x^x.
+2024-6513-Q01,2025-65B-Q08,0.50,MA-05-046,MA-05-031,different,[codes] 031 has one equation in x and y; 046 has two in a parameter and divides their derivatives.
+2024-6513-Q01,2025C-65BS-Q08,1.00,MA-05-046,MA-05-023,different,[codes] 023 judges whether a derivative exists at a corner; 046 divides dy/dt by dx/dt.
+2024-6513-Q01,2025C-65S1-Q07,0.50,MA-05-046,MA-05-039,different,[codes] 039 differentiates the ratio again in t and multiplies by dt/dx; 046 stops at the ratio.
+2024-6513-Q01,2026-6521-Q07,1.00,MA-05-046,MA-05-031,different,[codes] 031 has one equation in x and y; 046 has two in a parameter and divides their derivatives.
+2024-6513-Q01,2026-6522-Q18,1.00,MA-05-046,MA-05-031,different,[codes] 031 has one equation in x and y; 046 has two in a parameter and divides their derivatives.
+2024-6513-Q01,2026-6523-Q11,1.00,MA-05-046,MA-05-031,different,[codes] 031 has one equation in x and y; 046 has two in a parameter and divides their derivatives.
+2024-6513-Q01,2026-6531-Q08,0.50,MA-05-046,MA-05-029,different,[codes] 029 is one standard derivative; 046 divides dy/dt by dx/dt.
+2024-6513-Q01,2026-6533-Q12,0.50,MA-05-046,MA-05-029,different,[codes] 029 is one standard derivative; 046 divides dy/dt by dx/dt.
+2024-6521-Q13,2024-6531-Q14,0.75,MA-05-029,MA-05-036,different,[codes] 029 differentiates with respect to x; 036 divides two derivatives.
+2024-6521-Q13,2024-6532-Q02,0.75,MA-05-029,MA-05-036,different,[codes] 029 differentiates with respect to x; 036 divides two derivatives.
+2024-6521-Q22A,2024-6523-Q28B,0.50,MA-05-026,MA-05-005,different,"[codes] 005 has one formula everywhere; 026 must first choose the piece, or the sign of a modulus, that holds at the point."
+2024-6521-Q22A,2025-6511-Q21B,0.50,MA-05-026,MA-05-007,different,[codes] 007 collects dy/dx from an equation; 026 picks the piece that holds and differentiates it by rule.
+2024-6521-Q22B,2024-6551-Q26B,0.50,MA-05-005,MA-05-033,different,"[codes] 005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+2024-6521-Q22B,2025-6511-Q32A,0.67,MA-05-005,MA-05-033,different,"[codes] 005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+2024-6521-Q22B,2025-6521-Q29B,0.67,MA-05-005,MA-05-032,different,"[codes] 005 differentiates an explicit function; 032 is paid for squaring, factorising and rejecting x = y before y is explicit."
+2024-6521-Q26A,2024-6523-Q28A,0.50,MA-05-010,MA-05-040,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2024-6521-Q26A,2024-6531-Q22A,0.50,MA-05-010,MA-05-037,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024-6521-Q26A,2024-6531-Q26A,0.50,MA-05-010,MA-05-043,different,"[codes] 010 differentiates x and y in a parameter; 043 has no parameter, writes x in terms of y and inverts dx/dy."
+2024-6521-Q26A,2024-6541-Q22B,0.50,MA-05-010,MA-05-037,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024-6521-Q26A,2024-65B-Q26,0.62,MA-05-010,MA-05-016,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2024-6521-Q26A,2024C-65S1-Q27A,0.50,MA-05-010,MA-05-043,different,"[codes] 010 differentiates x and y in a parameter; 043 has no parameter, writes x in terms of y and inverts dx/dy."
+2024-6521-Q26A,2024C-65S2-Q27B,0.50,MA-05-010,MA-05-037,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024-6521-Q26A,2025-6551-Q23B,0.67,MA-05-010,MA-05-011,different,"[codes] 010 divides two parameter derivatives, once; 011 differentiates an explicit function twice."
+2024-6521-Q26A,2026-6511-Q34,0.50,MA-05-010,MA-05-040,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2024-6521-Q26A,2026-6512-Q32,0.62,MA-05-010,MA-05-016,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2024-6521-Q26A,2026C-65B7-Q33,0.57,MA-05-010,MA-05-040,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2024-6521-Q26A,SQP2627-041-Q22,0.57,MA-05-010,MA-05-015,different,[codes] 010 divides dy/dt by dx/dt; 015 sets an implicit dy/dx equal to zero and proves the values of y.
+2024-6521-Q26B,2024-6553-Q27,0.67,MA-05-005,MA-05-040,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2024-6521-Q26B,2024C-65S3-Q27A,0.50,MA-05-005,MA-05-040,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2024-6521-Q26B,2025C-65BS-Q33B,0.50,MA-05-005,MA-05-040,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2024-6521-Q26B,2026-6551-Q22B,0.50,MA-05-005,MA-05-011,different,[codes] 005 stops at the first derivative; 011 differentiates again and puts both into a relation or a value.
+2024-6522-Q07,2025-6561-Q08,0.50,MA-05-027,MA-05-038,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2024-6522-Q25B,2024C-65S3-Q27B,0.50,MA-05-011,MA-05-009,different,[codes] 009 is a first derivative through a logarithm; 011 is a second derivative of a function the ordinary rules handle.
+2024-6522-Q25B,2025C-65BS-Q22A,0.50,MA-05-011,MA-05-018,different,[codes] 011 differentiates twice and compares with a relation to read k; 018 evaluates a limit and equates it to the value to read k.
+2024-6522-Q25B,2026-6513-Q35,0.57,MA-05-011,MA-05-016,different,[codes] 011 differentiates y twice in x; 016 differentiates dy/dx in t and must multiply by dt/dx.
+2024-6522-Q25B,2026-6522-Q25,0.50,MA-05-011,MA-05-010,different,"[codes] 010 divides two parameter derivatives, once; 011 differentiates an explicit function twice."
+2024-6522-Q25B,2026-6533-Q22,0.50,MA-05-011,MA-05-010,different,"[codes] 010 divides two parameter derivatives, once; 011 differentiates an explicit function twice."
+2024-6522-Q25B,2026-65B-Q37A-iii,0.57,MA-05-011,MA-05-010,different,"[codes] 010 divides two parameter derivatives, once; 011 differentiates an explicit function twice."
+2024-6522-Q30A,2024-6523-Q28A,0.67,MA-05-037,MA-05-040,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024-6522-Q30A,2024-6551-Q26B,0.67,MA-05-037,MA-05-033,different,[codes] 033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+2024-6522-Q30A,2024C-65S1-Q27A,0.67,MA-05-037,MA-05-043,different,"[codes] 037 takes logarithms of an equation with powers and differentiates in x; 043 has no power, writes x as a quotient in y and inverts dx/dy."
+2024-6522-Q30A,2025-6511-Q32A,0.50,MA-05-037,MA-05-033,different,[codes] 033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+2024-6522-Q30A,2025-6521-Q29B,0.50,MA-05-037,MA-05-032,different,[codes] 032 squares and factorises an equation with roots; 037 takes logarithms of an equation with powers.
+2024-6522-Q30A,2025-6551-Q23B,0.50,MA-05-037,MA-05-011,different,[codes] 011 differentiates an explicit function twice; 037 takes logarithms of an equation in x and y for a first derivative.
+2024-6522-Q30A,2025C-65S1-Q22,1.00,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2024-6522-Q30A,2026-6511-Q34,0.67,MA-05-037,MA-05-040,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024-6522-Q30A,2026C-6572-Q27,0.50,MA-05-037,MA-05-005,different,[codes] 005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+2024-6522-Q30B,2024-6551-Q26A,0.50,MA-05-007,MA-05-037,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2024-6522-Q30B,2026-6521-Q38-i,0.50,MA-05-007,MA-05-026,different,[codes] 007 collects dy/dx from an equation; 026 picks the piece that holds and differentiates it by rule.
+2024-6522-Q30B,2026-6521-Q38-ii,1.00,MA-05-007,MA-05-026,different,[codes] 007 collects dy/dx from an equation; 026 picks the piece that holds and differentiates it by rule.
+2024-6522-Q30B,2026-6531-Q21,0.50,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2024-6522-Q30B,2026-6531-Q36-ii,1.00,MA-05-007,MA-05-005,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2024-6523-Q01,2024-6542-Q06,0.50,MA-05-029,MA-05-031,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2024-6523-Q01,2025-6561-Q08,0.50,MA-05-029,MA-05-038,different,[codes] 029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+2024-6523-Q01,2025-65B-Q09,0.50,MA-05-029,MA-05-030,different,"[codes] 029 uses the standard derivative at once; 030 must first turn the expression into the inverse function of a sine, cosine or tangent of an angle."
+2024-6523-Q01,2025C-65BS-Q07,0.50,MA-05-029,MA-05-027,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2024-6523-Q01,2025C-65BS-Q08,0.50,MA-05-029,MA-05-023,different,[codes] 023 judges whether a derivative exists at a corner; 029 writes the standard derivative of an inverse function.
+2024-6523-Q01,2025C-65S3-Q08,0.50,MA-05-029,MA-05-039,different,[codes] 029 is one standard first derivative; 039 is a parametric second derivative with dt/dx.
+2024-6523-Q01,2026-6521-Q07,0.50,MA-05-029,MA-05-031,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2024-6523-Q01,2026-6522-Q18,0.50,MA-05-029,MA-05-031,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2024-6523-Q01,2026-6523-Q11,0.50,MA-05-029,MA-05-031,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2024-6523-Q01,2026C-6572-Q14,0.50,MA-05-029,MA-05-031,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2024-6523-Q28A,2024-6531-Q22A,1.00,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024-6523-Q28A,2024-6541-Q22B,1.00,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024-6523-Q28A,2024-6551-Q26B,0.50,MA-05-040,MA-05-033,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2024-6523-Q28A,2024C-65S1-Q27A,0.50,MA-05-040,MA-05-043,different,[codes] 040 differentiates a cleared first derivative again; 043 inverts dx/dy for a first derivative.
+2024-6523-Q28A,2024C-65S2-Q27B,1.00,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024-6523-Q28A,2025-6521-Q25A,0.75,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024-6523-Q28A,2025C-65S1-Q22,0.67,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2024-6523-Q28B,2024-6551-Q27,0.50,MA-05-005,MA-05-016,different,[codes] 005 is one derivative in x; 016 differentiates a parametric dy/dx again in t and multiplies by dt/dx.
+2024-6523-Q28B,2024C-65S1-Q22A,0.60,MA-05-005,MA-05-040,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2024-6523-Q28B,2025-6511-Q21B,0.60,MA-05-005,MA-05-007,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2024-6523-Q28B,2025-6511-Q32B,0.50,MA-05-005,MA-05-016,different,[codes] 005 is one derivative in x; 016 differentiates a parametric dy/dx again in t and multiplies by dt/dx.
+2024-6523-Q28B,2025C-65BS-Q22B,0.60,MA-05-005,MA-05-006,different,[codes] 005 differentiates the layers as they stand; 006 is paid for the substitution or identity that removes the inverse function first (1 1/2 to 4).
+2024-6523-Q28B,2025C-65BS-Q33A,0.50,MA-05-005,MA-05-006,different,[codes] 005 differentiates the layers as they stand; 006 is paid for the substitution or identity that removes the inverse function first (1 1/2 to 4).
+2024-6523-Q28B,2026-6513-Q35,0.50,MA-05-005,MA-05-016,different,[codes] 005 is one derivative in x; 016 differentiates a parametric dy/dx again in t and multiplies by dt/dx.
+2024-6523-Q28B,2026-6521-Q22,0.60,MA-05-005,MA-05-010,different,[codes] 005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+2024-6523-Q28B,2026-6531-Q30,0.50,MA-05-005,MA-05-037,different,[codes] 005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+2024-6523-Q28B,2026-65B-Q37A-iii,0.50,MA-05-005,MA-05-010,different,[codes] 005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+2024-6523-Q28B,2026-65B-Q37B-iii,0.57,MA-05-005,MA-05-010,different,[codes] 005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+2024-6531-Q04,2024-6543-Q07,0.50,MA-05-021,MA-05-023,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2024-6531-Q22A,2024-6551-Q26B,0.50,MA-05-037,MA-05-033,different,[codes] 033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+2024-6531-Q22A,2024C-65S1-Q27A,0.50,MA-05-037,MA-05-043,different,"[codes] 037 takes logarithms of an equation with powers and differentiates in x; 043 has no power, writes x as a quotient in y and inverts dx/dy."
+2024-6531-Q22A,2025C-65S1-Q22,0.67,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2024-6531-Q22A,2026-6511-Q34,0.50,MA-05-037,MA-05-040,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024-6531-Q26A,2025-6551-Q23B,0.67,MA-05-043,MA-05-011,different,[codes] 011 differentiates an explicit function twice; 043 inverts dx/dy to reach a first derivative.
+2024-6531-Q26A,2026-6511-Q34,0.50,MA-05-043,MA-05-040,different,[codes] 040 differentiates a cleared first derivative again; 043 inverts dx/dy for a first derivative.
+2024-6531-Q26B,2025C-65BS-Q22A,0.50,MA-05-002,MA-05-018,different,[codes] 002 reads each piece's limit by putting the point in and equates them; 018 must work out a 0/0 limit by factorising or sin h/h before it has anything to equate.
+2024-6533-Q02,2024-6542-Q06,0.50,MA-05-038,MA-05-031,different,[codes] 031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+2024-6533-Q02,2024-6552-Q07,0.67,MA-05-038,MA-05-031,different,[codes] 031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+2024-6533-Q02,2025-65B-Q09,0.50,MA-05-038,MA-05-030,different,[codes] 030 reduces an inverse expression and differentiates once; 038 needs a second derivative.
+2024-6533-Q02,2025C-65BS-Q08,0.50,MA-05-038,MA-05-023,different,[codes] 023 judges whether a first derivative exists at a corner; 038 finds a second derivative or a relation in it.
+2024-6533-Q02,2025C-65S3-Q08,0.50,MA-05-038,MA-05-039,different,[codes] 038 differentiates y twice in x or uses a relation without the parameter; 039 needs d/dt(dy/dx) . dt/dx at a value of t.
+2024-6533-Q02,2026-6521-Q07,0.50,MA-05-038,MA-05-031,different,[codes] 031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+2024-6533-Q02,2026-6522-Q18,0.50,MA-05-038,MA-05-031,different,[codes] 031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+2024-6533-Q02,2026-6523-Q11,0.50,MA-05-038,MA-05-031,different,[codes] 031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+2024-6533-Q02,2026-6531-Q08,1.00,MA-05-038,MA-05-029,different,[codes] 029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+2024-6533-Q02,2026C-65B7-Q05,0.50,MA-05-038,MA-05-027,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2024-6541-Q06,2025C-65S2-Q06,0.60,MA-05-036,MA-05-014,different,[codes] 014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+2024-6541-Q06,2026-6541-Q05,0.50,MA-05-036,MA-05-027,different,[codes] 027 differentiates with respect to x; 036 divides two derivatives to get one function in another.
+2024-6541-Q06,2026-6551-Q08,0.50,MA-05-036,MA-05-030,different,[codes] 030 reduces one inverse expression and differentiates in x; 036 divides two ordinary derivatives.
+2024-6541-Q06,SQP2627-041-Q07,0.60,MA-05-036,MA-05-014,different,[codes] 014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+2024-6541-Q22A,2024-6551-Q26A,0.50,MA-05-005,MA-05-037,different,[codes] 005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+2024-6541-Q22B,2024-6551-Q26B,0.50,MA-05-037,MA-05-033,different,[codes] 033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+2024-6541-Q22B,2024C-65S1-Q27A,0.50,MA-05-037,MA-05-043,different,"[codes] 037 takes logarithms of an equation with powers and differentiates in x; 043 has no power, writes x as a quotient in y and inverts dx/dy."
+2024-6541-Q22B,2025C-65S1-Q22,0.67,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2024-6541-Q22B,2026-6511-Q34,0.50,MA-05-037,MA-05-040,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024-6541-Q26,2024C-65S1-Q22A,0.50,MA-05-009,MA-05-040,different,"[codes] 009 ends at the first derivative of a variable power; 040 differentiates a first derivative relation again, as in 2023C-65BC-Q23."
+2024-6542-Q06,2024C-65S3-Q07,0.50,MA-05-031,MA-05-047,different,[codes] 031 differentiates an equation in x and y directly; 047 takes the logarithm of an explicit x^x.
+2024-6542-Q06,2025C-65BS-Q08,1.00,MA-05-031,MA-05-023,different,[codes] 023 judges whether a derivative exists at a corner; 031 collects dy/dx from an equation in x and y.
+2024-6542-Q06,2025C-65S1-Q07,0.50,MA-05-031,MA-05-039,different,[codes] 031 finds a first derivative from an equation; 039 finds a parametric second derivative.
+2024-6542-Q06,2026-6531-Q08,0.50,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2024-6542-Q06,2026-6533-Q12,0.50,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2024-6543-Q06,2025C-65S2-Q06,0.60,MA-05-036,MA-05-014,different,[codes] 014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+2024-6543-Q06,2026-6541-Q05,0.50,MA-05-036,MA-05-027,different,[codes] 027 differentiates with respect to x; 036 divides two derivatives to get one function in another.
+2024-6543-Q06,2026-6551-Q08,0.50,MA-05-036,MA-05-030,different,[codes] 030 reduces one inverse expression and differentiates in x; 036 divides two ordinary derivatives.
+2024-6543-Q06,SQP2627-041-Q07,0.60,MA-05-036,MA-05-014,different,[codes] 014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+2024-6543-Q07,2026C-65B7-Q04,1.00,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2024-6543-Q26,2024-6551-Q26A,0.50,MA-05-009,MA-05-037,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024-6543-Q26,2026-6523-Q23,0.60,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024-6551-Q07,2024C-65S1-Q06,0.50,MA-05-031,MA-05-027,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2024-6551-Q07,2025-6551-Q05,0.60,MA-05-031,MA-05-019,different,[codes] 019 evaluates a limit and equates it to the value; 031 differentiates an equation in x and y and collects dy/dx.
+2024-6551-Q07,2025-6561-Q06,0.50,MA-05-031,MA-05-019,different,[codes] 019 evaluates a limit and equates it to the value; 031 differentiates an equation in x and y and collects dy/dx.
+2024-6551-Q07,2025-6572-Q08,0.60,MA-05-031,MA-05-019,different,[codes] 019 evaluates a limit and equates it to the value; 031 differentiates an equation in x and y and collects dy/dx.
+2024-6551-Q07,2026-6541-Q07,0.50,MA-05-031,MA-05-019,different,[codes] 019 evaluates a limit and equates it to the value; 031 differentiates an equation in x and y and collects dy/dx.
+2024-6551-Q07,2026-6551-Q06,0.75,MA-05-031,MA-05-019,different,[codes] 019 evaluates a limit and equates it to the value; 031 differentiates an equation in x and y and collects dy/dx.
+2024-6551-Q07,2026C-6571-Q14,0.50,MA-05-031,MA-05-027,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2024-6551-Q08,2025C-65S2-Q06,0.67,MA-05-036,MA-05-014,different,[codes] 014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+2024-6551-Q08,2026-6551-Q08,0.83,MA-05-036,MA-05-030,different,[codes] 030 reduces one inverse expression and differentiates in x; 036 divides two ordinary derivatives.
+2024-6551-Q08,2026C-6571-Q10,0.50,MA-05-036,MA-05-029,different,[codes] 029 differentiates with respect to x; 036 divides two derivatives.
+2024-6551-Q08,SQP2627-041-Q07,0.67,MA-05-036,MA-05-014,different,[codes] 014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+2024-6551-Q26A,2024C-65S1-Q27B,0.67,MA-05-037,MA-05-009,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024-6551-Q26A,2024C-65S2-Q27A,0.50,MA-05-037,MA-05-006,different,[codes] 006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+2024-6551-Q26A,2024C-65S3-Q27B,0.67,MA-05-037,MA-05-009,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024-6551-Q26A,2025C-65BS-Q22B,0.50,MA-05-037,MA-05-006,different,[codes] 006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+2024-6551-Q26A,2025C-65S1-Q33A,0.67,MA-05-037,MA-05-009,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024-6551-Q26A,2026-6521-Q22,0.50,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024-6551-Q26A,2026-6521-Q38-ii,0.50,MA-05-037,MA-05-026,different,[codes] 026 picks the piece that holds and differentiates it; 037 takes logarithms of an equation in x and y.
+2024-6551-Q26A,2026-6522-Q25,0.67,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024-6551-Q26A,2026-6523-Q23,0.50,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024-6551-Q26A,2026-6531-Q36-ii,0.50,MA-05-037,MA-05-005,different,[codes] 005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+2024-6551-Q26B,2024C-65S1-Q27A,0.50,MA-05-033,MA-05-043,different,[codes] 033 changes both variables to angles; 043 solves for x in terms of y and inverts dx/dy.
+2024-6551-Q26B,2024C-65S2-Q27B,0.50,MA-05-033,MA-05-037,different,[codes] 033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+2024-6551-Q26B,2025-6521-Q29B,0.75,MA-05-033,MA-05-032,different,"[codes] 032 squares, factorises and rejects x = y to make y explicit; 033 puts sines for x and y and uses sum to product formulas, and never makes y explicit."
+2024-6551-Q26B,2025C-65S1-Q22,0.67,MA-05-033,MA-05-007,different,[codes] 007 differentiates term by term; 033 changes both variables to angles and uses sum to product formulas (1 1/2 to 3 1/2 marks) before any derivative.
+2024-6551-Q26B,2026-6511-Q34,0.50,MA-05-033,MA-05-040,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2024-6551-Q26B,2026C-6572-Q27,0.75,MA-05-033,MA-05-005,different,"[codes] 005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+2024-6551-Q27,2024C-65S1-Q22A,0.50,MA-05-016,MA-05-040,different,"[codes] 016 works out d/dt(dy/dx) . dt/dx and stops at it; 040 clears dy/dx of its denominator and differentiates the product, never finding the second derivative alone."
+2024-6551-Q27,2024C-65S2-Q27A,0.50,MA-05-016,MA-05-006,different,[codes] 006 reduces and differentiates once; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+2024-6551-Q27,2024C-65S3-Q27B,0.60,MA-05-016,MA-05-009,different,[codes] 009 takes the logarithm of a variable power; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+2024-6551-Q27,2025C-65BS-Q22B,0.50,MA-05-016,MA-05-006,different,[codes] 006 reduces and differentiates once; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+2024-6551-Q27,2026-6521-Q22,0.80,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2024-6551-Q27,2026-6522-Q25,0.60,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2024-6551-Q27,2026-6523-Q23,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2024-6551-Q27,2026-6531-Q30,0.67,MA-05-016,MA-05-037,different,[codes] 016 differentiates a parametric ratio again and multiplies by dt/dx; 037 takes logarithms of an equation in x and y for a first derivative.
+2024-6551-Q27,2026-6533-Q22,0.57,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2024-6551-Q27,2026-65B-Q37A-iii,0.67,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2024-6551-Q27,2026-65B-Q37B-iii,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2024-6552-Q07,2024C-65S1-Q07,0.50,MA-05-031,MA-05-046,different,[codes] 031 has one equation in x and y; 046 has two in a parameter and divides their derivatives.
+2024-6552-Q07,2024C-65S3-Q07,0.67,MA-05-031,MA-05-047,different,[codes] 031 differentiates an equation in x and y directly; 047 takes the logarithm of an explicit x^x.
+2024-6552-Q07,2025-6541-Q04,1.00,MA-05-031,MA-05-038,different,[codes] 031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+2024-6552-Q07,2026-6531-Q08,0.67,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2024-6552-Q07,2026-6532-Q01,0.50,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2024-6552-Q07,2026-65B-Q07,0.60,MA-05-031,MA-05-030,different,[codes] 030 reduces an inverse expression by an identity; 031 differentiates an equation in x and y and collects dy/dx.
+2024-6552-Q07,2026C-65B7-Q05,0.75,MA-05-031,MA-05-027,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2024-6553-Q07,2026-6531-Q07,0.45,MA-05-045,MA-05-019,different,[codes] 019 finds a constant from a limit; 045 finds one from the derivative of an expanded determinant.
+2024-6553-Q07,2026-65B-Q06,0.50,MA-05-045,MA-05-019,different,[codes] 019 finds a constant from a limit; 045 finds one from the derivative of an expanded determinant.
+2024-65B-Q22A,2025-6512-Q32A,0.50,MA-05-006,MA-05-028,different,[codes] 006 ends when one reduced expression is differentiated; 028 needs a second expression in the same variable and the ratio of the two derivatives (1/2 to 1).
+2024-65B-Q22A,2025-65B-Q22B,0.60,MA-05-006,MA-05-005,different,[codes] 005 differentiates the layers as they stand; 006 is paid for the substitution or identity that removes the inverse function first (1 1/2 to 4).
+2024-65B-Q22B,2024C-65S1-Q27B,0.50,MA-05-037,MA-05-009,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024-65B-Q22B,2024C-65S2-Q27A,0.75,MA-05-037,MA-05-006,different,[codes] 006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+2024-65B-Q22B,2024C-65S3-Q27B,0.50,MA-05-037,MA-05-009,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024-65B-Q22B,2025C-65S1-Q33A,1.00,MA-05-037,MA-05-009,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024-65B-Q22B,2026-6522-Q25,0.50,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024-65B-Q22B,2026-6541-Q28A,0.50,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2024-65B-Q22B,2026-65B-Q37-i,0.50,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024-65B-Q26,2025-6551-Q23B,0.57,MA-05-016,MA-05-011,different,[codes] 011 differentiates y twice in x; 016 differentiates dy/dx in t and must multiply by dt/dx.
+2024-65B-Q26,2025-65B-Q33B,0.50,MA-05-016,MA-05-011,different,[codes] 011 differentiates y twice in x; 016 differentiates dy/dx in t and must multiply by dt/dx.
+2024-65B-Q26,2026-65B-Q37A-iii,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2024-65B-Q26,2026C-65B7-Q33,0.71,MA-05-016,MA-05-040,different,"[codes] 016 works out d/dt(dy/dx) . dt/dx and stops at it; 040 clears dy/dx of its denominator and differentiates the product, never finding the second derivative alone."
+2024-65B-Q26,SQP2627-041-Q22,0.71,MA-05-016,MA-05-015,different,[codes] 015 finds y from dy/dx = 0 in an implicit equation; 016 finds a parametric second derivative.
+2024C-65S1-Q06,2025-6561-Q06,0.50,MA-05-027,MA-05-019,different,[codes] 019 evaluates a limit and equates it to the value; 027 differentiates layer by layer.
+2024C-65S1-Q07,2025-6541-Q04,0.50,MA-05-046,MA-05-038,different,[codes] 038 needs a second derivative; 046 stops at (dy/dt)/(dx/dt).
+2024C-65S1-Q07,2025C-65S3-Q08,0.67,MA-05-046,MA-05-039,different,[codes] 039 differentiates the ratio again in t and multiplies by dt/dx; 046 stops at the ratio.
+2024C-65S1-Q07,2026-65B-Q07,0.57,MA-05-046,MA-05-030,different,[codes] 030 reduces an inverse expression by an identity; 046 divides dy/dt by dx/dt.
+2024C-65S1-Q09,2025-6541-Q12,0.50,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2024C-65S1-Q22A,2024C-65S2-Q27A,0.60,MA-05-040,MA-05-006,different,[codes] 006 is a first derivative after a substitution; 040 clears a first derivative and differentiates it again.
+2024C-65S1-Q22A,2025-6511-Q21B,0.60,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2024C-65S1-Q22A,2025-6561-Q22B,0.75,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024C-65S1-Q22A,2025-6571-Q23B,0.60,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2024C-65S1-Q22A,2025C-65BS-Q33A,0.50,MA-05-040,MA-05-006,different,[codes] 006 is a first derivative after a substitution; 040 clears a first derivative and differentiates it again.
+2024C-65S1-Q22A,2026-6513-Q35,0.50,MA-05-040,MA-05-016,different,"[codes] 016 works out d/dt(dy/dx) . dt/dx and stops at it; 040 clears dy/dx of its denominator and differentiates the product, never finding the second derivative alone."
+2024C-65S1-Q22A,2026-6521-Q22,0.60,MA-05-040,MA-05-010,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2024C-65S1-Q22A,2026-6531-Q30,0.80,MA-05-040,MA-05-037,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024C-65S1-Q22A,2026-6541-Q28A,0.75,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2024C-65S1-Q22A,2026-65B-Q37-i,0.75,MA-05-040,MA-05-010,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2024C-65S1-Q22A,2026-65B-Q37-ii,0.60,MA-05-040,MA-05-010,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2024C-65S1-Q22A,2026-65B-Q37A-iii,0.50,MA-05-040,MA-05-010,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2024C-65S1-Q22A,2026-65B-Q37B-iii,0.57,MA-05-040,MA-05-010,different,"[codes] 010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+2024C-65S1-Q22B,2024C-65S2-Q27A,0.75,MA-05-037,MA-05-006,different,[codes] 006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+2024C-65S1-Q22B,2025-6511-Q21B,0.75,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2024C-65S1-Q22B,2025-6571-Q23B,0.75,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2024C-65S1-Q22B,2025C-65BS-Q33A,0.60,MA-05-037,MA-05-006,different,[codes] 006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+2024C-65S1-Q22B,2025C-65S1-Q33A,0.50,MA-05-037,MA-05-009,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024C-65S1-Q22B,2026-6532-Q24,0.50,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024C-65S1-Q22B,2026-6541-Q28A,1.00,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2024C-65S1-Q22B,2026-65B-Q37-i,1.00,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024C-65S1-Q22B,2026-65B-Q37-ii,0.75,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2024C-65S1-Q27A,2024C-65S2-Q27B,0.50,MA-05-043,MA-05-037,different,"[codes] 037 takes logarithms of an equation with powers and differentiates in x; 043 has no power, writes x as a quotient in y and inverts dx/dy."
+2024C-65S1-Q27A,2025-6551-Q23B,0.75,MA-05-043,MA-05-011,different,[codes] 011 differentiates an explicit function twice; 043 inverts dx/dy to reach a first derivative.
+2024C-65S1-Q27A,2025C-65S1-Q22,0.67,MA-05-043,MA-05-007,different,"[codes] 007 differentiates in x and collects dy/dx; 043 writes x as a function of y, finds dx/dy by the quotient rule and inverts it."
+2024C-65S1-Q27A,2026-6511-Q34,0.50,MA-05-043,MA-05-040,different,[codes] 040 differentiates a cleared first derivative again; 043 inverts dx/dy for a first derivative.
+2024C-65S1-Q27A,2026C-65B7-Q33,0.60,MA-05-043,MA-05-040,different,[codes] 040 differentiates a cleared first derivative again; 043 inverts dx/dy for a first derivative.
+2024C-65S1-Q27A,SQP2627-041-Q22,0.60,MA-05-043,MA-05-015,different,"[codes] 015 also passes through dx/dy, but its paid end (1) sets dy/dx to zero and solves for y; 043 ends at the stated dy/dx."
+2024C-65S1-Q27B,2026-6522-Q25,0.50,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024C-65S1-Q27B,2026-6523-Q23,0.75,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024C-65S1-Q27B,2026-6533-Q22,0.50,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024C-65S2-Q07,2024C-65S3-Q07,0.50,MA-05-046,MA-05-047,different,[codes] 046 divides dy/dt by dx/dt; 047 takes the logarithm of x^x.
+2024C-65S2-Q07,2025C-65S1-Q07,0.50,MA-05-046,MA-05-039,different,[codes] 039 differentiates the ratio again in t and multiplies by dt/dx; 046 stops at the ratio.
+2024C-65S2-Q08,2026C-65B7-Q04,0.67,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2024C-65S2-Q27A,2025-6511-Q21B,0.60,MA-05-006,MA-05-007,different,[codes] 006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+2024C-65S2-Q27A,2025-6561-Q22B,0.75,MA-05-006,MA-05-037,different,[codes] 006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+2024C-65S2-Q27A,2025-6571-Q23B,0.60,MA-05-006,MA-05-007,different,[codes] 006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+2024C-65S2-Q27A,2025C-65S1-Q33A,0.75,MA-05-006,MA-05-009,different,[codes] 006 substitutes to remove an inverse function; 009 takes the logarithm of a function raised to a function.
+2024C-65S2-Q27A,2026-6513-Q35,0.50,MA-05-006,MA-05-016,different,[codes] 006 reduces and differentiates once; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+2024C-65S2-Q27A,2026-6521-Q22,0.60,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2024C-65S2-Q27A,2026-6531-Q30,0.80,MA-05-006,MA-05-037,different,[codes] 006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+2024C-65S2-Q27A,2026-6541-Q28A,0.75,MA-05-006,MA-05-007,different,[codes] 006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+2024C-65S2-Q27A,2026-65B-Q37-i,0.75,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2024C-65S2-Q27A,2026-65B-Q37-ii,0.60,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2024C-65S2-Q27A,2026-65B-Q37A-iii,0.50,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2024C-65S2-Q27A,2026-65B-Q37B-iii,0.57,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2024C-65S2-Q27B,2025C-65S1-Q22,0.67,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2024C-65S2-Q27B,2026-6511-Q34,0.50,MA-05-037,MA-05-040,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2024C-65S3-Q07,2025-6541-Q04,0.67,MA-05-047,MA-05-038,different,[codes] 038 needs a second derivative by ordinary rules; 047 is a first derivative of x^x by logarithms.
+2024C-65S3-Q07,2025-6541-Q08,0.50,MA-05-047,MA-05-020,different,[codes] 020 equates two pieces at a join; 047 differentiates x^x by logarithms.
+2024C-65S3-Q07,2025-6543-Q04,0.50,MA-05-047,MA-05-034,different,[codes] 034 simplifies a logarithm with base 2x to a constant; 047 takes a logarithm of x^x to differentiate it.
+2024C-65S3-Q07,2025C-65BS-Q08,0.50,MA-05-047,MA-05-023,different,[codes] 023 judges whether a derivative exists at a corner; 047 differentiates x^x by logarithms.
+2024C-65S3-Q07,2026-6521-Q07,0.50,MA-05-047,MA-05-031,different,[codes] 031 differentiates an equation in x and y directly; 047 takes the logarithm of an explicit x^x.
+2024C-65S3-Q07,2026-6522-Q18,0.50,MA-05-047,MA-05-031,different,[codes] 031 differentiates an equation in x and y directly; 047 takes the logarithm of an explicit x^x.
+2024C-65S3-Q07,2026-6523-Q11,0.50,MA-05-047,MA-05-031,different,[codes] 031 differentiates an equation in x and y directly; 047 takes the logarithm of an explicit x^x.
+2024C-65S3-Q07,2026-6532-Q01,0.67,MA-05-047,MA-05-029,different,[codes] 029 is one standard derivative; 047 takes the logarithm of x^x.
+2024C-65S3-Q07,2026C-6572-Q14,0.50,MA-05-047,MA-05-031,different,[codes] 031 differentiates an equation in x and y directly; 047 takes the logarithm of an explicit x^x.
+2024C-65S3-Q07,2026C-65B7-Q05,0.50,MA-05-047,MA-05-027,different,[codes] 027 has constant powers; 047 has x in base and exponent and needs a logarithm.
+2024C-65S3-Q27A,2025-65B-Q33B,0.50,MA-05-040,MA-05-011,different,"[codes] 011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two; second reader agreed"
+2024C-65S3-Q27A,2026-6551-Q22B,0.60,MA-05-040,MA-05-011,different,"[codes] 011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two; second reader agreed"
+2024C-65S3-Q27B,2025C-65BS-Q22B,0.75,MA-05-009,MA-05-006,different,[codes] 006 substitutes to remove an inverse function; 009 takes the logarithm of a function raised to a function.
+2024C-65S3-Q27B,2026-6513-Q35,0.60,MA-05-009,MA-05-016,different,[codes] 009 takes the logarithm of a variable power; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+2024C-65S3-Q27B,2026-6521-Q22,0.75,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024C-65S3-Q27B,2026-6522-Q25,1.00,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024C-65S3-Q27B,2026-6523-Q23,0.75,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024C-65S3-Q27B,2026-6531-Q30,0.60,MA-05-009,MA-05-037,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2024C-65S3-Q27B,2026-6533-Q22,0.50,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2024C-65S3-Q27B,2026-65B-Q37A-iii,0.60,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2025-6511-Q05,2025-6571-Q09,0.50,MA-05-023,MA-05-025,different,[codes] 023 compares slopes from the two sides of one point; 025 compares f and f' of a power function at two opposite points.
+2025-6511-Q05,2026C-6571-Q05,0.71,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2025-6511-Q21B,2025-6561-Q22B,0.75,MA-05-007,MA-05-037,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2025-6511-Q21B,2025C-65BS-Q33A,0.80,MA-05-007,MA-05-006,different,[codes] 006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+2025-6511-Q21B,2026-6531-Q30,0.50,MA-05-007,MA-05-037,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2025-6511-Q21B,2026-65B-Q37-i,0.75,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2025-6511-Q21B,2026-65B-Q37-ii,0.60,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2025-6511-Q21B,2026-65B-Q37B-iii,0.57,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2025-6511-Q32A,2025-6521-Q25A,0.60,MA-05-033,MA-05-037,different,[codes] 033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+2025-6511-Q32A,2025-6521-Q29A,0.50,MA-05-033,MA-05-040,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2025-6511-Q32A,2025-6521-Q29B,1.00,MA-05-033,MA-05-032,different,"[codes] 032 squares, factorises and rejects x = y to make y explicit; 033 puts sines for x and y and uses sum to product formulas, and never makes y explicit."
+2025-6511-Q32A,2025-65B-Q33B,0.50,MA-05-033,MA-05-011,different,[codes] 011 differentiates an explicit function twice; 033 uses sine substitutions and sum to product formulas for a first derivative.
+2025-6511-Q32A,2025C-65BS-Q33B,0.60,MA-05-033,MA-05-040,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2025-6511-Q32A,2025C-65S1-Q22,0.50,MA-05-033,MA-05-007,different,[codes] 007 differentiates term by term; 033 changes both variables to angles and uses sum to product formulas (1 1/2 to 3 1/2 marks) before any derivative.
+2025-6511-Q32A,2026C-6572-Q27,1.00,MA-05-033,MA-05-005,different,"[codes] 005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+2025-6511-Q32A,2026C-65B7-Q33,0.50,MA-05-033,MA-05-040,different,[codes] 033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+2025-6511-Q32A,SQP2627-041-Q22,0.50,MA-05-033,MA-05-015,different,[codes] 015 is given dy/dx = 0 and proves y; 033 proves dy/dx after sine substitutions and sum to product formulas.
+2025-6511-Q32B,2025C-65BS-Q22B,0.50,MA-05-016,MA-05-006,different,[codes] 006 reduces and differentiates once; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+2025-6511-Q32B,2026-6521-Q22,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2025-6511-Q32B,2026-6533-Q22,0.56,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2025-6511-Q32B,2026-65B-Q37A-iii,0.62,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2025-6511-Q32B,2026-65B-Q37B-iii,0.67,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2025-6512-Q32A,2025-65B-Q22B,0.50,MA-05-028,MA-05-005,different,[codes] 005 differentiates one function in x; 028 reduces two inverse expressions by a substitution and divides their derivatives.
+2025-6512-Q32B,2025C-65BS-Q33A,0.60,MA-05-009,MA-05-006,different,[codes] 006 substitutes to remove an inverse function; 009 takes the logarithm of a function raised to a function.
+2025-6521-Q25A,2025-6521-Q29A,0.50,MA-05-037,MA-05-040,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2025-6521-Q25A,2025-6521-Q29B,0.60,MA-05-037,MA-05-032,different,[codes] 032 squares and factorises an equation with roots; 037 takes logarithms of an equation with powers.
+2025-6521-Q25A,2025-65B-Q33B,0.50,MA-05-037,MA-05-011,different,[codes] 011 differentiates an explicit function twice; 037 takes logarithms of an equation in x and y for a first derivative.
+2025-6521-Q25A,2025C-65S1-Q22,0.50,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2025-6521-Q25A,2026C-6572-Q27,0.60,MA-05-037,MA-05-005,different,[codes] 005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+2025-6521-Q25A,2026C-65B7-Q33,0.50,MA-05-037,MA-05-040,different,[codes] 037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+2025-6521-Q25A,SQP2627-041-Q22,0.50,MA-05-037,MA-05-015,different,[codes] 015 is given dy/dx = 0 and proves y; 037 takes logarithms of both sides and proves dy/dx.
+2025-6521-Q29A,2026-6551-Q33A,0.67,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2025-6521-Q29A,2026C-6572-Q27,0.50,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2025-6521-Q29A,2026C-6573-Q27,0.71,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2025-6521-Q29B,2025-65B-Q33B,0.50,MA-05-032,MA-05-011,different,"[codes] 011 differentiates an explicit function twice; 032 squares and factorises an equation in x and y to make y explicit, then differentiates once."
+2025-6521-Q29B,2025C-65BS-Q33B,0.60,MA-05-032,MA-05-040,different,[codes] 032 ends at a first derivative after factorising; 040 differentiates a cleared first derivative again.
+2025-6521-Q29B,2025C-65S1-Q22,0.50,MA-05-032,MA-05-007,different,"[codes] 007 differentiates the equation as it stands and collects dy/dx; 032 must square, factorise and reject x = y (2 of 3 marks) before it differentiates an explicit y."
+2025-6521-Q29B,2026C-6572-Q27,1.00,MA-05-032,MA-05-005,different,"[codes] 005 differentiates an explicit function; 032 is paid for squaring, factorising and rejecting x = y before y is explicit."
+2025-6521-Q29B,2026C-65B7-Q33,0.50,MA-05-032,MA-05-040,different,[codes] 032 ends at a first derivative after factorising; 040 differentiates a cleared first derivative again.
+2025-6521-Q29B,SQP2627-041-Q22,0.50,MA-05-032,MA-05-015,different,[codes] 015 is given dy/dx = 0 and proves y; 032 proves dy/dx after squaring and factorising.
+2025-6541-Q04,2026-6531-Q08,0.67,MA-05-038,MA-05-029,different,[codes] 029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+2025-6541-Q04,2026-6532-Q01,0.50,MA-05-038,MA-05-029,different,[codes] 029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+2025-6541-Q04,2026-65B-Q07,0.60,MA-05-038,MA-05-030,different,[codes] 030 reduces an inverse expression and differentiates once; 038 needs a second derivative.
+2025-6541-Q04,2026C-65B7-Q05,0.75,MA-05-038,MA-05-027,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2025-6543-Q04,2025-65B-Q08,0.50,MA-05-034,MA-05-031,different,[codes] 031 collects dy/dx from an equation; 034 simplifies a logarithm with base 2x to a constant.
+2025-6543-Q04,2025C-65BS-Q07,0.60,MA-05-034,MA-05-027,different,[codes] 027 differentiates a natural logarithm of an inner function; 034 changes a base that holds x and finds the function is constant.
+2025-6543-Q04,2026C-6572-Q14,0.60,MA-05-034,MA-05-031,different,[codes] 031 collects dy/dx from an equation; 034 simplifies a logarithm with base 2x to a constant.
+2025-6543-Q04,2026C-65B7-Q05,0.60,MA-05-034,MA-05-027,different,[codes] 027 differentiates a natural logarithm of an inner function; 034 changes a base that holds x and finds the function is constant.
+2025-6551-Q09,2025-6571-Q09,0.57,MA-05-023,MA-05-025,different,[codes] 023 compares slopes from the two sides of one point; 025 compares f and f' of a power function at two opposite points.
+2025-6551-Q23A,2025-6561-Q22A,0.57,MA-05-005,MA-05-035,different,"[codes] 005 differentiates with respect to x; 035 differentiates two functions and divides, to get the derivative of one in the other."
+2025-6551-Q23A,2025-6561-Q27B,0.57,MA-05-005,MA-05-006,different,[codes] 005 differentiates the layers as they stand; 006 is paid for the substitution or identity that removes the inverse function first (1 1/2 to 4).
+2025-6551-Q23A,2025-6571-Q23A,0.50,MA-05-005,MA-05-008,different,"[codes] 005 multiplies derivatives of layers; 008 needs the derivative of 5^x, 5^x log 5, inside a product of two functions of x."
+2025-6551-Q23A,2026-6541-Q28B,0.71,MA-05-005,MA-05-028,different,[codes] 005 differentiates one function in x; 028 reduces two inverse expressions by a substitution and divides their derivatives.
+2025-6551-Q23B,2025C-65S1-Q22,0.50,MA-05-011,MA-05-007,different,[codes] 007 collects a first derivative from an equation; 011 differentiates an explicit function twice.
+2025-6551-Q23B,2026-6511-Q34,0.75,MA-05-011,MA-05-040,different,"[codes] 011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two; second reader agreed"
+2025-6551-Q23B,2026-6512-Q32,0.57,MA-05-011,MA-05-016,different,[codes] 011 differentiates y twice in x; 016 differentiates dy/dx in t and must multiply by dt/dx.
+2025-6551-Q23B,2026C-65B7-Q33,0.50,MA-05-011,MA-05-040,different,"[codes] 011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two; second reader agreed"
+2025-6551-Q23B,SQP2627-041-Q22,0.50,MA-05-011,MA-05-015,different,[codes] 011 differentiates an explicit function twice; 015 uses dy/dx = 0 in an implicit equation to find y.
+2025-6561-Q06,2026C-6571-Q14,0.50,MA-05-019,MA-05-027,different,[codes] 019 evaluates a limit and equates it to the value; 027 differentiates layer by layer.
+2025-6561-Q08,2025-65B-Q09,0.60,MA-05-038,MA-05-030,different,[codes] 030 reduces an inverse expression and differentiates once; 038 needs a second derivative.
+2025-6561-Q08,2025C-65BS-Q07,0.60,MA-05-038,MA-05-027,different,[codes] 027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+2025-6561-Q08,2025C-65S3-Q08,0.60,MA-05-038,MA-05-039,different,[codes] 038 differentiates y twice in x or uses a relation without the parameter; 039 needs d/dt(dy/dx) . dt/dx at a value of t.
+2025-6561-Q08,2026-6531-Q08,0.50,MA-05-038,MA-05-029,different,[codes] 029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+2025-6561-Q08,2026-6533-Q12,0.50,MA-05-038,MA-05-029,different,[codes] 029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+2025-6561-Q08,2026-65B-Q07,0.50,MA-05-038,MA-05-030,different,[codes] 030 reduces an inverse expression and differentiates once; 038 needs a second derivative.
+2025-6561-Q09,2026C-6571-Q05,0.56,MA-05-023,MA-05-021,different,"[codes] 021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+2025-6561-Q22A,2025-6571-Q23A,0.60,MA-05-035,MA-05-008,different,[codes] 008 differentiates one product with respect to x; 035 differentiates two functions and divides.
+2025-6561-Q22A,2025-6571-Q28,0.57,MA-05-035,MA-05-005,different,"[codes] 005 differentiates with respect to x; 035 differentiates two functions and divides, to get the derivative of one in the other."
+2025-6561-Q22A,2026-6541-Q28B,0.57,MA-05-035,MA-05-028,different,"[codes] 028 is paid mostly for the substitution and the reductions (2 of 3 marks in 2026, 3 1/2 of 5 in 2025); 035 has nothing to reduce and is paid for two derivatives and the ratio."
+2025-6561-Q22B,2025-6571-Q23B,0.75,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2025-6561-Q22B,2025C-65BS-Q33A,0.60,MA-05-037,MA-05-006,different,[codes] 006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+2025-6561-Q22B,2025C-65S1-Q33A,0.50,MA-05-037,MA-05-009,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2025-6561-Q22B,2026-6532-Q24,0.50,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2025-6561-Q22B,2026-6541-Q28A,1.00,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2025-6561-Q22B,2026-65B-Q37-i,1.00,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2025-6561-Q22B,2026-65B-Q37-ii,0.75,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2025-6561-Q27A,2025-65B-Q33A,1.00,MA-05-006,MA-05-009,different,[codes] 006 substitutes to remove an inverse function; 009 takes the logarithm of a function raised to a function.
+2025-6561-Q27B,2025-6571-Q23A,0.60,MA-05-006,MA-05-008,different,[codes] 006 reduces an inverse trigonometric expression by x = sin t or tan t; 008 uses the product rule with the derivative of 5^x.
+2025-6561-Q27B,2026-6541-Q28B,0.57,MA-05-006,MA-05-028,different,[codes] 006 ends when one reduced expression is differentiated; 028 needs a second expression in the same variable and the ratio of the two derivatives (1/2 to 1).
+2025-6561-Q27B,2026-6551-Q22A,0.50,MA-05-006,MA-05-035,different,"[codes] 006 reduces an inverse expression by an identity; 035 divides two ordinary derivatives, with nothing to reduce."
+2025-6571-Q23A,2025-6571-Q28,0.50,MA-05-008,MA-05-005,different,"[codes] 005 multiplies derivatives of layers; 008 needs the derivative of 5^x, 5^x log 5, inside a product of two functions of x."
+2025-6571-Q23A,2025-6573-Q28,0.60,MA-05-008,MA-05-009,different,"[codes] 008 has a constant base and a constant exponent in 5^x and x^5, so the standard rules serve; 009 has x in both places and needs a logarithm."
+2025-6571-Q23A,2026-6541-Q28B,0.50,MA-05-008,MA-05-028,different,[codes] 008 is a product rule with the derivative of 5^x; 028 reduces two inverse expressions and divides their derivatives.
+2025-6571-Q23A,2026-6551-Q22A,0.75,MA-05-008,MA-05-035,different,[codes] 008 differentiates one product with respect to x; 035 differentiates two functions and divides.
+2025-6571-Q23B,2025C-65BS-Q33A,0.50,MA-05-007,MA-05-006,different,[codes] 006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+2025-6571-Q23B,2026-6531-Q30,0.50,MA-05-007,MA-05-037,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2025-6571-Q23B,2026-65B-Q37-i,0.75,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2025-6571-Q23B,2026-65B-Q37-ii,0.60,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2025-6571-Q28,2025-6573-Q28,0.57,MA-05-005,MA-05-009,different,"[codes] 005 meets constant powers and constant bases; 009 has x in both base and exponent, so a logarithm is taken before anything is differentiated."
+2025-6571-Q28,2026-6541-Q28B,0.50,MA-05-005,MA-05-028,different,[codes] 005 differentiates one function in x; 028 reduces two inverse expressions by a substitution and divides their derivatives.
+2025-6571-Q28,2026-6551-Q22A,0.67,MA-05-005,MA-05-035,different,"[codes] 005 differentiates with respect to x; 035 differentiates two functions and divides, to get the derivative of one in the other."
+2025-6573-Q28,2026-6551-Q22A,0.80,MA-05-009,MA-05-035,different,"[codes] 009 differentiates powers and adds the terms; 035 divides two derivatives, and in 2026-6551-Q22A the x^x is only one of the two functions."
+2025-65B-Q08,2025C-65BS-Q07,0.50,MA-05-031,MA-05-027,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2025-65B-Q08,2025C-65BS-Q08,0.50,MA-05-031,MA-05-023,different,[codes] 023 judges whether a derivative exists at a corner; 031 collects dy/dx from an equation in x and y.
+2025-65B-Q08,2026C-65B7-Q05,0.50,MA-05-031,MA-05-027,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2025-65B-Q09,2025C-65S3-Q08,0.60,MA-05-030,MA-05-039,different,[codes] 030 reduces an inverse expression and differentiates once; 039 is a parametric second derivative.
+2025-65B-Q09,2026-6531-Q08,0.50,MA-05-030,MA-05-029,different,"[codes] 029 uses the standard derivative at once; 030 must first turn the expression into the inverse function of a sine, cosine or tangent of an angle."
+2025-65B-Q09,2026-6533-Q12,0.50,MA-05-030,MA-05-029,different,"[codes] 029 uses the standard derivative at once; 030 must first turn the expression into the inverse function of a sine, cosine or tangent of an angle."
+2025-65B-Q22A,2026-6541-Q22A,0.50,MA-05-004,MA-05-018,different,[codes] 004 takes the limit of (f(a + h) - f(a))/h on each side; 018 takes the limit of f itself and sets it equal to f(a).
+2025-65B-Q33B,2026-6511-Q34,0.60,MA-05-011,MA-05-040,different,"[codes] 011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two; second reader agreed"
+2025-65B-Q33B,2026C-6572-Q27,0.50,MA-05-011,MA-05-005,different,[codes] 005 stops at the first derivative; 011 differentiates again and puts both into a relation or a value.
+2025C-65BS-Q07,2026-6533-Q12,0.50,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2025C-65BS-Q07,2026C-6572-Q14,0.60,MA-05-027,MA-05-031,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2025C-65BS-Q08,2025C-65S1-Q07,0.50,MA-05-023,MA-05-039,different,[codes] 023 judges whether a first derivative exists at a corner; 039 works out a parametric second derivative.
+2025C-65BS-Q08,2026-6521-Q07,1.00,MA-05-023,MA-05-031,different,[codes] 023 judges whether a derivative exists at a corner; 031 collects dy/dx from an equation in x and y.
+2025C-65BS-Q08,2026-6522-Q18,1.00,MA-05-023,MA-05-031,different,[codes] 023 judges whether a derivative exists at a corner; 031 collects dy/dx from an equation in x and y.
+2025C-65BS-Q08,2026-6523-Q11,1.00,MA-05-023,MA-05-031,different,[codes] 023 judges whether a derivative exists at a corner; 031 collects dy/dx from an equation in x and y.
+2025C-65BS-Q08,2026-6531-Q08,0.50,MA-05-023,MA-05-029,different,[codes] 023 judges whether a derivative exists at a corner; 029 writes the standard derivative of an inverse function.
+2025C-65BS-Q08,2026-6533-Q12,0.50,MA-05-023,MA-05-029,different,[codes] 023 judges whether a derivative exists at a corner; 029 writes the standard derivative of an inverse function.
+2025C-65BS-Q22B,2026-6513-Q35,0.50,MA-05-006,MA-05-016,different,[codes] 006 reduces and differentiates once; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+2025C-65BS-Q22B,2026-6521-Q22,0.60,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2025C-65BS-Q22B,2026-6522-Q25,0.75,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2025C-65BS-Q22B,2026-6523-Q23,0.60,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2025C-65BS-Q22B,2026-6531-Q30,0.50,MA-05-006,MA-05-037,different,[codes] 006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+2025C-65BS-Q22B,2026-65B-Q37A-iii,0.50,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2025C-65BS-Q22B,2026-65B-Q37B-iii,0.57,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2025C-65BS-Q33A,2026-6511-Q21B,0.50,MA-05-006,MA-05-007,different,[codes] 006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+2025C-65BS-Q33A,2026-6541-Q28A,0.60,MA-05-006,MA-05-007,different,[codes] 006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+2025C-65BS-Q33A,2026-65B-Q37-i,0.60,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2025C-65BS-Q33A,2026-65B-Q37-ii,0.50,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2025C-65BS-Q33A,2026-65B-Q37B-iii,0.50,MA-05-006,MA-05-010,different,[codes] 006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+2025C-65BS-Q33B,2026-6551-Q33A,0.50,MA-05-040,MA-05-007,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2025C-65BS-Q33B,2026C-6572-Q27,0.60,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2025C-65BS-Q33B,2026C-6573-Q27,0.57,MA-05-040,MA-05-005,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2025C-65S1-Q07,2026-6521-Q07,0.50,MA-05-039,MA-05-031,different,[codes] 031 finds a first derivative from an equation; 039 finds a parametric second derivative.
+2025C-65S1-Q07,2026-6522-Q18,0.50,MA-05-039,MA-05-031,different,[codes] 031 finds a first derivative from an equation; 039 finds a parametric second derivative.
+2025C-65S1-Q07,2026-6523-Q11,0.50,MA-05-039,MA-05-031,different,[codes] 031 finds a first derivative from an equation; 039 finds a parametric second derivative.
+2025C-65S1-Q22,2026-6511-Q34,0.67,MA-05-007,MA-05-040,different,[codes] 007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+2025C-65S1-Q22,2026C-6572-Q27,0.50,MA-05-007,MA-05-005,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2025C-65S1-Q33A,2026-6522-Q25,0.50,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2025C-65S1-Q33A,2026-6531-Q30,0.60,MA-05-009,MA-05-037,different,[codes] 009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+2025C-65S1-Q33A,2026-6541-Q28A,0.50,MA-05-009,MA-05-007,different,"[codes] 007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+2025C-65S1-Q33A,2026-65B-Q37-i,0.50,MA-05-009,MA-05-010,different,[codes] 009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+2025C-65S2-Q06,2026-6551-Q08,0.57,MA-05-014,MA-05-030,different,[codes] 014 needs two reduced expressions and the ratio of their derivatives; 030 reduces one and differentiates it in x.
+2025C-65S3-Q08,2026-6531-Q08,0.50,MA-05-039,MA-05-029,different,[codes] 029 is one standard first derivative; 039 is a parametric second derivative with dt/dx.
+2025C-65S3-Q08,2026-6533-Q12,0.50,MA-05-039,MA-05-029,different,[codes] 029 is one standard first derivative; 039 is a parametric second derivative with dt/dx.
+2025C-65S3-Q08,2026-65B-Q07,0.50,MA-05-039,MA-05-030,different,[codes] 030 reduces an inverse expression and differentiates once; 039 is a parametric second derivative.
+2026-6512-Q32,2026-65B-Q37A-iii,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2026-6512-Q32,2026C-65B7-Q33,0.50,MA-05-016,MA-05-040,different,"[codes] 016 works out d/dt(dy/dx) . dt/dx and stops at it; 040 clears dy/dx of its denominator and differentiates the product, never finding the second derivative alone."
+2026-6512-Q32,SQP2627-041-Q22,0.50,MA-05-016,MA-05-015,different,[codes] 015 finds y from dy/dx = 0 in an implicit equation; 016 finds a parametric second derivative.
+2026-6513-Q35,2026-6521-Q22,0.80,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2026-6513-Q35,2026-6522-Q25,0.60,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2026-6513-Q35,2026-6523-Q23,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2026-6513-Q35,2026-6531-Q30,0.67,MA-05-016,MA-05-037,different,[codes] 016 differentiates a parametric ratio again and multiplies by dt/dx; 037 takes logarithms of an equation in x and y for a first derivative.
+2026-6513-Q35,2026-6532-Q24,0.60,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2026-6513-Q35,2026-6533-Q22,0.83,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2026-6513-Q35,2026-65B-Q37-ii,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2026-6513-Q35,2026-65B-Q37A-iii,1.00,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2026-6513-Q35,2026-65B-Q37B-iii,0.50,MA-05-016,MA-05-010,different,[codes] 010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+2026-6521-Q07,2026-6531-Q08,0.50,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2026-6521-Q07,2026-6533-Q12,0.50,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2026-6521-Q22,2026-6531-Q30,0.80,MA-05-010,MA-05-037,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2026-6521-Q38-i,2026-6531-Q36-ii,0.50,MA-05-026,MA-05-005,different,"[codes] 005 has one formula everywhere; 026 must first choose the piece, or the sign of a modulus, that holds at the point."
+2026-6521-Q38-ii,2026-6531-Q21,0.50,MA-05-026,MA-05-010,different,[codes] 010 divides dy/dt by dx/dt; 026 picks the piece that holds and differentiates it.
+2026-6521-Q38-ii,2026-6531-Q36-ii,1.00,MA-05-026,MA-05-005,different,"[codes] 005 has one formula everywhere; 026 must first choose the piece, or the sign of a modulus, that holds at the point."
+2026-6522-Q18,2026-6531-Q08,0.50,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2026-6522-Q18,2026-6533-Q12,0.50,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2026-6522-Q25,2026-6531-Q30,0.60,MA-05-010,MA-05-037,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2026-6523-Q11,2026-6531-Q08,0.50,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2026-6523-Q11,2026-6533-Q12,0.50,MA-05-031,MA-05-029,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2026-6523-Q23,2026-6531-Q30,0.50,MA-05-010,MA-05-037,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2026-6531-Q08,2026C-65B7-Q05,0.50,MA-05-029,MA-05-027,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2026-6531-Q21,2026-6531-Q36-ii,0.50,MA-05-010,MA-05-005,different,[codes] 005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+2026-6531-Q30,2026-6533-Q22,0.57,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2026-6531-Q30,2026-6541-Q28A,0.60,MA-05-037,MA-05-007,different,"[codes] 007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+2026-6531-Q30,2026-65B-Q37-i,0.60,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2026-6531-Q30,2026-65B-Q37-ii,0.50,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2026-6531-Q30,2026-65B-Q37A-iii,0.67,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2026-6531-Q30,2026-65B-Q37B-iii,0.71,MA-05-037,MA-05-010,different,[codes] 010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+2026-6532-Q01,2026-65B-Q07,0.60,MA-05-029,MA-05-030,different,"[codes] 029 uses the standard derivative at once; 030 must first turn the expression into the inverse function of a sine, cosine or tangent of an angle."
+2026-6532-Q24,2026-6541-Q28A,0.50,MA-05-010,MA-05-007,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2026-6533-Q12,2026C-6572-Q14,0.50,MA-05-029,MA-05-031,different,"[codes] 029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+2026-6541-Q05,2026C-6571-Q10,0.75,MA-05-027,MA-05-029,different,"[codes] 027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+2026-6541-Q28A,2026-65B-Q37-i,1.00,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2026-6541-Q28A,2026-65B-Q37-ii,0.75,MA-05-007,MA-05-010,different,[codes] 007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+2026-6541-Q28B,2026C-6571-Q27,0.50,MA-05-028,MA-05-005,different,[codes] 005 differentiates one function in x; 028 reduces two inverse expressions by a substitution and divides their derivatives.
+2026-6551-Q08,2026C-6573-Q14,0.62,MA-05-030,MA-05-036,different,[codes] 030 reduces one inverse expression and differentiates in x; 036 divides two ordinary derivatives.
+2026-6551-Q08,SQP2627-041-Q07,0.57,MA-05-030,MA-05-014,different,[codes] 014 needs two reduced expressions and the ratio of their derivatives; 030 reduces one and differentiates it in x.
+2026-6551-Q33A,2026C-6573-Q27,0.50,MA-05-007,MA-05-005,different,"[codes] 005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+2026-65B-Q07,2026C-6572-Q14,0.50,MA-05-030,MA-05-031,different,[codes] 030 reduces an inverse expression by an identity; 031 differentiates an equation in x and y and collects dy/dx.
+2026-65B-Q07,2026C-65B7-Q05,0.50,MA-05-030,MA-05-027,different,[codes] 027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+2026C-6571-Q10,2026C-6573-Q14,0.57,MA-05-029,MA-05-036,different,[codes] 029 differentiates with respect to x; 036 divides two derivatives.
+2026C-6571-Q10,SQP2627-041-Q07,0.50,MA-05-029,MA-05-014,different,[codes] 014 reduces two inverse expressions by a double angle and takes a ratio; 029 uses one standard derivative.
+2026C-6572-Q14,2026C-65B7-Q05,0.60,MA-05-031,MA-05-027,different,"[codes] 027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+2026C-6572-Q27,2026C-65B7-Q33,0.50,MA-05-005,MA-05-040,different,[codes] 005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+2026C-6572-Q27,SQP2627-041-Q22,0.50,MA-05-005,MA-05-015,different,[codes] 005 finds dy/dx of an explicit function; 015 is given dy/dx = 0 in an implicit equation and proves the values of y.
+2026C-65B7-Q33,SQP2627-041-Q22,1.00,MA-05-040,MA-05-015,different,[codes] 015 is given dy/dx = 0 and proves y; 040 differentiates a cleared first derivative again to a second order relation.

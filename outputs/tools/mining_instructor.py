@@ -13,10 +13,11 @@ Paths: --vault /home/claude/vault, --out /mnt/user-data/outputs/instructor/<SUBJ
 Edition 2026-12-01 (first edition; tested on the Physics vault B12, 6,978 rows).
 Edition 2026-12-14: tables are read through the kit's pyqkit.table when it is present, so ERRATA apply (a raw read
 missed every code fix of a year not yet closed: found by the Maths teacher edition's recount, B05).
+Edition 2026-12-28: a pattern counts as deleted by its own topic, not by one question on a deleted topic (Maths B07).
 """
 import argparse, collections, csv, datetime as dt, hashlib, io, itertools, json, os, random, re, statistics, sys
 
-EDITION = "2026-12-14"
+EDITION = "2026-12-28"
 BOARD = ("MAIN", "T1", "T2")             # board papers: what a prediction is about
 SEEN = BOARD + ("COMPT",)                # every paper that counts as "asked before"
 SUBJECTS = {"PH": "Physics (042)", "CH": "Chemistry (043)", "MA": "Mathematics (041)"}
@@ -367,7 +368,11 @@ def analyse(D, preview):
                                  .get(x["cog"], 0) for x in ev[c]) if ev[c] else 0.0
         st = collections.Counter(x["status"] for x in ev[c])
         sy = syl.get(g.get("topic_id", ""), {})
-        deleted = sy.get("status") in ("DELETED", "VERIFY-DEL") or st.get("DELETED") or st.get("VERIFY-DEL")
+        # Edition 2026-12-28: a pattern is deleted when its own topic is, or when every question on it sits on a deleted
+        # topic. One question of a deleted topic no longer takes a pattern of the syllabus out of the learning order
+        # (Maths 2022: coplanar lines share the intersecting-lines pattern MA-11-005).
+        deleted = sy.get("status") in ("DELETED", "VERIFY-DEL") or \
+            (st and not (set(st) - {"DELETED", "VERIFY-DEL"}))
         lim = (sy.get("limitation") or "").lower()
         limited = ("no derivation" in lim and g.get("q_type") == "DRV") or \
                   ("qualitative" in lim and g.get("q_type") == "NUM")

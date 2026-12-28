@@ -1,0 +1,20 @@
+chapter,codes,rows,what
+07,MA-07-002 MA-07-004,2024-6541-Q25 T2-2022-6523-Q06B,"2024-6541-Q25 (004): x^3 taken out, bracket = t, (1/2) int dt/t, no partial fractions; the same chain as T2-2022-6523-Q06B (002). Move it to 002?"
+07,MA-07-002 MA-07-007,2023-6521-Q28 2023-6531-Q28 2025-6542-Q34A SQP2627-041-Q21A T2-2022-6512-Q09A,"Substitution, then a special form (tan^-1, sin^-1, log): some of these rows sit on 002, others (T2-2022-6521-Q02B, 2024-6522-Q22) on 007. Give one boundary rule for 002 and 007 and place every such row by it."
+07,MA-07-002 MA-07-025,2023-6531-Q29A,"On 025 (substitution, then partial fractions) but no partial-fractions line is marked: sin x = t, t^3(3/t^2 - 4), z = 3/t^2 - 4, int dz/z. Move it to 002?"
+07,MA-07-010 MA-07-029,2026C-6573-Q32 2023-6532-Q31,"Line 1 of 2026C-6573-Q32 is odd = 0 and even doubled, lines 2 to 6 are the x to pi - x property with the forms added; it sits on 010, 2023-6532-Q31 (same opening) on 029. Move it to 029?"
+07,MA-07-029 MA-07-033,T2-2022C-6563-Q03 T2-2022-6521-Q12 T2-2022-6551-Q07 T2-2022C-6562-Q04,"New code 033 (property alone makes the integrand standard, forms never added) beside 029: does it pass as a pattern of its own?"
+08,MA-08-001 MA-08-002,T2-2022C-65B6-Q12B 2023-6541-Q33 2026C-6571-Q33A 2024-6521-Q35,"A parabola cut by a line perpendicular to its axis sits on both codes: 002 (T2-2022C-65B6-Q12B, 2023-6541-Q33), 001 (2026C-6571-Q33A, 2024-6521-Q35). Give one rule and place all four."
+08,MA-08-009,2025-65B-Q34 T2-2022-6521-Q13B T2-2022-6543-Q07,"009 was widened from ""a line that divides a region into two equal areas"" to ""an unknown constant from a condition on an area"". True for all its rows?"
+08,MA-08-007 MA-08-018,T2-2022-6551-Q12,New code 018 (area between a modulus function and a line) beside 007: a pattern of its own?
+10,MA-10-012 MA-10-090,T2-2022-6551-Q04 SQP2627-041-Q24 T2-2022-6523-Q10,"T2-2022-6551-Q04 asks |b| from a.b and a x b, the same demand as SQP2627-041-Q24 (012, the identity |a x b|^2 + (a.b)^2 = |a|^2|b|^2); its printed lines solve for components (090). A student who has mastered 012 scores full marks on it. Move it to 012, or keep?"
+10,MA-10-002 MA-10-086,2024-6531-Q24 T2-2022-6522-Q10,"2024-6531-Q24 (002) also carries 1 mark for a ratio of lengths, the kind of extra that gave T2-2022-6522-Q10 its own code 086. Consistent?"
+10,MA-10-087 MA-10-033 MA-10-046,T2-2022-6551-Q08A,087 (squared equality of magnitudes factored into a zero dot product): a pattern of its own beside 033 and 046?
+10,MA-10-088 MA-10-089 MA-10-029 MA-10-004,T2-2022-6511-Q07B T2-2022-6521-Q07 T2-2022-6531-Q09A-d1,"Three parallelogram-and-diagonal codes (029, 088, 089) and the area code 004: does each need its own new idea?"
+11,MA-11-004 MA-11-005,2023C-65BC-Q35A T2-2022-6541-Q10B,"2023C-65BC-Q35A (004): scalar product = 1, not 0, ""lines are not intersecting"", no shortest distance asked or printed; the same chain as T2-2022-6541-Q10B on 005. Move it to 005?"
+11,MA-11-005,2025-6541-Q30,"On 005, but its last 1/2 mark is a distance from the point found. Right place?"
+11,MA-11-006 MA-11-011,2025-6561-Q30A,"On 006, but its printed lines are 011's cross-product chain. Right place?"
+11,MA-11-005,T2-2022-6511-Q14-i T2-2022-6531-Q10,"Coplanar lines (topic T-11-D1, DELETED) share 005 with intersecting-lines questions of the syllabus. Keep on 005 by the test?"
+13,MA-13-006 MA-13-031,T2-2022-6511-Q05 2024-6553-Q31,"006 mixes distributions with and without the mean; 031 is the distribution alone. One clean rule for the two codes, and every row placed by it?"
+13,MA-13-002 MA-13-052,T2-2022-6541-Q01,New code 052 (conditional probability in successive draws) beside 001 and 002: a pattern of its own?
+13,MA-13-018,T2-2022-6541-Q14-b,A single product P(A)P(B) placed on 018 as one case of its products. Right place?

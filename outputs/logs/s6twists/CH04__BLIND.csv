@@ -1,0 +1,14 @@
+instance_id,twist,reason
+2026-6553-Q32,straight,word problem on three prices solved by the inverse; the story is the usual form
+2023C-65C1-Q01,straight,order 3 and |A| = 6 given; |adj A| asked
+2026C-65B7-Q19,straight,assertion on a skew symmetric determinant with a transpose reason; usual A-R form
+2025-6551-Q08,straight,"singular matrix, so determinant zero; x asked as in the pattern's name"
+2024-6521-Q03,straight,"determinant in a, b, c evaluated and compared with kabc; other letters only"
+2025C-65S1-Q06,straight,A(adj A) = |A| I used with A = I; the resulting matrix asked
+2024C-65S3-Q01,straight,matrix given; det(A^-1) asked as the reciprocal
+2025-6543-Q07,reversed,"det[(AB)^-1] = 1/20 is given with det A; det B, usually given, is asked"
+2025-6561-Q36-i,straight,"purchase story to equations and AX = B, exactly the pattern"
+2023-6511-Q33B,straight,three equations printed; solved by the inverse of the coefficient matrix
+2023-65B-Q33,straight,three equations printed; solved by the inverse of the coefficient matrix
+2024-6531-Q38A-iii,data-form,"the system comes from the scholarship story in words, not printed equations"
+2026C-6571-Q30B,straight,"two equations printed as lines, matrix method named; the solution is their meeting point"

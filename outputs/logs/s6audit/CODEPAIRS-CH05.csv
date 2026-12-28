@@ -1,0 +1,156 @@
+code_a,code_b,row_pairs,ruling,reason
+MA-05-002,MA-05-018,4,different,002 reads each piece's limit by putting the point in and equates them; 018 must work out a 0/0 limit by factorising or sin h/h before it has anything to equate.
+MA-05-002,MA-05-042,0,merge,"2024-6531-Q26B: '-1 + a = 1 + b = a + b' (1), 'a = 1, b = -1' (1/2 + 1/2), against 2023C-65C3-Q23 on 002: '(3ax + b) = (5ax - 2b) = 11' (1), '3a + b = 11 and 5a - 2b = 11' (1/2), 'a = 3, b = 2' (1/2): limits equated with the value at one point, two constants; the modulus forms carry no mark of their own. 042 goes into 002 (CHANGES n 4); second reader agreed"
+MA-05-002,MA-05-044,1,different,"002 equates limits only; 044 also equates the left and right derivatives at the join, and that second law fixes the second constant."
+MA-05-004,MA-05-005,1,different,"004 finds two one-sided limits of a difference quotient and compares them; 005 differentiates one formula by the chain rule, with no point to test."
+MA-05-004,MA-05-007,1,different,004 compares left and right derivatives at a point; 007 differentiates an equation in x and y and collects dy/dx.
+MA-05-004,MA-05-018,1,different,004 takes the limit of (f(a + h) - f(a))/h on each side; 018 takes the limit of f itself and sets it equal to f(a).
+MA-05-004,MA-05-040,2,different,004 compares two one-sided derivatives at a point; 040 differentiates a cleared first derivative again to reach a second order relation.
+MA-05-005,MA-05-006,4,different,005 differentiates the layers as they stand; 006 is paid for the substitution or identity that removes the inverse function first (1 1/2 to 4).
+MA-05-005,MA-05-007,12,different,"005 has y alone on one side and works inwards; 007 has y on both sides, so dy/dx appears while differentiating and must be collected."
+MA-05-005,MA-05-008,2,different,"005 multiplies derivatives of layers; 008 needs the derivative of 5^x, 5^x log 5, inside a product of two functions of x."
+MA-05-005,MA-05-009,5,different,"005 meets constant powers and constant bases; 009 has x in both base and exponent, so a logarithm is taken before anything is differentiated."
+MA-05-005,MA-05-010,9,different,005 has one formula in x; 010 has x and y in a parameter and divides dy/dt by dx/dt.
+MA-05-005,MA-05-011,4,different,005 stops at the first derivative; 011 differentiates again and puts both into a relation or a value.
+MA-05-005,MA-05-015,1,different,005 finds dy/dx of an explicit function; 015 is given dy/dx = 0 in an implicit equation and proves the values of y.
+MA-05-005,MA-05-016,4,different,005 is one derivative in x; 016 differentiates a parametric dy/dx again in t and multiplies by dt/dx.
+MA-05-005,MA-05-026,4,different,"005 has one formula everywhere; 026 must first choose the piece, or the sign of a modulus, that holds at the point."
+MA-05-005,MA-05-028,5,different,005 differentiates one function in x; 028 reduces two inverse expressions by a substitution and divides their derivatives.
+MA-05-005,MA-05-032,4,different,"005 differentiates an explicit function; 032 is paid for squaring, factorising and rejecting x = y before y is explicit."
+MA-05-005,MA-05-033,10,different,"005 differentiates an explicit function; 033 puts x = sin A and y = sin B, uses sum to product formulas and differentiates an inverse sine relation."
+MA-05-005,MA-05-035,3,different,"005 differentiates with respect to x; 035 differentiates two functions and divides, to get the derivative of one in the other."
+MA-05-005,MA-05-037,9,different,005 works on an explicit y; 037 takes logarithms of an equation with y in an exponent or a base and collects dy/dx.
+MA-05-005,MA-05-040,21,different,005 ends at dy/dx or a relation in it; 040 differentiates that relation once more and rearranges to second order.
+MA-05-006,MA-05-007,9,different,006 reduces an inverse expression in x alone; 007 differentiates an equation in x and y and collects dy/dx.
+MA-05-006,MA-05-008,1,different,006 reduces an inverse trigonometric expression by x = sin t or tan t; 008 uses the product rule with the derivative of 5^x.
+MA-05-006,MA-05-009,7,different,006 substitutes to remove an inverse function; 009 takes the logarithm of a function raised to a function.
+MA-05-006,MA-05-010,16,different,006 uses a letter only to simplify and returns to x; 010 is given x and y in a parameter and takes the ratio of derivatives.
+MA-05-006,MA-05-016,7,different,006 reduces and differentiates once; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+MA-05-006,MA-05-028,4,different,006 ends when one reduced expression is differentiated; 028 needs a second expression in the same variable and the ratio of the two derivatives (1/2 to 1).
+MA-05-006,MA-05-035,1,different,"006 reduces an inverse expression by an identity; 035 divides two ordinary derivatives, with nothing to reduce."
+MA-05-006,MA-05-037,9,different,006 substitutes in an explicit inverse function; 037 takes logarithms of both sides of an equation in x and y.
+MA-05-006,MA-05-040,2,different,006 is a first derivative after a substitution; 040 clears a first derivative and differentiates it again.
+MA-05-007,MA-05-009,12,different,"007 differentiates an equation in x and y directly; 009 gives y in terms of x with a variable exponent and needs a logarithm. The two implicit rows of 009 share its logarithms, not 007's direct step (CHANGES n 2)."
+MA-05-007,MA-05-010,16,different,007 has one equation in x and y; 010 has two equations in a parameter and divides dy/dt by dx/dt.
+MA-05-007,MA-05-011,5,different,007 collects a first derivative from an equation; 011 differentiates an explicit function twice.
+MA-05-007,MA-05-016,2,different,007 collects dy/dx from an equation in x and y; 016 differentiates a parametric dy/dx in t and multiplies by dt/dx.
+MA-05-007,MA-05-026,5,different,007 collects dy/dx from an equation; 026 picks the piece that holds and differentiates it by rule.
+MA-05-007,MA-05-032,2,different,"007 differentiates the equation as it stands and collects dy/dx; 032 must square, factorise and reject x = y (2 of 3 marks) before it differentiates an explicit y."
+MA-05-007,MA-05-033,6,different,007 differentiates term by term; 033 changes both variables to angles and uses sum to product formulas (1 1/2 to 3 1/2 marks) before any derivative.
+MA-05-007,MA-05-037,20,different,"007 has no variable exponent and differentiates directly; 037 has a power in y or a quotient x/y in the exponent, so logarithms of both sides come first (1/2 to 1)."
+MA-05-007,MA-05-040,18,different,007 collects a first derivative; 040 differentiates a cleared first derivative again to reach a second order relation.
+MA-05-007,MA-05-041,1,different,007 stops at dy/dx; 041 differentiates it again and puts dy/dx back in (1/2 + 1/2).
+MA-05-007,MA-05-043,4,different,"007 differentiates in x and collects dy/dx; 043 writes x as a function of y, finds dx/dy by the quotient rule and inverts it."
+MA-05-007,MA-05-049,1,different,"007 differentiates an equation; 049 puts a point into a curve and solves for a constant, with no derivative."
+MA-05-008,MA-05-009,1,different,"008 has a constant base and a constant exponent in 5^x and x^5, so the standard rules serve; 009 has x in both places and needs a logarithm."
+MA-05-008,MA-05-028,1,different,008 is a product rule with the derivative of 5^x; 028 reduces two inverse expressions and divides their derivatives.
+MA-05-008,MA-05-035,2,different,008 differentiates one product with respect to x; 035 differentiates two functions and divides.
+MA-05-009,MA-05-010,19,different,009 takes the logarithm of a variable power; 010 divides dy/dt by dx/dt.
+MA-05-009,MA-05-011,2,different,009 is a first derivative through a logarithm; 011 is a second derivative of a function the ordinary rules handle.
+MA-05-009,MA-05-016,3,different,009 takes the logarithm of a variable power; 016 differentiates a parametric ratio again and multiplies by dt/dx.
+MA-05-009,MA-05-026,2,different,009 takes the logarithm of a variable power; 026 picks a piece or a modulus branch and differentiates it by rule.
+MA-05-009,MA-05-028,1,different,009 takes the logarithm of a variable power; 028 reduces two inverse expressions by one substitution and divides.
+MA-05-009,MA-05-035,1,different,"009 differentiates powers and adds the terms; 035 divides two derivatives, and in 2026-6551-Q22A the x^x is only one of the two functions."
+MA-05-009,MA-05-037,16,different,009 has y alone and takes the logarithm of each power by itself; 037 takes the logarithm of the whole equation in x and y and collects dy/dx. The rows x^y + y^x = a^b fit neither (CHANGES n 2).
+MA-05-009,MA-05-040,3,different,"009 ends at the first derivative of a variable power; 040 differentiates a first derivative relation again, as in 2023C-65BC-Q23."
+MA-05-010,MA-05-011,5,different,"010 divides two parameter derivatives, once; 011 differentiates an explicit function twice."
+MA-05-010,MA-05-015,1,different,010 divides dy/dt by dx/dt; 015 sets an implicit dy/dx equal to zero and proves the values of y.
+MA-05-010,MA-05-016,34,different,010 stops at dy/dx = (dy/dt)/(dx/dt); 016 differentiates that ratio in t and multiplies by dt/dx (1 to 2 marks more).
+MA-05-010,MA-05-026,6,different,010 divides dy/dt by dx/dt; 026 picks the piece that holds and differentiates it.
+MA-05-010,MA-05-037,23,different,010 divides two parameter derivatives; 037 takes logarithms of an equation in x and y and collects dy/dx.
+MA-05-010,MA-05-040,12,different,"010 stops at the parametric dy/dx; 040 clears it of its denominator, differentiates again and returns to x and y."
+MA-05-010,MA-05-043,3,different,"010 differentiates x and y in a parameter; 043 has no parameter, writes x in terms of y and inverts dx/dy."
+MA-05-011,MA-05-015,2,different,011 differentiates an explicit function twice; 015 uses dy/dx = 0 in an implicit equation to find y.
+MA-05-011,MA-05-016,6,different,011 differentiates y twice in x; 016 differentiates dy/dx in t and must multiply by dt/dx.
+MA-05-011,MA-05-018,1,different,011 differentiates twice and compares with a relation to read k; 018 evaluates a limit and equates it to the value to read k.
+MA-05-011,MA-05-026,4,different,011 needs a second derivative of one formula; 026 needs a first derivative of the piece that holds.
+MA-05-011,MA-05-032,1,different,"011 differentiates an explicit function twice; 032 squares and factorises an equation in x and y to make y explicit, then differentiates once."
+MA-05-011,MA-05-033,1,different,011 differentiates an explicit function twice; 033 uses sine substitutions and sum to product formulas for a first derivative.
+MA-05-011,MA-05-037,3,different,011 differentiates an explicit function twice; 037 takes logarithms of an equation in x and y for a first derivative.
+MA-05-011,MA-05-040,8,different,"011 finds the second derivative itself and substitutes; 040 clears the first derivative by a factor and differentiates that equation. 2025-6521-Q29A, (x + 1)y_1 = 1 - 1/x (1) then (x + 1)y_2 + y_1 = 1/x^2 (1), is 040's chain and moves there (CHANGES n 1); the codes stay two; second reader agreed"
+MA-05-011,MA-05-043,5,different,011 differentiates an explicit function twice; 043 inverts dx/dy to reach a first derivative.
+MA-05-011,MA-05-049,1,different,011 differentiates twice; 049 puts a point into the curve and solves for a constant.
+MA-05-012,MA-05-013,1,different,012 equates values and slopes at a join to find constants; 013 solves an inequality between x^4 and its derivative.
+MA-05-012,MA-05-019,3,different,012 needs equal one-sided derivatives as well as continuity; 019 needs one limit equal to the value.
+MA-05-012,MA-05-020,2,different,"012 needs equal slopes at the join, which decides k in 2023-6531-Q15 where every k gives continuity; 020 equates the pieces' values only."
+MA-05-012,MA-05-023,1,different,012 solves for a constant from the two slopes; 023 has no unknown and judges a modulus or step function.
+MA-05-013,MA-05-020,1,different,013 solves 4x^3 > x^4 by signs; 020 equates two pieces at a join.
+MA-05-014,MA-05-029,1,different,014 reduces two inverse expressions by a double angle and takes a ratio; 029 uses one standard derivative.
+MA-05-014,MA-05-030,3,different,014 needs two reduced expressions and the ratio of their derivatives; 030 reduces one and differentiates it in x.
+MA-05-014,MA-05-036,9,different,014 cannot start without a trigonometric substitution; 036 divides two ordinary derivatives such as 5^x log 5 and e^x.
+MA-05-015,MA-05-016,2,different,015 finds y from dy/dx = 0 in an implicit equation; 016 finds a parametric second derivative.
+MA-05-015,MA-05-032,1,different,015 is given dy/dx = 0 and proves y; 032 proves dy/dx after squaring and factorising.
+MA-05-015,MA-05-033,1,different,015 is given dy/dx = 0 and proves y; 033 proves dy/dx after sine substitutions and sum to product formulas.
+MA-05-015,MA-05-037,1,different,015 is given dy/dx = 0 and proves y; 037 takes logarithms of both sides and proves dy/dx.
+MA-05-015,MA-05-040,2,different,015 is given dy/dx = 0 and proves y; 040 differentiates a cleared first derivative again to a second order relation.
+MA-05-015,MA-05-043,2,different,"015 also passes through dx/dy, but its paid end (1) sets dy/dx to zero and solves for y; 043 ends at the stated dy/dx."
+MA-05-016,MA-05-037,3,different,016 differentiates a parametric ratio again and multiplies by dt/dx; 037 takes logarithms of an equation in x and y for a first derivative.
+MA-05-016,MA-05-040,5,different,"016 works out d/dt(dy/dx) . dt/dx and stops at it; 040 clears dy/dx of its denominator and differentiates the product, never finding the second derivative alone."
+MA-05-016,MA-05-043,2,different,016 is a second derivative in a parameter; 043 is a first derivative found as the reciprocal of dx/dy.
+MA-05-018,MA-05-042,0,different,"018 must evaluate a 0/0 limit by factorising or sin h/h; 042's limits are constants once the modulus is opened, so equating them is all that is left, which is 002's chain."
+MA-05-018,MA-05-049,1,different,018 evaluates a limit to find a constant; 049 puts a point into a polynomial.
+MA-05-019,MA-05-020,16,different,"019 has a formula that is 0/0 or has no value at the point, so its limit must be worked out; 020 has pieces whose values at the join are read by substitution."
+MA-05-019,MA-05-027,3,different,019 evaluates a limit and equates it to the value; 027 differentiates layer by layer.
+MA-05-019,MA-05-031,5,different,019 evaluates a limit and equates it to the value; 031 differentiates an equation in x and y and collects dy/dx.
+MA-05-019,MA-05-045,2,different,019 finds a constant from a limit; 045 finds one from the derivative of an expanded determinant.
+MA-05-020,MA-05-047,1,different,020 equates two pieces at a join; 047 differentiates x^x by logarithms.
+MA-05-021,MA-05-023,13,different,"021 asks where a limit misses the value or a denominator is zero; 023 asks where the left and right slopes of a modulus or step function differ, after continuity is settled."
+MA-05-023,MA-05-025,2,different,023 compares slopes from the two sides of one point; 025 compares f and f' of a power function at two opposite points.
+MA-05-023,MA-05-029,3,different,023 judges whether a derivative exists at a corner; 029 writes the standard derivative of an inverse function.
+MA-05-023,MA-05-031,5,different,023 judges whether a derivative exists at a corner; 031 collects dy/dx from an equation in x and y.
+MA-05-023,MA-05-038,1,different,023 judges whether a first derivative exists at a corner; 038 finds a second derivative or a relation in it.
+MA-05-023,MA-05-039,1,different,023 judges whether a first derivative exists at a corner; 039 works out a parametric second derivative.
+MA-05-023,MA-05-046,1,different,023 judges whether a derivative exists at a corner; 046 divides dy/dt by dx/dt.
+MA-05-023,MA-05-047,1,different,023 judges whether a derivative exists at a corner; 047 differentiates x^x by logarithms.
+MA-05-026,MA-05-037,1,different,026 picks the piece that holds and differentiates it; 037 takes logarithms of an equation in x and y.
+MA-05-026,MA-05-049,2,different,"026 differentiates the piece that holds at a point; 049 puts a point into the curve for a constant, with no derivative."
+MA-05-027,MA-05-029,14,different,"027 ends in a chain of layers under an outer exponential, logarithm or trigonometric function; 029 has an inverse function outermost and one standard formula. 2023-65B-Q06, sec(tan^-1 x), has its outer layer in 027's kind and moves there (CHANGES n 3); the codes stay two; second reader agreed"
+MA-05-027,MA-05-030,10,different,027 differentiates layers as they stand; 030 first reduces the inverse expression by an identity to a line such as x/2.
+MA-05-027,MA-05-031,14,different,"027 has y alone; 031 has y on both sides, so dy/dx must be collected."
+MA-05-027,MA-05-034,3,different,027 differentiates a natural logarithm of an inner function; 034 changes a base that holds x and finds the function is constant.
+MA-05-027,MA-05-036,4,different,027 differentiates with respect to x; 036 divides two derivatives to get one function in another.
+MA-05-027,MA-05-038,17,different,027 is a first derivative through layers; 038 is a second derivative or a relation in it.
+MA-05-027,MA-05-039,1,different,027 is a first derivative through layers; 039 is a second derivative in a parameter with the factor dt/dx.
+MA-05-027,MA-05-046,2,different,027 has one formula in x; 046 has x and y in a parameter and takes the ratio of derivatives.
+MA-05-027,MA-05-047,4,different,027 has constant powers; 047 has x in base and exponent and needs a logarithm.
+MA-05-027,MA-05-048,2,different,027 has an explicit y; 048 takes logarithms of both sides of (cos x)^y = (cos y)^x and collects dy/dx.
+MA-05-028,MA-05-035,1,different,"028 is paid mostly for the substitution and the reductions (2 of 3 marks in 2026, 3 1/2 of 5 in 2025); 035 has nothing to reduce and is paid for two derivatives and the ratio."
+MA-05-029,MA-05-030,5,different,"029 uses the standard derivative at once; 030 must first turn the expression into the inverse function of a sine, cosine or tangent of an angle."
+MA-05-029,MA-05-031,17,different,"029 differentiates an explicit inverse function; 031 differentiates an equation in x and y, removing a constant outer function where there is one."
+MA-05-029,MA-05-036,4,different,029 differentiates with respect to x; 036 divides two derivatives.
+MA-05-029,MA-05-038,9,different,029 stops at the first derivative of the inverse function; 038 differentiates it again (2024-6533-Q02) or builds an expression in the second derivative.
+MA-05-029,MA-05-039,3,different,029 is one standard first derivative; 039 is a parametric second derivative with dt/dx.
+MA-05-029,MA-05-046,3,different,029 is one standard derivative; 046 divides dy/dt by dx/dt.
+MA-05-029,MA-05-047,2,different,029 is one standard derivative; 047 takes the logarithm of x^x.
+MA-05-029,MA-05-048,3,different,029 is one standard derivative; 048 takes logarithms of an equation in x and y and collects dy/dx.
+MA-05-030,MA-05-031,5,different,030 reduces an inverse expression by an identity; 031 differentiates an equation in x and y and collects dy/dx.
+MA-05-030,MA-05-036,4,different,030 reduces one inverse expression and differentiates in x; 036 divides two ordinary derivatives.
+MA-05-030,MA-05-038,8,different,030 reduces an inverse expression and differentiates once; 038 needs a second derivative.
+MA-05-030,MA-05-039,2,different,030 reduces an inverse expression and differentiates once; 039 is a parametric second derivative.
+MA-05-030,MA-05-046,1,different,030 reduces an inverse expression by an identity; 046 divides dy/dt by dx/dt.
+MA-05-030,MA-05-048,1,different,030 reduces an inverse expression by an identity; 048 takes logarithms of an equation in x and y.
+MA-05-031,MA-05-034,2,different,031 collects dy/dx from an equation; 034 simplifies a logarithm with base 2x to a constant.
+MA-05-031,MA-05-038,9,different,031 finds a first derivative from an equation; 038 finds a second derivative of a given function.
+MA-05-031,MA-05-039,4,different,031 finds a first derivative from an equation; 039 finds a parametric second derivative.
+MA-05-031,MA-05-046,6,different,031 has one equation in x and y; 046 has two in a parameter and divides their derivatives.
+MA-05-031,MA-05-047,7,different,031 differentiates an equation in x and y directly; 047 takes the logarithm of an explicit x^x.
+MA-05-031,MA-05-048,3,different,031 has no variable exponent and needs no logarithm; 048 must take logarithms of both sides before it collects dy/dx.
+MA-05-032,MA-05-033,3,different,"032 squares, factorises and rejects x = y to make y explicit; 033 puts sines for x and y and uses sum to product formulas, and never makes y explicit."
+MA-05-032,MA-05-037,2,different,032 squares and factorises an equation with roots; 037 takes logarithms of an equation with powers.
+MA-05-032,MA-05-040,5,different,032 ends at a first derivative after factorising; 040 differentiates a cleared first derivative again.
+MA-05-033,MA-05-037,10,different,033 changes variables to angles and uses sum to product formulas; 037 takes logarithms of both sides.
+MA-05-033,MA-05-040,16,different,033 proves a first derivative through inverse sines; 040 proves a second order relation by differentiating a cleared first derivative.
+MA-05-033,MA-05-043,2,different,033 changes both variables to angles; 043 solves for x in terms of y and inverts dx/dy.
+MA-05-034,MA-05-047,1,different,034 simplifies a logarithm with base 2x to a constant; 047 takes a logarithm of x^x to differentiate it.
+MA-05-036,MA-05-047,2,different,036 divides derivatives of two exponentials with constant bases; 047 has x in base and exponent and takes a logarithm.
+MA-05-037,MA-05-040,24,different,037 takes logarithms and finds a first derivative; 040 differentiates a cleared first derivative again to second order.
+MA-05-037,MA-05-043,4,different,"037 takes logarithms of an equation with powers and differentiates in x; 043 has no power, writes x as a quotient in y and inverts dx/dy."
+MA-05-038,MA-05-039,3,different,038 differentiates y twice in x or uses a relation without the parameter; 039 needs d/dt(dy/dx) . dt/dx at a value of t.
+MA-05-038,MA-05-046,3,different,038 needs a second derivative; 046 stops at (dy/dt)/(dx/dt).
+MA-05-038,MA-05-047,2,different,038 needs a second derivative by ordinary rules; 047 is a first derivative of x^x by logarithms.
+MA-05-038,MA-05-048,2,different,038 needs a second derivative of a given function; 048 takes logarithms of an equation in x and y for a first derivative.
+MA-05-039,MA-05-046,3,different,039 differentiates the ratio again in t and multiplies by dt/dx; 046 stops at the ratio.
+MA-05-040,MA-05-043,8,different,040 differentiates a cleared first derivative again; 043 inverts dx/dy for a first derivative.
+MA-05-046,MA-05-047,2,different,046 divides dy/dt by dx/dt; 047 takes the logarithm of x^x.
+MA-05-046,MA-05-048,1,different,046 divides dy/dt by dx/dt; 048 takes logarithms of an equation in x and y and collects dy/dx.
+MA-05-047,MA-05-048,1,different,"047 has an explicit y, so its logarithm gives dy/dx at once; 048 has y in an exponent and inside a cosine and must collect dy/dx from both sides."

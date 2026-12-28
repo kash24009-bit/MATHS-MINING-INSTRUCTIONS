@@ -1,25 +1,24 @@
 # Mathematics (041) PYQ mining · dashboard
-*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-21T13:15:36Z · batch B06.*
+*Rewritten by mat_gate.py at every save, from the vault itself. Updated 2026-12-28T15:04:02Z · batch B07.*
 
 ## Where things stand
-- Newest vault: [MAT-VAULT-B06-20261221-1315-26732r.json](vault/MAT-VAULT-B06-20261221-1315-26732r.json) · 26732 rows in all
+- Newest vault: [MAT-VAULT-B07-20261228-1504-29997r.json](vault/MAT-VAULT-B07-20261228-1504-29997r.json) · 29997 rows in all
 - Checks: 16/16 pass
 
-Status - batch 6 · 4460 question rows saved · years closed: 2023
+Status - batch 7 · 4846 question rows saved · years closed: 2023, 2022, 2026, 2025
 
 Done
 - 2027: 1 file(s) fully mined
-- 2026: 20 file(s) fully mined
-- 2025: 23 file(s) fully mined
-- 2024: 19 file(s) fully mined
+- 2026: 40 file(s) fully mined
+- 2025: 46 file(s) fully mined
+- 2024: 38 file(s) fully mined
 - 2023: 40 file(s) fully mined
+- 2022: 39 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- Y2025 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
 - Y2024 S5 scheme 65/B/S (MARKING SCHEME 65(B) 2024 Comptt.pdf)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the Mining Instructor (her decision 2026-12-04: Go sessions mine papers, schemes and the year check only)
-- 4 received file(s) waiting to be mined.
+- 5 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -110,16 +109,48 @@ Optional (yours)
 | 2026C-6573 | 65/7/3 | COMPT | 53 | 11 | 42 | 8 | 105 | 31 |
 | 2026C-65B7 | 65/B/7 | COMPT | 54 | 54 | 0 | 0 | 139 | 125 |
 | SQP2627-041 |  | SQP | 60 | 60 | 0 | 15 | 151 | 140 |
+| T2-2022-6511 | 65/1/1 | T2 | 19 | 19 | 0 | 2 | 61 | 66 |
+| T2-2022-6512 | 65/1/2 | T2 | 19 | 5 | 14 | 2 | 53 | 34 |
+| T2-2022-6513 | 65/1/3 | T2 | 19 | 5 | 14 | 2 | 49 | 23 |
+| T2-2022-6521 | 65/2/1 | T2 | 19 | 19 | 0 | 2 | 61 | 63 |
+| T2-2022-6522 | 65/2/2 | T2 | 19 | 4 | 15 | 2 | 50 | 28 |
+| T2-2022-6523 | 65/2/3 | T2 | 19 | 5 | 14 | 2 | 48 | 26 |
+| T2-2022-6531 | 65/3/1 | T2 | 20 | 20 | 0 | 2 | 65 | 71 |
+| T2-2022-6532 | 65/3/2 | T2 | 19 | 5 | 14 | 2 | 50 | 30 |
+| T2-2022-6533 | 65/3/3 | T2 | 20 | 4 | 16 | 2 | 50 | 22 |
+| T2-2022-6541 | 65/4/1 | T2 | 20 | 20 | 0 | 2 | 66 | 75 |
+| T2-2022-6542 | 65/4/2 | T2 | 20 | 4 | 16 | 2 | 51 | 21 |
+| T2-2022-6543 | 65/4/3 | T2 | 20 | 4 | 16 | 2 | 50 | 16 |
+| T2-2022-6551 | 65/5/1 | T2 | 19 | 19 | 0 | 2 | 65 | 70 |
+| T2-2022-6552 | 65/5/2 | T2 | 19 | 5 | 14 | 2 | 50 | 20 |
+| T2-2022-6553 | 65/5/3 | T2 | 19 | 4 | 15 | 2 | 54 | 23 |
+| T2-2022-65B5 | 65/B/5 | T2 | 19 | 19 | 0 | 0 | 62 | 63 |
+| T2-2022C-6561 | 65/6/1 | COMPT | 19 | 19 | 0 | 2 | 59 | 65 |
+| T2-2022C-6562 | 65/6/2 | COMPT | 19 | 4 | 15 | 2 | 44 | 16 |
+| T2-2022C-6563 | 65/6/3 | COMPT | 19 | 4 | 15 | 2 | 49 | 23 |
+| T2-2022C-65B6 | 65/B/6 | COMPT | 20 | 20 | 0 | 0 | 44 | 62 |
 
 ## Reports
+- [MAT-FINAL-CHECK-2022.txt](reports/MAT-FINAL-CHECK-2022.txt)
 - [MAT-FINAL-CHECK-2023.txt](reports/MAT-FINAL-CHECK-2023.txt)
 - [MAT-S6-VERIFICATION.md](reports/MAT-S6-VERIFICATION.md)
+- [MAT-TWISTS.csv](reports/MAT-TWISTS.csv)
+- [MAT-YEAR-2022-REPORT.md](reports/MAT-YEAR-2022-REPORT.md)
+- [MAT-YEAR-2022.xlsx](reports/MAT-YEAR-2022.xlsx)
 - [MAT-YEAR-2023-REPORT.md](reports/MAT-YEAR-2023-REPORT.md)
 - [MAT-YEAR-2023.xlsx](reports/MAT-YEAR-2023.xlsx)
+- [MAT-YEAR-2024-REPORT.md](reports/MAT-YEAR-2024-REPORT.md)
 - [MAT-YEAR-2024.xlsx](reports/MAT-YEAR-2024.xlsx)
+- [MAT-YEAR-2025-REPORT.md](reports/MAT-YEAR-2025-REPORT.md)
 - [MAT-YEAR-2025.xlsx](reports/MAT-YEAR-2025.xlsx)
+- [MAT-YEAR-2026-REPORT.md](reports/MAT-YEAR-2026-REPORT.md)
 - [MAT-YEAR-2026.xlsx](reports/MAT-YEAR-2026.xlsx)
+- [MAT-YEAR-CLOSE-2022.md](reports/MAT-YEAR-CLOSE-2022.md)
 - [MAT-YEAR-CLOSE-2023.md](reports/MAT-YEAR-CLOSE-2023.md)
+- [MAT-YEAR-CLOSE-2024.md](reports/MAT-YEAR-CLOSE-2024.md)
+- [MAT-YEAR-CLOSE-2025.md](reports/MAT-YEAR-CLOSE-2025.md)
+- [MAT-YEAR-CLOSE-2026.md](reports/MAT-YEAR-CLOSE-2026.md)
+- [MAT-YEARCHECK-2022.md](reports/MAT-YEARCHECK-2022.md)
 - [MAT-YEARCHECK-2023.md](reports/MAT-YEARCHECK-2023.md)
 - [MAT-YEARCHECK-2024.md](reports/MAT-YEARCHECK-2024.md)
 - [MAT-YEARCHECK-2025-2025-6563.md](reports/MAT-YEARCHECK-2025-2025-6563.md)
@@ -135,3 +166,4 @@ Optional (yours)
 - [GATE-LOG-B04.md](logs/GATE-LOG-B04.md)
 - [GATE-LOG-B05.md](logs/GATE-LOG-B05.md)
 - [GATE-LOG-B06.md](logs/GATE-LOG-B06.md)
+- [GATE-LOG-B07.md](logs/GATE-LOG-B07.md)

@@ -1,0 +1,5 @@
+instance_id,map_twist,blind_twist,blind_reason
+2023-6551-Q12,other,disguised,"derivative of (dy/dx)^3 left undone; must be differentiated before order 2, degree 1 show"
+2023C-65C1-Q12,disguised,straight,"rearranged to the linear form in y, integrating factor 1/x chosen: usual form"
+2025-6511-Q12,disguised,straight,"rearranged to the linear form in x, integrating factor chosen: usual form"
+2025-6553-Q14,disguised,straight,"dx/dy turned over to the linear form in y, integrating factor chosen: usual form"

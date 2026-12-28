@@ -1,0 +1,113 @@
+code,shape,given,asked,twist,instance_ids
+MA-10-001,"Vector of given length, two points",Two points and a length,"The vector of that length along their join, or opposite to it",straight,2026-6511-Q23 2025-6511-Q25B
+MA-10-001,Unit vector between two points,"Two points, or their position vectors, printed in a case",The unit vector from the first point to the second,straight,2024-6541-Q37-ii 2024-65B-Q37-ii
+MA-10-001,Distance between two points,"Position vectors of two stars, printed in a case",How far apart the two are,straight,2024-6541-Q37-i
+MA-10-001,All vectors of given length,One vector and a length,"All the vectors of that length collinear to it, both directions",extra-step,2023-6511-Q22
+MA-10-002,"Point beyond one end, lengths compared",Two position vectors; a point beyond one end; two lengths compared,The position vector of the point outside the segment,straight,2025-6521-Q21B 2025-6561-Q24A
+MA-10-002,Vector relation with a line figure,"A line figure with A, B, C; vectors AC = (5/4) AB",The position vector c in terms of a and b,straight,2023-6511-Q23A
+MA-10-002,Two points that trisect a wire,The coordinates of both ends of a wire,The coordinates of the two points of trisection,straight,2025-6551-Q25
+MA-10-002,"External ratio, then compare two lengths",Position vectors of A and B; C divides AB externally 4:1,"The position vector of C, then the ratio |AB| : |BC|",extra-step,2024-6531-Q24
+MA-10-003,"Both vectors printed, a kite story",Two kite strings given as vectors in components,The angle between them,straight,2025-6511-Q25A
+MA-10-003,Vectors made from points in a case,"Three or four points in a case, by coordinates or position vectors",The angle between two of the joins,straight,2024-6541-Q37A-iii 2024-65B-Q37A-iii
+MA-10-003,All three angles of a triangle,Position vectors of the three vertices,All three angles of the triangle,extra-step,2024-6521-Q29
+MA-10-004,Triangle from its three vertices,The coordinates of the three vertices,The area of the triangle,straight,2026-6513-Q24 2025C-65BS-Q29 T2-2022-65B5-Q09
+MA-10-004,Triangle from two side vectors,The vectors AB and AC in components,The area of triangle ABC,straight,2026-6551-Q24B
+MA-10-004,Parallelogram from adjacent side vectors,Two adjacent side vectors in components,The area of the parallelogram,straight,2026C-65B7-Q24B 2023-6551-Q24B T2-2022-6531-Q09A-d2
+MA-10-004,"Parallelogram, one side and a diagonal",Side AB and diagonal DB as vectors; a figure,"The side AD, and hence the area of the parallelogram",extra-step,2024-6511-Q25
+MA-10-005,"Two vectors printed, length given","Two vectors in components and a length, 5 both times",A vector of that length perpendicular to both,straight,2026-6541-Q25A 2025-6551-Q24A
+MA-10-005,Vectors made from points first,Three or four points by their coordinates,"A vector, once a unit vector, perpendicular to two joins",straight,2026-65B-Q24 2024-65B-Q37B-iii
+MA-10-005,Perpendicular to the sum and the difference,Vectors a and b in components,"A perpendicular vector to a + b, a - b: unit, once length 6",straight,2025-6571-Q36B-iii 2023-6553-Q28B 2023C-65C3-Q21
+MA-10-005,Combinations of three vectors,"Vectors a, b and c in components","A vector, once a unit vector, perpendicular to two sums or differences",straight,2025-65B-Q29 T2-2022C-6561-Q02
+MA-10-005,Unit vector along a x b,Vectors a and b in components,The unit vector along a x b,straight,2023-6542-Q25
+MA-10-005,Only the cross product asked,"Three vectors in components, two of them needed",The cross product b x c,straight,T2-2022C-65B6-Q09-i
+MA-10-005,All perpendicular vectors of given length,Two vectors in components and a length,"All the vectors of that length perpendicular to both, both directions",extra-step,2024C-65S3-Q30
+MA-10-005,Unit vector hidden in zero dots,"Vectors a, b, c; a unit vector n, a.n = b.n = 0",|c.n|,combined,T2-2022-6552-Q09A
+MA-10-006,Isosceles from three position vectors,"The position vectors of A, B and C",Show that triangle ABC is isosceles,straight,2026-6541-Q24 2023-6523-Q21
+MA-10-008,"One component unknown, magnitude given","A vector with one unknown component, and its magnitude",The value of the unknown,straight,SQP2627-041-Q13 2026-6551-Q16
+MA-10-008,Unknown multiplier of a unit vector,x(i + j + k) is a unit vector,The value of x,straight,2025C-65BS-Q15
+MA-10-011,Any vector perpendicular to both,Two vectors in components,"A vector perpendicular to both, of any length",straight,SQP2627-041-Q15
+MA-10-011,Unit vector perpendicular to both,Two vectors in components,The unit vector perpendicular to both,straight,2026C-65B7-Q10 2025-6513-Q02 2024-6521-Q15
+MA-10-011,Count the perpendicular unit vectors,Two vectors in components,How many unit vectors are perpendicular to both,extra-step,2025-65B-Q15
+MA-10-013,"Two angles given, third acute",A unit vector; its angles with x and y axes; third angle acute,The third angle and the components of the vector,straight,2026-6541-Q25B
+MA-10-013,Equal angles with all three axes,"Equal angles with the three axes, and the magnitude",The vector,straight,2025-6521-Q21A 2025-6561-Q24B
+MA-10-013,"Equal angles, all possible vectors","Equal inclination to the axes, and the magnitude","All the possible vectors, both signs",extra-step,T2-2022-6541-Q04B
+MA-10-014,Direction cosines for equal angles,"Equal angles with the positive x, y and z axes",The direction cosines,straight,2024C-65S2-Q16
+MA-10-014,"Equally inclined, one component unknown","A vector with unknown b, equally inclined to the axes",The value of b,straight,2023-6512-Q05
+MA-10-014,"Equal with two axes, perpendicular to third",Magnitude 3; equal angles with x and y axes; perpendicular to z axis,The vector,condition-changed,2026-6521-Q14
+MA-10-017,"Three points, one coordinate unknown","Three points or position vectors in one line, one coordinate unknown",The unknown coordinate,straight,2026-6551-Q30A 2025-65B-Q24B 2025C-65S1-Q24A
+MA-10-018,"Three position vectors, one unknown","Position vectors of three collinear points, one component unknown",The unknown component,straight,2026-6511-Q14 2023C-65BC-Q17
+MA-10-020,"Two parallel vectors, one unknown","Two parallel or collinear vectors, one component unknown",The unknown component,straight,2025-6512-Q02 2025-6571-Q15 2024C-65S3-Q16
+MA-10-020,"The condition itself, in letters",Two vectors with components in letters,The condition for them to be collinear,straight,2023-6551-Q13
+MA-10-020,"Zero cross product, two unknowns","A cross product equal to the zero vector, two components unknown",Both unknown components,straight,2026-6541-Q16
+MA-10-020,"Zero cross product, difference of unknowns","A cross product equal to the zero vector, two components unknown",The first unknown minus the second,extra-step,2023-65B-Q13
+MA-10-023,"One coordinate known, find another",The ends of a segment and the y-coordinate of a point on it,The z-coordinate of that point,straight,2025-6541-Q06
+MA-10-023,Ratio where the xy-plane cuts,"Two points; the dividing point (x, y, 0) on the xy-plane","The ratio, and whether internal or external",straight,2023-6543-Q16
+MA-10-024,"Both points given, find the vector",The initial point and the terminal point,The vector,straight,2024-6511-Q15
+MA-10-024,"Vector and starting point, find end","AB equal to a given position vector, and the point A",The coordinates of B,straight,2025-6551-Q17
+MA-10-025,Range over a scalar interval,"|a|, and a scalar between a negative and a positive number",The interval in which |scalar times a| lies,straight,2025-6561-Q16 2024-6531-Q15
+MA-10-025,Greatest plus smallest value,|a| = 5 and -2 <= lambda <= 1,The greatest value of |lambda a| plus its smallest,extra-step,2026-6521-Q13
+MA-10-028,The median vector itself,AB and AC in components; D the mid-point of BC,The vector AD,straight,2023-6531-Q12
+MA-10-028,The length of the median,AB and AC in components,The length of the median through A,straight,2025-6541-Q11
+MA-10-029,Lengths of both diagonals,Two adjacent side vectors in components,"The lengths of both diagonals, once the diagonal vectors too",straight,2026-6511-Q24 T2-2022-6511-Q02
+MA-10-029,Unit vectors along both diagonals,"PQ and QR, two sides of a parallelogram PQRS",The unit vectors parallel to PR and SQ,straight,2026-6543-Q24
+MA-10-029,Unit vector along one diagonal,Two adjacent side vectors in components,The unit vector parallel to one diagonal,straight,2023-65B-Q24A T2-2022-6531-Q09A-d1
+MA-10-032,"Position vectors in letters, a case","A case, figure: OA = a, OB = b, OC = 5a - 2b",The vectors AC and BC,straight,2025-6571-Q36-ii
+MA-10-032,Direction ratios of the join,The coordinates of A and B in a case,The direction ratios of AB,extra-step,2024-65B-Q37-i
+MA-10-033,Two combinations of equal length,"Unit vectors a, b; two combinations of them, equal in magnitude",The angle between a and b,straight,2026-6531-Q24 T2-2022-6521-Q03
+MA-10-033,"Sum and difference equal, no lengths","Two non-zero vectors, |a - b| = |a + b|; no lengths",The angle between a and b,straight,2023-6512-Q25
+MA-10-033,Three vectors adding to zero,"Three vectors whose sum, once with one sign changed, is zero; their magnitudes",The angle between two of them,straight,2026C-65B7-Q24A 2025-6551-Q30A 2024-6532-Q23
+MA-10-033,A combination that is a unit vector,"a, b and 2a + 3b are all unit vectors",The angle between a and b,straight,2024-6522-Q27
+MA-10-034,"Sum of unit vectors, also unit","Unit vectors a, b; their sum, once a + 2b, also unit",The angle between a and b,straight,2026-65B-Q12 2025-6521-Q12 2023-65B-Q12 2023C-65C1-Q03
+MA-10-034,Three vectors adding to zero,a + b + c = 0 and the three magnitudes,The angle between b and c,straight,2025-6511-Q11
+MA-10-034,"Sum and difference equal, name the relation",|a + b| = |a - b| for two vectors,How a and b are related,straight,2025-6571-Q16
+MA-10-035,Three vectors adding to zero,"a + b + c = 0, and the magnitudes, once all unit vectors",The value of a.b + b.c + c.a,straight,2025C-65BS-Q24A 2023-6551-Q30B 2023C-65C1-Q25A T2-2022-6532-Q07B T2-2022C-6561-Q05
+MA-10-035,Lengths and dot product known,"|a|, |b| and a.b",|a + 2b|,straight,2025-6523-Q24
+MA-10-035,Lengths of sum and difference known,"|a + b|, |a - b| and |b|",|a|,straight,2025-65B-Q24A
+MA-10-036,Sum dotted with difference,The number (a + b).(a - b); |a| a multiple of |b|,The magnitudes of a and b,straight,2026-6531-Q15 2025-6551-Q18
+MA-10-036,Lengths and dot product known,"|a|, |b| and a.b",|a + b|,straight,2025C-65S1-Q16
+MA-10-036,Three unit vectors adding to zero,"Unit vectors a, b, c with a + b + c = 0",The value of a.b + b.c + c.a,straight,2024-65B-Q13
+MA-10-037,"Perpendicular vectors, one unknown","Two perpendicular vectors, one component unknown",The unknown component,straight,2026-6511-Q13 2026C-6571-Q15 2023-6511-Q08
+MA-10-037,"Two vectors, choose the true relation","Two vectors in components, nothing unknown",Which statement about them is true: they are perpendicular,straight,2025-6511-Q02 2024-6531-Q08
+MA-10-037,"Red Cross strips, perpendicular not said","Two strips of a Red Cross sign as vectors, one component unknown",The unknown component,data-form,2026-6551-Q17
+MA-10-039,a + lambda b perpendicular to c,"Vectors a, b, c in components; a + lambda b is perpendicular to c",The value of lambda,straight,2026-6551-Q24A T2-2022-6531-Q09B
+MA-10-039,a + b perpendicular to a - b,"Vectors a, b, one component unknown; a + b perpendicular to a - b","The unknown component, two values",straight,T2-2022-6513-Q06 T2-2022C-65B6-Q05
+MA-10-041,Projection of one vector on another,Two vectors in components,The projection of the first on the second,straight,2026C-65B7-Q13 2023-6521-Q10 2023C-65C1-Q04
+MA-10-041,Formula of the projection vector,Vectors a and b in letters,The formula for the projection vector of a on b,straight,2025-6521-Q01
+MA-10-041,"Projection given, find a component","Two vectors, one component unknown, and the value of the projection",The unknown component,reversed,2025-6523-Q12 2023-6513-Q18
+MA-10-041,"Projection is zero, find the angle",Non-zero vectors a and b; the projection of a on b is 0,The angle between a and b,reversed,2023-6531-Q11
+MA-10-041,Vector from equal acute angles first,A unit vector at equal acute angles to the axes; b in components,The projection of the unit vector on b,combined,2023-6552-Q14
+MA-10-041,Projection of a difference,"Vectors a, b and c in components",The projection of c - b along a,extra-step,2024-65B-Q07
+MA-10-041,Ratio of the two projections,Vectors a and b in components,Projection of a on b divided by projection of b on a,extra-step,2024C-65S1-Q15
+MA-10-042,Statement that is always true,Any two vectors and four statements on their magnitudes,The statement that is always true,straight,2026-6531-Q14 2024-6521-Q08
+MA-10-042,Value a dot product cannot take,Two unit vectors and four values,The value their dot product cannot have,straight,2025-6523-Q01
+MA-10-043,"Dot product not negative, which angles","a.b >= 0, theta the angle between a and b",The interval in which theta lies,straight,2023-6541-Q13
+MA-10-043,"Angle obtuse, find the unknown",Two vectors in components holding x; the angle between them is obtuse,"The values of x, an interval",reversed,2025-6522-Q01
+MA-10-045,Plain sum a + b + c,"Mutually perpendicular vectors a, b, c of equal magnitudes",Show that a + b + c is equally inclined to all three,straight,2026-65B-Q30
+MA-10-045,"2a + b + 2c, then its angle","Mutually perpendicular vectors a, b, c of equal magnitude","Prove 2a + b + 2c equally inclined to a, c; find the angle",extra-step,T2-2022-6541-Q09
+MA-10-045,"Only the cosine asked, no proof","Mutually perpendicular unit vectors a, b, c; the combination 2a + 3b + 6c","cos theta, theta the angle between a and that combination",other,2024-6533-Q21
+MA-10-046,sin(theta/2) from the difference,Unit vectors a and b with angle theta between them,Prove that (1/2)|a - b| = sin(theta/2),straight,2025-6551-Q30B T2-2022-6551-Q08B
+MA-10-046,cot(alpha/2) from sum over difference,Vectors a and b of equal magnitude with angle alpha between them,Prove that |a + b|/|a - b| = cot(alpha/2),straight,T2-2022-6542-Q10
+MA-10-048,Triangle from its three vertices,"The coordinates of A, B and C",The area of triangle ABC,straight,2026-6541-Q17
+MA-10-048,Cross product already printed,PQ x PR in components,The area of triangle PQR,straight,2025-6522-Q12
+MA-10-053,"Perpendicular to a and b, c.d given","Vectors a, b, c in components and the value of c.d",A vector d perpendicular to both a and b,straight,2025C-65BS-Q24B 2024-6552-Q30
+MA-10-054,Both lengths and |a x b| known,"|a|, |b| and |a x b|",|a.b|,straight,2026-6511-Q15
+MA-10-054,Dot and cross equal in size,"|a x b| equal to a.b, or to |a.b| with a.b positive",The angle between a and b,straight,2025C-65S1-Q17 2024C-65S1-Q18
+MA-10-054,Values of dot and cross products,The values of |a x b| and a.b; a.b is negative,The angle between a and b,straight,2023-6522-Q06
+MA-10-054,Angle and |a x b| known,"The angle between a and b, and |a x b|",a.b,straight,2023-6523-Q01 2023-6533-Q01
+MA-10-054,"Sine known, two unit vectors","Unit vectors a and b, sin theta = 3/5","a.b, with both signs",straight,2024-6511-Q07
+MA-10-054,a x b is a unit vector,|a| and |b|; a x b is a unit vector,The angle between a and b,straight,2024-65B-Q06
+MA-10-054,Sine from the components,Two vectors in components,The sine of the angle between them,straight,2023-6543-Q10
+MA-10-055,The identity itself is claimed,A: the identity in letters; R: |a x b| = (a.b) tan theta,Whether A and R are true and R explains A,straight,2026-6521-Q19
+MA-10-055,Numbers put into the identity,"A: the two squares add to 256, |b| = 8, so |a| = 2",Whether A and R are true and R explains A,straight,2025-6561-Q19
+MA-10-056,Angle and |a x b| both asked,"A case; a.b = 1; OA is 1 km, OB is 2 km","The angle between a and b, and |a x b|",straight,2025-6571-Q36A-iii
+MA-10-056,Only |a x b| asked,"|a|, |b| and a.b",|a x b|,straight,T2-2022-65B5-Q03
+MA-10-056,Parallelogram's area from the dot product,"Adjacent sides a, b of a parallelogram: |a|, |b| and a.b",The area of the parallelogram,extra-step,2025C-65S1-Q24B
+MA-10-058,"Equal dot, equal cross, show equal","a.b = a.c, a x b = a x c, a not zero",Show that b = c,straight,2025-6551-Q24B 2023C-65C1-Q21 T2-2022-6532-Q07A
+MA-10-060,"External division, ends as combinations",Position vectors of two points in a and b; an external ratio,The position vector of the dividing point,straight,2023C-65BC-Q16 2023C-65C2-Q17
+MA-10-060,"Mid-point given, find an end",The position vectors of the mid-point of AB and of A,The position vector of B,reversed,2023-6521-Q09
+MA-10-060,"Section point, then a mid-point",R divides PQ in the ratio 3:1; S is the mid-point of PR,The position vector of S,extra-step,2024-6551-Q15
+MA-10-067,Both vectors printed,Two vectors in components,The projection of the first on the second,straight,2023-65B-Q23
+MA-10-067,Projection of b + c on a,"Vectors a, b and c in components",The projection of b + c on a,straight,2024-6553-Q30 T2-2022-6531-Q03
+MA-10-067,Vectors made from points first,Position vectors of three points in a case,The projection of one join on another,straight,2024-6541-Q37B-iii
+MA-10-080,Unknown in the second vector,"Two vectors, unknown p in the second; the projection is 1/3",The value or values of p,straight,2023-6541-Q24
+MA-10-080,Unknown multiplier in a sum,"Vectors a, b, c; the projection of c + lambda b on a",The value of lambda,straight,T2-2022-6543-Q08

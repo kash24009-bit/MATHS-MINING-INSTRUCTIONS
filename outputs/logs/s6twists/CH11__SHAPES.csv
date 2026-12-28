@@ -1,0 +1,105 @@
+code,shape,given,asked,twist,instance_ids
+MA-11-001,"Equal expressions, find the cosines","A line as three equal expressions, such as 3x+1 = 6y-2 = 1-z",Its direction cosines,straight,2023-6533-Q23 2023-6541-Q25B-d1 T2-2022-65B5-Q04
+MA-11-001,"Fractions printed, one coefficient to clear","The Cartesian equation of AB, with 2x - 1 in one numerator",The direction cosines of a line parallel to AB,straight,T2-2022-6553-Q01
+MA-11-001,Vector equation in one parameter,"The vector equation, with lambda inside each component",The direction cosines,straight,T2-2022C-65B6-Q06
+MA-11-001,"Line as two equations, ratios and point","Two equations: z = -1 by itself, or x and z through y",The direction ratios and also a point on the line,extra-step,2025C-65BS-Q25 2023-6522-Q23
+MA-11-001,"Second demand, a point on it",A line as equal expressions: 5x-3 = 15y+7 = 3-10z,A point through which it passes,extra-step,2023-6541-Q25B-d2
+MA-11-002,Parallel to the join of two points,A point; two more points or position vectors whose join gives the direction,"The vector equation of the line, twice the Cartesian too",straight,2026C-65B7-Q25 2025-6561-Q30B T2-2022-6552-Q01
+MA-11-002,Parallel to a line in a case,A case with a line's equation in fractions; a point,The equation of the parallel line through the point,straight,2026C-6571-Q36-ii 2025-6541-Q37-ii
+MA-11-002,Parallel line printed without fractions,A point; the parallel line as 5x-25 = 14-7y = 35z,The vector and the Cartesian equations of the line,disguised,2023-6551-Q25
+MA-11-002,Lines through pairs of given corners,"The corners of a box or a parallelogram, by coordinates",The equations of its diagonals or of all four sides,straight,2026C-65B7-Q38-i 2026C-65B7-Q38-ii 2023-6531-Q35B-d1
+MA-11-002,Join to a point found first,"A point; its image, or a point at a distance, found first",The equation of the line joining the two,straight,2025-6511-Q34A-d2 2025-6511-Q34B-d2 2025-6521-Q34B-d2
+MA-11-003,Two lines in fractions,"Two lines in Cartesian form, in fractions",The angle between them,straight,SQP2627-041-Q30B-d1 2026-6551-Q25 2025-6563-Q25 2024C-65S1-Q25 2023C-65BC-Q25A
+MA-11-003,Two lines in vector form,Two lines by their vector equations,The angle between them,straight,2025C-65S1-Q25 2023-6552-Q25 2023-65B-Q24B
+MA-11-003,Lines printed without fractions,The lines 2x = 3y = -z and 6x = -y = -4z,The angle between them,disguised,2025-65B-Q25 2023-6541-Q35B
+MA-11-003,"Angle given, relate two unknowns","Two lines, alpha and beta in one; the angle is pi/4",The relation between alpha and beta,reversed,2023-6531-Q22
+MA-11-004,Both lines as vector equations,"Two lines, each a point plus a parameter times a direction",The shortest distance between them,straight,2026-65B-Q35 2025-65B-Q35A 2023-65B-Q35A T2-2022-6533-Q07 T2-2022C-65B6-Q10B
+MA-11-004,Parameter inside each component,Two vector equations with the parameter inside each component,The shortest distance between them,straight,SQP2627-041-Q36A-iii 2026-6541-Q30B T2-2022-65B5-Q10A
+MA-11-004,Both lines as Cartesian equations,"Two lines in fractions, once in a metro case",The shortest distance between them,straight,2025-6521-Q34A 2025-6541-Q37B-iii 2024C-65S1-Q34A
+MA-11-004,One line described in words,One line by a point and a parallel line; the other's equation,The shortest distance between them,combined,2024-6551-Q34B
+MA-11-004,"Vector equations asked first, then distance",Two lines in Cartesian form,"The vector equations of both, and hence the shortest distance",extra-step,2024-65B-Q35A
+MA-11-004,"Verify skew, then the distance",Two vector equations with the parameter inside each component,Verify that they are skew; hence the shortest distance,extra-step,2025-6511-Q29A
+MA-11-004,"Write one line first, then distance","A point, a direction along the x-axis, and a second line's vector equation","The equation of the first line, then the shortest distance",combined,2026C-6571-Q29A
+MA-11-004,One line with z fixed,"Two Cartesian lines, one printed as (x+1)/5 = (y-2)/1; z = 2",The shortest distance between them,disguised,2023C-65C1-Q33B
+MA-11-004,Show that the lines never meet,Two lines in Cartesian form,Show that they do not intersect: the shortest distance is not 0,proof-asked,2023-6541-Q35A
+MA-11-004,"Lines that meet, distance is 0",A motorcycle case; two vector equations of lines that meet,"The shortest distance, which is 0",condition-changed,T2-2022-6551-Q14-a
+MA-11-005,"Intersecting, coplanar or skew, yes or no","Two lines by their equations, once in a wires case","Whether they intersect, or are coplanar, or are skew",straight,2025-6561-Q25 T2-2022-6511-Q14-i T2-2022-6541-Q10B
+MA-11-005,Point where the lines meet,"Two lines that meet, by equations or by the corners of a box","Their point of intersection, once where two motorcycles may collide",straight,2026C-65B7-Q38B-iii 2023-6531-Q35A-d2 2023C-65C1-Q33A-d2 T2-2022-6511-Q14-ii T2-2022-6551-Q14-b
+MA-11-005,"Vector forms first, then check",Two lines in Cartesian form,"Both lines in vector form, then whether they intersect",extra-step,2026-6531-Q35A
+MA-11-005,Distance from the meeting point,Two lines in Cartesian form and a third point,The distance of the point from where the lines meet,extra-step,2025-6541-Q30
+MA-11-005,"Show they intersect, then the point","Two lines by their equations, Cartesian or vector",Show that they intersect; also the point of intersection,proof-asked,2025C-65BS-Q35B 2025C-65S1-Q35B 2023C-65C1-Q33A-d1
+MA-11-005,"Lines through points, show they intersect","Two lines, each through two given points or corners of a box",Show that they intersect; the point is not asked,proof-asked,2026C-65B7-Q38A-iii 2025-6563-Q35
+MA-11-005,Show they do not intersect,Two lines by their vector equations,Show that they do not intersect,proof-asked,2023C-65BC-Q35A
+MA-11-005,Show the lines are coplanar,"Two lines in Cartesian form, with signs and a coefficient to clear",Show that they are coplanar,proof-asked,T2-2022-6531-Q10
+MA-11-006,"Foot only, line given","A point and a line in fractions, once in a pool case",The foot of the perpendicular,straight,2026-6522-Q23 2026C-6571-Q36A-iii 2025-6551-Q35A 2023-6551-Q30A 2023-6553-Q28A
+MA-11-006,Foot on a parallelogram's side,"The four vertices of a parallelogram ABCD, by coordinates",The foot of the perpendicular from A to CD,straight,2023-6531-Q35B-d2
+MA-11-006,Foot and the perpendicular's length,"A point and a line, in fractions or vector form",The foot of the perpendicular and its length,extra-step,2026-6551-Q35A 2025-6562-Q35 2025-65B-Q35B 2024-6551-Q34A 2023-65B-Q35B
+MA-11-006,Area of a triangle on the line,"Vertex A, the line holding B and C, and the length BC","The area of the triangle, its height being the perpendicular",extra-step,2023-6543-Q32B
+MA-11-006,Foot and the perpendicular's equation,A point and a line in fractions,"The foot, then the equation of the line joining it to the point",combined,SQP2627-041-Q30A 2023C-65BC-Q35B
+MA-11-006,"Length and equation, foot not asked",A point and a line in fractions,The perpendicular's length and its equation; the foot only on the way,combined,2026-6543-Q35
+MA-11-009,Point and two lines given,"A point and two lines by their equations, once in a metro case",The equation of the line through the point perpendicular to both,straight,SQP2627-041-Q30B-d2 2026-6531-Q25B 2025-6541-Q35B 2025-6541-Q37A-iii 2025C-65S2-Q25 2023-6541-Q25A
+MA-11-009,Through the mid-point of a segment,The two ends of a segment and two lines in fractions,The line bisecting the segment and perpendicular to both lines,combined,2024-6521-Q33
+MA-11-011,Same direction in both lines,Two lines whose equations show the same direction,The distance between them,straight,SQP2627-041-Q36B-iii T2-2022-6521-Q10B T2-2022C-6561-Q10A
+MA-11-011,"Directions are multiples, parallel not said",Two lines whose directions are multiples; the paper does not say parallel,"The distance, or shortest distance, between them",straight,2026C-6571-Q36B-iii 2025-6571-Q31B 2025C-65S1-Q35A 2023-6551-Q31
+MA-11-011,Distance of a point from a line,A point and a line in fractions,The distance of the point from the line,straight,2025-6561-Q30A
+MA-11-011,Parallel line known by a point,A line in fractions; a line parallel to it through a given point,The distance between the two lines,combined,2024-6541-Q35A
+MA-11-011,"Show parallel from points, then distance","Two lines, each through two given points",Show that they are parallel; also the distance between them,extra-step,2026-6513-Q32
+MA-11-011,"Name the nature, then the distance",Two lines in fractions whose directions are multiples,"The nature of the lines (parallel), then the shortest distance",extra-step,2025C-65BS-Q35A
+MA-11-011,"Opposite sides, then the area","A square with opposite sides along two parallel lines, both printed",Its area,extra-step,2026-6531-Q35B-d1
+MA-11-011,"Side AB by its ends, then area","A parallelogram: A and B by coordinates, the equation of line CD",The distance between AB and CD; hence the area,combined,2024-6531-Q35B
+MA-11-011,Write the parallel line first,A point; two more points whose join is the parallel line,Both equations of the line; hence the distance between the lines,combined,2023-6511-Q34A
+MA-11-012,Three equal numbers as cosines,"A: three equal numbers can, or cannot, be the direction cosines of a line",Whether A and R are true and R explains A,straight,2026-6521-Q20 2025C-65BS-Q20
+MA-11-012,"Three angles given, cosines claimed","A: angles 45, 90, 45 degrees with the axes and the cosines from them",Whether A and R are true and R explains A,straight,2026C-65B7-Q20
+MA-11-012,Perpendicular to all three axes,A: no line perpendicular to all three axes; R: cosine squares add to 1,Whether A and R are true and R explains A,straight,2024-6511-Q20
+MA-11-012,Sum of the three sine squares,A: the sine squares add to 2; R: the cosine squares add to 1,Whether A and R are true and R explains A,straight,2023-6521-Q20
+MA-11-013,"Cosines, line in fractions","A line in fractions, with a sign or coefficient to clear",Its direction cosines,straight,2026-6521-Q15 2023-6511-Q11
+MA-11-013,"Cosines, y and z without denominators","A line as x = y = 1-z, or (1-x)/0 = y = z",Its direction cosines,straight,2026-6522-Q08 2026-6523-Q01
+MA-11-013,"Ratios, line in fractions","A line in fractions, with signs and coefficients to clear","The direction ratios of the line, once of a parallel vector",straight,2024-6521-Q16 2024C-65S1-Q16
+MA-11-013,"Ratios, equal expressions","A line as equal expressions, such as 6x-2 = 3y+1 = 2z-2",Its direction ratios,straight,2024-65B-Q09 2023C-65BC-Q18
+MA-11-013,Angle with the y-axis,"A line in fractions, x/1 = y/-1 = z/0",The angle it makes with the positive y-axis,extra-step,2024-6551-Q16
+MA-11-015,"Two angles given, find the third",The angles a line makes with two of the axes,The angle it makes with the third axis,straight,2025-6521-Q06 2024-6521-Q18 2024-6531-Q16
+MA-11-015,"Three equal cosines, one unknown",Three equal direction cosines in one unknown letter,"The value of the letter, both signs",straight,2025-6542-Q06 2024-6511-Q09 2023-6541-Q17
+MA-11-015,All three angles given,The angles a line makes with all three axes,Its direction cosines,straight,2023-6551-Q15
+MA-11-015,Relation that is not true,"The angles alpha, beta, gamma with the axes and four relations",The relation that is not true,straight,2024-6531-Q09
+MA-11-016,Foot on a named axis,A point in numbers and the name of an axis,The foot of the perpendicular on that axis,straight,2025-6543-Q06 2024-6521-Q09
+MA-11-016,"Point in letters, distance from y-axis","A point in letters, such as P(a, b, c)",Its distance from the y-axis,straight,2024-6511-Q16 2023-6541-Q14
+MA-11-016,Axis printed as a line's equation,"A point; a line such as x/1 = y/0 = z/0, axis unnamed",The length of the perpendicular,disguised,2026-6511-Q16 2026-6512-Q09 2026-6513-Q02
+MA-11-017,Point and a direction vector,A point and a vector parallel to the line,"The equation of the line, vector or x, y, z in t",straight,2025-6521-Q09 2023C-65C2-Q10
+MA-11-017,Parallel to an axis,A point; the line is parallel to the y-axis or z-axis,The equation of the line,straight,2024-6541-Q14 2023-6521-Q11
+MA-11-017,Parallel to a given line,A point and the equation of a parallel line,The equation of the line,straight,2024-6543-Q14 2024-6551-Q17 2024C-65S1-Q17 2023-6533-Q04 2023C-65C1-Q06
+MA-11-017,Through two points,Two points,The vector equation of the line,straight,2024C-65S2-Q17
+MA-11-017,Which point the line passes through,"A line as x, y, z in terms of mu","The point, among four, on the line",straight,2025-6521-Q13
+MA-11-017,"Two unknown coordinates, third is 0","A line in fractions and P(a, b, 0) on it",The values of a and b,straight,2023-6532-Q09
+MA-11-019,"Point and line, find the image","A point and a line, in fractions or vector form","The image of the point in the line, once the foot too",straight,2026-65B-Q25 2025-6511-Q34A-d1 2025-6521-Q34B-d1 2025-6571-Q35B-d1 2023-6543-Q32A
+MA-11-019,"Image, then the distance to it","A point and a line, once a mirror's polished side","The image, and the distance between the point and its image",extra-step,2025-6561-Q35 2025-6571-Q35B-d2
+MA-11-019,"Foot, length and image together",A point and a line in fractions,"The foot, the perpendicular's length, and the image",extra-step,2024-65B-Q35B
+MA-11-019,"Image given, find the point",The line and the image P',The point P itself,reversed,2024-6511-Q35
+MA-11-020,Two points at the distance,"A line in fractions, a point (once the origin) and a distance",The points of the line at that distance; two come out,straight,2026-6541-Q30A 2025-6551-Q35B 2025-6571-Q35A 2023-6521-Q24 T2-2022-6512-Q10
+MA-11-020,"Equal roots, only one point","A line in fractions, a point and the distance 7","The point at that distance; equal roots, so only one",condition-changed,2025-6511-Q34B-d1
+MA-11-020,Line through two points first,"Points A and B, and a distance measured from B",The equation of AB; hence the points on it at that distance,combined,2023-6511-Q34B
+MA-11-021,"Meeting point, then a given direction","Two lines that meet, and a vector or a line for the direction","The line through their meeting point, vector and Cartesian",straight,2026-6541-Q35 2026-6542-Q35
+MA-11-021,"Prove they intersect, then join origin","Two lines, each through two given points",Prove that they intersect; hence the line through that point and the origin,combined,2026-6512-Q33
+MA-11-021,"Two meeting points, join them",The equations of all four sides of a parallelogram ABCD,The equation of the diagonal BD,extra-step,2024-6512-Q34
+MA-11-022,Unknown in the denominators,"Two perpendicular lines in fractions, one unknown letter in both",The value or values of the unknown,straight,2026-6531-Q25A 2025-6562-Q25 2023-6532-Q25 2023C-65BC-Q25B
+MA-11-022,"Lines through points, coordinate unknown","Two perpendicular lines, each through two points; one coordinate is k",The value of k,straight,2024C-65S2-Q25
+MA-11-022,Check whether perpendicular,"Two lines as x, y, z in terms of a parameter",Whether they are perpendicular,straight,2023-6511-Q23B
+MA-11-022,"Pool case, perpendicular not said","A pool case: its breadth's line, a swimmer's path along the length",The unknown p in the path's equation,data-form,2026C-6571-Q36-i
+MA-11-022,"Sides of a square, perpendicular not said","A square: one pair of sides by equations; the other's direction <-3, 6, p>",The value of p,disguised,2026-6531-Q35B-d2
+MA-11-023,"Lines in fractions, one unknown",Two perpendicular lines in fractions with one unknown letter,The value of the unknown,straight,2026C-65B7-Q12 2024-6541-Q15 2023-65B-Q15
+MA-11-023,"Vector lines, angle is pi/2","Two vector equations, lambda in one direction; the angle is pi/2",The value of lambda,straight,2023-6531-Q13
+MA-11-023,Pick a vector perpendicular to line,A line's vector equation and four vectors,The vector perpendicular to the line,straight,2024-6542-Q14
+MA-11-024,Zero dot product claimed,A: lines perpendicular when b1.b2 = 0; R: the formula for cos theta,Whether A and R are true and R explains A,straight,2023-6541-Q20
+MA-11-024,Lines as x = py + q,"A: lines like x = py+q, z = ry+s, perpendicular when pp'+rr' = 1",Whether A and R are true and R explains A,disguised,2026-6511-Q20
+MA-11-026,Perpendicular to two axis directions,"Two directions along axes, by ratios or by the axes' names","The ratios, or cosines, of the line perpendicular to both",straight,2026-6533-Q03 2023-6512-Q07
+MA-11-026,Equation through the origin asked,Two lines in fractions along the x-axis and the z-axis,The vector equation of the line through the origin perpendicular to both,extra-step,2024C-65S3-Q17
+MA-11-028,"Distance given, find p","Two vector equations, p in one point; the shortest distance is 3/sqrt(2)",The value or values of p,straight,2026-6551-Q35B
+MA-11-028,"Lines intersect, find b","Two lines in fractions, b in one; told they intersect, no distance printed",The value of b,condition-changed,2023-6531-Q35A-d1
+MA-11-029,Both lines by their equations,Two lines in fractions that meet,"The line through their meeting point, perpendicular to both",straight,2024-6531-Q35A
+MA-11-029,One line through two points,One line through two points; the other's vector equation,The meeting point; hence the line through it perpendicular to both,combined,2026-6521-Q35
+MA-11-029,Printed lines that do not meet,"Two vector equations of lines that, as printed, do not meet",The point of intersection and the line; the key: no such point,condition-changed,2024C-65S1-Q34B
+MA-11-033,Diagonals of a parallelogram,The four vertices of a parallelogram,"The equations of both diagonals, then where they meet",straight,2023-6521-Q33A
+MA-11-033,"Medians of a triangle, centroid",The three vertices of a triangle,"The medians through A and B, then the centroid from them",straight,2024-6523-Q34
+MA-11-035,Two lines in fractions,"Two lines in fractions, with a sign to clear",The angle between them,straight,2024-65B-Q08 2023C-65C3-Q05
+MA-11-035,Lines printed without fractions,The lines 2x = 3y = -z and 6x = -y = -4z,The angle between them,disguised,2023-6551-Q16
+MA-11-039,Prove the sine squares add to 2,"A line's angles alpha, beta, gamma with the three axes",Prove that the sum of the sine squares is 2,straight,2023C-65C1-Q25B
+MA-11-039,Value of the double angle sum,"A line's angles alpha, beta, gamma with the three axes",The value of cos 2alpha + cos 2beta + cos 2gamma,straight,T2-2022-6551-Q05

@@ -1,0 +1,5 @@
+## notes
+- T2-2022C-6561 (65/6/1, origin of the compartment series 65/6): 14 questions, 40 marks, 19 rows; OR in Q6, Q7, Q10, Q12, a mark printed beside each side, so no side row carries `marks_from`; only the case sub-parts have marks_part (T2-2022C-6561-Q14-a, -Q14-b, 2 each). The paper has 7 pages and a text layer, which drops minus signs, some plus signs, pi, lambda, mu, the inequality signs and the arrows.
+- Deleted topics in T2-2022C-6561: planes T-11-D1 (T2-2022C-6561-Q09, -Q10B, -Q11), probability distribution T-13-06 (T2-2022C-6561-Q14-a, the value of K in a table of a biased die). T2-2022C-6561-Q10B (a line crossing the ZX-plane) goes there as a line meeting a plane, though it only needs y = 0; siblings follow it. T2-2022C-6561-Q14-b is a conditional probability: T-13-01, IN.
+- The same content elsewhere: T2-2022C-6561-Q11 has the planes and point of T2-2022-6511-Q08 ("the equation" for "the vector equation", 4 marks for 3); -Q04 the numbers of 2025-6563-Q31; -Q05 the data and demand of 2024-65B-Q13; -Q06A the equation of 2024C-65S2-Q29.
+## qqueue

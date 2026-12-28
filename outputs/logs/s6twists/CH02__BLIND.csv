@@ -1,0 +1,12 @@
+instance_id,twist,reason
+2024-6541-Q21B,straight,sum of three inverse values of standard numbers; its value asked
+2024-6551-Q21,reversed,value pi/3 of the expression is given; the unknown constant k inside it is asked
+2026-6513-Q23B,straight,"cos of a difference of two standard principal values; value of the expression asked, as often here"
+2023-6541-Q21B,straight,cos^-1 of cos of an angle outside the principal branch; value asked
+2026-6532-Q12,straight,"domain of sin^-1 of a linear expression asked, as in the sister questions"
+2025-6563-Q03,straight,graph shown and the inverse function to be named; the graph is the usual form
+2024-6553-Q21,straight,"simplify by the substitution x = cos theta on a given interval, the usual method"
+2026-6512-Q25A,straight,"cot^-1 of a root in cos 2x, simplified by the half-angle identities as usual"
+2026-6513-Q23A,straight,"sin^-1 of a root in cos 2x, simplified by an identity to one angle as usual"
+2025C-65BS-Q21,straight,"sec^2(tan^-1 3) + cosec^2(cot^-1 2) evaluated by identities, the usual form"
+2023C-65C1-Q19,straight,assertion on the principal value of cot^-1 sqrt(3) with a reason; usual A-R form

@@ -1,0 +1,166 @@
+2022 QP 65/6/1  T2-2022C-6561  IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/6/2  T2-2022C-6562  IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/6/3  T2-2022C-6563  IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/B/6  T2-2022C-65B6  IN-PROGRESS  -> DONE | 20 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/1/1  T2-2022-6511   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/1/2  T2-2022-6512   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/1/3  T2-2022-6513   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/2/1  T2-2022-6521   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/2/2  T2-2022-6522   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/2/3  T2-2022-6523   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/3/1  T2-2022-6531   IN-PROGRESS  -> DONE | 20 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/3/2  T2-2022-6532   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/3/3  T2-2022-6533   IN-PROGRESS  -> DONE | 20 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/4/1  T2-2022-6541   IN-PROGRESS  -> DONE | 20 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/4/2  T2-2022-6542   IN-PROGRESS  -> DONE | 20 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/4/3  T2-2022-6543   IN-PROGRESS  -> DONE | 20 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/5/1  T2-2022-6551   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/5/2  T2-2022-6552   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/5/3  T2-2022-6553   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 QP 65/B/5  T2-2022-65B5   IN-PROGRESS  -> DONE | 19 rows from this file, 18 questions and sides with scoring lines, all coded
+2022 MS 65/B/5  T2-2022-65B5   DONE         | 63 scoring lines read from this file
+2022 MS 65/1/1  T2-2022-6511   DONE         | 66 scoring lines read from this file
+2022 MS 65/1/2  T2-2022-6512   DONE         | 34 scoring lines read from this file
+2022 MS 65/1/3  T2-2022-6513   DONE         | 23 scoring lines read from this file
+2022 MS 65/4/1  T2-2022-6541   DONE         | 75 scoring lines read from this file
+2022 MS 65/4/2  T2-2022-6542   DONE         | 21 scoring lines read from this file
+2022 MS 65/4/3  T2-2022-6543   DONE         | 16 scoring lines read from this file
+2022 MS 65/5/1  T2-2022-6551   DONE         | 70 scoring lines read from this file
+2022 MS 65/5/2  T2-2022-6552   DONE         | 20 scoring lines read from this file
+2022 MS 65/5/3  T2-2022-6553   DONE         | 23 scoring lines read from this file
+2022 MS 65/2/1  T2-2022-6521   DONE         | 63 scoring lines read from this file
+2022 MS 65/2/2  T2-2022-6522   DONE         | 28 scoring lines read from this file
+2022 MS 65/2/3  T2-2022-6523   DONE         | 26 scoring lines read from this file
+2022 MS 65/3/1  T2-2022-6531   DONE         | 71 scoring lines read from this file
+2022 MS 65/3/2  T2-2022-6532   DONE         | 30 scoring lines read from this file
+2022 MS 65/3/3  T2-2022-6533   DONE         | 22 scoring lines read from this file
+2022 OTHER 465_Applied Mathematics.pdf NEW: out of scope, Applied Mathematics (241), another subject: registered out of scope, never mined and never matched to a paper 
+2022 MS 65/6/1  T2-2022C-6561  DONE         | 65 scoring lines read from this file
+2022 MS 65/6/2  T2-2022C-6562  DONE         | 16 scoring lines read from this file
+2022 MS 65/6/3  T2-2022C-6563  DONE         | 23 scoring lines read from this file
+2026 MS 65/3/1  2026-6531      DONE         | 124 scoring lines read from this file
+2026 MS 65/3/2  2026-6532      DONE         | 34 scoring lines read from this file
+2026 MS 65/3/3  2026-6533      DONE         | 29 scoring lines read from this file
+2026 MS 65/1/1  2026-6511      DONE         | 120 scoring lines read from this file
+2026 MS 65/1/2  2026-6512      DONE         | 35 scoring lines read from this file
+2026 MS 65/1/3  2026-6513      DONE         | 36 scoring lines read from this file
+2026 MS 65/2/1  2026-6521      DONE         | 118 scoring lines read from this file
+2026 MS 65/2/2  2026-6522      DONE         | 34 scoring lines read from this file
+2026 MS 65/2/3  2026-6523      DONE         | 33 scoring lines read from this file
+2026 MS 65/5/1  2026-6551      DONE         | 127 scoring lines read from this file
+2026 MS 65/5/2  2026-6552      DONE         | 28 scoring lines read from this file
+2026 MS 65/5/3  2026-6553      DONE         | 28 scoring lines read from this file
+2026 MS 65/B    2026-65B       DONE         | 113 scoring lines read from this file
+2026 MS 65/4/1  2026-6541      DONE         | 109 scoring lines read from this file
+2026 MS 65/4/2  2026-6542      DONE         | 25 scoring lines read from this file
+2026 MS 65/4/3  2026-6543      DONE         | 25 scoring lines read from this file
+2026 QP 65/B/7  2026C-65B7     IN-PROGRESS  -> DONE | 54 rows from this file, 51 questions and sides with scoring lines, all coded
+2026 QP 65/7/1  2026C-6571     IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2026 QP 65/7/2  2026C-6572     IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2026 QP 65/7/3  2026C-6573     IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2026 MS 65/B/7  2026C-65B7     DONE         | 125 scoring lines read from this file
+2026 MS 65/7/1  2026C-6571     DONE         | 124 scoring lines read from this file
+2026 MS 65/7/3  2026C-6573     DONE         | 31 scoring lines read from this file
+2026 MS 65/7/2  2026C-6572     DONE         | 29 scoring lines read from this file
+2026 QP 65/1/1  2026-6511      IN-PROGRESS  -> DONE | 54 rows from this file, 51 questions and sides with scoring lines, all coded
+2026 QP 65/1/2  2026-6512      IN-PROGRESS  -> DONE | 55 rows from this file, 52 questions and sides with scoring lines, all coded
+2026 QP 65/1/3  2026-6513      IN-PROGRESS  -> DONE | 55 rows from this file, 52 questions and sides with scoring lines, all coded
+2026 QP 65/2/1  2026-6521      IN-PROGRESS  -> DONE | 56 rows from this file, 51 questions and sides with scoring lines, all coded
+2026 QP 65/2/2  2026-6522      IN-PROGRESS  -> DONE | 56 rows from this file, 51 questions and sides with scoring lines, all coded
+2026 QP 65/B    2026-65B       IN-PROGRESS  -> DONE | 54 rows from this file, 51 questions and sides with scoring lines, all coded
+2026 QP 65/2/3  2026-6523      IN-PROGRESS  -> DONE | 56 rows from this file, 51 questions and sides with scoring lines, all coded
+2026 QP 65/3/1  2026-6531      IN-PROGRESS  -> DONE | 57 rows from this file, 51 questions and sides with scoring lines, all coded
+2026 QP 65/3/2  2026-6532      IN-PROGRESS  -> DONE | 58 rows from this file, 51 questions and sides with scoring lines, all coded
+2026 QP 65/3/3  2026-6533      IN-PROGRESS  -> DONE | 58 rows from this file, 51 questions and sides with scoring lines, all coded
+2026 QP 65/4/1  2026-6541      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2026 QP 65/4/2  2026-6542      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2026 QP 65/4/3  2026-6543      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2026 QP 65/5/1  2026-6551      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2026 QP 65/5/2  2026-6552      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2026 QP 65/5/3  2026-6553      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/7/1  2025-6571      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/7/2  2025-6572      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/7/3  2025-6573      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 MS 65/5/1  2025-6551      DONE         | 118 scoring lines read from this file
+2025 MS 65/5/2  2025-6552      DONE         | 27 scoring lines read from this file
+2025 MS 65/5/3  2025-6553      DONE         | 29 scoring lines read from this file
+2025 MS 65/6/1  2025-6561      DONE         | 121 scoring lines read from this file
+2025 MS 65/6/2  2025-6562      DONE         | 31 scoring lines read from this file
+2025 MS 65/6/3  2025-6563      DONE         | 25 scoring lines read from this file
+2025 MS 65/7/1  2025-6571      DONE         | 117 scoring lines read from this file
+2025 MS 65/7/2  2025-6572      DONE         | 33 scoring lines read from this file
+2025 MS 65/7/3  2025-6573      DONE         | 25 scoring lines read from this file
+2025 QP 65/B    2025-65B       IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/1/1  2025-6511      IN-PROGRESS  -> DONE | 56 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/1/2  2025-6512      IN-PROGRESS  -> DONE | 55 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/1/3  2025-6513      IN-PROGRESS  -> DONE | 55 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/2/1  2025-6521      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/2/2  2025-6522      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/2/3  2025-6523      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/4/1  2025-6541      IN-PROGRESS  -> DONE | 55 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/4/2  2025-6542      IN-PROGRESS  -> DONE | 56 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/4/3  2025-6543      IN-PROGRESS  -> DONE | 59 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/5/1  2025-6551      IN-PROGRESS  -> DONE | 54 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/5/2  2025-6552      IN-PROGRESS  -> DONE | 54 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/5/3  2025-6553      IN-PROGRESS  -> DONE | 54 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/6/1  2025-6561      IN-PROGRESS  -> DONE | 54 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/6/2  2025-6562      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/6/3  2025-6563      IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 MS 65/B    2025-65B       DONE         | 117 scoring lines read from this file
+2025 MS 65/1/1  2025-6511      DONE         | 126 scoring lines read from this file
+2025 MS 65/1/2  2025-6512      DONE         | 34 scoring lines read from this file
+2025 MS 65/1/3  2025-6513      DONE         | 29 scoring lines read from this file
+2025 MS 65/2/1  2025-6521      DONE         | 111 scoring lines read from this file
+2025 MS 65/2/2  2025-6522      DONE         | 21 scoring lines read from this file
+2025 MS 65/2/3  2025-6523      DONE         | 22 scoring lines read from this file
+2025 MS 65/4/1  2025-6541      DONE         | 117 scoring lines read from this file
+2025 MS 65/4/2  2025-6542      DONE         | 32 scoring lines read from this file
+2025 MS 65/4/3  2025-6543      DONE         | 44 scoring lines read from this file
+2025 MS 65/B/S  2025C-65BS     DONE         | 122 scoring lines read from this file
+2025 MS 65/S/1  2025C-65S1     DONE         | 127 scoring lines read from this file
+2025 MS 65/S/2  2025C-65S2     DONE         | 31 scoring lines read from this file
+2025 MS 65/S/3  2025C-65S3     DONE         | 21 scoring lines read from this file
+2025 QP 65/B/S  2025C-65BS     IN-PROGRESS  -> DONE | 54 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/S/1  2025C-65S1     IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/S/2  2025C-65S2     IN-PROGRESS  -> DONE | 53 rows from this file, 49 questions and sides with scoring lines, all coded
+2025 QP 65/S/3  2025C-65S3     IN-PROGRESS  -> DONE | 54 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/B    2024-65B       IN-PROGRESS  -> DONE | 54 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/1/1  2024-6511      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/1/2  2024-6512      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/1/3  2024-6513      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/2/1  2024-6521      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/2/2  2024-6522      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/2/3  2024-6523      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/3/1  2024-6531      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/3/2  2024-6532      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/3/3  2024-6533      IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/4/1  2024-6541      IN-PROGRESS  -> DONE | 53 rows from this file, 50 questions and sides with scoring lines, all coded
+2024 QP 65/4/2  2024-6542      IN-PROGRESS  -> DONE | 53 rows from this file, 50 questions and sides with scoring lines, all coded
+2024 QP 65/4/3  2024-6543      IN-PROGRESS  -> DONE | 54 rows from this file, 50 questions and sides with scoring lines, all coded
+2024 QP 65/5/1  2024-6551      IN-PROGRESS  -> DONE | 52 rows from this file, 48 questions and sides with scoring lines, all coded
+2024 QP 65/5/2  2024-6552      IN-PROGRESS  -> DONE | 52 rows from this file, 48 questions and sides with scoring lines, all coded
+2024 QP 65/5/3  2024-6553      IN-PROGRESS  -> DONE | 52 rows from this file, 48 questions and sides with scoring lines, all coded
+2024 QP 65/S/1  2024C-65S1     IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/S/2  2024C-65S2     IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 QP 65/S/3  2024C-65S3     IN-PROGRESS  -> DONE | 52 rows from this file, 49 questions and sides with scoring lines, all coded
+2024 MS 65/S/1  2024C-65S1     DONE         | 106 scoring lines read from this file
+2024 MS 65/S/2  2024C-65S2     DONE         | 29 scoring lines read from this file
+2024 MS 65/S/3  2024C-65S3     DONE         | 28 scoring lines read from this file
+2024 MS 65/B/S  2024C-65BS     NEW          | 0 scoring lines read from this file
+2024 MS 65/2/1  2024-6521      DONE         | 122 scoring lines read from this file
+2024 MS 65/2/2  2024-6522      DONE         | 40 scoring lines read from this file
+2024 MS 65/2/3  2024-6523      DONE         | 34 scoring lines read from this file
+2024 MS 65/3/1  2024-6531      DONE         | 124 scoring lines read from this file
+2024 MS 65/3/2  2024-6532      DONE         | 34 scoring lines read from this file
+2024 MS 65/3/3  2024-6533      DONE         | 29 scoring lines read from this file
+2024 MS 65/4/1  2024-6541      DONE         | 117 scoring lines read from this file
+2024 MS 65/4/2  2024-6542      DONE         | 23 scoring lines read from this file
+2024 MS 65/4/3  2024-6543      DONE         | 27 scoring lines read from this file
+2024 MS 65/5/1  2024-6551      DONE         | 110 scoring lines read from this file
+2024 MS 65/5/2  2024-6552      DONE         | 30 scoring lines read from this file
+2024 MS 65/5/3  2024-6553      DONE         | 25 scoring lines read from this file
+2024 MS 65/B    2024-65B       DONE         | 114 scoring lines read from this file
+2024 MS 65/1/1  2024-6511      DONE         | 121 scoring lines read from this file
+2024 MS 65/1/2  2024-6512      DONE         | 38 scoring lines read from this file
+2024 MS 65/1/3  2024-6513      DONE         | 41 scoring lines read from this file
+PASS S8-FILES | files that do not meet their status: 0

@@ -1,0 +1,18 @@
+instance_id,twist,reason
+2024-65B-Q37-ii,straight,"Points C and D printed as coordinates; unit vector along CD asked, the usual form"
+2025-6561-Q24A,straight,Position vectors and a length relation on BA produced given; external division point asked
+2025-6511-Q25A,straight,"Both vectors printed in components, kite story is only dress; the angle is asked"
+T2-2022C-65B6-Q09-i,straight,"Two component vectors given; only their cross product asked, by the determinant"
+2026-6541-Q24,straight,"Position vectors given; isosceles triangle to be shown, which the pattern itself proves"
+2024-6521-Q15,straight,Two component vectors given; unit perpendicular vector chosen from the options
+2025-6513-Q02,straight,Two component vectors given; unit perpendicular vector chosen from the options
+2023-6512-Q05,straight,"Equal inclination to the axes given; one component of the vector asked, no further step"
+2023-65B-Q13,extra-step,Zero cross product gives lambda and mu; their difference lambda - mu is asked
+2026-6541-Q16,straight,"Zero cross product given; unknown components p and q asked, the usual form"
+2026-6521-Q13,extra-step,"Magnitude 5 and interval of lambda given; the sum of greatest and smallest values asked, not the range"
+2023-6551-Q30B,straight,Zero vector sum and three magnitudes given; sum of dot products asked
+2023C-65C1-Q25A,straight,Zero vector sum and three magnitudes given; sum of dot products asked
+T2-2022C-6561-Q05,straight,Three unit vectors with zero sum given; sum of dot products asked
+2026C-6571-Q15,straight,"Two vectors given as perpendicular; the unknown component lambda asked, as usual here"
+2025-6522-Q01,reversed,The angle is given as obtuse; the unknown x inside the components is asked
+T2-2022-6543-Q08,straight,"Projection value 2 sqrt(6) given; the unknown lambda asked, which the pattern names"

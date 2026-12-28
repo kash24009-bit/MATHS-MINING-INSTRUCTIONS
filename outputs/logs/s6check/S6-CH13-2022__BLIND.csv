@@ -1,0 +1,9 @@
+instance_id,code,reason
+T2-2022-6511-Q04,MA-13-011,"P(A and B) found first from the other conditional probability P(A/B)P(B), then P(B/A) as P(A and B) over P(A), evaluated: the definition from given probabilities"
+T2-2022-6511-Q12,MA-13-005,"causes defined (lost card ace or not), their probabilities, P(two aces) under each, then Bayes' formula substituted and evaluated"
+T2-2022-6521-Q14-a,MA-13-031,"number of tails in 2 independent tosses: values 0, 1, 2, then the probability of each from the products over the trials with arrangements, as a table; no mean asked"
+T2-2022-6531-Q06B,MA-13-018,"independent events: at least one hit as one minus the product of the complements, evaluated"
+T2-2022-6541-Q14-b,MA-13-018,"independent events with given probabilities: product of the two, evaluated; one case of the products that code combines, no conditional probability used, so not MA-13-017"
+T2-2022-6542-Q06,MA-13-004,"bag chosen as the partition, P(red) under each, products added by total probability, evaluated"
+T2-2022-6543-Q03,MA-13-001,"events defined, both probabilities from the counted arrangements of three people, their ratio evaluated: conditional probability by counting outcomes"
+T2-2022C-6561-Q04,MA-13-004,"two cases by the colour of the transferred ball, each case's product, the products added by total probability, evaluated"

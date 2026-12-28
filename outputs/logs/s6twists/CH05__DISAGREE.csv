@@ -1,0 +1,5 @@
+instance_id,map_twist,blind_twist,blind_reason
+2023-65B-Q06,extra-step,straight,composite function differentiated at x = 1; most of the pattern asks a value
+2025C-65BS-Q22A,reversed,straight,"limit at pi/2 equated to the given value 3 to find k, as usual"
+2026-6521-Q22,extra-step,straight,dy/dx from parametric equations at t = pi/4; most of the pattern asks a value
+2026-6532-Q24,extra-step,straight,dy/dx from parametric equations at t = -2; most of the pattern asks a value

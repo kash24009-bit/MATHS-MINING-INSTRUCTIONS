@@ -1,0 +1,27 @@
+kind,codes,rows,ruling,reason
+member,MA-02-002,2026-6553-Q21 2024-6523-Q22A,keep,"The inverse is not of the same function as the value inside it, but both hold a tangent of an angle outside the principal branch, found first or rewritten: 002's 'or the inner value found first'; the scheme prints both ways for 2026-6553-Q21 (settled in Q-083)."
+member,MA-02-001,2024-6551-Q21,keep,"k is the unknown, but the only inverse value is a standard one replaced by its principal value (pi/6) and the expression is worked to its value; undoing sin^-1 is the definition the principal value rests on; no identity as in 012 and no domain as in 013."
+member,MA-02-003,2026-6522-Q32-d2 2026-6523-Q33-d2 2023-6521-Q21B-d2 2023-6531-Q24B-d2 2023-6551-Q21,keep,"Range rows: the principal branch scaled, shifted or cut to the given interval, which 003's skeleton prints as its range part; kept by the 2024 and 2023 reviews."
+member,MA-02-009,2025C-65S1-Q21B 2024-6553-Q21,keep,"Both put x equal to a trigonometric function of theta and reduce the inverse of that function to an angle, 009's two lines; one is worded as a proof, the other ends in a constant."
+member,MA-02-015,2023-6541-Q19,keep,"It judges whether a trigonometric function has an inverse on its whole domain, that is, why the principal branch is needed; 017 and 018 judge a value, which this does not."
+member,MA-02-008,2025-6522-Q05,keep,"sin^-1 of a cosine, turned to a sine first, then the angle 43pi/5 brought into the principal branch: the concept 008 tests."
+identical,MA-02-007,2026-6541-Q01 2026-6542-Q01 2026-6543-Q01,keep,"Same code: one drawn graph named from four inverse functions (cosec^-1 x, cot^-1 x and cos^-1 x in turn), read from its domain, range and asymptotes."
+identical,MA-02-007,2025-6571-Q01 2025-6573-Q01,keep,"Same code: one drawn graph named from four inverse functions (tan^-1 x, then sec^-1 x), read from its domain and asymptotes."
+identical,MA-02-007,2025-6562-Q03 2025-6563-Q03,keep,"Same code: a graph with several branches named as cot^-1 x, then sec^-1 x, against the plain trigonometric functions."
+used-once,MA-02-011,2025-65B-Q02,keep,"4 cos of half of cos^-1(1/8) needs the half-angle identity, as the angle is not standard; 006 uses standard values and 008 brings an angle into the branch."
+used-once,MA-02-012,2025-6513-Q24,keep,"An equation in x: sin^-1(2x/(1 + x^2)) turned into 2 tan^-1 x, solved, and the value rejected as outside the branch; 009 only simplifies and 013 solves with no identity."
+used-once,MA-02-018,2024C-65S1-Q19,keep,"The assertion needs 13pi/6 brought to pi/6 inside [0, pi]; 017 judges a standard value and 015 a domain or range."
+close-wording,MA-02-001 MA-02-002,66 row pairs (PAIRS-CH02.csv),different,"001 replaces inverses of standard numbers by their principal values; 002 holds a trigonometric value of an angle outside the principal branch, which must be brought inside it or worked out first."
+close-wording,MA-02-001 MA-02-009,7 row pairs (PAIRS-CH02.csv),different,001 works numbers to a number; 009 rewrites an expression in x by an identity or a substitution to an angle in x.
+close-wording,MA-02-001 MA-02-010,14 row pairs (PAIRS-CH02.csv),different,001 names the standard angle; 010 has no standard angle and uses an identity such as sec^2 = 1 + tan^2.
+close-wording,MA-02-002 MA-02-009,6 row pairs (PAIRS-CH02.csv),different,002 brings a numerical angle into the principal branch; 009 rewrites an algebraic or trigonometric argument in x by an identity or a substitution.
+close-wording,MA-02-002 MA-02-010,5 row pairs (PAIRS-CH02.csv),different,002 brings a numerical angle into the principal branch; 010 uses a square identity on a non-standard inverse value.
+close-wording,MA-02-003 MA-02-004,2 row pairs (PAIRS-CH02.csv),different,003 finds a domain or range as an interval; 004 is a drawn graph marked on its own.
+close-wording,MA-02-003 MA-02-013,3 row pairs (PAIRS-CH02.csv),different,"013 adds an equation, the function set equal to a given angle and solved for x, for two marks that 003 does not ask for."
+close-wording,MA-02-005 MA-02-006,1 row pairs (PAIRS-CH02.csv),different,"005 asks for the set of values (domain, range or branch); 006 asks for the value at one standard number."
+close-wording,MA-02-005 MA-02-008,4 row pairs (PAIRS-CH02.csv),different,005 solves an inequality for the domain or shifts the branch; 008 brings an angle outside the branch into it.
+close-wording,MA-02-006 MA-02-008,6 row pairs (PAIRS-CH02.csv),different,006 takes principal values of standard numbers; 008 has an inverse of a trigonometric value whose angle lies outside the branch.
+close-wording,MA-02-007 MA-02-016,3 row pairs (PAIRS-CH02.csv),different,007 names one inverse function from its own graph; 016 uses the mirror image in the line y = x of a function and its inverse.
+close-wording,MA-02-008 MA-02-011,1 row pairs (PAIRS-CH02.csv),different,008 brings an angle into the principal branch; 011 uses the half-angle identity on an inverse value that is not standard.
+close-wording,MA-02-015 MA-02-017,1 row pairs (PAIRS-CH02.csv),different,"015 judges a claim on a domain, range or branch; 017 judges the principal value at one standard number."
+close-wording,MA-02-015 MA-02-018,4 row pairs (PAIRS-CH02.csv),different,"015 judges a claim on a domain, range or branch; 018 judges a value that needs an angle outside the branch brought into it."
