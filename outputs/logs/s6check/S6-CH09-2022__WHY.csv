@@ -1,0 +1,32 @@
+instance_id,code,method,nearest_other_code,why_not
+T2-2022-6511-Q01,MA-09-001,"expand squares, (dy/dx)^2 cancels; read order 1, degree 1; add",MA-09-009,multiple-choice code; this is a written answer with scored lines
+T2-2022-6521-Q01,MA-09-001,"work out d/dx(xy^2); read order 1, degree 2; multiply",MA-09-009,multiple-choice code; this is a written answer with scored lines
+T2-2022C-6561-Q06B,MA-09-001,read order 2 and degree 3; put them in 2a - 3b,MA-09-009,multiple-choice code; this is a written answer with scored lines
+T2-2022-6512-Q05,MA-09-003,undo the log; split e^(x - y); integrate both sides,MA-09-006,no condition given; no constant to find
+T2-2022-6522-Q06,MA-09-006,separate dy/y^2 = 2 dx; integrate; constant from the given point,MA-09-003,condition given; the constant carries a mark
+T2-2022-6531-Q02,MA-09-003,undo the exponential; dy = 2 log x dx; integrate by parts,MA-09-006,no condition given; no constant to find
+T2-2022-6532-Q02,MA-09-003,undo the log; split e^(ax + by); integrate both sides,MA-09-006,no condition given; no constant to find
+T2-2022-6533-Q03,MA-09-003,simplify the right side to 3e^(3x); integrate both sides,MA-09-006,no condition given; no constant to find
+T2-2022-6541-Q05,MA-09-003,divide by tan x tan y; integrate to logs; combine,MA-09-006,no condition given; no constant to find
+T2-2022-6551-Q02,MA-09-003,take e^(-y) common; e^y dy = (e^x + x^2) dx; integrate,MA-09-005,scheme separates variables; no integrating factor used
+T2-2022-65B5-Q02,MA-09-003,divide by x(4 + y^2); integrate each part,MA-09-006,no condition given; no constant to find
+T2-2022C-6561-Q06A,MA-09-003,cos y dy = e^x(log x + 1/x) dx; integrate both sides,MA-09-006,no condition given; no constant to find
+T2-2022C-65B6-Q01,MA-09-003,dy/(1 + y^2) = (1 + x^2) dx; integrate both sides (no scheme),MA-09-006,no condition given; no constant to find
+T2-2022-6511-Q10,MA-09-010,y = vx; sec^2 v dv = -dx/x; integrate; constant from condition,MA-09-004,condition given; constant and particular solution are marked
+T2-2022-6513-Q09,MA-09-004,y = vx; v dv = dx/x; integrate; put back y/x,MA-09-010,no condition given; general solution only
+T2-2022-6522-Q08,MA-09-004,y = vx; cosec v dv = -dx/x; integrate; put back y/x,MA-09-010,no condition given; general solution only
+T2-2022-6523-Q09,MA-09-004,y = vx; (e^v + 1)/(e^v + v) dv = -dx/x; log; put back,MA-09-010,no condition given; general solution only
+T2-2022-6531-Q08B,MA-09-004,logs joined as log(y/x); y = vx; dv/(v log v) = dx/x,MA-09-003,variables separate only after putting y = vx
+T2-2022-6541-Q12B,MA-09-004,y = vx; (v^3 + 1)/(v^4 + 4v) dv = dx/x; log; put back,MA-09-010,no condition given; general solution only
+T2-2022-6551-Q13B,MA-09-004,y = vx; (1 + v^3)/v^4 dv = -dx/x; split; integrate; put back,MA-09-010,no condition given; general solution only
+T2-2022-65B5-Q08A,MA-09-004,y = vx; 2e^v dv = -dx/x; integrate; put back y/x,MA-09-010,no condition given; general solution only
+T2-2022C-65B6-Q08A,MA-09-010,y = vx; sec^2 v dv = -dx/x; constant from condition (no scheme),MA-09-004,condition given; particular solution asked
+T2-2022-6521-Q09,MA-09-011,invert dx/dy; linear in y; I.F. 1/x; integrate; find constant,MA-09-005,condition given; constant and particular solution are marked
+T2-2022-6531-Q08A,MA-09-011,divide by x; I.F. 1/x; integrate e^x; find constant,MA-09-005,condition given; constant and particular solution are marked
+T2-2022-6541-Q12A,MA-09-011,divide by x; I.F. x; integrate to inverse tangent; find constant,MA-09-005,condition given; constant and particular solution are marked
+T2-2022-6551-Q13A,MA-09-005,divide by tan x; I.F. sin x; integrate with t = sin x,MA-09-011,no condition given; general solution only
+T2-2022-65B5-Q08B,MA-09-011,invert dx/dy; linear in y; I.F. 1/x; integrate; find constant,MA-09-005,condition given; constant and particular solution are marked
+T2-2022C-6561-Q13,MA-09-011,divide by x; I.F. x^2; integrate by parts; find constant,MA-09-005,condition given; constant and particular solution are marked
+T2-2022C-6562-Q11,MA-09-011,standard form; I.F. 1 + sin x; integrate -x; find constant,MA-09-005,condition given; constant and particular solution are marked
+T2-2022C-6563-Q12,MA-09-011,standard form; I.F. 1 + x^2; integrate tan x; find constant,MA-09-005,condition given; constant and particular solution are marked
+T2-2022C-65B6-Q08B,MA-09-005,invert dx/dy; dy/dx - y = x; I.F. e^(-x); parts (no scheme),MA-09-003,x + y does not split; variables cannot be separated directly
