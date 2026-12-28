@@ -2,15 +2,17 @@ code,shape,given,asked,twist,instance_ids
 MA-01-001,"Rule on two numbers, check equivalence","A rule on two integers or natural numbers: a difference divisible, a product square",Check whether R is an equivalence relation,straight,2026-6511-Q32A 2026-6541-Q26B 2025-6571-Q26B
 MA-01-001,"Rule on ordered pairs, check equivalence","Pairs of natural numbers, related when a^2 + d^2 = b^2 + c^2",Check whether R is an equivalence relation,straight,SQP2627-041-Q32A
 MA-01-001,"Rule on ordered pairs, prove equivalence","Pairs (a, b), (c, d) related by an equation such as ad = bc",Show that R is an equivalence relation,proof-asked,2026C-65B7-Q32A 2025C-65BS-Q32 2024-6521-Q32B 2024-6523-Q33B 2023-6541-Q34A 2023C-65BC-Q32B
-MA-01-001,Relation on students told in words,"A case: two students related when of the same colony, or same sex",Check whether R is an equivalence relation,data-form,2026-6551-Q36A-iii 2023-6551-Q36A-III
+MA-01-001,Same colony or same sex,"A printed set of pairs: two students of one colony, or same sex",Check whether R is an equivalence relation,straight,2026-6551-Q36A-iii 2023-6551-Q36A-III
 MA-01-002,"Listed pairs, test one property","A relation on {1, 2, 3} listed as ordered pairs","Whether R is symmetric, with reason",straight,2026-6531-Q23B-d1
-MA-01-002,"Rule on natural numbers, test properties","A rule on natural numbers: a division rule, an equation or an inequality","Which of the named properties hold, or whether R is an equivalence relation",straight,2026-65B-Q36-ii 2026-65B-Q36A-iii 2026-65B-Q36B-iii 2026C-6571-Q26A-d2 2025-6521-Q27 2025-6561-Q28A-d2 2024-6511-Q26A
+MA-01-002,"Rule on natural numbers, test properties","A rule on natural numbers: a division rule, an equation or an inequality",Which of the named properties hold,straight,2026-65B-Q36-ii 2026-65B-Q36A-iii 2026-65B-Q36B-iii 2025-6521-Q27 2024-6511-Q26A
+MA-01-002,"Equation on N, equivalence verdict",Natural numbers tied by an equation such as 2x + y = 41,"Test the properties, then say whether R is an equivalence relation",extra-step,2026C-6571-Q26A-d2 2025-6561-Q28A-d2
 MA-01-002,Irrational-value rule on real numbers,"Reals related when x - y + sqrt(k), or xy, is irrational","Check whether R is reflexive, symmetric and transitive",straight,2025-6523-Q27 2024-6541-Q33B 2023-6511-Q32
 MA-01-002,"a <= b^3 on reals, test properties","S = {(a, b) : a <= b^3} on the real numbers","Check whether S is reflexive, symmetric or transitive",straight,2024C-65S1-Q32
 MA-01-002,"a <= b^3 on reals, show none holds",The relation a <= b^3 on the real numbers,"Show it is neither reflexive, nor symmetric, nor transitive",proof-asked,2023C-65BC-Q32A 2023C-65C1-Q35A
 MA-01-002,"a <= b^2, plus every self-related x","S = {(a, b) : a <= b^2} on the real numbers","Test the three properties, then find all x with (x, x) in S",extra-step,2024C-65S2-Q32
 MA-01-002,"List the pairs, then test properties",A case: roll numbers 1 to 30 related by y = 3x,List the elements of R; test all three properties,combined,2025-6551-Q37A-iii
-MA-01-002,Relation on real objects in words,"Thumb pins less than 3 cm apart, or rail lines parallel or perpendicular","Which of the named properties hold, or whether R is an equivalence relation",data-form,2026C-6571-Q23 2024-6551-Q36A-i 2024-6551-Q36A-ii 2024-6551-Q36B
+MA-01-002,Parallel or perpendicular rail lines,"Rail lines related when parallel, or when perpendicular; the relation is printed","Whether it is symmetric, whether it is transitive",straight,2024-6551-Q36A-i 2024-6551-Q36A-ii 2024-6551-Q36B
+MA-01-002,"Pins under 3 cm apart, verdict","Thumb pins P, Q related when less than 3 cm apart","Whether R is an equivalence relation, after testing the three properties",extra-step,2026C-6571-Q23
 MA-01-004,"Linear over linear, both hold","A linear-over-linear function, one number left out of domain and codomain",Show or check that f is one-one and onto,straight,2026-6511-Q32B 2026-6541-Q26A 2026C-65B7-Q32B 2025-6571-Q21 2024-6541-Q33A 2024-65B-Q32B
 MA-01-004,"Linear, cubic or log onto R","A linear, cubic or log function with codomain R",Show or check that f is one-one and onto,straight,2026C-6571-Q26B 2025-6541-Q26A 2025-6571-Q26A 2023-6531-Q32
 MA-01-004,"Quadratic from [0, inf), both hold","f(x) = 4x^2 + 4x - 5 from [0, inf) to [-5, inf)",Show that f is one-one and onto,straight,2026-6532-Q34-d1 2023-6532-Q34
@@ -26,7 +28,7 @@ MA-01-008,Add pairs for an equivalence relation,"A relation on {1, 2, 3} listed 
 MA-01-008,"Add pairs, reflexive but not symmetric",Two ordered pairs on a set of four speakers,The fewest pairs to add for reflexive but not symmetric,straight,2025-6521-Q36B-iii
 MA-01-009,"Listed pairs on {1, 2, 3}","A relation on {1, 2, 3} listed as ordered pairs",Which of the three properties R has,straight,2026-6521-Q01 2026-6522-Q12 2026-6523-Q05
 MA-01-009,Inequality rule on real numbers,"aRb when |a - b| > 0, on real numbers",Which of the three properties R has,straight,2025-6572-Q10
-MA-01-009,Relation on people in words,"Human beings, x related to y when x is 5 cm shorter",Which of the three properties R has,data-form,2024-6513-Q07
+MA-01-009,x is 5 cm shorter than y,On human beings: x related to y when x is 5 cm shorter,Which of the three properties R has,straight,2024-6513-Q07
 MA-01-010,"Two-element set, count reflexive relations",A set of two elements,The number of reflexive relations on it,straight,2025C-65BS-Q01 2023-6551-Q01
 MA-01-013,"Rule on small sets, list pairs","Small number sets and a rule, such as y divisible by x",All elements of R,straight,2026-65B-Q36-i 2025-6541-Q26B-i
 MA-01-014,"Linear equation on N, domain and range",Natural numbers tied by an equation such as x + 2y = 25,The domain and the range of the relation,straight,2026C-6571-Q26A-d1 2025-6561-Q28A-d1 2023C-65BC-Q21A
@@ -42,7 +44,7 @@ MA-01-016,"x^2 on R or N, one property","f(x) = x^2 from R to R, or from N to N"
 MA-01-016,"Function on ordered pairs, check one-one","f(x, y) = (2y, 3x) from Z x Z to Z x Z",Check whether f is injective,straight,2026-6521-Q21B
 MA-01-017,"Function listed as pairs, check bijective",A function between two small sets listed as ordered pairs,Check whether f is bijective,straight,2025-6521-Q36-ii 2023-6551-Q36B-III
 MA-01-017,"Set sizes only, any function bijective",Sets of three boys and four girls; no particular function,"Whether any function from B to A is bijective, with reason",straight,2026-6551-Q36B-iii
-MA-01-017,Students to roll numbers in N,f from 30 students to N giving each one's roll number,"Whether f is bijective, or the reasons for that answer",straight,2025-6551-Q37-i 2025-6551-Q37-ii
+MA-01-017,Students to roll numbers in N,f from 30 students to N giving each one's roll number,"Whether f is bijective, or the reasons for that answer",data-form,2025-6551-Q37-i 2025-6551-Q37-ii
 MA-01-018,"Rule between two sets, function or not","Rule x + y = 6 from {1, 2, 3} to {4, 5, 6}","Whether R is a function, with reason",straight,2025-6541-Q26B-ii
 MA-01-018,"List the pairs, then function or not",A case: roll numbers 1 to 30 related by y = x^3,List the elements of R; whether R is a function,combined,2025-6551-Q37B-iii
 MA-01-018,"Asked injective, but not a function",Listed pairs in which one element has two images,"Whether R is an injective function, with reason",combined,2026-6551-Q36-ii

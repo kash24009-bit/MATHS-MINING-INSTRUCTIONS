@@ -33,8 +33,8 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **straight** · Letter in front, decide everywhere: f(x) = a(tan x - cot x), a > 0 → Whether it is increasing or decreasing in its domain · 2 marks · 2023 65/3/1 Q23
 
 ## MA-06-004 · Find local maxima and minima using the first derivative test
-- **straight** · Cubic, extrema asked but none exist: A cubic whose derivative is a perfect square times a number → Its local maxima and local minima; there are none · 2 marks · 2025 65/4/2 Q25
-- **straight** · Cubic, show it has no extrema: A cubic whose derivative is a perfect square times a number → Show that it has neither maxima nor minima · 2 marks · 2024 65/1/1 Q22
+- **condition-changed** · Cubic, extrema asked but none exist: A cubic whose derivative is a perfect square times a number → Its local maxima and local minima; there are none · 2 marks · 2025 65/4/2 Q25
+- **proof-asked** · Cubic, show it has no extrema: A cubic whose derivative is a perfect square times a number → Show that it has neither maxima nor minima · 2 marks · 2024 65/1/1 Q22
 
 ## MA-06-005 · Find local extrema using the second derivative test
 - **straight** · Printed polynomial, greatest or least value: A polynomial printed in the case; stationary points from part (i) → Its maximum or minimum value, by the second derivative test · 1, 2 marks · 2026-27 sample paper Q37(ii); 2023 comp 65/C/1 Q38(ii)
@@ -139,14 +139,17 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-06-026 · Find or show where a case's function is greatest or least
 - **straight** · Function from the case, find x: A revenue, earnings, profit, area, volume or cost from the case → The x, number or radius where it is greatest or least · 2, 4 marks · 2026 65/1/1 Q36(a)(iii); 2025 comp 65/B/S Q37(a)(iii); 2024 65/4/1 Q36(i); 2023 65/2/1 Q36(a)(iii) (+3)
-- **straight** · Greatest value itself asked: An area or earnings function formed from the case → Its greatest value · 2 marks · 2026 comp 65/B/7 Q37(b)(iii); 2025 65/1/1 Q36(a)(iii); 2023 65/4/1 Q38(ii) (+2)
+- **extra-step** · Greatest value itself asked: An area or earnings function formed from the case → Its greatest value · 2 marks · 2026 comp 65/B/7 Q37(b)(iii); 2025 65/1/1 Q36(a)(iii); 2023 65/4/1 Q38(ii) (+2)
 - **straight** · Dimensions of the best shape: A window or card whose area is known in terms of x → The dimensions for the greatest or least area · 2, 4 marks · 2026 comp 65/7/1 Q37(a)(iii); 2025 65/B Q36(a)(iii); 2024 65/5/1 Q37(ii) (+1)
-- **straight** · Relation between two lengths asked: A tumbler, box or pool with its surface or volume fixed → The relation of its two lengths at the greatest or least · 2 marks · 2026 65/5/1 Q38(ii); 2025 65/5/1 Q36(a)(iii); 2023 comp 65/C/1 Q37(b)(iii)
+- **straight** · Relation between two lengths asked: A tumbler or box with its surface or volume fixed → The relation of its two lengths at the greatest or least · 2 marks · 2026 65/5/1 Q38(ii); 2025 65/5/1 Q36(a)(iii)
 - **straight** · Two ladders, least sum of squares: Two poles across a 20 m road; ladders from one point → The point where the sum of the squares is least · 2 marks · 2026 65/3/1 Q36(a)(iii) (+1)
-- **straight** · Formula printed, find where it peaks: A height or fuel formula printed in the question or case → The days, time or speed for the greatest or least value · 2, 3 marks · 2025 65/4/1 Q33(ii); 2024 65/2/1 Q36(a)(iii); 2023 65/3/1 Q38(ii) (+1)
+- **extra-step** · Formula printed, days and greatest height: Height y = 4x - (1/2)x^2 of a plant after x days → The days for the greatest height, and that height · 3 marks · 2025 65/4/1 Q33(ii)
 - **straight** · Critical value printed, show the maximum: A box: S constant, V = (1/4)(Sx - 2x^3) → Show that V is maximum for x = sqrt(S/6) · 2 marks · 2025 65/5/1 Q36(b)(iii)
+- **straight** · Formula printed, find where it peaks: A height or fuel formula printed in the question or case → The days, time or speed for the greatest or least value · 2 marks · 2024 65/2/1 Q36(a)(iii); 2023 65/3/1 Q38(ii) (+1)
+- **extra-step** · Depth for least cost, plus a relation: A pool of 250 m^3 with land and digging prices; the cost function → The depth for least cost, then the relation between x and h · 2 marks · 2023 comp 65/C/1 Q37(b)(iii)
 - **find-the-error** · False claim on h and r: An open cylinder of fixed sheet area; claim: h > r at maximum volume → True or false, with the justification · 2 marks · 2023 65/2/1 Q36(b)(iii)
-- **straight** · Nearest point on a curve: A jet on 4y = x^2, shot when nearest to (0, 5) → The jet's position, or its distance, at that instant · 2 marks · 2023 65/B Q37(a)(iii) (+1)
+- **straight** · Nearest point on a curve: A jet on 4y = x^2, shot when nearest to (0, 5) → The jet's position at that instant · 2 marks · 2023 65/B Q37(a)(iii)
+- **extra-step** · Nearest point, its distance asked: A jet on 4y = x^2, shot when nearest to (0, 5) → The distance between the soldier and the jet at that instant · 2 marks · 2023 65/B Q37(b)(iii)
 
 ## MA-06-030 · Find the absolute maximum or minimum on a closed interval (MCQ)
 - **straight** · Polynomial on a closed interval: A quadratic or cubic and a closed interval → Its absolute maximum, or its least value · 1 marks · 2026 65/1/1 Q7; 2025 65/1/1 Q8 (+2)
@@ -164,5 +167,5 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-06-033 · Find a value from a case's formula by substitution
 - **straight** · Input given, find the output: A case's printed formula; the speed given, or the days already found → The fuel used, or the maximum height · 1 marks · 2024 65/2/1 Q36(i) (+1)
-- **straight** · Output given, solve for the input: A case's formula and its value: a height or a loss → The time, or the number of bulbs · 2, 4 marks · 2024 comp 65/S/1 Q36(ii); 2023 comp 65/B/C Q37(b)(iii)
+- **reversed** · Output given, solve for the input: A case's formula and its value: a height or a loss → The time, or the number of bulbs · 2, 4 marks · 2024 comp 65/S/1 Q36(ii); 2023 comp 65/B/C Q37(b)(iii)
 

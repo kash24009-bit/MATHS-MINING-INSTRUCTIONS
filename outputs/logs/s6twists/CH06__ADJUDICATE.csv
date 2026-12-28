@@ -1,0 +1,2 @@
+instance_id,map_twist,blind_twist,final,reason
+2025-6542-Q25,straight,condition-changed,condition-changed,"the derivative is 2(2x - 3)^2, equal roots, so neither of the extrema asked for exists: the special case of rule 5, as with a k that has no value"

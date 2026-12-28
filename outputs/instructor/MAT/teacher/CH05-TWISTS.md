@@ -54,10 +54,10 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-05-010 · Differentiate functions given in parametric form
 - **straight** · log tan of the angle inside: One is cos plus log tan of t; the other is a sine → dy/dx · 2 marks · 2026 65/B Q37(b)(iii); 2023 65/3/1 Q25(b)
-- **extra-step** · Sines and cosines, value at angle: x and y in sines and cosines of t; an angle → The value of dy/dx at that angle · 2 marks · 2026 65/2/1 Q22 (+2)
+- **straight** · Sines and cosines, value at angle: x and y in sines and cosines of t; an angle → The value of dy/dx at that angle · 2 marks · 2026 65/2/1 Q22 (+2)
 - **straight** · t and 1/t or powers of t: x and y in powers of t, or in t and 1/t → dy/dx · 1 marks · 2026 65/B Q37(i) (+1)
-- **extra-step** · t and 1/t, value at t: x and y from t + 1/t and t - 1/t, once in exponents → dy/dx at a given t · 2 marks · 2026 65/3/1 Q21 (+1)
-- **extra-step** · e to inverse functions, value at t: x = e^(sin^-1 t), y = e^(cos^-1 t) → dy/dx at t = 1/sqrt(2) · 2 marks · 2026 65/2/3 Q23 (+1)
+- **straight** · t and 1/t, value at t: x and y from t + 1/t and t - 1/t, once in exponents → dy/dx at a given t · 2 marks · 2026 65/3/1 Q21 (+1)
+- **straight** · e to inverse functions, value at t: x = e^(sin^-1 t), y = e^(cos^-1 t) → dy/dx at t = 1/sqrt(2) · 2 marks · 2026 65/2/3 Q23 (+1)
 - **proof-asked** · Exponentials, result printed without t: x and y built from powers with functions of t in the exponents → Show the printed result, which has no t · 2, 3 marks · 2024 65/2/1 Q26(a); 2023 65/1/3 Q25
 
 ## MA-05-011 · Find a second derivative and show a relation or its value
@@ -81,7 +81,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-05-018 · Evaluate a limit to find or check the value for continuity
 - **proof-asked** · Continuity printed, show it: cos x/(pi/2 - x), and 1 at x = pi/2 → Show that f is continuous at x = pi/2 · 2 marks · 2026 65/4/1 Q22(a)
-- **reversed** · Value given, constant inside the quotient: A trig quotient with an unknown constant; the value at the point → The constant that makes f continuous · 2 marks · 2025 comp 65/B/S Q22(a); 2023 65/5/1 Q22(b)
+- **straight** · Value given, constant inside the quotient: A trig quotient with an unknown constant; the value at the point → The constant that makes f continuous · 2 marks · 2025 comp 65/B/S Q22(a); 2023 65/5/1 Q22(b)
 - **straight** · Quadratic over linear, find k: A quadratic over x + 1; k at x = -1; f continuous → k · 3 marks · 2025 65/4/1 Q27(a)
 - **straight** · x sin(1/x), check at 0: x sin(1/x), and 0 at x = 0 → Whether f is continuous at x = 0 · 2 marks · 2024 65/5/1 Q22(a)
 - **straight** · 1 - cos x over x^2, find k: (1 - cos x)/(2x^2), and k at x = 0; f is continuous → k · 2 marks · 2023 65/5/3 Q21(a)
@@ -114,7 +114,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **straight** · Two moduli added: |x| plus |x - 1| or |x - 2| → Whether f is continuous and differentiable at the two corners · 1 marks · 2025 65/1/1 Q5; 2024 65/4/3 Q7
 - **straight** · Greatest integer at 2, pick the statement: f(x) = [x] and the point x = 2 → Whether f is continuous and differentiable there · 1 marks · 2025 65/5/1 Q9
 - **straight** · Derivative at the corner: f(x) = |x - 1| → f'(1), or that it does not exist · 1 marks · 2025 comp 65/B/S Q8
-- **find-the-error** · |x|, find the wrong statement: f(x) = |x| and four statements on it → The incorrect statement · 1 marks · 2025 65/6/1 Q9
+- **straight** · |x|, four statements, one wrong: f(x) = |x| and four statements on it → The incorrect statement · 1 marks · 2025 65/6/1 Q9
 - **straight** · |x| with x, at 0: f(x) = |x| - x or x|x| → Whether f is continuous and differentiable at x = 0 · 1 marks · 2024 comp 65/S/2 Q8; 2023 65/1/3 Q4 (+1)
 - **straight** · Greatest integer, which point fails: f(x) = [x] on 1 < x < 3 and four points → The point where f is not differentiable · 1 marks · 2024 comp 65/S/1 Q9
 - **straight** · One modulus, over all x: f(x) = |x| or x|x| → Where f is differentiable over all x; once also where continuous · 1 marks · 2023 65/4/1 Q6 (+1)
@@ -122,9 +122,9 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-05-026 · Differentiate one piece of a piecewise function on its interval
 - **straight** · One piece, on its interval: A case with two formula pieces; an interval inside one piece → f'(x) on that interval · 1 marks · 2026 65/2/1 Q38(i)
-- **extra-step** · One piece, value at a point: A case with two formula pieces; a point inside one piece → f'(4) · 1 marks · 2026 65/2/1 Q38(ii)
+- **straight** · One piece, value at a point: A case with two formula pieces; a point inside one piece → f'(4) · 1 marks · 2026 65/2/1 Q38(ii)
 - **disguised** · Modulus only, no pieces printed: f(x) = |tan 2x| → f'(x) at x = pi/3 · 2 marks · 2024 65/2/1 Q22(a)
-- **extra-step** · A modulus piece, values at two points: A case with a modulus piece and a quadratic piece → f'(2) and f'(-1) · 2 marks · 2023 65/4/1 Q36(b)(iii) (+1)
+- **straight** · A modulus piece, values at two points: A case with a modulus piece and a quadratic piece → f'(2) and f'(-1) · 2 marks · 2023 65/4/1 Q36(b)(iii) (+1)
 
 ## MA-05-027 · Differentiate a composite function by the chain rule (MCQ)
 - **straight** · Power of e or of sine: e to a function, or sin^2 of a power → dy/dx · 1 marks · 2026 65/4/1 Q5; 2023 65/4/1 Q7 (+1)

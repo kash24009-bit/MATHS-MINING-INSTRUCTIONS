@@ -39,9 +39,9 @@ MA-05-009,x^x inside another function,"x^x inside a log or a cosine, with other 
 MA-05-009,"One power, value at a point",y = x^(1/x),dy/dx at x = 1,extra-step,2023-6531-Q25A
 MA-05-010,t and 1/t or powers of t,"x and y in powers of t, or in t and 1/t",dy/dx,straight,2026-65B-Q37-i 2026-65B-Q37-ii
 MA-05-010,log tan of the angle inside,One is cos plus log tan of t; the other is a sine,dy/dx,straight,2026-65B-Q37B-iii 2023-6531-Q25B
-MA-05-010,"Sines and cosines, value at angle",x and y in sines and cosines of t; an angle,The value of dy/dx at that angle,extra-step,2026-6521-Q22 2026-6522-Q25 2026-65B-Q37A-iii
-MA-05-010,"t and 1/t, value at t","x and y from t + 1/t and t - 1/t, once in exponents",dy/dx at a given t,extra-step,2026-6531-Q21 2026-6532-Q24
-MA-05-010,"e to inverse functions, value at t","x = e^(sin^-1 t), y = e^(cos^-1 t)",dy/dx at t = 1/sqrt(2),extra-step,2026-6523-Q23 2026-6533-Q22
+MA-05-010,"Sines and cosines, value at angle",x and y in sines and cosines of t; an angle,The value of dy/dx at that angle,straight,2026-6521-Q22 2026-6522-Q25 2026-65B-Q37A-iii
+MA-05-010,"t and 1/t, value at t","x and y from t + 1/t and t - 1/t, once in exponents",dy/dx at a given t,straight,2026-6531-Q21 2026-6532-Q24
+MA-05-010,"e to inverse functions, value at t","x = e^(sin^-1 t), y = e^(cos^-1 t)",dy/dx at t = 1/sqrt(2),straight,2026-6523-Q23 2026-6533-Q22
 MA-05-010,"Exponentials, result printed without t",x and y built from powers with functions of t in the exponents,"Show the printed result, which has no t",proof-asked,2024-6521-Q26A 2023-6513-Q25
 MA-05-011,"Sine and cosine sum, relation printed",y as a sum of multiples of a sine and a cosine,Show that the second derivative plus a multiple of y is 0,straight,2026-6551-Q22B 2025-6551-Q23B
 MA-05-011,"x + tan x, relation printed",y = x + tan x,Show that cos^2 x d^2y/dx^2 - 2y + 2x = 0,straight,2025-65B-Q33B
@@ -59,7 +59,7 @@ MA-05-016,"Ellipse form, result printed in y","x = a cos theta, y = b sin theta"
 MA-05-018,"Quadratic over linear, find k",A quadratic over x + 1; k at x = -1; f continuous,k,straight,2025-6541-Q27A
 MA-05-018,"1 - cos x over x^2, find k","(1 - cos x)/(2x^2), and k at x = 0; f is continuous",k,straight,2023-6553-Q21A
 MA-05-018,"x sin(1/x), check at 0","x sin(1/x), and 0 at x = 0",Whether f is continuous at x = 0,straight,2024-6551-Q22A
-MA-05-018,"Value given, constant inside the quotient",A trig quotient with an unknown constant; the value at the point,The constant that makes f continuous,reversed,2025C-65BS-Q22A 2023-6551-Q22B
+MA-05-018,"Value given, constant inside the quotient",A trig quotient with an unknown constant; the value at the point,The constant that makes f continuous,straight,2025C-65BS-Q22A 2023-6551-Q22B
 MA-05-018,"Continuity printed, show it","cos x/(pi/2 - x), and 1 at x = pi/2",Show that f is continuous at x = pi/2,proof-asked,2026-6541-Q22A
 MA-05-019,Polynomial or root quotient,A quotient that is 0/0 at the point; k there,k,straight,2026-6551-Q06 2024-6541-Q07
 MA-05-019,"sin of x over x, at 0",A function with sine over x in it; k at x = 0,k,straight,2026-6541-Q07 2026-65B-Q06
@@ -85,11 +85,11 @@ MA-05-023,Two moduli added,|x| plus |x - 1| or |x - 2|,Whether f is continuous a
 MA-05-023,"|x| with x, at 0",f(x) = |x| - x or x|x|,Whether f is continuous and differentiable at x = 0,straight,2024C-65S2-Q08 2023-6513-Q04 2023-6521-Q15
 MA-05-023,"One modulus, over all x",f(x) = |x| or x|x|,Where f is differentiable over all x; once also where continuous,straight,2023-6541-Q06 2023-6552-Q09
 MA-05-023,Derivative at the corner,f(x) = |x - 1|,"f'(1), or that it does not exist",straight,2025C-65BS-Q08
-MA-05-023,"|x|, find the wrong statement",f(x) = |x| and four statements on it,The incorrect statement,find-the-error,2025-6561-Q09
+MA-05-023,"|x|, four statements, one wrong",f(x) = |x| and four statements on it,The incorrect statement,straight,2025-6561-Q09
 MA-05-023,Right hand derivative only,f(x) = 2|x| + 3|sin x| + 6,The right hand derivative at x = 0,condition-changed,2023-6543-Q03
 MA-05-026,"One piece, on its interval",A case with two formula pieces; an interval inside one piece,f'(x) on that interval,straight,2026-6521-Q38-i
-MA-05-026,"One piece, value at a point",A case with two formula pieces; a point inside one piece,f'(4),extra-step,2026-6521-Q38-ii
-MA-05-026,"A modulus piece, values at two points",A case with a modulus piece and a quadratic piece,f'(2) and f'(-1),extra-step,2023-6541-Q36B-iii 2023-6543-Q37B-iii
+MA-05-026,"One piece, value at a point",A case with two formula pieces; a point inside one piece,f'(4),straight,2026-6521-Q38-ii
+MA-05-026,"A modulus piece, values at two points",A case with a modulus piece and a quadratic piece,f'(2) and f'(-1),straight,2023-6541-Q36B-iii 2023-6543-Q37B-iii
 MA-05-026,"Modulus only, no pieces printed",f(x) = |tan 2x|,f'(x) at x = pi/3,disguised,2024-6521-Q22A
 MA-05-027,Power of e or of sine,"e to a function, or sin^2 of a power",dy/dx,straight,2026-6541-Q05 2026C-65B7-Q05 2023-6541-Q07
 MA-05-027,Log of a trig function,"log of cos^2, sin or tan of another function",dy/dx,straight,2025C-65BS-Q07 2023-6542-Q07 2023C-65C3-Q15

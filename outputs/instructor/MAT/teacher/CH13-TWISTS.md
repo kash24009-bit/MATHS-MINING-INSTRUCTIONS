@@ -5,7 +5,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 ## MA-13-001 · Find a conditional probability by counting the outcomes of an experiment
 - **straight** · Three people standing in a line: Three people in a random line; one position given → The probability of another person's position · 2, 3 marks · 2026 65/2/1 Q31(b); 2022 65/4/3 Q3
 - **straight** · Die, events printed as sets: A die; events A and C printed as sets → P(A|C) and P(C|A) · 3 marks · 2026 65/5/1 Q31(a)(i)
-- **extra-step** · Intersection and union, given C: A die; events A, B and C printed as sets → P(A n B | C) and P(A U B | C) · 3 marks · 2026 65/5/1 Q31(a)(ii)
+- **straight** · Intersection and union, given C: A die; events A, B and C printed as sets → P(A n B | C) and P(A U B | C) · 3 marks · 2026 65/5/1 Q31(a)(ii)
 - **straight** · One pick, value above a bound: A case: ten cards or ten ages; the one picked is above a bound → The probability that it is even, or prime · 2 marks · 2023 65/B Q38(ii) (+1)
 - **straight** · Pair of dice, sum known: Two dice; the sum is 7, or is even → The probability that a named number is on at least one die · 2 marks · 2022 65/2/1 Q4 (+1)
 - **straight** · Three coins, at least one head: Three coins; at least one head has come up → The probability of three heads · 2 marks · 2022 65/B/5 Q5
@@ -54,7 +54,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-13-011 · Find a conditional probability by its definition from the probabilities of events
 - **straight** · One conditional given, the other asked: P(A), P(B) and P(A|B), in symbols or a story → P(B|A) · 2, 3 marks · 2025 65/5/1 Q31(a)(ii); 2022 65/1/1 Q4
-- **straight** · Coin first, then coin or die: A coin; head: toss again, tail: throw a die; at least one tail → The probability that the die shows more than 3 · 3 marks · 2025 65/4/2 Q29(a)
+- **data-form** · Coin first, then coin or die: A coin; head: toss again, tail: throw a die; at least one tail → The probability that the die shows more than 3 · 3 marks · 2025 65/4/2 Q29(a)
 - **straight** · Survey, both and one given: A survey: percentages of two groups and of both → P(bicycle | public transport) · 1 marks · 2025 65/4/3 Q29(b)(ii)
 - **combined** · Independent events, given a complement: Three independent selections with their chances → P(one selected | another not selected) · 1 marks · 2024 65/4/1 Q38(ii)
 - **data-form** · Venn diagram of three events: A Venn diagram with the probability of each region → P(C|B) · 2 marks · 2023 65/1/1 Q36(a)(iii)
@@ -104,7 +104,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-13-023 · Deduce a relation between events from equal conditional probabilities (MCQ)
 - **straight** · The two conditionals are equal: P(A|B) = P(B|A) → What follows about A and B · 1 marks · 2026 65/B Q16; 2024 65/5/1 Q18
-- **straight** · A and A' equal, given B: P(A|B) = P(A'|B) → The true statement · 1 marks · 2024 65/1/1 Q11
+- **condition-changed** · A and A' equal, given B: P(A|B) = P(A'|B) → The true statement · 1 marks · 2024 65/1/1 Q11
 - **condition-changed** · One conditional twice the other: P(A|B) = 2 P(B|A) and P(A) + P(B) → The value of P(B) · 1 marks · 2023 65/2/2 Q8
 
 ## MA-13-025 · Judge a conditional probability claim and its formula (A-R)
@@ -115,7 +115,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **straight** · Same trial repeated, at least one: A marble or pen put back three times; or coins tossed → The probability of at least one red, or one head · 1 marks · 2026 65/4/1 Q18; 2025 65/6/1 Q18; 2023 65/5/1 Q18 (+1)
 - **straight** · Separate chances, at least one: Chances of A, B and C, each different → The probability of at least one · 1 marks · 2026 65/4/2 Q18; 2025 65/6/2 Q18; 2024 65/B Q18 (+1)
 - **straight** · None of the two: The chances of two selections → The probability that none is selected · 1 marks · 2025 65/B Q18
-- **disguised** · Meeting held only if all come: The chance that each of three members is absent → The probability that the meeting is cancelled · 1 marks · 2025 65/6/3 Q18
+- **straight** · Meeting held only if all come: The chance that each of three members is absent → The probability that the meeting is cancelled · 1 marks · 2025 65/6/3 Q18
 
 ## MA-13-027 · Find an unknown probability of independent events from their union (MCQ)
 - **combined** · Difference of the two conditionals: E and F independent; P(E) and P(E U F) → P(E|F) - P(F|E) · 1 marks · 2026 65/3/1 Q18; 2023 65/4/3 Q17

@@ -1,7 +1,7 @@
 code,shape,given,asked,twist,instance_ids
 MA-13-001,Three people standing in a line,Three people in a random line; one position given,The probability of another person's position,straight,2026-6521-Q31B T2-2022-6543-Q03
 MA-13-001,"Die, events printed as sets",A die; events A and C printed as sets,P(A|C) and P(C|A),straight,2026-6551-Q31A-i
-MA-13-001,"Intersection and union, given C","A die; events A, B and C printed as sets",P(A n B | C) and P(A U B | C),extra-step,2026-6551-Q31A-ii
+MA-13-001,"Intersection and union, given C","A die; events A, B and C printed as sets",P(A n B | C) and P(A U B | C),straight,2026-6551-Q31A-ii
 MA-13-001,"Pair of dice, sum known","Two dice; the sum is 7, or is even",The probability that a named number is on at least one die,straight,T2-2022-6521-Q04 T2-2022-6531-Q06A
 MA-13-001,"Three coins, at least one head",Three coins; at least one head has come up,The probability of three heads,straight,T2-2022-65B5-Q05
 MA-13-001,"One pick, value above a bound",A case: ten cards or ten ages; the one picked is above a bound,"The probability that it is even, or prime",straight,2023-65B-Q38-ii 2023C-65C1-Q36B-iii
@@ -43,7 +43,7 @@ MA-13-008,Children of a family,Two or three children; one fact about boys or gir
 MA-13-008,"Die, events printed as sets",A die; events E and F printed as sets,P(E|F),straight,2023C-65C3-Q06
 MA-13-009,"Same chance, three days running",The chance of rain on a day; days independent,The probability of rain on three days in a row,straight,SQP2627-041-Q16
 MA-13-009,Two experiments done together,Two dice; or a die or coin with a card,The probability that both named results come,straight,2026-65B-Q17 2026C-65B7-Q17 2025-6571-Q18
-MA-13-011,"Coin first, then coin or die","A coin; head: toss again, tail: throw a die; at least one tail",The probability that the die shows more than 3,straight,2025-6542-Q29A
+MA-13-011,"Coin first, then coin or die","A coin; head: toss again, tail: throw a die; at least one tail",The probability that the die shows more than 3,data-form,2025-6542-Q29A
 MA-13-011,"Survey, both and one given",A survey: percentages of two groups and of both,P(bicycle | public transport),straight,2025-6543-Q29B-ii
 MA-13-011,"One conditional given, the other asked","P(A), P(B) and P(A|B), in symbols or a story",P(B|A),straight,2025-6551-Q31A-ii T2-2022-6511-Q04
 MA-13-011,"Independent events, given a complement",Three independent selections with their chances,P(one selected | another not selected),combined,2024-6541-Q38-ii
@@ -78,14 +78,14 @@ MA-13-022,"Union given, find P(A)","P(B), P(A|B) and P(A U B)",P(A),reversed,202
 MA-13-022,"Union given, find a conditional","P(A), P(B) and P(A U B)","P(B|A), or P(A|B) + P(B|A)",reversed,2025C-65BS-Q18 2024-6531-Q11
 MA-13-022,Neither event asked,"P(A), P(B) and P(A|B)",P(A' n B'),extra-step,2025-6572-Q17
 MA-13-023,The two conditionals are equal,P(A|B) = P(B|A),What follows about A and B,straight,2026-65B-Q16 2024-6551-Q18
-MA-13-023,"A and A' equal, given B",P(A|B) = P(A'|B),The true statement,straight,2024-6511-Q11
+MA-13-023,"A and A' equal, given B",P(A|B) = P(A'|B),The true statement,condition-changed,2024-6511-Q11
 MA-13-023,One conditional twice the other,P(A|B) = 2 P(B|A) and P(A) + P(B),The value of P(B),condition-changed,2023-6522-Q08
 MA-13-025,"Die, formula printed with the union",A die result; a reason that prints P(A U B)/P(B),Judge the claim and the formula,straight,2026-6511-Q19
 MA-13-025,"Two coins, formula printed right",A two-coin result; a reason that prints P(E n F)/P(E),Judge the claim and the formula,straight,2023-6551-Q19
 MA-13-026,"Separate chances, at least one","Chances of A, B and C, each different",The probability of at least one,straight,2026-6542-Q18 2026-6543-Q18 2025-6562-Q18 2024-65B-Q18
 MA-13-026,"Same trial repeated, at least one",A marble or pen put back three times; or coins tossed,"The probability of at least one red, or one head",straight,2026-6541-Q18 2026C-65B7-Q16 2025-6561-Q18 2023-6551-Q18
 MA-13-026,None of the two,The chances of two selections,The probability that none is selected,straight,2025-65B-Q18
-MA-13-026,Meeting held only if all come,The chance that each of three members is absent,The probability that the meeting is cancelled,disguised,2025-6563-Q18
+MA-13-026,Meeting held only if all come,The chance that each of three members is absent,The probability that the meeting is cancelled,straight,2025-6563-Q18
 MA-13-027,Other probability asked,A and B independent; P(A) and P(A U B),P(B),straight,2026C-6571-Q18
 MA-13-027,Difference of the two conditionals,E and F independent; P(E) and P(E U F),P(E|F) - P(F|E),combined,2026-6531-Q18 2023-6543-Q17
 MA-13-028,Choose among four statements,Four statements on independent events,"The false one, or the condition for independence",straight,2026C-6571-Q17 2023-65B-Q18

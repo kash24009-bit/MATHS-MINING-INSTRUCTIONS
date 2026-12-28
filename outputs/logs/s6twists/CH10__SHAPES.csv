@@ -38,8 +38,8 @@ MA-10-017,"Three points, one coordinate unknown","Three points or position vecto
 MA-10-018,"Three position vectors, one unknown","Position vectors of three collinear points, one component unknown",The unknown component,straight,2026-6511-Q14 2023C-65BC-Q17
 MA-10-020,"Two parallel vectors, one unknown","Two parallel or collinear vectors, one component unknown",The unknown component,straight,2025-6512-Q02 2025-6571-Q15 2024C-65S3-Q16
 MA-10-020,"The condition itself, in letters",Two vectors with components in letters,The condition for them to be collinear,straight,2023-6551-Q13
-MA-10-020,"Zero cross product, two unknowns","A cross product equal to the zero vector, two components unknown",Both unknown components,disguised,2026-6541-Q16
-MA-10-020,"Zero cross product, difference of unknowns","A cross product equal to the zero vector, two components unknown",The first unknown minus the second,disguised,2023-65B-Q13
+MA-10-020,"Zero cross product, two unknowns","A cross product equal to the zero vector, two components unknown",Both unknown components,straight,2026-6541-Q16
+MA-10-020,"Zero cross product, difference of unknowns","A cross product equal to the zero vector, two components unknown",The first unknown minus the second,extra-step,2023-65B-Q13
 MA-10-023,"One coordinate known, find another",The ends of a segment and the y-coordinate of a point on it,The z-coordinate of that point,straight,2025-6541-Q06
 MA-10-023,Ratio where the xy-plane cuts,"Two points; the dividing point (x, y, 0) on the xy-plane","The ratio, and whether internal or external",straight,2023-6543-Q16
 MA-10-024,"Both points given, find the vector",The initial point and the terminal point,The vector,straight,2024-6511-Q15

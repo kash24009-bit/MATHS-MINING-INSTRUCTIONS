@@ -1,0 +1,3 @@
+instance_id,map_twist,blind_twist,final,reason
+2023-65B-Q13,disguised,extra-step,extra-step,"a zero cross product is itself the parallel condition the pattern uses, so nothing is hidden; after lambda and mu the question asks one step more, lambda - mu"
+2026-6541-Q16,disguised,straight,straight,"a zero cross product is itself the parallel condition the pattern uses, so nothing is hidden; the two unknown components are asked as usual"

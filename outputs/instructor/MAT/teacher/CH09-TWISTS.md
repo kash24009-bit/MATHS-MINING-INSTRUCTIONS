@@ -54,7 +54,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **condition-changed** · Degree not defined, degree only: dy/dx inside sin or cos → The degree; it is not defined · 1 marks · 2024 65/2/1 Q14; 2023 65/2/1 Q6
 - **straight** · Derivative inside sin or log, order only: A fourth order equation with a derivative inside sin or log → The order · 1 marks · 2024 65/5/1 Q14 (+1)
 - **straight** · Powers of derivatives, degree only: x (d^2y/dx^2)^3 + y (dy/dx)^4 + y^5 = 0 → The degree · 1 marks · 2024 65/B Q16
-- **other** · Misprint, no equals sign: d/dx((dy/dx)^3), printed with no right side → Order plus degree; the scheme gives every attempt the mark · 1 marks · 2023 65/5/1 Q12
+- **disguised** · Misprint, no equals sign: d/dx((dy/dx)^3), printed with no right side → Order plus degree; the scheme gives every attempt the mark · 1 marks · 2023 65/5/1 Q12
 
 ## MA-09-010 · Find the particular solution of a homogeneous differential equation
 - **straight** · Terms of the second degree: x^2, xy, y^2 as coefficients; one point → The particular solution · 3, 5 marks · 2026-27 sample paper Q29(b); 2026 comp 65/7/1 Q34; 2025 65/7/2 Q34; 2024 65/2/1 Q28(a); 2023 comp 65/C/1 Q27(a) (+1)

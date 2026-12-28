@@ -23,8 +23,8 @@ MA-06-003,"x + 1/x, show from 1 onwards","f(x) = x + 1/x, x >= 1",Show that f is
 MA-06-003,Show increasing over the whole domain,"A printed formula, once inside a case; no interval to test",Show that it is an increasing function,straight,2024-6521-Q25 2023-6521-Q38-ii
 MA-06-003,"Quadratic, decide on an interval","f(x) = x^2 - 6x + 3 and the interval [4, 6]",Whether it is increasing or decreasing there,straight,2024-6523-Q21
 MA-06-003,"Letter in front, decide everywhere","f(x) = a(tan x - cot x), a > 0",Whether it is increasing or decreasing in its domain,straight,2023-6531-Q23
-MA-06-004,"Cubic, extrema asked but none exist",A cubic whose derivative is a perfect square times a number,Its local maxima and local minima; there are none,straight,2025-6542-Q25
-MA-06-004,"Cubic, show it has no extrema",A cubic whose derivative is a perfect square times a number,Show that it has neither maxima nor minima,straight,2024-6511-Q22
+MA-06-004,"Cubic, extrema asked but none exist",A cubic whose derivative is a perfect square times a number,Its local maxima and local minima; there are none,condition-changed,2025-6542-Q25
+MA-06-004,"Cubic, show it has no extrema",A cubic whose derivative is a perfect square times a number,Show that it has neither maxima nor minima,proof-asked,2024-6511-Q22
 MA-06-005,"Printed polynomial, greatest or least value",A polynomial printed in the case; stationary points from part (i),"Its maximum or minimum value, by the second derivative test",straight,SQP2627-041-Q37-ii 2023C-65C1-Q38-ii
 MA-06-005,Decide the nature of critical points,"f(x) = e^x sin x on [0, pi], printed in a case","Whether each critical point is a maximum, minimum or inflexion",straight,2025-6521-Q38-ii
 MA-06-005,"Cost built from words, least cost",A case on a pool's capacity and prices; C(h) is not printed,"The h for least cost and that cost, second derivative test",data-form,2023C-65C1-Q37A-iii
@@ -95,12 +95,15 @@ MA-06-025,"Surface fixed, remove h first",An open cylindrical tumbler of fixed s
 MA-06-025,Formula printed in the case,"Fuel F = V^2/500 - V/4 + 14, printed in the case",dF/dV,straight,2024-6521-Q36-ii
 MA-06-025,Square of a distance,"The distance f(x) from part (i), and S = [f(x)]^2",dS/dx,straight,2023-65B-Q37-ii
 MA-06-026,"Function from the case, find x","A revenue, earnings, profit, area, volume or cost from the case","The x, number or radius where it is greatest or least",straight,2026-6511-Q36A-iii 2026C-65B7-Q37A-iii 2025C-65BS-Q37A-iii 2024-6541-Q36-i 2023-6521-Q36A-iii 2023-6531-Q37A-iii 2023C-65BC-Q37A-iii
-MA-06-026,"Formula printed, find where it peaks",A height or fuel formula printed in the question or case,"The days, time or speed for the greatest or least value",straight,2025-6541-Q33-ii 2024-6521-Q36A-iii 2024-65B-Q36-ii 2023-6531-Q38-ii
-MA-06-026,Greatest value itself asked,An area or earnings function formed from the case,Its greatest value,straight,2026C-65B7-Q37B-iii 2025-6511-Q36A-iii 2025-6511-Q36B-iii 2025C-65BS-Q37B-iii 2023-6541-Q38-ii
+MA-06-026,"Formula printed, find where it peaks",A height or fuel formula printed in the question or case,"The days, time or speed for the greatest or least value",straight,2024-6521-Q36A-iii 2024-65B-Q36-ii 2023-6531-Q38-ii
+MA-06-026,"Formula printed, days and greatest height",Height y = 4x - (1/2)x^2 of a plant after x days,"The days for the greatest height, and that height",extra-step,2025-6541-Q33-ii
+MA-06-026,Greatest value itself asked,An area or earnings function formed from the case,Its greatest value,extra-step,2026C-65B7-Q37B-iii 2025-6511-Q36A-iii 2025-6511-Q36B-iii 2025C-65BS-Q37B-iii 2023-6541-Q38-ii
 MA-06-026,Dimensions of the best shape,A window or card whose area is known in terms of x,The dimensions for the greatest or least area,straight,2026C-6571-Q37A-iii 2025-65B-Q36A-iii 2025C-65S1-Q36A-iii 2024-6551-Q37-ii
-MA-06-026,Relation between two lengths asked,"A tumbler, box or pool with its surface or volume fixed",The relation of its two lengths at the greatest or least,straight,2026-6551-Q38-ii 2025-6551-Q36A-iii 2023C-65C1-Q37B-iii
+MA-06-026,Relation between two lengths asked,A tumbler or box with its surface or volume fixed,The relation of its two lengths at the greatest or least,straight,2026-6551-Q38-ii 2025-6551-Q36A-iii
+MA-06-026,"Depth for least cost, plus a relation",A pool of 250 m^3 with land and digging prices; the cost function,"The depth for least cost, then the relation between x and h",extra-step,2023C-65C1-Q37B-iii
 MA-06-026,"Two ladders, least sum of squares",Two poles across a 20 m road; ladders from one point,The point where the sum of the squares is least,straight,2026-6531-Q36A-iii 2026-6531-Q36B-iii
-MA-06-026,Nearest point on a curve,"A jet on 4y = x^2, shot when nearest to (0, 5)","The jet's position, or its distance, at that instant",straight,2023-65B-Q37A-iii 2023-65B-Q37B-iii
+MA-06-026,Nearest point on a curve,"A jet on 4y = x^2, shot when nearest to (0, 5)",The jet's position at that instant,straight,2023-65B-Q37A-iii
+MA-06-026,"Nearest point, its distance asked","A jet on 4y = x^2, shot when nearest to (0, 5)",The distance between the soldier and the jet at that instant,extra-step,2023-65B-Q37B-iii
 MA-06-026,"Critical value printed, show the maximum","A box: S constant, V = (1/4)(Sx - 2x^3)",Show that V is maximum for x = sqrt(S/6),straight,2025-6551-Q36B-iii
 MA-06-026,False claim on h and r,An open cylinder of fixed sheet area; claim: h > r at maximum volume,"True or false, with the justification",find-the-error,2023-6521-Q36B-iii
 MA-06-030,Polynomial on a closed interval,A quadratic or cubic and a closed interval,"Its absolute maximum, or its least value",straight,2026-6511-Q07 2026-6512-Q18 2026-6551-Q09 2025-6511-Q08
@@ -112,4 +115,4 @@ MA-06-032,"x + 1/x, choose the true statement","f(x) = x + 1/x, x not 0; four st
 MA-06-032,"Modulus function, choose the true statement",f(x) = -|x + 1| + 5; four statements on its maximum,The true statement,straight,2026C-6571-Q06
 MA-06-032,"x^2, choose the incorrect statement","f(x) = x^2 on R; four statements on extrema, continuity, derivative",The incorrect statement,straight,2025-6562-Q09
 MA-06-033,"Input given, find the output","A case's printed formula; the speed given, or the days already found","The fuel used, or the maximum height",straight,2024-6521-Q36-i 2024-65B-Q36-iii
-MA-06-033,"Output given, solve for the input",A case's formula and its value: a height or a loss,"The time, or the number of bulbs",straight,2024C-65S1-Q36-ii 2023C-65BC-Q37B-iii
+MA-06-033,"Output given, solve for the input",A case's formula and its value: a height or a loss,"The time, or the number of bulbs",reversed,2024C-65S1-Q36-ii 2023C-65BC-Q37B-iii

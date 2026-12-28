@@ -1,0 +1,5 @@
+instance_id,map_twist,blind_twist,final,reason
+2024-6511-Q11,straight,condition-changed,condition-changed,"the equal pair is P(A|B) and P(A'|B), not P(A|B) and P(B|A); the common numerator no longer cancels and the complement rule must be used, so the solving changes"
+2025-6542-Q29A,straight,data-form,data-form,"no probability is printed; P(A and B) and P(B), which the usual form gives, are both built, a mark each, from an experiment told in words"
+2025-6563-Q18,disguised,straight,straight,"the three chances are printed and 'cancelled' means at least one absent, as 'solved' or 'target hit' does in this chapter; one minus the product of complements as usual"
+2026-6551-Q31A-ii,extra-step,straight,straight,the events are printed as sets and the outcomes of A n B and A U B inside C are counted by the same one method; only the events differ

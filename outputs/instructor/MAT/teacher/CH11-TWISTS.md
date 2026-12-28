@@ -28,7 +28,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **combined** · Write one line first, then distance: A point, a direction along the x-axis, and a second line's vector equation → The equation of the first line, then the shortest distance · 3 marks · 2026 comp 65/7/1 Q29(a)
 - **straight** · Both lines as Cartesian equations: Two lines in fractions, once in a metro case → The shortest distance between them · 2, 5 marks · 2025 65/2/1 Q34(a); 2024 comp 65/S/1 Q34(a) (+1)
 - **extra-step** · Verify skew, then the distance: Two vector equations with the parameter inside each component → Verify that they are skew; hence the shortest distance · 3 marks · 2025 65/1/1 Q29(a)
-- **straight** · One line described in words: One line by a point and a parallel line; the other's equation → The shortest distance between them · 5 marks · 2024 65/5/1 Q34(b)
+- **combined** · One line described in words: One line by a point and a parallel line; the other's equation → The shortest distance between them · 5 marks · 2024 65/5/1 Q34(b)
 - **extra-step** · Vector equations asked first, then distance: Two lines in Cartesian form → The vector equations of both, and hence the shortest distance · 5 marks · 2024 65/B Q35(a)
 - **disguised** · One line with z fixed: Two Cartesian lines, one printed as (x+1)/5 = (y-2)/1; z = 2 → The shortest distance between them · 5 marks · 2023 comp 65/C/1 Q33(b)
 - **proof-asked** · Show that the lines never meet: Two lines in Cartesian form → Show that they do not intersect: the shortest distance is not 0 · 5 marks · 2023 65/4/1 Q35(a)
@@ -59,11 +59,12 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 ## MA-11-011 · Find the distance from a line to a parallel line or point
 - **straight** · Same direction in both lines: Two lines whose equations show the same direction → The distance between them · 2, 3 marks · 2026-27 sample paper Q36(b)(iii); 2022 65/2/1 Q10(b) (+1)
 - **straight** · Directions are multiples, parallel not said: Two lines whose directions are multiples; the paper does not say parallel → The distance, or shortest distance, between them · 2, 3, 5 marks · 2026 comp 65/7/1 Q36(b)(iii); 2025 65/7/1 Q31(b); 2023 65/5/1 Q31 (+1)
-- **extra-step** · Opposite sides, then the area: A square or parallelogram with opposite sides along two parallel lines → Its area; once the distance between the two lines too · 5 marks · 2026 65/3/1 Q35(b); 2024 65/3/1 Q35(b)
+- **extra-step** · Opposite sides, then the area: A square with opposite sides along two parallel lines, both printed → Its area · 5 marks · 2026 65/3/1 Q35(b)
 - **extra-step** · Show parallel from points, then distance: Two lines, each through two given points → Show that they are parallel; also the distance between them · 5 marks · 2026 65/1/3 Q32
 - **straight** · Distance of a point from a line: A point and a line in fractions → The distance of the point from the line · 3 marks · 2025 65/6/1 Q30(a)
 - **extra-step** · Name the nature, then the distance: Two lines in fractions whose directions are multiples → The nature of the lines (parallel), then the shortest distance · 5 marks · 2025 comp 65/B/S Q35(a)
-- **straight** · Parallel line known by a point: A line in fractions; a line parallel to it through a given point → The distance between the two lines · 5 marks · 2024 65/4/1 Q35(a)
+- **combined** · Parallel line known by a point: A line in fractions; a line parallel to it through a given point → The distance between the two lines · 5 marks · 2024 65/4/1 Q35(a)
+- **combined** · Side AB by its ends, then area: A parallelogram: A and B by coordinates, the equation of line CD → The distance between AB and CD; hence the area · 5 marks · 2024 65/3/1 Q35(b)
 - **combined** · Write the parallel line first: A point; two more points whose join is the parallel line → Both equations of the line; hence the distance between the lines · 5 marks · 2023 65/1/1 Q34(a)
 
 ## MA-11-012 · Judge claims about the direction cosines of a line (A-R)
@@ -111,7 +112,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-11-021 · Find a line through the point of intersection of two lines
 - **straight** · Meeting point, then a given direction: Two lines that meet, and a vector or a line for the direction → The line through their meeting point, vector and Cartesian · 5 marks · 2026 65/4/1 Q35 (+1)
-- **extra-step** · Prove they intersect, then join origin: Two lines, each through two given points → Prove that they intersect; hence the line through that point and the origin · 5 marks · 2026 65/1/2 Q33
+- **combined** · Prove they intersect, then join origin: Two lines, each through two given points → Prove that they intersect; hence the line through that point and the origin · 5 marks · 2026 65/1/2 Q33
 - **extra-step** · Two meeting points, join them: The equations of all four sides of a parallelogram ABCD → The equation of the diagonal BD · 5 marks · 2024 65/1/2 Q34
 
 ## MA-11-022 · Use the condition for two lines to be perpendicular
@@ -139,7 +140,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **condition-changed** · Lines intersect, find b: Two lines in fractions, b in one; told they intersect, no distance printed → The value of b · 5 marks · 2023 65/3/1 Q35(a)
 
 ## MA-11-029 · Find the line through the intersection of two lines, perpendicular to both
-- **straight** · One line through two points: One line through two points; the other's vector equation → The meeting point; hence the line through it perpendicular to both · 5 marks · 2026 65/2/1 Q35
+- **combined** · One line through two points: One line through two points; the other's vector equation → The meeting point; hence the line through it perpendicular to both · 5 marks · 2026 65/2/1 Q35
 - **straight** · Both lines by their equations: Two lines in fractions that meet → The line through their meeting point, perpendicular to both · 5 marks · 2024 65/3/1 Q35(a)
 - **condition-changed** · Printed lines that do not meet: Two vector equations of lines that, as printed, do not meet → The point of intersection and the line; the key: no such point · 5 marks · 2024 comp 65/S/1 Q34(b)
 

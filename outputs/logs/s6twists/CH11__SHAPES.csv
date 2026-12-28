@@ -16,7 +16,7 @@ MA-11-003,"Angle given, relate two unknowns","Two lines, alpha and beta in one; 
 MA-11-004,Both lines as vector equations,"Two lines, each a point plus a parameter times a direction",The shortest distance between them,straight,2026-65B-Q35 2025-65B-Q35A 2023-65B-Q35A T2-2022-6533-Q07 T2-2022C-65B6-Q10B
 MA-11-004,Parameter inside each component,Two vector equations with the parameter inside each component,The shortest distance between them,straight,SQP2627-041-Q36A-iii 2026-6541-Q30B T2-2022-65B5-Q10A
 MA-11-004,Both lines as Cartesian equations,"Two lines in fractions, once in a metro case",The shortest distance between them,straight,2025-6521-Q34A 2025-6541-Q37B-iii 2024C-65S1-Q34A
-MA-11-004,One line described in words,One line by a point and a parallel line; the other's equation,The shortest distance between them,straight,2024-6551-Q34B
+MA-11-004,One line described in words,One line by a point and a parallel line; the other's equation,The shortest distance between them,combined,2024-6551-Q34B
 MA-11-004,"Vector equations asked first, then distance",Two lines in Cartesian form,"The vector equations of both, and hence the shortest distance",extra-step,2024-65B-Q35A
 MA-11-004,"Verify skew, then the distance",Two vector equations with the parameter inside each component,Verify that they are skew; hence the shortest distance,extra-step,2025-6511-Q29A
 MA-11-004,"Write one line first, then distance","A point, a direction along the x-axis, and a second line's vector equation","The equation of the first line, then the shortest distance",combined,2026C-6571-Q29A
@@ -42,10 +42,11 @@ MA-11-009,Through the mid-point of a segment,The two ends of a segment and two l
 MA-11-011,Same direction in both lines,Two lines whose equations show the same direction,The distance between them,straight,SQP2627-041-Q36B-iii T2-2022-6521-Q10B T2-2022C-6561-Q10A
 MA-11-011,"Directions are multiples, parallel not said",Two lines whose directions are multiples; the paper does not say parallel,"The distance, or shortest distance, between them",straight,2026C-6571-Q36B-iii 2025-6571-Q31B 2025C-65S1-Q35A 2023-6551-Q31
 MA-11-011,Distance of a point from a line,A point and a line in fractions,The distance of the point from the line,straight,2025-6561-Q30A
-MA-11-011,Parallel line known by a point,A line in fractions; a line parallel to it through a given point,The distance between the two lines,straight,2024-6541-Q35A
+MA-11-011,Parallel line known by a point,A line in fractions; a line parallel to it through a given point,The distance between the two lines,combined,2024-6541-Q35A
 MA-11-011,"Show parallel from points, then distance","Two lines, each through two given points",Show that they are parallel; also the distance between them,extra-step,2026-6513-Q32
 MA-11-011,"Name the nature, then the distance",Two lines in fractions whose directions are multiples,"The nature of the lines (parallel), then the shortest distance",extra-step,2025C-65BS-Q35A
-MA-11-011,"Opposite sides, then the area",A square or parallelogram with opposite sides along two parallel lines,Its area; once the distance between the two lines too,extra-step,2026-6531-Q35B-d1 2024-6531-Q35B
+MA-11-011,"Opposite sides, then the area","A square with opposite sides along two parallel lines, both printed",Its area,extra-step,2026-6531-Q35B-d1
+MA-11-011,"Side AB by its ends, then area","A parallelogram: A and B by coordinates, the equation of line CD",The distance between AB and CD; hence the area,combined,2024-6531-Q35B
 MA-11-011,Write the parallel line first,A point; two more points whose join is the parallel line,Both equations of the line; hence the distance between the lines,combined,2023-6511-Q34A
 MA-11-012,Three equal numbers as cosines,"A: three equal numbers can, or cannot, be the direction cosines of a line",Whether A and R are true and R explains A,straight,2026-6521-Q20 2025C-65BS-Q20
 MA-11-012,"Three angles given, cosines claimed","A: angles 45, 90, 45 degrees with the axes and the cosines from them",Whether A and R are true and R explains A,straight,2026C-65B7-Q20
@@ -77,7 +78,7 @@ MA-11-020,Two points at the distance,"A line in fractions, a point (once the ori
 MA-11-020,"Equal roots, only one point","A line in fractions, a point and the distance 7","The point at that distance; equal roots, so only one",condition-changed,2025-6511-Q34B-d1
 MA-11-020,Line through two points first,"Points A and B, and a distance measured from B",The equation of AB; hence the points on it at that distance,combined,2023-6511-Q34B
 MA-11-021,"Meeting point, then a given direction","Two lines that meet, and a vector or a line for the direction","The line through their meeting point, vector and Cartesian",straight,2026-6541-Q35 2026-6542-Q35
-MA-11-021,"Prove they intersect, then join origin","Two lines, each through two given points",Prove that they intersect; hence the line through that point and the origin,extra-step,2026-6512-Q33
+MA-11-021,"Prove they intersect, then join origin","Two lines, each through two given points",Prove that they intersect; hence the line through that point and the origin,combined,2026-6512-Q33
 MA-11-021,"Two meeting points, join them",The equations of all four sides of a parallelogram ABCD,The equation of the diagonal BD,extra-step,2024-6512-Q34
 MA-11-022,Unknown in the denominators,"Two perpendicular lines in fractions, one unknown letter in both",The value or values of the unknown,straight,2026-6531-Q25A 2025-6562-Q25 2023-6532-Q25 2023C-65BC-Q25B
 MA-11-022,"Lines through points, coordinate unknown","Two perpendicular lines, each through two points; one coordinate is k",The value of k,straight,2024C-65S2-Q25
@@ -94,7 +95,7 @@ MA-11-026,Equation through the origin asked,Two lines in fractions along the x-a
 MA-11-028,"Distance given, find p","Two vector equations, p in one point; the shortest distance is 3/sqrt(2)",The value or values of p,straight,2026-6551-Q35B
 MA-11-028,"Lines intersect, find b","Two lines in fractions, b in one; told they intersect, no distance printed",The value of b,condition-changed,2023-6531-Q35A-d1
 MA-11-029,Both lines by their equations,Two lines in fractions that meet,"The line through their meeting point, perpendicular to both",straight,2024-6531-Q35A
-MA-11-029,One line through two points,One line through two points; the other's vector equation,The meeting point; hence the line through it perpendicular to both,straight,2026-6521-Q35
+MA-11-029,One line through two points,One line through two points; the other's vector equation,The meeting point; hence the line through it perpendicular to both,combined,2026-6521-Q35
 MA-11-029,Printed lines that do not meet,"Two vector equations of lines that, as printed, do not meet",The point of intersection and the line; the key: no such point,condition-changed,2024C-65S1-Q34B
 MA-11-033,Diagonals of a parallelogram,The four vertices of a parallelogram,"The equations of both diagonals, then where they meet",straight,2023-6521-Q33A
 MA-11-033,"Medians of a triangle, centroid",The three vertices of a triangle,"The medians through A and B, then the centroid from them",straight,2024-6523-Q34

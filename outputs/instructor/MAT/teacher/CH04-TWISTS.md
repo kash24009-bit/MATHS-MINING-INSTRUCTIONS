@@ -17,8 +17,8 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **straight** · Order 3, from |A| to |adj A|: |A| for a matrix of order 3 → |adj A| · 1 marks · 2025 65/7/1 Q6; 2023 comp 65/C/1 Q1
 - **straight** · Matrix printed, find |adj A|: A 2 x 2 matrix of numbers → |adj A| · 1 marks · 2025 comp 65/S/3 Q6
 - **combined** · Number multiple of the adjoint: |A| for a matrix of order 2 → det(4 adj A) · 1 marks · 2025 65/1/1 Q6
-- **combined** · From |adj A| to the transpose: |adj A| for a matrix of order 3 → |A^T| · 1 marks · 2024 65/5/1 Q3
-- **straight** · From |adj A| back to |A|: |adj A| for a 3 x 3 matrix → |A| · 1 marks · 2023 65/1/1 Q3
+- **reversed** · From |adj A| to the transpose: |adj A| for a matrix of order 3 → |A^T| · 1 marks · 2024 65/5/1 Q3
+- **reversed** · From |adj A| back to |A|: |adj A| for a 3 x 3 matrix → |A| · 1 marks · 2023 65/1/1 Q3
 
 ## MA-04-011 · Judge a claim that a skew symmetric determinant is zero (A-R)
 - **straight** · Order 3 skew symmetric, |A| = 0: Claim: |A| = 0 for skew symmetric order 3; reason: |A| = |A'| → Judge the claim, the reason, and whether it explains · 1 marks · 2026 comp 65/B/7 Q19; 2025 comp 65/B/S Q19
@@ -29,16 +29,17 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 ## MA-04-013 · Find an unknown that gives a determinant a stated value (MCQ)
 - **straight** · Two determinants equal, find x: A 2 x 2 determinant in x equal to a number determinant → The value or values of x · 1 marks · 2026 comp 65/7/1 Q3; 2025 65/5/1 Q4; 2024 65/B Q3; 2023 comp 65/C/1 Q7 (+1)
 - **straight** · Determinant is zero, find the unknown: A 3 x 3 determinant with one unknown entry, equal to zero → The value of the unknown · 1 marks · 2026 comp 65/B/7 Q1; 2025 65/B Q6; 2023 65/5/1 Q5
-- **straight** · Quadratic in the unknown, sum or product: A 3 x 3 determinant with two unknown entries, equal to a number → The sum or the product of the possible values · 1 marks · 2026 65/2/1 Q6; 2025 65/4/2 Q7
+- **extra-step** · Quadratic in the unknown, sum or product: A 3 x 3 determinant with two unknown entries, equal to a number → The sum or the product of the possible values · 1 marks · 2026 65/2/1 Q6; 2025 65/4/2 Q7
 - **straight** · Trig determinant equal to 1: A 2 x 2 determinant in sin x and cos x, equal to 1 → One value of the angle x · 1 marks · 2026 65/1/1 Q5
-- **straight** · Matrix called singular, find x: A 2 x 2 matrix with x in two entries, called singular → The value of x, or the product of its values · 1 marks · 2025 65/5/1 Q8; 2023 65/1/3 Q11
-- **straight** · Invertible or non-singular, allowed values: A 3 x 3 matrix with one unknown, called invertible or non-singular → The set of values the unknown can take · 1 marks · 2024 65/5/3 Q2; 2023 65/2/1 Q3
+- **straight** · Matrix called singular, find x: A 2 x 2 matrix with x in two entries, called singular → The value of x · 1 marks · 2025 65/5/1 Q8
+- **condition-changed** · Invertible or non-singular, allowed values: A 3 x 3 matrix with one unknown, called invertible or non-singular → The set of values the unknown can take · 1 marks · 2024 65/5/3 Q2; 2023 65/2/1 Q3
 - **straight** · Determinant is plus or minus 6: A 3 x 3 determinant with one unknown k, equal to +/- 6 → The value of k · 1 marks · 2024 65/3/1 Q13
+- **extra-step** · Singular matrix, product of the values: A 2 x 2 matrix with x in two entries, called singular → The product of all possible values of x · 1 marks · 2023 65/1/3 Q11
 
 ## MA-04-014 · Evaluate a given determinant or compare two determinants (MCQ)
 - **straight** · Two determinants compared: Two 3 x 3 determinants, Delta_1 and Delta_2, mostly zeros → The relation between them · 1 marks · 2026 65/1/1 Q4
 - **straight** · Diagonal matrix given by its entries: A 3 x 3 diagonal matrix: a_11, a_22 and a_33 given → |A| · 1 marks · 2025 65/5/1 Q6
-- **straight** · Determinant in sin and cos: A 2 x 2 determinant in sin and cos of 75 and 15 degrees → Its value · 1 marks · 2025 comp 65/S/1 Q3
+- **combined** · Determinant in sin and cos: A 2 x 2 determinant in sin and cos of 75 and 15 degrees → Its value · 1 marks · 2025 comp 65/S/1 Q3
 - **straight** · Determinant of plain numbers: A 2 x 2 or 3 x 3 matrix or determinant of numbers → Its value · 1 marks · 2024 65/3/3 Q1; 2023 65/4/2 Q5 (+2)
 - **straight** · Determinant in letters: A determinant with entries in x, or in x, y and z → Its simplified value · 1 marks · 2024 65/1/1 Q12; 2023 65/4/1 Q5
 - **straight** · Value is k times abc: A 3 x 3 determinant in a, b, c, equal to kabc → The value of k · 1 marks · 2024 65/2/1 Q3
@@ -97,7 +98,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 ## MA-04-030 · Find the inverse of the coefficient matrix and solve a given system
 - **straight** · A given, its inverse, then the system: A 3 x 3 matrix A and a system with A as coefficients → A^-1; then x, y, z · 5 marks · 2026 65/B Q32(a); 2025 65/B Q32; 2024 65/1/1 Q32(a); 2023 65/4/1 Q32 (+7)
 - **straight** · Two lines, their common point: The equations of two lines → Their point of intersection, by the matrix method · 3 marks · 2026 comp 65/7/1 Q30(b); 2025 65/7/1 Q27(a)
-- **straight** · Case with two unknowns, solve: A case giving two equations in two unknowns → Both unknowns, by the matrix method · 2, 4 marks · 2024 65/3/1 Q38(a)(iii) (+1)
+- **data-form** · Case with two unknowns, solve: A case in words that gives two equations in two unknowns → Both unknowns, by the matrix method · 2, 4 marks · 2024 65/3/1 Q38(a)(iii) (+1)
 - **straight** · System only, no matrix given: Three linear equations in x, y, z → x, y, z by the matrix method · 5 marks · 2024 65/B Q33; 2023 65/1/1 Q33(b) (+1)
 - **disguised** · Equations in 1/x, 1/y, 1/z: Three equations in 1/x, 1/y, 1/z → x, y, z by matrices · 5 marks · 2024 65/2/1 Q34(a)
 
@@ -110,6 +111,6 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **disguised** · Equations printed in another order: Two 3 x 3 matrices; equations not in the order of B's rows → BA; then x, y, z · 5 marks · 2025 comp 65/S/3 Q33
 
 ## MA-04-039 · Find the inverse of a product from one given inverse
-- **straight** · (AB)^-1, then its determinant: A 3 x 3 matrix A and the matrix B^-1 → (AB)^-1 and |(AB)^-1| · 5 marks · 2024 65/2/2 Q33(a)
+- **extra-step** · (AB)^-1, then its determinant: A 3 x 3 matrix A and the matrix B^-1 → (AB)^-1 and |(AB)^-1| · 5 marks · 2024 65/2/2 Q33(a)
 - **straight** · A and B^-1 given, find (AB)^-1: A 3 x 3 matrix A and the matrix B^-1 → (AB)^-1 · 5 marks · 2023 65/1/1 Q33(a)
 

@@ -2,15 +2,17 @@ code,shape,what is given,what is asked,twist,instance_ids,years,marks
 MA-01-001,"Rule on two numbers, check equivalence","A rule on two integers or natural numbers: a difference divisible, a product square",Check whether R is an equivalence relation,straight,2026-6511-Q32A 2026-6541-Q26B 2025-6571-Q26B 2025-6572-Q27B 2025-6573-Q30B 2026-6512-Q34A 2026-6513-Q33A 2026-6542-Q28B 2026-6543-Q30B,2026 2025,3 5
 MA-01-001,"Rule on ordered pairs, check equivalence","Pairs of natural numbers, related when a^2 + d^2 = b^2 + c^2",Check whether R is an equivalence relation,straight,SQP2627-041-Q32A,sample 2026-27,5
 MA-01-001,"Rule on ordered pairs, prove equivalence","Pairs (a, b), (c, d) related by an equation such as ad = bc",Show that R is an equivalence relation,proof-asked,2026C-65B7-Q32A 2025C-65BS-Q32 2024-6521-Q32B 2024-6523-Q33B 2023-6541-Q34A 2023C-65BC-Q32B 2023-6542-Q34A 2023-6543-Q35A 2024-6522-Q35B,2026 2025 2024 2023,5
-MA-01-001,Relation on students told in words,"A case: two students related when of the same colony, or same sex",Check whether R is an equivalence relation,data-form,2026-6551-Q36A-iii 2023-6551-Q36A-III 2023-6552-Q37A-III 2023-6553-Q36A-III 2026-6552-Q38A-iii 2026-6553-Q38A-iii,2026 2023,2 4
+MA-01-001,Same colony or same sex,"A printed set of pairs: two students of one colony, or same sex",Check whether R is an equivalence relation,straight,2026-6551-Q36A-iii 2023-6551-Q36A-III 2023-6552-Q37A-III 2023-6553-Q36A-III 2026-6552-Q38A-iii 2026-6553-Q38A-iii,2026 2023,2 4
 MA-01-002,"Listed pairs, test one property","A relation on {1, 2, 3} listed as ordered pairs","Whether R is symmetric, with reason",straight,2026-6531-Q23B-d1 2026-6532-Q21B-d1 2026-6533-Q24B-d1,2026,2
-MA-01-002,"Rule on natural numbers, test properties","A rule on natural numbers: a division rule, an equation or an inequality","Which of the named properties hold, or whether R is an equivalence relation",straight,2026-65B-Q36-ii 2026-65B-Q36A-iii 2026-65B-Q36B-iii 2026C-6571-Q26A-d2 2025-6521-Q27 2025-6561-Q28A-d2 2024-6511-Q26A 2024-6512-Q30A 2024-6513-Q28A 2025-6562-Q30A-d2 2025-6563-Q29A-d2 2026C-6572-Q31A-d2 2026C-6573-Q29A-d2,2026 2025 2024,1 2 3
+MA-01-002,"Rule on natural numbers, test properties","A rule on natural numbers: a division rule, an equation or an inequality",Which of the named properties hold,straight,2026-65B-Q36-ii 2026-65B-Q36A-iii 2026-65B-Q36B-iii 2025-6521-Q27 2024-6511-Q26A 2024-6512-Q30A 2024-6513-Q28A,2026 2025 2024,1 2 3
+MA-01-002,"Equation on N, equivalence verdict",Natural numbers tied by an equation such as 2x + y = 41,"Test the properties, then say whether R is an equivalence relation",extra-step,2026C-6571-Q26A-d2 2025-6561-Q28A-d2 2025-6562-Q30A-d2 2025-6563-Q29A-d2 2026C-6572-Q31A-d2 2026C-6573-Q29A-d2,2026 2025,3
 MA-01-002,Irrational-value rule on real numbers,"Reals related when x - y + sqrt(k), or xy, is irrational","Check whether R is reflexive, symmetric and transitive",straight,2025-6523-Q27 2024-6541-Q33B 2023-6511-Q32 2023-6512-Q34 2023-6513-Q35 2024-6542-Q32B 2024-6543-Q32B,2025 2024 2023,3 5
 MA-01-002,"a <= b^3 on reals, test properties","S = {(a, b) : a <= b^3} on the real numbers","Check whether S is reflexive, symmetric or transitive",straight,2024C-65S1-Q32,2024,5
 MA-01-002,"a <= b^3 on reals, show none holds",The relation a <= b^3 on the real numbers,"Show it is neither reflexive, nor symmetric, nor transitive",proof-asked,2023C-65BC-Q32A 2023C-65C1-Q35A 2023C-65C2-Q33A 2023C-65C3-Q34A,2023,5
 MA-01-002,"a <= b^2, plus every self-related x","S = {(a, b) : a <= b^2} on the real numbers","Test the three properties, then find all x with (x, x) in S",extra-step,2024C-65S2-Q32,2024,5
 MA-01-002,"List the pairs, then test properties",A case: roll numbers 1 to 30 related by y = 3x,List the elements of R; test all three properties,combined,2025-6551-Q37A-iii 2025-6552-Q38A-iii 2025-6553-Q36A-iii,2025,2
-MA-01-002,Relation on real objects in words,"Thumb pins less than 3 cm apart, or rail lines parallel or perpendicular","Which of the named properties hold, or whether R is an equivalence relation",data-form,2026C-6571-Q23 2024-6551-Q36A-i 2024-6551-Q36A-ii 2024-6551-Q36B 2024-6552-Q37A-i 2024-6552-Q37A-ii 2024-6552-Q37B 2024-6553-Q38A-i 2024-6553-Q38A-ii 2024-6553-Q38B 2026C-6572-Q22 2026C-6573-Q25,2026 2024,2 4
+MA-01-002,Parallel or perpendicular rail lines,"Rail lines related when parallel, or when perpendicular; the relation is printed","Whether it is symmetric, whether it is transitive",straight,2024-6551-Q36A-i 2024-6551-Q36A-ii 2024-6551-Q36B 2024-6552-Q37A-i 2024-6552-Q37A-ii 2024-6552-Q37B 2024-6553-Q38A-i 2024-6553-Q38A-ii 2024-6553-Q38B,2024,4
+MA-01-002,"Pins under 3 cm apart, verdict","Thumb pins P, Q related when less than 3 cm apart","Whether R is an equivalence relation, after testing the three properties",extra-step,2026C-6571-Q23 2026C-6572-Q22 2026C-6573-Q25,2026,2
 MA-01-004,"Linear over linear, both hold","A linear-over-linear function, one number left out of domain and codomain",Show or check that f is one-one and onto,straight,2026-6511-Q32B 2026-6541-Q26A 2026C-65B7-Q32B 2025-6571-Q21 2024-6541-Q33A 2024-65B-Q32B 2024-6542-Q32A 2024-6543-Q32A 2025-6572-Q23 2025-6573-Q25 2026-6512-Q34B 2026-6513-Q33B 2026-6542-Q28A 2026-6543-Q30A,2026 2025 2024,2 3 5
 MA-01-004,"Linear, cubic or log onto R","A linear, cubic or log function with codomain R",Show or check that f is one-one and onto,straight,2026C-6571-Q26B 2025-6541-Q26A 2025-6571-Q26A 2023-6531-Q32 2025-6542-Q27A 2025-6543-Q28A 2025-6572-Q27A 2025-6573-Q30A 2026C-6572-Q31B 2026C-6573-Q29B,2026 2025 2023,3 5
 MA-01-004,"Quadratic from [0, inf), both hold","f(x) = 4x^2 + 4x - 5 from [0, inf) to [-5, inf)",Show that f is one-one and onto,straight,2026-6532-Q34-d1 2023-6532-Q34,2026 2023,5
@@ -26,7 +28,7 @@ MA-01-008,Add pairs for an equivalence relation,"A relation on {1, 2, 3} listed 
 MA-01-008,"Add pairs, reflexive but not symmetric",Two ordered pairs on a set of four speakers,The fewest pairs to add for reflexive but not symmetric,straight,2025-6521-Q36B-iii 2025-6522-Q38B-iii 2025-6523-Q36B-iii,2025,2
 MA-01-009,"Listed pairs on {1, 2, 3}","A relation on {1, 2, 3} listed as ordered pairs",Which of the three properties R has,straight,2026-6521-Q01 2026-6522-Q12 2026-6523-Q05,2026,1
 MA-01-009,Inequality rule on real numbers,"aRb when |a - b| > 0, on real numbers",Which of the three properties R has,straight,2025-6572-Q10,2025,1
-MA-01-009,Relation on people in words,"Human beings, x related to y when x is 5 cm shorter",Which of the three properties R has,data-form,2024-6513-Q07,2024,1
+MA-01-009,x is 5 cm shorter than y,On human beings: x related to y when x is 5 cm shorter,Which of the three properties R has,straight,2024-6513-Q07,2024,1
 MA-01-010,"Two-element set, count reflexive relations",A set of two elements,The number of reflexive relations on it,straight,2025C-65BS-Q01 2023-6551-Q01 2023-6552-Q02,2025 2023,1
 MA-01-013,"Rule on small sets, list pairs","Small number sets and a rule, such as y divisible by x",All elements of R,straight,2026-65B-Q36-i 2025-6541-Q26B-i 2025-6542-Q27B-i 2025-6543-Q28B-i,2026 2025,1 3
 MA-01-014,"Linear equation on N, domain and range",Natural numbers tied by an equation such as x + 2y = 25,The domain and the range of the relation,straight,2026C-6571-Q26A-d1 2025-6561-Q28A-d1 2023C-65BC-Q21A 2025-6562-Q30A-d1 2025-6563-Q29A-d1 2026C-6572-Q31A-d1 2026C-6573-Q29A-d1,2026 2025 2023,2 3
@@ -42,7 +44,7 @@ MA-01-016,"x^2 on R or N, one property","f(x) = x^2 from R to R, or from N to N"
 MA-01-016,"Function on ordered pairs, check one-one","f(x, y) = (2y, 3x) from Z x Z to Z x Z",Check whether f is injective,straight,2026-6521-Q21B 2026-6522-Q24B 2026-6523-Q22B,2026,2
 MA-01-017,"Function listed as pairs, check bijective",A function between two small sets listed as ordered pairs,Check whether f is bijective,straight,2025-6521-Q36-ii 2023-6551-Q36B-III 2023-6552-Q37B-III 2023-6553-Q36B-III 2025-6522-Q38-ii 2025-6523-Q36-ii,2025 2023,1 4
 MA-01-017,"Set sizes only, any function bijective",Sets of three boys and four girls; no particular function,"Whether any function from B to A is bijective, with reason",straight,2026-6551-Q36B-iii 2026-6552-Q38B-iii 2026-6553-Q38B-iii,2026,2
-MA-01-017,Students to roll numbers in N,f from 30 students to N giving each one's roll number,"Whether f is bijective, or the reasons for that answer",straight,2025-6551-Q37-i 2025-6551-Q37-ii 2025-6552-Q38-i 2025-6552-Q38-ii 2025-6553-Q36-i 2025-6553-Q36-ii,2025,1
+MA-01-017,Students to roll numbers in N,f from 30 students to N giving each one's roll number,"Whether f is bijective, or the reasons for that answer",data-form,2025-6551-Q37-i 2025-6551-Q37-ii 2025-6552-Q38-i 2025-6552-Q38-ii 2025-6553-Q36-i 2025-6553-Q36-ii,2025,1
 MA-01-018,"Rule between two sets, function or not","Rule x + y = 6 from {1, 2, 3} to {4, 5, 6}","Whether R is a function, with reason",straight,2025-6541-Q26B-ii 2025-6542-Q27B-ii 2025-6543-Q28B-ii,2025,3
 MA-01-018,"List the pairs, then function or not",A case: roll numbers 1 to 30 related by y = x^3,List the elements of R; whether R is a function,combined,2025-6551-Q37B-iii 2025-6552-Q38B-iii 2025-6553-Q36B-iii,2025,2
 MA-01-018,"Asked injective, but not a function",Listed pairs in which one element has two images,"Whether R is an injective function, with reason",combined,2026-6551-Q36-ii 2026-6552-Q38-ii 2026-6553-Q38-ii,2026,1
@@ -71,14 +73,14 @@ MA-02-003,Domain and range both asked,One inverse function of x or of an express
 MA-02-003,"Inverse scaled and shifted, find range",A multiple of sin^-1 or cos^-1 with a constant added or subtracted,The range,straight,2026-6522-Q32-d2 2026-6523-Q33-d2,2026,5
 MA-02-003,"Domain cut short, find range","sin^-1 x or cos^-1 x on part of [-1, 1] only",The range on that part,condition-changed,2023-6521-Q21B-d2 2023-6531-Q24B-d2 2023-6522-Q22B-d2 2023-6523-Q22B-d2 2023-6532-Q22B-d2 2023-6533-Q25B-d2,2023,2
 MA-02-004,"Whole principal branch, draw graph",sin^-1 x or cos^-1 x on its whole domain,The graph of the principal branch,straight,2024-6511-Q38A-iii 2023-6552-Q21 2024-6512-Q37A-iii 2024-6513-Q36A-iii,2024 2023,2
-MA-02-004,"Part of the branch, draw graph","sin^-1 x or cos^-1 x on part of [-1, 1] only",The graph on that part,straight,2023-6521-Q21B-d1 2023-6531-Q24B-d1 2023-6522-Q22B-d1 2023-6523-Q22B-d1 2023-6532-Q22B-d1 2023-6533-Q25B-d1,2023,2
+MA-02-004,"Part of the branch, draw graph","sin^-1 x or cos^-1 x on part of [-1, 1] only",The graph on that part,condition-changed,2023-6521-Q21B-d1 2023-6531-Q24B-d1 2023-6522-Q22B-d1 2023-6523-Q22B-d1 2023-6532-Q22B-d1 2023-6533-Q25B-d1,2023,2
 MA-02-005,"Linear inside, choose the domain","sin^-1, cos^-1 or sec^-1 of a linear expression in x",The domain,straight,SQP2627-041-Q02 2026-6531-Q01 2026-6532-Q12 2026-6533-Q05 2025C-65S1-Q02 2023C-65BC-Q01 2025C-65S2-Q01,sample 2026-27; 2026; 2025; 2023,1
 MA-02-005,"Square inside, choose the domain",sin^-1(2x^2 - 3),The domain,straight,2025-6543-Q01,2025,1
 MA-02-005,"Equation in y, choose its limits",An equation such as 2 cos^-1 x = y or tan^-1 x = 3y,The interval in which y lies,straight,2026-6511-Q01 2026-6512-Q12 2026-6513-Q05,2026,1
 MA-02-005,"Plain cos^-1 x, recall the interval",cos^-1 x,"Its domain, or its principal branch",straight,2025-6542-Q01 2023-65B-Q01,2025 2023,1
 MA-02-005,Inverse plus a trig function,f(x) = cos^-1 x + sin x,The domain of f,combined,2025-6571-Q02 2025-6572-Q07 2025-6573-Q05,2025,1
 MA-02-005,"Domain cut short, choose the range",y = sin^-1 x with -1 <= x <= 0,The range of y,condition-changed,2025-6521-Q05,2025,1
-MA-02-005,Find the wrongly stated branch,"Four inverse functions, each with a domain and principal branch",The one not correctly defined,find-the-error,2026-6551-Q03 2026-6552-Q04 2026-6553-Q05,2026,1
+MA-02-005,"Four branches, choose the wrong statement","Four inverse functions, each with a domain and principal branch",The one not correctly defined,straight,2026-6551-Q03 2026-6552-Q04 2026-6553-Q05,2026,1
 MA-02-006,Single inverse of a negative value,cot^-1 or cos^-1 of one negative standard value,The principal value,straight,2025-6551-Q07 2025C-65S3-Q01 2025-6552-Q02 2025-6553-Q01,2025,1
 MA-02-006,Sum or difference of standard inverses,"Two or three inverse functions of standard values, added or subtracted",The value,straight,2026-6541-Q03 2026C-6571-Q07 2026C-6573-Q07 2025-6561-Q05 2025-6562-Q07 2025-6563-Q04 2026-6542-Q05 2026-6543-Q07 2026C-6572-Q07,2026 2025,1
 MA-02-006,Trig of angle plus an inverse,sin or cos of a known angle plus one standard inverse,The value,straight,2025-6523-Q05 2023-6551-Q02 2023-6552-Q01 2023-6553-Q03,2025 2023,1
@@ -112,7 +114,7 @@ MA-03-008,"Product is zero, linear in x",A product of matrices with x in one ent
 MA-03-008,"Product is zero, quadratic in x","Row times column equals zero, with x in both",The value of x,straight,2025C-65S2-Q02 2025C-65S3-Q03,2025,1
 MA-03-008,"Products on both sides, find x","Row times column on each side, x on both sides",The value of x,straight,2024-6551-Q05,2024,1
 MA-03-008,"Matrix times column, x in both","A matrix times a column, x in both, equals a number column",The value of x,straight,2023C-65C2-Q11,2023,1
-MA-03-008,Triangular matrix times column of three unknowns,"A triangular matrix of 1s times column x, y, z; the result",The value of 2x + y - z,straight,2023-6542-Q01,2023,1
+MA-03-008,Triangular matrix times column of three unknowns,"A triangular matrix of 1s times column x, y, z; the result",The value of 2x + y - z,extra-step,2023-6542-Q01,2023,1
 MA-03-008,"Product is I, find one entry",Printed matrices with AB = I; one entry of B is lambda,The value of lambda,straight,2024-6543-Q05,2024,1
 MA-03-010,"Symmetric matrix, value of an expression",A 3 x 3 symmetric matrix with unknown entries,The value of an expression in the unknowns,straight,SQP2627-041-Q04 2026-6521-Q03 2025-6521-Q04 2023-6531-Q01 2026-6522-Q14 2026-6523-Q07,sample 2026-27; 2026; 2025; 2023,1
 MA-03-010,"A = A^T, relation between x and y",A 2 x 2 matrix with off-diagonal entries x and y; A = A^T,Which relation between x and y holds,straight,2023-6553-Q02,2023,1
@@ -164,9 +166,9 @@ MA-03-028,Which expression is skew symmetric,"A and B both symmetric, or both sk
 MA-03-028,"Types known, type of one expression",The type of A or of both A and B; one expression,The type of the expression,straight,2026-6513-Q10 2026-6531-Q03 2026-6552-Q02 2025-6561-Q04 2024-6531-Q12 2024-6533-Q18 2025-6562-Q01 2025-6563-Q06 2026-6532-Q14 2026-6533-Q07,2026 2025 2024,1
 MA-03-028,"Any square matrices, type of a difference",Any square matrices; the difference A - A' or AB' - BA',The type of the difference,straight,2025-6523-Q04 2024-6532-Q07,2025 2024,1
 MA-03-028,"A + A' symmetric, choose the consequence","Any square matrix A, with A + A' symmetric",Which statement on A - A' or A is true,straight,2026-6553-Q01,2026,1
-MA-03-028,"Four claims, find the untrue one","Any square matrix A; four claims on A + A', A - A', AA'",Which claim is not true,find-the-error,2026C-6571-Q02 2026C-6572-Q05 2026C-6573-Q05,2026,1
-MA-03-028,Both symmetric and skew symmetric,A matrix that is symmetric and skew symmetric at once,Which type of matrix it is,straight,2025-6521-Q08 2025-6552-Q08 2025-6522-Q14 2025-6523-Q02,2025,1
-MA-03-028,Condition for AB to be symmetric,A and B skew symmetric; AB symmetric,The condition on AB and BA,straight,2023-6531-Q03 2023-6532-Q17 2023-6533-Q12,2023,1
+MA-03-028,"Four claims, find the untrue one","Any square matrix A; four claims on A + A', A - A', AA'",Which claim is not true,straight,2026C-6571-Q02 2026C-6572-Q05 2026C-6573-Q05,2026,1
+MA-03-028,Both symmetric and skew symmetric,A matrix that is symmetric and skew symmetric at once,Which type of matrix it is,reversed,2025-6521-Q08 2025-6552-Q08 2025-6522-Q14 2025-6523-Q02,2025,1
+MA-03-028,Condition for AB to be symmetric,A and B skew symmetric; AB symmetric,The condition on AB and BA,reversed,2023-6531-Q03 2023-6532-Q17 2023-6533-Q12,2023,1
 MA-03-029,"Skew matrix, value of an expression",A 3 x 3 skew symmetric matrix with three unknown entries,The value of an expression in the unknowns,straight,2025C-65BS-Q04 2024-6551-Q02,2025 2024,1
 MA-03-029,"Skew matrix, find the unknowns themselves",A 3 x 3 skew symmetric matrix with one or two unknowns,The value of each unknown,straight,2024-65B-Q02 2023C-65BC-Q02,2024 2023,1
 MA-03-030,"Numbered properties, pick the true ones","Four numbered transpose rules, some true",Which of the rules are true,straight,2026-6511-Q03 2026-6512-Q14 2026-6513-Q07,2026,1
@@ -175,9 +177,9 @@ MA-03-031,sin or cos on the diagonal,"Trig matrix, sin x or cos x on the diagona
 MA-03-031,Double angle on the diagonal,A with cos 2alpha on its diagonal; A + A' = I,The angle alpha,straight,2026-65B-Q03,2026,1
 MA-03-031,tan x on the diagonal,A with tan x on its diagonal; A + A' a multiple of I,The angle x,straight,2026-6523-Q08 2024-6523-Q05,2026 2024,1
 MA-03-034,Expand a product or a square,"Square matrices A, B; (A + B)(A - B) or (A - B)^2",The expansion,straight,2025-6552-Q03 2025-65B-Q05,2025,1
-MA-03-034,"Equation in A and B, find condition","An equation in squares of A and B, said to hold",What must then be true of A and B,straight,2025-6521-Q17 2024-6511-Q18 2023-6533-Q10 2024-6512-Q12 2025-6522-Q16 2025-6523-Q18,2025 2024 2023,1
+MA-03-034,"Equation in A and B, find condition","An equation in squares of A and B, said to hold",What must then be true of A and B,reversed,2025-6521-Q17 2024-6511-Q18 2023-6533-Q10 2024-6512-Q12 2025-6522-Q16 2025-6523-Q18,2025 2024 2023,1
 MA-03-034,"Numbered statements, which always hold",Four numbered statements on products of square matrices A and B,Which of them are always true,straight,2026-6521-Q02 2026-6522-Q13 2026-6523-Q06,2026,1
-MA-03-034,"Four friends' answers, who is right",4AB + 3(AB + BA) - 4BA and four friends' answers,Which friend simplified it correctly,find-the-error,2025-6521-Q10 2025-6522-Q08 2025-6523-Q17,2025,1
+MA-03-034,"Four friends' answers, who is right",4AB + 3(AB + BA) - 4BA and four friends' answers,Which friend simplified it correctly,straight,2025-6521-Q10 2025-6522-Q08 2025-6523-Q17,2025,1
 MA-03-035,Inverse in form xA + yI,"An equation in A^2, A and I; A^-1 = xA + yI",The value of x + y,straight,2026-6531-Q02 2023-6511-Q01 2023-6512-Q15 2023-6513-Q10 2026-6532-Q13 2026-6533-Q06,2026 2023,1
 MA-03-035,"Relation given, choose the inverse","An equation in the square of a matrix, with I",The inverse,straight,2025C-65S1-Q04 2023-6551-Q03 2023-6553-Q04 2025C-65S2-Q03,2025 2023,1
 MA-03-036,Inverse of 3A,"A square matrix A, no entries",(3A)^-1 in terms of A^-1,straight,2026-6521-Q05 2026-6522-Q16 2026-6523-Q09,2026,1
@@ -196,22 +198,23 @@ MA-04-008,Sums and comparisons of three quantities,"Three conditions in words: s
 MA-04-008,Three investments at percent rates,"Total invested, three percent rates, total income, one comparison of incomes","The amount in each investment, by matrices",straight,2025-6552-Q33,2025,5
 MA-04-010,"Order 3, from |A| to |adj A|",|A| for a matrix of order 3,|adj A|,straight,2025-6571-Q06 2023C-65C1-Q01 2023C-65C2-Q12 2023C-65C3-Q13 2025-6572-Q03 2025-6573-Q02,2025 2023,1
 MA-04-010,"Matrix printed, find |adj A|",A 2 x 2 matrix of numbers,|adj A|,straight,2025C-65S3-Q06,2025,1
-MA-04-010,From |adj A| back to |A|,|adj A| for a 3 x 3 matrix,|A|,straight,2023-6511-Q03 2023-6512-Q17 2023-6513-Q12,2023,1
-MA-04-010,From |adj A| to the transpose,|adj A| for a matrix of order 3,|A^T|,combined,2024-6551-Q03 2024-6552-Q10 2024-6553-Q10,2024,1
+MA-04-010,From |adj A| back to |A|,|adj A| for a 3 x 3 matrix,|A|,reversed,2023-6511-Q03 2023-6512-Q17 2023-6513-Q12,2023,1
+MA-04-010,From |adj A| to the transpose,|adj A| for a matrix of order 3,|A^T|,reversed,2024-6551-Q03 2024-6552-Q10 2024-6553-Q10,2024,1
 MA-04-010,Number multiple of the adjoint,|A| for a matrix of order 2,det(4 adj A),combined,2025-6511-Q06,2025,1
 MA-04-010,Adjoint of a product,A 2 x 2 matrix P and the value of |Q|,|adj(PQ)|,combined,SQP2627-041-Q05,sample 2026-27,1
 MA-04-011,"Order 3 skew symmetric, |A| = 0",Claim: |A| = 0 for skew symmetric order 3; reason: |A| = |A'|,"Judge the claim, the reason, and whether it explains",straight,2026C-65B7-Q19 2025C-65BS-Q19,2026 2025,1
 MA-04-012,Zero determinant used as a power,"The determinant of an order 3 skew symmetric matrix, named by a letter",The year number raised to that determinant,straight,2025-6522-Q04 2023-6532-Q02,2025 2023,1
 MA-04-013,"Two determinants equal, find x",A 2 x 2 determinant in x equal to a number determinant,The value or values of x,straight,2026C-6571-Q03 2025-6551-Q04 2025C-65BS-Q05 2024-65B-Q03 2023C-65C1-Q07 2023C-65C3-Q03 2025-6552-Q06 2025-6553-Q05 2026C-6572-Q04 2026C-6573-Q06,2026 2025 2024 2023,1
 MA-04-013,"Determinant is zero, find the unknown","A 3 x 3 determinant with one unknown entry, equal to zero",The value of the unknown,straight,2026C-65B7-Q01 2025-65B-Q06 2023-6551-Q05 2023-6553-Q05,2026 2025 2023,1
-MA-04-013,"Matrix called singular, find x","A 2 x 2 matrix with x in two entries, called singular","The value of x, or the product of its values",straight,2025-6551-Q08 2023-6513-Q11,2025 2023,1
+MA-04-013,"Matrix called singular, find x","A 2 x 2 matrix with x in two entries, called singular",The value of x,straight,2025-6551-Q08,2025,1
+MA-04-013,"Singular matrix, product of the values","A 2 x 2 matrix with x in two entries, called singular",The product of all possible values of x,extra-step,2023-6513-Q11,2023,1
 MA-04-013,Determinant is plus or minus 6,"A 3 x 3 determinant with one unknown k, equal to +/- 6",The value of k,straight,2024-6531-Q13 2024-6532-Q01,2024,1
-MA-04-013,"Quadratic in the unknown, sum or product","A 3 x 3 determinant with two unknown entries, equal to a number",The sum or the product of the possible values,straight,2026-6521-Q06 2025-6542-Q07 2026-6522-Q17 2026-6523-Q10,2026 2025,1
-MA-04-013,"Invertible or non-singular, allowed values","A 3 x 3 matrix with one unknown, called invertible or non-singular",The set of values the unknown can take,straight,2024-6553-Q02 2023-6521-Q03 2023-6522-Q17 2023-6523-Q12,2024 2023,1
+MA-04-013,"Quadratic in the unknown, sum or product","A 3 x 3 determinant with two unknown entries, equal to a number",The sum or the product of the possible values,extra-step,2026-6521-Q06 2025-6542-Q07 2026-6522-Q17 2026-6523-Q10,2026 2025,1
+MA-04-013,"Invertible or non-singular, allowed values","A 3 x 3 matrix with one unknown, called invertible or non-singular",The set of values the unknown can take,condition-changed,2024-6553-Q02 2023-6521-Q03 2023-6522-Q17 2023-6523-Q12,2024 2023,1
 MA-04-013,Trig determinant equal to 1,"A 2 x 2 determinant in sin x and cos x, equal to 1",One value of the angle x,straight,2026-6511-Q05 2026-6512-Q16 2026-6513-Q09,2026,1
 MA-04-014,Determinant of plain numbers,A 2 x 2 or 3 x 3 matrix or determinant of numbers,Its value,straight,2024-6533-Q01 2023-6542-Q05 2023-6552-Q05 2023C-65BC-Q03,2024 2023,1
 MA-04-014,Diagonal matrix given by its entries,"A 3 x 3 diagonal matrix: a_11, a_22 and a_33 given",|A|,straight,2025-6551-Q06 2025-6552-Q04 2025-6553-Q02,2025,1
-MA-04-014,Determinant in sin and cos,A 2 x 2 determinant in sin and cos of 75 and 15 degrees,Its value,straight,2025C-65S1-Q03 2025C-65S2-Q05,2025,1
+MA-04-014,Determinant in sin and cos,A 2 x 2 determinant in sin and cos of 75 and 15 degrees,Its value,combined,2025C-65S1-Q03 2025C-65S2-Q05,2025,1
 MA-04-014,Determinant in letters,"A determinant with entries in x, or in x, y and z",Its simplified value,straight,2024-6511-Q12 2023-6541-Q05 2024-6513-Q18,2024 2023,1
 MA-04-014,Value is k times abc,"A 3 x 3 determinant in a, b, c, equal to kabc",The value of k,straight,2024-6521-Q03 2024-6522-Q15 2024-6523-Q09,2024,1
 MA-04-014,Two determinants compared,"Two 3 x 3 determinants, Delta_1 and Delta_2, mostly zeros",The relation between them,straight,2026-6511-Q04 2026-6512-Q15 2026-6513-Q08,2026,1
@@ -248,13 +251,13 @@ MA-04-030,"A given, its inverse, then the system",A 3 x 3 matrix A and a system 
 MA-04-030,"System only, no matrix given","Three linear equations in x, y, z","x, y, z by the matrix method",straight,2024-65B-Q33 2023-6511-Q33B 2023-65B-Q33 2023-6512-Q35B 2023-6513-Q32B,2024 2023,5
 MA-04-030,"Equations in 1/x, 1/y, 1/z","Three equations in 1/x, 1/y, 1/z","x, y, z by matrices",disguised,2024-6521-Q34A 2024-6523-Q35A,2024,5
 MA-04-030,"Two lines, their common point",The equations of two lines,"Their point of intersection, by the matrix method",straight,2026C-6571-Q30B 2025-6571-Q27A 2025-6572-Q26A 2025-6573-Q31A 2026C-6572-Q26B 2026C-6573-Q31B,2026 2025,3
-MA-04-030,"Case with two unknowns, solve",A case giving two equations in two unknowns,"Both unknowns, by the matrix method",straight,2024-6531-Q38A-iii 2024C-65S1-Q38-ii 2024-6532-Q37A-iii 2024-6533-Q36A-iii 2024C-65S2-Q36-ii 2024C-65S3-Q36-ii,2024,2 4
+MA-04-030,"Case with two unknowns, solve",A case in words that gives two equations in two unknowns,"Both unknowns, by the matrix method",data-form,2024-6531-Q38A-iii 2024C-65S1-Q38-ii 2024-6532-Q37A-iii 2024-6533-Q36A-iii 2024C-65S2-Q36-ii 2024C-65S3-Q36-ii,2024,2 4
 MA-04-031,"3 x 3, coefficients are A^T",A 3 x 3 matrix A; a system whose coefficients form A^T,"A^-1; then x, y, z",straight,2026-6511-Q33A 2025-6521-Q35B 2025C-65S1-Q32 2024-6543-Q34 2025-6522-Q34B 2025-6523-Q35B 2026-6512-Q35A 2026-6513-Q34A,2026 2025 2024,5
 MA-04-031,"2 x 2, coefficients are A^T",A 2 x 2 matrix A; two equations whose coefficients form A^T,A^-1; then x and y,straight,2023-6531-Q34B 2023-6532-Q32B 2023-6533-Q35B,2023,5
 MA-04-032,"Product first, then the system",Two 3 x 3 matrices; a system with one of them as coefficients,"Their product; then x, y, z",straight,2026-6521-Q32A 2025-6521-Q35A 2024-6542-Q34 2024-6551-Q32B 2024-6552-Q33B 2024-6553-Q34B 2025-6522-Q34A 2025-6523-Q35A 2026-6522-Q34A 2026-6523-Q35A,2026 2025 2024,5
 MA-04-032,Equations printed in another order,Two 3 x 3 matrices; equations not in the order of B's rows,"BA; then x, y, z",disguised,2025C-65S3-Q33,2025,5
 MA-04-039,"A and B^-1 given, find (AB)^-1",A 3 x 3 matrix A and the matrix B^-1,(AB)^-1,straight,2023-6511-Q33A 2023-6512-Q35A 2023-6513-Q32A,2023,5
-MA-04-039,"(AB)^-1, then its determinant",A 3 x 3 matrix A and the matrix B^-1,(AB)^-1 and |(AB)^-1|,straight,2024-6522-Q33A,2024,5
+MA-04-039,"(AB)^-1, then its determinant",A 3 x 3 matrix A and the matrix B^-1,(AB)^-1 and |(AB)^-1|,extra-step,2024-6522-Q33A,2024,5
 MA-05-002,"Constant middle piece, two joins","Three pieces, the middle one ax + b; f is continuous",a and b,straight,2026C-6571-Q22A 2026C-6572-Q25A 2026C-6573-Q23A,2026,2
 MA-05-002,"Two formulas meet, value k between",Two linear pieces and f(2) = k; f is continuous there,k,straight,2023C-65C1-Q23,2023,2
 MA-05-002,"Value printed at one join, two constants","Two linear pieces in a, b and the value 11 at the join",a and b,straight,2023C-65C3-Q23,2023,2
@@ -295,9 +298,9 @@ MA-05-009,x^x inside another function,"x^x inside a log or a cosine, with other 
 MA-05-009,"One power, value at a point",y = x^(1/x),dy/dx at x = 1,extra-step,2023-6531-Q25A 2023-6532-Q23A 2023-6533-Q21A,2023,2
 MA-05-010,t and 1/t or powers of t,"x and y in powers of t, or in t and 1/t",dy/dx,straight,2026-65B-Q37-i 2026-65B-Q37-ii,2026,1
 MA-05-010,log tan of the angle inside,One is cos plus log tan of t; the other is a sine,dy/dx,straight,2026-65B-Q37B-iii 2023-6531-Q25B 2023-6532-Q23B 2023-6533-Q21B,2026 2023,2
-MA-05-010,"Sines and cosines, value at angle",x and y in sines and cosines of t; an angle,The value of dy/dx at that angle,extra-step,2026-6521-Q22 2026-6522-Q25 2026-65B-Q37A-iii,2026,2
-MA-05-010,"t and 1/t, value at t","x and y from t + 1/t and t - 1/t, once in exponents",dy/dx at a given t,extra-step,2026-6531-Q21 2026-6532-Q24,2026,2
-MA-05-010,"e to inverse functions, value at t","x = e^(sin^-1 t), y = e^(cos^-1 t)",dy/dx at t = 1/sqrt(2),extra-step,2026-6523-Q23 2026-6533-Q22,2026,2
+MA-05-010,"Sines and cosines, value at angle",x and y in sines and cosines of t; an angle,The value of dy/dx at that angle,straight,2026-6521-Q22 2026-6522-Q25 2026-65B-Q37A-iii,2026,2
+MA-05-010,"t and 1/t, value at t","x and y from t + 1/t and t - 1/t, once in exponents",dy/dx at a given t,straight,2026-6531-Q21 2026-6532-Q24,2026,2
+MA-05-010,"e to inverse functions, value at t","x = e^(sin^-1 t), y = e^(cos^-1 t)",dy/dx at t = 1/sqrt(2),straight,2026-6523-Q23 2026-6533-Q22,2026,2
 MA-05-010,"Exponentials, result printed without t",x and y built from powers with functions of t in the exponents,"Show the printed result, which has no t",proof-asked,2024-6521-Q26A 2023-6513-Q25,2024 2023,2 3
 MA-05-011,"Sine and cosine sum, relation printed",y as a sum of multiples of a sine and a cosine,Show that the second derivative plus a multiple of y is 0,straight,2026-6551-Q22B 2025-6551-Q23B 2025-6552-Q25B 2025-6553-Q24B 2026-6552-Q25B 2026-6553-Q24B,2026 2025,2
 MA-05-011,"x + tan x, relation printed",y = x + tan x,Show that cos^2 x d^2y/dx^2 - 2y + 2x = 0,straight,2025-65B-Q33B,2025,5
@@ -315,7 +318,7 @@ MA-05-016,"Ellipse form, result printed in y","x = a cos theta, y = b sin theta"
 MA-05-018,"Quadratic over linear, find k",A quadratic over x + 1; k at x = -1; f continuous,k,straight,2025-6541-Q27A 2025-6543-Q30A,2025,3
 MA-05-018,"1 - cos x over x^2, find k","(1 - cos x)/(2x^2), and k at x = 0; f is continuous",k,straight,2023-6553-Q21A,2023,2
 MA-05-018,"x sin(1/x), check at 0","x sin(1/x), and 0 at x = 0",Whether f is continuous at x = 0,straight,2024-6551-Q22A 2024-6552-Q25A 2024-6553-Q25A,2024,2
-MA-05-018,"Value given, constant inside the quotient",A trig quotient with an unknown constant; the value at the point,The constant that makes f continuous,reversed,2025C-65BS-Q22A 2023-6551-Q22B 2023-6552-Q23B,2025 2023,2
+MA-05-018,"Value given, constant inside the quotient",A trig quotient with an unknown constant; the value at the point,The constant that makes f continuous,straight,2025C-65BS-Q22A 2023-6551-Q22B 2023-6552-Q23B,2025 2023,2
 MA-05-018,"Continuity printed, show it","cos x/(pi/2 - x), and 1 at x = pi/2",Show that f is continuous at x = pi/2,proof-asked,2026-6541-Q22A 2026-6542-Q25A 2026-6543-Q21A,2026,2
 MA-05-019,Polynomial or root quotient,A quotient that is 0/0 at the point; k there,k,straight,2026-6551-Q06 2024-6541-Q07 2026-6552-Q05 2026-6553-Q04,2026 2024,1
 MA-05-019,"sin of x over x, at 0",A function with sine over x in it; k at x = 0,k,straight,2026-6541-Q07 2026-65B-Q06 2026-6542-Q09 2026-6543-Q05,2026,1
@@ -341,11 +344,11 @@ MA-05-023,Two moduli added,|x| plus |x - 1| or |x - 2|,Whether f is continuous a
 MA-05-023,"|x| with x, at 0",f(x) = |x| - x or x|x|,Whether f is continuous and differentiable at x = 0,straight,2024C-65S2-Q08 2023-6513-Q04 2023-6521-Q15 2023-6522-Q11 2023-6523-Q06,2024 2023,1
 MA-05-023,"One modulus, over all x",f(x) = |x| or x|x|,Where f is differentiable over all x; once also where continuous,straight,2023-6541-Q06 2023-6552-Q09 2023-6542-Q06,2023,1
 MA-05-023,Derivative at the corner,f(x) = |x - 1|,"f'(1), or that it does not exist",straight,2025C-65BS-Q08,2025,1
-MA-05-023,"|x|, find the wrong statement",f(x) = |x| and four statements on it,The incorrect statement,find-the-error,2025-6561-Q09,2025,1
+MA-05-023,"|x|, four statements, one wrong",f(x) = |x| and four statements on it,The incorrect statement,straight,2025-6561-Q09,2025,1
 MA-05-023,Right hand derivative only,f(x) = 2|x| + 3|sin x| + 6,The right hand derivative at x = 0,condition-changed,2023-6543-Q03,2023,1
 MA-05-026,"One piece, on its interval",A case with two formula pieces; an interval inside one piece,f'(x) on that interval,straight,2026-6521-Q38-i 2026-6522-Q37-i 2026-6523-Q36-i,2026,1
-MA-05-026,"One piece, value at a point",A case with two formula pieces; a point inside one piece,f'(4),extra-step,2026-6521-Q38-ii 2026-6522-Q37-ii 2026-6523-Q36-ii,2026,1
-MA-05-026,"A modulus piece, values at two points",A case with a modulus piece and a quadratic piece,f'(2) and f'(-1),extra-step,2023-6541-Q36B-iii 2023-6543-Q37B-iii 2023-6542-Q37B-iii,2023,2
+MA-05-026,"One piece, value at a point",A case with two formula pieces; a point inside one piece,f'(4),straight,2026-6521-Q38-ii 2026-6522-Q37-ii 2026-6523-Q36-ii,2026,1
+MA-05-026,"A modulus piece, values at two points",A case with a modulus piece and a quadratic piece,f'(2) and f'(-1),straight,2023-6541-Q36B-iii 2023-6543-Q37B-iii 2023-6542-Q37B-iii,2023,2
 MA-05-026,"Modulus only, no pieces printed",f(x) = |tan 2x|,f'(x) at x = pi/3,disguised,2024-6521-Q22A 2024-6523-Q23A,2024,2
 MA-05-027,Power of e or of sine,"e to a function, or sin^2 of a power",dy/dx,straight,2026-6541-Q05 2026C-65B7-Q05 2023-6541-Q07 2023-6543-Q15 2026-6542-Q04 2026-6543-Q09,2026 2023,1
 MA-05-027,Log of a trig function,"log of cos^2, sin or tan of another function",dy/dx,straight,2025C-65BS-Q07 2023-6542-Q07 2023C-65C3-Q15,2025 2023,1
@@ -417,8 +420,8 @@ MA-06-003,"x + 1/x, show from 1 onwards","f(x) = x + 1/x, x >= 1",Show that f is
 MA-06-003,Show increasing over the whole domain,"A printed formula, once inside a case; no interval to test",Show that it is an increasing function,straight,2024-6521-Q25 2023-6521-Q38-ii 2023-6522-Q38-ii 2023-6523-Q38-ii 2024-6522-Q23,2024 2023,2
 MA-06-003,"Quadratic, decide on an interval","f(x) = x^2 - 6x + 3 and the interval [4, 6]",Whether it is increasing or decreasing there,straight,2024-6523-Q21,2024,2
 MA-06-003,"Letter in front, decide everywhere","f(x) = a(tan x - cot x), a > 0",Whether it is increasing or decreasing in its domain,straight,2023-6531-Q23,2023,2
-MA-06-004,"Cubic, extrema asked but none exist",A cubic whose derivative is a perfect square times a number,Its local maxima and local minima; there are none,straight,2025-6542-Q25,2025,2
-MA-06-004,"Cubic, show it has no extrema",A cubic whose derivative is a perfect square times a number,Show that it has neither maxima nor minima,straight,2024-6511-Q22,2024,2
+MA-06-004,"Cubic, extrema asked but none exist",A cubic whose derivative is a perfect square times a number,Its local maxima and local minima; there are none,condition-changed,2025-6542-Q25,2025,2
+MA-06-004,"Cubic, show it has no extrema",A cubic whose derivative is a perfect square times a number,Show that it has neither maxima nor minima,proof-asked,2024-6511-Q22,2024,2
 MA-06-005,"Printed polynomial, greatest or least value",A polynomial printed in the case; stationary points from part (i),"Its maximum or minimum value, by the second derivative test",straight,SQP2627-041-Q37-ii 2023C-65C1-Q38-ii 2023C-65C2-Q38-ii 2023C-65C3-Q37-ii,sample 2026-27; 2023,1 2
 MA-06-005,Decide the nature of critical points,"f(x) = e^x sin x on [0, pi], printed in a case","Whether each critical point is a maximum, minimum or inflexion",straight,2025-6521-Q38-ii 2025-6522-Q37-ii 2025-6523-Q38-ii,2025,2
 MA-06-005,"Cost built from words, least cost",A case on a pool's capacity and prices; C(h) is not printed,"The h for least cost and that cost, second derivative test",data-form,2023C-65C1-Q37A-iii 2023C-65C2-Q36A-iii 2023C-65C3-Q36A-iii,2023,2
@@ -489,12 +492,15 @@ MA-06-025,"Surface fixed, remove h first",An open cylindrical tumbler of fixed s
 MA-06-025,Formula printed in the case,"Fuel F = V^2/500 - V/4 + 14, printed in the case",dF/dV,straight,2024-6521-Q36-ii 2024-6522-Q38-ii 2024-6523-Q37-ii,2024,1
 MA-06-025,Square of a distance,"The distance f(x) from part (i), and S = [f(x)]^2",dS/dx,straight,2023-65B-Q37-ii,2023,1
 MA-06-026,"Function from the case, find x","A revenue, earnings, profit, area, volume or cost from the case","The x, number or radius where it is greatest or least",straight,2026-6511-Q36A-iii 2026C-65B7-Q37A-iii 2025C-65BS-Q37A-iii 2024-6541-Q36-i 2023-6521-Q36A-iii 2023-6531-Q37A-iii 2023C-65BC-Q37A-iii 2023-6522-Q37A-iii 2023-6523-Q37A-iii 2023-6532-Q36A-iii 2023-6533-Q36A-iii 2024-6542-Q38-i 2024-6543-Q37-i 2026-6512-Q38A-iii 2026-6513-Q37A-iii,2026 2025 2024 2023,2 4
-MA-06-026,"Formula printed, find where it peaks",A height or fuel formula printed in the question or case,"The days, time or speed for the greatest or least value",straight,2025-6541-Q33-ii 2024-6521-Q36A-iii 2024-65B-Q36-ii 2023-6531-Q38-ii 2023-6532-Q38-ii 2023-6533-Q38-ii 2024-6522-Q38A-iii 2024-6523-Q37A-iii 2025-6542-Q32-ii 2025-6543-Q32-ii,2025 2024 2023,2 3
-MA-06-026,Greatest value itself asked,An area or earnings function formed from the case,Its greatest value,straight,2026C-65B7-Q37B-iii 2025-6511-Q36A-iii 2025-6511-Q36B-iii 2025C-65BS-Q37B-iii 2023-6541-Q38-ii 2023-6542-Q38-ii 2023-6543-Q38-ii 2025-6512-Q37A-iii 2025-6512-Q37B-iii 2025-6513-Q38A-iii 2025-6513-Q38B-iii,2026 2025 2023,2
+MA-06-026,"Formula printed, find where it peaks",A height or fuel formula printed in the question or case,"The days, time or speed for the greatest or least value",straight,2024-6521-Q36A-iii 2024-65B-Q36-ii 2023-6531-Q38-ii 2023-6532-Q38-ii 2023-6533-Q38-ii 2024-6522-Q38A-iii 2024-6523-Q37A-iii,2024 2023,2
+MA-06-026,"Formula printed, days and greatest height",Height y = 4x - (1/2)x^2 of a plant after x days,"The days for the greatest height, and that height",extra-step,2025-6541-Q33-ii 2025-6542-Q32-ii 2025-6543-Q32-ii,2025,3
+MA-06-026,Greatest value itself asked,An area or earnings function formed from the case,Its greatest value,extra-step,2026C-65B7-Q37B-iii 2025-6511-Q36A-iii 2025-6511-Q36B-iii 2025C-65BS-Q37B-iii 2023-6541-Q38-ii 2023-6542-Q38-ii 2023-6543-Q38-ii 2025-6512-Q37A-iii 2025-6512-Q37B-iii 2025-6513-Q38A-iii 2025-6513-Q38B-iii,2026 2025 2023,2
 MA-06-026,Dimensions of the best shape,A window or card whose area is known in terms of x,The dimensions for the greatest or least area,straight,2026C-6571-Q37A-iii 2025-65B-Q36A-iii 2025C-65S1-Q36A-iii 2024-6551-Q37-ii 2024-6552-Q38-ii 2024-6553-Q36-ii 2025C-65S2-Q36A-iii 2025C-65S3-Q36A-iii 2026C-6572-Q36A-iii 2026C-6573-Q38A-iii,2026 2025 2024,2 4
-MA-06-026,Relation between two lengths asked,"A tumbler, box or pool with its surface or volume fixed",The relation of its two lengths at the greatest or least,straight,2026-6551-Q38-ii 2025-6551-Q36A-iii 2023C-65C1-Q37B-iii 2023C-65C2-Q36B-iii 2023C-65C3-Q36B-iii 2025-6552-Q37A-iii 2025-6553-Q38A-iii 2026-6552-Q37-ii 2026-6553-Q36-ii,2026 2025 2023,2
+MA-06-026,Relation between two lengths asked,A tumbler or box with its surface or volume fixed,The relation of its two lengths at the greatest or least,straight,2026-6551-Q38-ii 2025-6551-Q36A-iii 2025-6552-Q37A-iii 2025-6553-Q38A-iii 2026-6552-Q37-ii 2026-6553-Q36-ii,2026 2025,2
+MA-06-026,"Depth for least cost, plus a relation",A pool of 250 m^3 with land and digging prices; the cost function,"The depth for least cost, then the relation between x and h",extra-step,2023C-65C1-Q37B-iii 2023C-65C2-Q36B-iii 2023C-65C3-Q36B-iii,2023,2
 MA-06-026,"Two ladders, least sum of squares",Two poles across a 20 m road; ladders from one point,The point where the sum of the squares is least,straight,2026-6531-Q36A-iii 2026-6531-Q36B-iii 2026-6532-Q38A-iii 2026-6532-Q38B-iii 2026-6533-Q37A-iii 2026-6533-Q37B-iii,2026,2
-MA-06-026,Nearest point on a curve,"A jet on 4y = x^2, shot when nearest to (0, 5)","The jet's position, or its distance, at that instant",straight,2023-65B-Q37A-iii 2023-65B-Q37B-iii,2023,2
+MA-06-026,Nearest point on a curve,"A jet on 4y = x^2, shot when nearest to (0, 5)",The jet's position at that instant,straight,2023-65B-Q37A-iii,2023,2
+MA-06-026,"Nearest point, its distance asked","A jet on 4y = x^2, shot when nearest to (0, 5)",The distance between the soldier and the jet at that instant,extra-step,2023-65B-Q37B-iii,2023,2
 MA-06-026,"Critical value printed, show the maximum","A box: S constant, V = (1/4)(Sx - 2x^3)",Show that V is maximum for x = sqrt(S/6),straight,2025-6551-Q36B-iii 2025-6552-Q37B-iii 2025-6553-Q38B-iii,2025,2
 MA-06-026,False claim on h and r,An open cylinder of fixed sheet area; claim: h > r at maximum volume,"True or false, with the justification",find-the-error,2023-6521-Q36B-iii 2023-6522-Q37B-iii 2023-6523-Q37B-iii,2023,2
 MA-06-030,Polynomial on a closed interval,A quadratic or cubic and a closed interval,"Its absolute maximum, or its least value",straight,2026-6511-Q07 2026-6512-Q18 2026-6551-Q09 2025-6511-Q08 2025-6512-Q14 2025-6513-Q12 2026-6552-Q07 2026-6553-Q18,2026 2025,1
@@ -506,7 +512,7 @@ MA-06-032,"x + 1/x, choose the true statement","f(x) = x + 1/x, x not 0; four st
 MA-06-032,"Modulus function, choose the true statement",f(x) = -|x + 1| + 5; four statements on its maximum,The true statement,straight,2026C-6571-Q06 2026C-6572-Q01 2026C-6573-Q03,2026,1
 MA-06-032,"x^2, choose the incorrect statement","f(x) = x^2 on R; four statements on extrema, continuity, derivative",The incorrect statement,straight,2025-6562-Q09,2025,1
 MA-06-033,"Input given, find the output","A case's printed formula; the speed given, or the days already found","The fuel used, or the maximum height",straight,2024-6521-Q36-i 2024-65B-Q36-iii 2024-6522-Q38-i 2024-6523-Q37-i,2024,1
-MA-06-033,"Output given, solve for the input",A case's formula and its value: a height or a loss,"The time, or the number of bulbs",straight,2024C-65S1-Q36-ii 2023C-65BC-Q37B-iii 2024C-65S2-Q37-ii 2024C-65S3-Q37-ii,2024 2023,2 4
+MA-06-033,"Output given, solve for the input",A case's formula and its value: a height or a loss,"The time, or the number of bulbs",reversed,2024C-65S1-Q36-ii 2023C-65BC-Q37B-iii 2024C-65S2-Q37-ii 2024C-65S3-Q37-ii,2024 2023,2 4
 MA-07-002,Different roots of x mixed,"1/(x^(1/2) + x^(1/3)), or sqrt(x)/(1 + sqrt(x^(3/2)))",The integral,straight,2026-6531-Q26A 2025-6543-Q26 T2-2022-6511-Q09A 2026-6532-Q30A 2026-6533-Q27A T2-2022-6513-Q07A,2026 2025 2022,3
 MA-07-002,Function with its derivative beside it,"sec^3 (3x + 2) tan (3x + 2), its cosec form, or sin sqrt(x)/sqrt(x)","The integral, once between limits",straight,2026C-65B7-Q23 2024-6511-Q23B 2024-65B-Q25 2024-6512-Q21B 2024-6513-Q24B,2026 2024,2
 MA-07-002,x times root of a linear,x sqrt(1 + 2x),The integral,straight,2024-6511-Q23A 2024-6512-Q21A 2024-6513-Q24A,2024,2
@@ -720,7 +726,7 @@ MA-09-009,"Degree not defined, degree only",dy/dx inside sin or cos,The degree; 
 MA-09-009,Order and degree made into one number,An equation with derivatives in powers,"The sum, product or difference of order and degree",extra-step,2026-6541-Q12 2026-6542-Q12 2026-6543-Q12 2025-6551-Q15 2025C-65S1-Q15 2023-6511-Q07 2023-6531-Q09 2023-65B-Q11 2023C-65BC-Q13 2023C-65C1-Q09 2023-6512-Q03 2023-6513-Q16 2023-6532-Q05 2023-6533-Q18 2023C-65C2-Q18 2023C-65C3-Q11 2025-6552-Q18 2025-6553-Q16 2025C-65S2-Q17 2025C-65S3-Q15,2026 2025 2023,1
 MA-09-009,d/dx of a function of y,"d/dx(e^y) = 0, or d/dx(sin y) = y^2",The order and the degree,disguised,2026-6511-Q12 2026-6512-Q05,2026,1
 MA-09-009,d/dx of a power of dy/dx,An equation holding d/dx of (dy/dx)^3,"The order and degree, once the order minus the degree",disguised,2026-6513-Q16 2025-6521-Q18 2025-6522-Q09 2025-6523-Q06,2026 2025,1
-MA-09-009,"Misprint, no equals sign","d/dx((dy/dx)^3), printed with no right side",Order plus degree; the scheme gives every attempt the mark,other,2023-6551-Q12 2023-6552-Q12,2023,1
+MA-09-009,"Misprint, no equals sign","d/dx((dy/dx)^3), printed with no right side",Order plus degree; the scheme gives every attempt the mark,disguised,2023-6551-Q12 2023-6552-Q12,2023,1
 MA-09-010,Terms of the second degree,"x^2, xy, y^2 as coefficients; one point",The particular solution,straight,SQP2627-041-Q29B 2026C-6571-Q34 2025-6572-Q34 2024-6521-Q28A 2024-65B-Q29A 2023C-65C1-Q27A 2023C-65C2-Q29A 2023C-65C3-Q31A 2024-6522-Q26A 2024-6523-Q30A,sample 2026-27; 2026; 2025; 2024; 2023,3 5
 MA-09-010,Terms of the first degree,"Coefficients x + y with x, or with x - y; one point",The particular solution,straight,2026C-6572-Q34 2023-6541-Q29A 2023-6542-Q28A 2023-6543-Q30A,2026 2023,3 5
 MA-09-010,Trig function of y/x,"sin^2, cos^2 or cosec of y/x, once of y/(2x); one point",The particular solution,straight,2026-6521-Q29A 2025-6551-Q28 2025-6552-Q28 2025C-65S1-Q29B 2024-6511-Q29 T2-2022-6511-Q10 T2-2022C-65B6-Q08A 2025C-65S3-Q31B 2026-6522-Q27A 2026-6523-Q30A T2-2022-6512-Q07,2026 2025 2024 2022,3
@@ -797,8 +803,8 @@ MA-10-017,"Three points, one coordinate unknown","Three points or position vecto
 MA-10-018,"Three position vectors, one unknown","Position vectors of three collinear points, one component unknown",The unknown component,straight,2026-6511-Q14 2023C-65BC-Q17 2026-6512-Q07 2026-6513-Q18,2026 2023,1
 MA-10-020,"Two parallel vectors, one unknown","Two parallel or collinear vectors, one component unknown",The unknown component,straight,2025-6512-Q02 2025-6571-Q15 2024C-65S3-Q16 2025-6572-Q16 2025-6573-Q13,2025 2024,1
 MA-10-020,"The condition itself, in letters",Two vectors with components in letters,The condition for them to be collinear,straight,2023-6551-Q13 2023-6552-Q13,2023,1
-MA-10-020,"Zero cross product, two unknowns","A cross product equal to the zero vector, two components unknown",Both unknown components,disguised,2026-6541-Q16 2026-6542-Q13 2026-6543-Q15,2026,1
-MA-10-020,"Zero cross product, difference of unknowns","A cross product equal to the zero vector, two components unknown",The first unknown minus the second,disguised,2023-65B-Q13,2023,1
+MA-10-020,"Zero cross product, two unknowns","A cross product equal to the zero vector, two components unknown",Both unknown components,straight,2026-6541-Q16 2026-6542-Q13 2026-6543-Q15,2026,1
+MA-10-020,"Zero cross product, difference of unknowns","A cross product equal to the zero vector, two components unknown",The first unknown minus the second,extra-step,2023-65B-Q13,2023,1
 MA-10-023,"One coordinate known, find another",The ends of a segment and the y-coordinate of a point on it,The z-coordinate of that point,straight,2025-6541-Q06,2025,1
 MA-10-023,Ratio where the xy-plane cuts,"Two points; the dividing point (x, y, 0) on the xy-plane","The ratio, and whether internal or external",straight,2023-6543-Q16,2023,1
 MA-10-024,"Both points given, find the vector",The initial point and the terminal point,The vector,straight,2024-6511-Q15 2024-6512-Q09 2024-6513-Q03,2024,1
@@ -887,7 +893,7 @@ MA-11-003,"Angle given, relate two unknowns","Two lines, alpha and beta in one; 
 MA-11-004,Both lines as vector equations,"Two lines, each a point plus a parameter times a direction",The shortest distance between them,straight,2026-65B-Q35 2025-65B-Q35A 2023-65B-Q35A T2-2022-6533-Q07 T2-2022C-65B6-Q10B,2026 2025 2023 2022,3 5
 MA-11-004,Parameter inside each component,Two vector equations with the parameter inside each component,The shortest distance between them,straight,SQP2627-041-Q36A-iii 2026-6541-Q30B T2-2022-65B5-Q10A 2026-6542-Q31B 2026-6543-Q26B,sample 2026-27; 2026; 2022,2 3
 MA-11-004,Both lines as Cartesian equations,"Two lines in fractions, once in a metro case",The shortest distance between them,straight,2025-6521-Q34A 2025-6541-Q37B-iii 2024C-65S1-Q34A 2024C-65S2-Q35A 2024C-65S3-Q33A 2025-6522-Q32A 2025-6523-Q32A 2025-6542-Q37B-iii 2025-6543-Q37B-iii,2025 2024,2 5
-MA-11-004,One line described in words,One line by a point and a parallel line; the other's equation,The shortest distance between them,straight,2024-6551-Q34B 2024-6552-Q32B 2024-6553-Q33B,2024,5
+MA-11-004,One line described in words,One line by a point and a parallel line; the other's equation,The shortest distance between them,combined,2024-6551-Q34B 2024-6552-Q32B 2024-6553-Q33B,2024,5
 MA-11-004,"Vector equations asked first, then distance",Two lines in Cartesian form,"The vector equations of both, and hence the shortest distance",extra-step,2024-65B-Q35A,2024,5
 MA-11-004,"Verify skew, then the distance",Two vector equations with the parameter inside each component,Verify that they are skew; hence the shortest distance,extra-step,2025-6511-Q29A 2025-6512-Q26A 2025-6513-Q30A,2025,3
 MA-11-004,"Write one line first, then distance","A point, a direction along the x-axis, and a second line's vector equation","The equation of the first line, then the shortest distance",combined,2026C-6571-Q29A 2026C-6572-Q30A 2026C-6573-Q26A,2026,3
@@ -913,10 +919,11 @@ MA-11-009,Through the mid-point of a segment,The two ends of a segment and two l
 MA-11-011,Same direction in both lines,Two lines whose equations show the same direction,The distance between them,straight,SQP2627-041-Q36B-iii T2-2022-6521-Q10B T2-2022C-6561-Q10A T2-2022-6522-Q07B T2-2022-6523-Q08B T2-2022C-6562-Q07A T2-2022C-6563-Q08A,sample 2026-27; 2022,2 3
 MA-11-011,"Directions are multiples, parallel not said",Two lines whose directions are multiples; the paper does not say parallel,"The distance, or shortest distance, between them",straight,2026C-6571-Q36B-iii 2025-6571-Q31B 2025C-65S1-Q35A 2023-6551-Q31 2023-6552-Q30 2023-6553-Q29 2025-6572-Q30B 2025-6573-Q27B 2025C-65S2-Q33A 2025C-65S3-Q34A 2026C-6572-Q38B-iii 2026C-6573-Q37B-iii,2026 2025 2023,2 3 5
 MA-11-011,Distance of a point from a line,A point and a line in fractions,The distance of the point from the line,straight,2025-6561-Q30A 2025-6562-Q28A 2025-6563-Q27A,2025,3
-MA-11-011,Parallel line known by a point,A line in fractions; a line parallel to it through a given point,The distance between the two lines,straight,2024-6541-Q35A 2024-6542-Q33A 2024-6543-Q33A,2024,5
+MA-11-011,Parallel line known by a point,A line in fractions; a line parallel to it through a given point,The distance between the two lines,combined,2024-6541-Q35A 2024-6542-Q33A 2024-6543-Q33A,2024,5
 MA-11-011,"Show parallel from points, then distance","Two lines, each through two given points",Show that they are parallel; also the distance between them,extra-step,2026-6513-Q32,2026,5
 MA-11-011,"Name the nature, then the distance",Two lines in fractions whose directions are multiples,"The nature of the lines (parallel), then the shortest distance",extra-step,2025C-65BS-Q35A,2025,5
-MA-11-011,"Opposite sides, then the area",A square or parallelogram with opposite sides along two parallel lines,Its area; once the distance between the two lines too,extra-step,2026-6531-Q35B-d1 2024-6531-Q35B 2024-6532-Q34B 2024-6533-Q32B 2026-6532-Q33B-d1 2026-6533-Q32B-d1,2026 2024,5
+MA-11-011,"Opposite sides, then the area","A square with opposite sides along two parallel lines, both printed",Its area,extra-step,2026-6531-Q35B-d1 2026-6532-Q33B-d1 2026-6533-Q32B-d1,2026,5
+MA-11-011,"Side AB by its ends, then area","A parallelogram: A and B by coordinates, the equation of line CD",The distance between AB and CD; hence the area,combined,2024-6531-Q35B 2024-6532-Q34B 2024-6533-Q32B,2024,5
 MA-11-011,Write the parallel line first,A point; two more points whose join is the parallel line,Both equations of the line; hence the distance between the lines,combined,2023-6511-Q34A 2023-6512-Q32A 2023-6513-Q33A,2023,5
 MA-11-012,Three equal numbers as cosines,"A: three equal numbers can, or cannot, be the direction cosines of a line",Whether A and R are true and R explains A,straight,2026-6521-Q20 2025C-65BS-Q20 2026-6522-Q19 2026-6523-Q20,2026 2025,1
 MA-11-012,"Three angles given, cosines claimed","A: angles 45, 90, 45 degrees with the axes and the cosines from them",Whether A and R are true and R explains A,straight,2026C-65B7-Q20,2026,1
@@ -948,7 +955,7 @@ MA-11-020,Two points at the distance,"A line in fractions, a point (once the ori
 MA-11-020,"Equal roots, only one point","A line in fractions, a point and the distance 7","The point at that distance; equal roots, so only one",condition-changed,2025-6511-Q34B-d1 2025-6512-Q35B-d1 2025-6513-Q35B-d1,2025,5
 MA-11-020,Line through two points first,"Points A and B, and a distance measured from B",The equation of AB; hence the points on it at that distance,combined,2023-6511-Q34B 2023-6512-Q32B 2023-6513-Q33B,2023,5
 MA-11-021,"Meeting point, then a given direction","Two lines that meet, and a vector or a line for the direction","The line through their meeting point, vector and Cartesian",straight,2026-6541-Q35 2026-6542-Q35,2026,5
-MA-11-021,"Prove they intersect, then join origin","Two lines, each through two given points",Prove that they intersect; hence the line through that point and the origin,extra-step,2026-6512-Q33,2026,5
+MA-11-021,"Prove they intersect, then join origin","Two lines, each through two given points",Prove that they intersect; hence the line through that point and the origin,combined,2026-6512-Q33,2026,5
 MA-11-021,"Two meeting points, join them",The equations of all four sides of a parallelogram ABCD,The equation of the diagonal BD,extra-step,2024-6512-Q34,2024,5
 MA-11-022,Unknown in the denominators,"Two perpendicular lines in fractions, one unknown letter in both",The value or values of the unknown,straight,2026-6531-Q25A 2025-6562-Q25 2023-6532-Q25 2023C-65BC-Q25B 2026-6532-Q23A 2026-6533-Q21A,2026 2025 2023,2
 MA-11-022,"Lines through points, coordinate unknown","Two perpendicular lines, each through two points; one coordinate is k",The value of k,straight,2024C-65S2-Q25,2024,2
@@ -965,7 +972,7 @@ MA-11-026,Equation through the origin asked,Two lines in fractions along the x-a
 MA-11-028,"Distance given, find p","Two vector equations, p in one point; the shortest distance is 3/sqrt(2)",The value or values of p,straight,2026-6551-Q35B 2026-6552-Q33B 2026-6553-Q35B,2026,5
 MA-11-028,"Lines intersect, find b","Two lines in fractions, b in one; told they intersect, no distance printed",The value of b,condition-changed,2023-6531-Q35A-d1 2023-6532-Q33A-d1 2023-6533-Q32A-d1,2023,5
 MA-11-029,Both lines by their equations,Two lines in fractions that meet,"The line through their meeting point, perpendicular to both",straight,2024-6531-Q35A 2024-6532-Q34A 2024-6533-Q32A,2024,5
-MA-11-029,One line through two points,One line through two points; the other's vector equation,The meeting point; hence the line through it perpendicular to both,straight,2026-6521-Q35 2026-6522-Q33 2026-6523-Q34,2026,5
+MA-11-029,One line through two points,One line through two points; the other's vector equation,The meeting point; hence the line through it perpendicular to both,combined,2026-6521-Q35 2026-6522-Q33 2026-6523-Q34,2026,5
 MA-11-029,Printed lines that do not meet,"Two vector equations of lines that, as printed, do not meet",The point of intersection and the line; the key: no such point,condition-changed,2024C-65S1-Q34B 2024C-65S2-Q35B 2024C-65S3-Q33B,2024,5
 MA-11-033,Diagonals of a parallelogram,The four vertices of a parallelogram,"The equations of both diagonals, then where they meet",straight,2023-6521-Q33A 2023-6522-Q32A 2023-6523-Q34A,2023,5
 MA-11-033,"Medians of a triangle, centroid",The three vertices of a triangle,"The medians through A and B, then the centroid from them",straight,2024-6523-Q34,2024,5
@@ -1023,7 +1030,7 @@ MA-12-021,"One slanting line, maximum","Z with positive coefficients; one slanti
 MA-12-021,"Limits on x and y alone, minimum","z = 3x + 8y; x at most 20, y at least 10",The minimum value of z,straight,2023-65B-Q17,2023,1
 MA-13-001,Three people standing in a line,Three people in a random line; one position given,The probability of another person's position,straight,2026-6521-Q31B T2-2022-6543-Q03 2026-6522-Q29B 2026-6523-Q26B,2026 2022,2 3
 MA-13-001,"Die, events printed as sets",A die; events A and C printed as sets,P(A|C) and P(C|A),straight,2026-6551-Q31A-i 2026-6552-Q30A-i 2026-6553-Q27A-i,2026,3
-MA-13-001,"Intersection and union, given C","A die; events A, B and C printed as sets",P(A n B | C) and P(A U B | C),extra-step,2026-6551-Q31A-ii 2026-6552-Q30A-ii 2026-6553-Q27A-ii,2026,3
+MA-13-001,"Intersection and union, given C","A die; events A, B and C printed as sets",P(A n B | C) and P(A U B | C),straight,2026-6551-Q31A-ii 2026-6552-Q30A-ii 2026-6553-Q27A-ii,2026,3
 MA-13-001,"Pair of dice, sum known","Two dice; the sum is 7, or is even",The probability that a named number is on at least one die,straight,T2-2022-6521-Q04 T2-2022-6531-Q06A T2-2022-6522-Q01 T2-2022-6523-Q03 T2-2022-6532-Q04A T2-2022-6533-Q06A,2022,2
 MA-13-001,"Three coins, at least one head",Three coins; at least one head has come up,The probability of three heads,straight,T2-2022-65B5-Q05,2022,2
 MA-13-001,"One pick, value above a bound",A case: ten cards or ten ages; the one picked is above a bound,"The probability that it is even, or prime",straight,2023-65B-Q38-ii 2023C-65C1-Q36B-iii 2023C-65C2-Q37B-iii 2023C-65C3-Q38B-iii,2023,2
@@ -1065,7 +1072,7 @@ MA-13-008,Children of a family,Two or three children; one fact about boys or gir
 MA-13-008,"Die, events printed as sets",A die; events E and F printed as sets,P(E|F),straight,2023C-65C3-Q06,2023,1
 MA-13-009,"Same chance, three days running",The chance of rain on a day; days independent,The probability of rain on three days in a row,straight,SQP2627-041-Q16,sample 2026-27,1
 MA-13-009,Two experiments done together,Two dice; or a die or coin with a card,The probability that both named results come,straight,2026-65B-Q17 2026C-65B7-Q17 2025-6571-Q18 2025-6572-Q15 2025-6573-Q16,2026 2025,1
-MA-13-011,"Coin first, then coin or die","A coin; head: toss again, tail: throw a die; at least one tail",The probability that the die shows more than 3,straight,2025-6542-Q29A,2025,3
+MA-13-011,"Coin first, then coin or die","A coin; head: toss again, tail: throw a die; at least one tail",The probability that the die shows more than 3,data-form,2025-6542-Q29A,2025,3
 MA-13-011,"Survey, both and one given",A survey: percentages of two groups and of both,P(bicycle | public transport),straight,2025-6543-Q29B-ii,2025,1
 MA-13-011,"One conditional given, the other asked","P(A), P(B) and P(A|B), in symbols or a story",P(B|A),straight,2025-6551-Q31A-ii T2-2022-6511-Q04 2025-6552-Q27A-ii 2025-6553-Q29A-ii T2-2022-6512-Q02 T2-2022-6513-Q01,2025 2022,2 3
 MA-13-011,"Independent events, given a complement",Three independent selections with their chances,P(one selected | another not selected),combined,2024-6541-Q38-ii 2024-6542-Q37-ii 2024-6543-Q36-ii,2024,1
@@ -1100,14 +1107,14 @@ MA-13-022,"Union given, find P(A)","P(B), P(A|B) and P(A U B)",P(A),reversed,202
 MA-13-022,"Union given, find a conditional","P(A), P(B) and P(A U B)","P(B|A), or P(A|B) + P(B|A)",reversed,2025C-65BS-Q18 2024-6531-Q11 2024-6532-Q17 2024-6533-Q17,2025 2024,1
 MA-13-022,Neither event asked,"P(A), P(B) and P(A|B)",P(A' n B'),extra-step,2025-6572-Q17,2025,1
 MA-13-023,The two conditionals are equal,P(A|B) = P(B|A),What follows about A and B,straight,2026-65B-Q16 2024-6551-Q18 2024-6552-Q17 2024-6553-Q08,2026 2024,1
-MA-13-023,"A and A' equal, given B",P(A|B) = P(A'|B),The true statement,straight,2024-6511-Q11 2024-6512-Q05 2024-6513-Q17,2024,1
+MA-13-023,"A and A' equal, given B",P(A|B) = P(A'|B),The true statement,condition-changed,2024-6511-Q11 2024-6512-Q05 2024-6513-Q17,2024,1
 MA-13-023,One conditional twice the other,P(A|B) = 2 P(B|A) and P(A) + P(B),The value of P(B),condition-changed,2023-6522-Q08,2023,1
 MA-13-025,"Die, formula printed with the union",A die result; a reason that prints P(A U B)/P(B),Judge the claim and the formula,straight,2026-6511-Q19 2026-6512-Q20 2026-6513-Q19,2026,1
 MA-13-025,"Two coins, formula printed right",A two-coin result; a reason that prints P(E n F)/P(E),Judge the claim and the formula,straight,2023-6551-Q19 2023-6552-Q20 2023-6553-Q20,2023,1
 MA-13-026,"Separate chances, at least one","Chances of A, B and C, each different",The probability of at least one,straight,2026-6542-Q18 2026-6543-Q18 2025-6562-Q18 2024-65B-Q18,2026 2025 2024,1
 MA-13-026,"Same trial repeated, at least one",A marble or pen put back three times; or coins tossed,"The probability of at least one red, or one head",straight,2026-6541-Q18 2026C-65B7-Q16 2025-6561-Q18 2023-6551-Q18 2023-6553-Q14,2026 2025 2023,1
 MA-13-026,None of the two,The chances of two selections,The probability that none is selected,straight,2025-65B-Q18,2025,1
-MA-13-026,Meeting held only if all come,The chance that each of three members is absent,The probability that the meeting is cancelled,disguised,2025-6563-Q18,2025,1
+MA-13-026,Meeting held only if all come,The chance that each of three members is absent,The probability that the meeting is cancelled,straight,2025-6563-Q18,2025,1
 MA-13-027,Other probability asked,A and B independent; P(A) and P(A U B),P(B),straight,2026C-6571-Q18,2026,1
 MA-13-027,Difference of the two conditionals,E and F independent; P(E) and P(E U F),P(E|F) - P(F|E),combined,2026-6531-Q18 2023-6543-Q17 2026-6532-Q11 2026-6533-Q04,2026 2023,1
 MA-13-028,Choose among four statements,Four statements on independent events,"The false one, or the condition for independence",straight,2026C-6571-Q17 2023-65B-Q18 2026C-6572-Q16 2026C-6573-Q15,2026 2023,1

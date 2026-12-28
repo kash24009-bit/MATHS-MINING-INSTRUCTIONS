@@ -6,14 +6,16 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **straight** · Rule on ordered pairs, check equivalence: Pairs of natural numbers, related when a^2 + d^2 = b^2 + c^2 → Check whether R is an equivalence relation · 5 marks · 2026-27 sample paper Q32(a)
 - **straight** · Rule on two numbers, check equivalence: A rule on two integers or natural numbers: a difference divisible, a product square → Check whether R is an equivalence relation · 3, 5 marks · 2026 65/1/1 Q32(a); 2025 65/7/1 Q26(b) (+1)
 - **proof-asked** · Rule on ordered pairs, prove equivalence: Pairs (a, b), (c, d) related by an equation such as ad = bc → Show that R is an equivalence relation · 5 marks · 2026 comp 65/B/7 Q32(a); 2025 comp 65/B/S Q32; 2024 65/2/1 Q32(b); 2023 65/4/1 Q34(a) (+2)
-- **data-form** · Relation on students told in words: A case: two students related when of the same colony, or same sex → Check whether R is an equivalence relation · 2, 4 marks · 2026 65/5/1 Q36(a)(iii); 2023 65/5/1 Q36(a)(III)
+- **straight** · Same colony or same sex: A printed set of pairs: two students of one colony, or same sex → Check whether R is an equivalence relation · 2, 4 marks · 2026 65/5/1 Q36(a)(iii); 2023 65/5/1 Q36(a)(III)
 
 ## MA-01-002 · Decide which of reflexive, symmetric and transitive a relation is
-- **straight** · Rule on natural numbers, test properties: A rule on natural numbers: a division rule, an equation or an inequality → Which of the named properties hold, or whether R is an equivalence relation · 1, 2, 3 marks · 2026 65/B Q36(ii); 2025 65/2/1 Q27; 2024 65/1/1 Q26(a) (+4)
-- **data-form** · Relation on real objects in words: Thumb pins less than 3 cm apart, or rail lines parallel or perpendicular → Which of the named properties hold, or whether R is an equivalence relation · 2, 4 marks · 2026 comp 65/7/1 Q23; 2024 65/5/1 Q36(a)(i) (+2)
+- **straight** · Rule on natural numbers, test properties: A rule on natural numbers: a division rule, an equation or an inequality → Which of the named properties hold · 1, 2, 3 marks · 2026 65/B Q36(ii); 2025 65/2/1 Q27; 2024 65/1/1 Q26(a) (+2)
+- **extra-step** · Equation on N, equivalence verdict: Natural numbers tied by an equation such as 2x + y = 41 → Test the properties, then say whether R is an equivalence relation · 3 marks · 2026 comp 65/7/1 Q26(a); 2025 65/6/1 Q28(a)
 - **straight** · Listed pairs, test one property: A relation on {1, 2, 3} listed as ordered pairs → Whether R is symmetric, with reason · 2 marks · 2026 65/3/1 Q23(b)
+- **extra-step** · Pins under 3 cm apart, verdict: Thumb pins P, Q related when less than 3 cm apart → Whether R is an equivalence relation, after testing the three properties · 2 marks · 2026 comp 65/7/1 Q23
 - **straight** · Irrational-value rule on real numbers: Reals related when x - y + sqrt(k), or xy, is irrational → Check whether R is reflexive, symmetric and transitive · 3, 5 marks · 2025 65/2/3 Q27; 2024 65/4/1 Q33(b); 2023 65/1/1 Q32
 - **combined** · List the pairs, then test properties: A case: roll numbers 1 to 30 related by y = 3x → List the elements of R; test all three properties · 2 marks · 2025 65/5/1 Q37(a)(iii)
+- **straight** · Parallel or perpendicular rail lines: Rail lines related when parallel, or when perpendicular; the relation is printed → Whether it is symmetric, whether it is transitive · 4 marks · 2024 65/5/1 Q36(a)(i) (+2)
 - **straight** · a <= b^3 on reals, test properties: S = {(a, b) : a <= b^3} on the real numbers → Check whether S is reflexive, symmetric or transitive · 5 marks · 2024 comp 65/S/1 Q32
 - **extra-step** · a <= b^2, plus every self-related x: S = {(a, b) : a <= b^2} on the real numbers → Test the three properties, then find all x with (x, x) in S · 5 marks · 2024 comp 65/S/2 Q32
 - **proof-asked** · a <= b^3 on reals, show none holds: The relation a <= b^3 on the real numbers → Show it is neither reflexive, nor symmetric, nor transitive · 5 marks · 2023 comp 65/B/C Q32(a) (+1)
@@ -40,7 +42,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 ## MA-01-009 · Identify the properties of a given relation (MCQ)
 - **straight** · Listed pairs on {1, 2, 3}: A relation on {1, 2, 3} listed as ordered pairs → Which of the three properties R has · 1 marks · 2026 65/2/1 Q1 (+2)
 - **straight** · Inequality rule on real numbers: aRb when |a - b| > 0, on real numbers → Which of the three properties R has · 1 marks · 2025 65/7/2 Q10
-- **data-form** · Relation on people in words: Human beings, x related to y when x is 5 cm shorter → Which of the three properties R has · 1 marks · 2024 65/1/3 Q7
+- **straight** · x is 5 cm shorter than y: On human beings: x related to y when x is 5 cm shorter → Which of the three properties R has · 1 marks · 2024 65/1/3 Q7
 
 ## MA-01-010 · Count the reflexive relations on a finite set (MCQ)
 - **straight** · Two-element set, count reflexive relations: A set of two elements → The number of reflexive relations on it · 1 marks · 2025 comp 65/B/S Q1; 2023 65/5/1 Q1
@@ -68,7 +70,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 ## MA-01-017 · Decide whether a function on finite sets is one-one, onto or bijective
 - **straight** · Set sizes only, any function bijective: Sets of three boys and four girls; no particular function → Whether any function from B to A is bijective, with reason · 2 marks · 2026 65/5/1 Q36(b)(iii)
 - **straight** · Function listed as pairs, check bijective: A function between two small sets listed as ordered pairs → Check whether f is bijective · 1, 4 marks · 2025 65/2/1 Q36(ii); 2023 65/5/1 Q36(b)(III)
-- **straight** · Students to roll numbers in N: f from 30 students to N giving each one's roll number → Whether f is bijective, or the reasons for that answer · 1 marks · 2025 65/5/1 Q37(i) (+1)
+- **data-form** · Students to roll numbers in N: f from 30 students to N giving each one's roll number → Whether f is bijective, or the reasons for that answer · 1 marks · 2025 65/5/1 Q37(i) (+1)
 
 ## MA-01-018 · Decide whether a relation is a function, with reason
 - **combined** · Asked injective, but not a function: Listed pairs in which one element has two images → Whether R is an injective function, with reason · 1 marks · 2026 65/5/1 Q36(ii)

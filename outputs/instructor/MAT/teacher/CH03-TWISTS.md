@@ -21,7 +21,7 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **straight** · Products on both sides, find x: Row times column on each side, x on both sides → The value of x · 1 marks · 2024 65/5/1 Q5
 - **straight** · Product is I, find one entry: Printed matrices with AB = I; one entry of B is lambda → The value of lambda · 1 marks · 2024 65/4/3 Q5
 - **straight** · Matrix times column, x in both: A matrix times a column, x in both, equals a number column → The value of x · 1 marks · 2023 comp 65/C/2 Q11
-- **straight** · Triangular matrix times column of three unknowns: A triangular matrix of 1s times column x, y, z; the result → The value of 2x + y - z · 1 marks · 2023 65/4/2 Q1
+- **extra-step** · Triangular matrix times column of three unknowns: A triangular matrix of 1s times column x, y, z; the result → The value of 2x + y - z · 1 marks · 2023 65/4/2 Q1
 
 ## MA-03-010 · Find unknown entries of a symmetric matrix (MCQ)
 - **straight** · Symmetric matrix, value of an expression: A 3 x 3 symmetric matrix with unknown entries → The value of an expression in the unknowns · 1 marks · 2026-27 sample paper Q4; 2026 65/2/1 Q3; 2025 65/2/1 Q4; 2023 65/3/1 Q1
@@ -103,12 +103,12 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-03-028 · Decide whether a matrix expression is symmetric or skew symmetric (MCQ)
 - **straight** · Types known, type of one expression: The type of A or of both A and B; one expression → The type of the expression · 1 marks · 2026 65/1/3 Q10; 2025 65/6/1 Q4; 2024 65/3/1 Q12 (+2)
-- **find-the-error** · Four claims, find the untrue one: Any square matrix A; four claims on A + A', A - A', AA' → Which claim is not true · 1 marks · 2026 comp 65/7/1 Q2
+- **straight** · Four claims, find the untrue one: Any square matrix A; four claims on A + A', A - A', AA' → Which claim is not true · 1 marks · 2026 comp 65/7/1 Q2
 - **straight** · Which expression is skew symmetric: A and B both symmetric, or both skew symmetric; four expressions → Which expression is skew symmetric · 1 marks · 2026 65/1/1 Q6 (+1)
 - **straight** · A + A' symmetric, choose the consequence: Any square matrix A, with A + A' symmetric → Which statement on A - A' or A is true · 1 marks · 2026 65/5/3 Q1
-- **straight** · Both symmetric and skew symmetric: A matrix that is symmetric and skew symmetric at once → Which type of matrix it is · 1 marks · 2025 65/2/1 Q8 (+1)
+- **reversed** · Both symmetric and skew symmetric: A matrix that is symmetric and skew symmetric at once → Which type of matrix it is · 1 marks · 2025 65/2/1 Q8 (+1)
 - **straight** · Any square matrices, type of a difference: Any square matrices; the difference A - A' or AB' - BA' → The type of the difference · 1 marks · 2025 65/2/3 Q4; 2024 65/3/2 Q7
-- **straight** · Condition for AB to be symmetric: A and B skew symmetric; AB symmetric → The condition on AB and BA · 1 marks · 2023 65/3/1 Q3
+- **reversed** · Condition for AB to be symmetric: A and B skew symmetric; AB symmetric → The condition on AB and BA · 1 marks · 2023 65/3/1 Q3
 
 ## MA-03-029 · Find unknown entries of a skew symmetric matrix (MCQ)
 - **straight** · Skew matrix, value of an expression: A 3 x 3 skew symmetric matrix with three unknown entries → The value of an expression in the unknowns · 1 marks · 2025 comp 65/B/S Q4; 2024 65/5/1 Q2
@@ -125,8 +125,8 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-03-034 · Expand or simplify a matrix expression without assuming commutativity (MCQ)
 - **straight** · Numbered statements, which always hold: Four numbered statements on products of square matrices A and B → Which of them are always true · 1 marks · 2026 65/2/1 Q2
-- **straight** · Equation in A and B, find condition: An equation in squares of A and B, said to hold → What must then be true of A and B · 1 marks · 2025 65/2/1 Q17; 2024 65/1/1 Q18; 2023 65/3/3 Q10
-- **find-the-error** · Four friends' answers, who is right: 4AB + 3(AB + BA) - 4BA and four friends' answers → Which friend simplified it correctly · 1 marks · 2025 65/2/1 Q10
+- **reversed** · Equation in A and B, find condition: An equation in squares of A and B, said to hold → What must then be true of A and B · 1 marks · 2025 65/2/1 Q17; 2024 65/1/1 Q18; 2023 65/3/3 Q10
+- **straight** · Four friends' answers, who is right: 4AB + 3(AB + BA) - 4BA and four friends' answers → Which friend simplified it correctly · 1 marks · 2025 65/2/1 Q10
 - **straight** · Expand a product or a square: Square matrices A, B; (A + B)(A - B) or (A - B)^2 → The expansion · 1 marks · 2025 65/5/2 Q3 (+1)
 
 ## MA-03-035 · Find the inverse from a polynomial relation of a matrix (MCQ)

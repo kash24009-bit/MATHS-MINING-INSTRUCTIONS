@@ -25,12 +25,12 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 
 ## MA-02-004 · Draw the graph of an inverse trigonometric function on its principal branch
 - **straight** · Whole principal branch, draw graph: sin^-1 x or cos^-1 x on its whole domain → The graph of the principal branch · 2 marks · 2024 65/1/1 Q38(a)(iii); 2023 65/5/2 Q21
-- **straight** · Part of the branch, draw graph: sin^-1 x or cos^-1 x on part of [-1, 1] only → The graph on that part · 2 marks · 2023 65/2/1 Q21(b) (+1)
+- **condition-changed** · Part of the branch, draw graph: sin^-1 x or cos^-1 x on part of [-1, 1] only → The graph on that part · 2 marks · 2023 65/2/1 Q21(b) (+1)
 
 ## MA-02-005 · Find the domain or range of an inverse trigonometric function (MCQ)
 - **straight** · Linear inside, choose the domain: sin^-1, cos^-1 or sec^-1 of a linear expression in x → The domain · 1 marks · 2026-27 sample paper Q2; 2026 65/3/1 Q1; 2025 comp 65/S/1 Q2; 2023 comp 65/B/C Q1 (+2)
 - **straight** · Equation in y, choose its limits: An equation such as 2 cos^-1 x = y or tan^-1 x = 3y → The interval in which y lies · 1 marks · 2026 65/1/1 Q1 (+2)
-- **find-the-error** · Find the wrongly stated branch: Four inverse functions, each with a domain and principal branch → The one not correctly defined · 1 marks · 2026 65/5/1 Q3
+- **straight** · Four branches, choose the wrong statement: Four inverse functions, each with a domain and principal branch → The one not correctly defined · 1 marks · 2026 65/5/1 Q3
 - **combined** · Inverse plus a trig function: f(x) = cos^-1 x + sin x → The domain of f · 1 marks · 2025 65/7/1 Q2
 - **straight** · Plain cos^-1 x, recall the interval: cos^-1 x → Its domain, or its principal branch · 1 marks · 2025 65/4/2 Q1; 2023 65/B Q1
 - **straight** · Square inside, choose the domain: sin^-1(2x^2 - 3) → The domain · 1 marks · 2025 65/4/3 Q1

@@ -64,10 +64,10 @@ For every pattern asked in two or more board years: the shapes it has taken, new
 - **straight** · Three position vectors, one unknown: Position vectors of three collinear points, one component unknown → The unknown component · 1 marks · 2026 65/1/1 Q14; 2023 comp 65/B/C Q17
 
 ## MA-10-020 · Use the condition for two vectors to be parallel (MCQ)
-- **disguised** · Zero cross product, two unknowns: A cross product equal to the zero vector, two components unknown → Both unknown components · 1 marks · 2026 65/4/1 Q16
+- **straight** · Zero cross product, two unknowns: A cross product equal to the zero vector, two components unknown → Both unknown components · 1 marks · 2026 65/4/1 Q16
 - **straight** · Two parallel vectors, one unknown: Two parallel or collinear vectors, one component unknown → The unknown component · 1 marks · 2025 65/1/2 Q2; 2024 comp 65/S/3 Q16 (+1)
 - **straight** · The condition itself, in letters: Two vectors with components in letters → The condition for them to be collinear · 1 marks · 2023 65/5/1 Q13
-- **disguised** · Zero cross product, difference of unknowns: A cross product equal to the zero vector, two components unknown → The first unknown minus the second · 1 marks · 2023 65/B Q13
+- **extra-step** · Zero cross product, difference of unknowns: A cross product equal to the zero vector, two components unknown → The first unknown minus the second · 1 marks · 2023 65/B Q13
 
 ## MA-10-023 · Find the ratio or missing coordinate of a dividing point (MCQ)
 - **straight** · One coordinate known, find another: The ends of a segment and the y-coordinate of a point on it → The z-coordinate of that point · 1 marks · 2025 65/4/1 Q6

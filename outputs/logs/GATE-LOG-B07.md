@@ -660,3 +660,7 @@ Every line below was written by mat_gate.py from the data, never typed.
 ## 2026-12-28T14:38:22Z | checkpoint | Twist map: 238 blind labels on file
 - validate: 16/16 checks pass
 - pack: MAT-VAULT-B07-20261228-1438-29915r.json
+
+## 2026-12-28T14:46:30Z | checkpoint | Twist map ruled and proven: 13 chapters
+- validate: 16/16 checks pass
+- pack: MAT-VAULT-B07-20261228-1446-29915r.json

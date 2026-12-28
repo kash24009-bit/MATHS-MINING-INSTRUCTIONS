@@ -10,7 +10,7 @@ MA-03-008,"Product is zero, linear in x",A product of matrices with x in one ent
 MA-03-008,"Product is zero, quadratic in x","Row times column equals zero, with x in both",The value of x,straight,2025C-65S2-Q02 2025C-65S3-Q03
 MA-03-008,"Products on both sides, find x","Row times column on each side, x on both sides",The value of x,straight,2024-6551-Q05
 MA-03-008,"Matrix times column, x in both","A matrix times a column, x in both, equals a number column",The value of x,straight,2023C-65C2-Q11
-MA-03-008,Triangular matrix times column of three unknowns,"A triangular matrix of 1s times column x, y, z; the result",The value of 2x + y - z,straight,2023-6542-Q01
+MA-03-008,Triangular matrix times column of three unknowns,"A triangular matrix of 1s times column x, y, z; the result",The value of 2x + y - z,extra-step,2023-6542-Q01
 MA-03-008,"Product is I, find one entry",Printed matrices with AB = I; one entry of B is lambda,The value of lambda,straight,2024-6543-Q05
 MA-03-010,"Symmetric matrix, value of an expression",A 3 x 3 symmetric matrix with unknown entries,The value of an expression in the unknowns,straight,SQP2627-041-Q04 2026-6521-Q03 2025-6521-Q04 2023-6531-Q01
 MA-03-010,"A = A^T, relation between x and y",A 2 x 2 matrix with off-diagonal entries x and y; A = A^T,Which relation between x and y holds,straight,2023-6553-Q02
@@ -62,9 +62,9 @@ MA-03-028,Which expression is skew symmetric,"A and B both symmetric, or both sk
 MA-03-028,"Types known, type of one expression",The type of A or of both A and B; one expression,The type of the expression,straight,2026-6513-Q10 2026-6531-Q03 2026-6552-Q02 2025-6561-Q04 2024-6531-Q12
 MA-03-028,"Any square matrices, type of a difference",Any square matrices; the difference A - A' or AB' - BA',The type of the difference,straight,2025-6523-Q04 2024-6532-Q07
 MA-03-028,"A + A' symmetric, choose the consequence","Any square matrix A, with A + A' symmetric",Which statement on A - A' or A is true,straight,2026-6553-Q01
-MA-03-028,"Four claims, find the untrue one","Any square matrix A; four claims on A + A', A - A', AA'",Which claim is not true,find-the-error,2026C-6571-Q02
-MA-03-028,Both symmetric and skew symmetric,A matrix that is symmetric and skew symmetric at once,Which type of matrix it is,straight,2025-6521-Q08 2025-6552-Q08
-MA-03-028,Condition for AB to be symmetric,A and B skew symmetric; AB symmetric,The condition on AB and BA,straight,2023-6531-Q03
+MA-03-028,"Four claims, find the untrue one","Any square matrix A; four claims on A + A', A - A', AA'",Which claim is not true,straight,2026C-6571-Q02
+MA-03-028,Both symmetric and skew symmetric,A matrix that is symmetric and skew symmetric at once,Which type of matrix it is,reversed,2025-6521-Q08 2025-6552-Q08
+MA-03-028,Condition for AB to be symmetric,A and B skew symmetric; AB symmetric,The condition on AB and BA,reversed,2023-6531-Q03
 MA-03-029,"Skew matrix, value of an expression",A 3 x 3 skew symmetric matrix with three unknown entries,The value of an expression in the unknowns,straight,2025C-65BS-Q04 2024-6551-Q02
 MA-03-029,"Skew matrix, find the unknowns themselves",A 3 x 3 skew symmetric matrix with one or two unknowns,The value of each unknown,straight,2024-65B-Q02 2023C-65BC-Q02
 MA-03-030,"Numbered properties, pick the true ones","Four numbered transpose rules, some true",Which of the rules are true,straight,2026-6511-Q03
@@ -73,9 +73,9 @@ MA-03-031,sin or cos on the diagonal,"Trig matrix, sin x or cos x on the diagona
 MA-03-031,Double angle on the diagonal,A with cos 2alpha on its diagonal; A + A' = I,The angle alpha,straight,2026-65B-Q03
 MA-03-031,tan x on the diagonal,A with tan x on its diagonal; A + A' a multiple of I,The angle x,straight,2026-6523-Q08 2024-6523-Q05
 MA-03-034,Expand a product or a square,"Square matrices A, B; (A + B)(A - B) or (A - B)^2",The expansion,straight,2025-6552-Q03 2025-65B-Q05
-MA-03-034,"Equation in A and B, find condition","An equation in squares of A and B, said to hold",What must then be true of A and B,straight,2025-6521-Q17 2024-6511-Q18 2023-6533-Q10
+MA-03-034,"Equation in A and B, find condition","An equation in squares of A and B, said to hold",What must then be true of A and B,reversed,2025-6521-Q17 2024-6511-Q18 2023-6533-Q10
 MA-03-034,"Numbered statements, which always hold",Four numbered statements on products of square matrices A and B,Which of them are always true,straight,2026-6521-Q02
-MA-03-034,"Four friends' answers, who is right",4AB + 3(AB + BA) - 4BA and four friends' answers,Which friend simplified it correctly,find-the-error,2025-6521-Q10
+MA-03-034,"Four friends' answers, who is right",4AB + 3(AB + BA) - 4BA and four friends' answers,Which friend simplified it correctly,straight,2025-6521-Q10
 MA-03-035,Inverse in form xA + yI,"An equation in A^2, A and I; A^-1 = xA + yI",The value of x + y,straight,2026-6531-Q02 2023-6511-Q01
 MA-03-035,"Relation given, choose the inverse","An equation in the square of a matrix, with I",The inverse,straight,2025C-65S1-Q04 2023-6551-Q03
 MA-03-036,Inverse of 3A,"A square matrix A, no entries",(3A)^-1 in terms of A^-1,straight,2026-6521-Q05

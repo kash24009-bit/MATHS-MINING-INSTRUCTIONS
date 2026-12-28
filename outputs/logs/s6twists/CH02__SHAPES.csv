@@ -15,14 +15,14 @@ MA-02-003,Domain and range both asked,One inverse function of x or of an express
 MA-02-003,"Inverse scaled and shifted, find range",A multiple of sin^-1 or cos^-1 with a constant added or subtracted,The range,straight,2026-6522-Q32-d2 2026-6523-Q33-d2
 MA-02-003,"Domain cut short, find range","sin^-1 x or cos^-1 x on part of [-1, 1] only",The range on that part,condition-changed,2023-6521-Q21B-d2 2023-6531-Q24B-d2
 MA-02-004,"Whole principal branch, draw graph",sin^-1 x or cos^-1 x on its whole domain,The graph of the principal branch,straight,2024-6511-Q38A-iii 2023-6552-Q21
-MA-02-004,"Part of the branch, draw graph","sin^-1 x or cos^-1 x on part of [-1, 1] only",The graph on that part,straight,2023-6521-Q21B-d1 2023-6531-Q24B-d1
+MA-02-004,"Part of the branch, draw graph","sin^-1 x or cos^-1 x on part of [-1, 1] only",The graph on that part,condition-changed,2023-6521-Q21B-d1 2023-6531-Q24B-d1
 MA-02-005,"Linear inside, choose the domain","sin^-1, cos^-1 or sec^-1 of a linear expression in x",The domain,straight,SQP2627-041-Q02 2026-6531-Q01 2026-6532-Q12 2026-6533-Q05 2025C-65S1-Q02 2023C-65BC-Q01
 MA-02-005,"Square inside, choose the domain",sin^-1(2x^2 - 3),The domain,straight,2025-6543-Q01
 MA-02-005,"Equation in y, choose its limits",An equation such as 2 cos^-1 x = y or tan^-1 x = 3y,The interval in which y lies,straight,2026-6511-Q01 2026-6512-Q12 2026-6513-Q05
 MA-02-005,"Plain cos^-1 x, recall the interval",cos^-1 x,"Its domain, or its principal branch",straight,2025-6542-Q01 2023-65B-Q01
 MA-02-005,Inverse plus a trig function,f(x) = cos^-1 x + sin x,The domain of f,combined,2025-6571-Q02
 MA-02-005,"Domain cut short, choose the range",y = sin^-1 x with -1 <= x <= 0,The range of y,condition-changed,2025-6521-Q05
-MA-02-005,Find the wrongly stated branch,"Four inverse functions, each with a domain and principal branch",The one not correctly defined,find-the-error,2026-6551-Q03
+MA-02-005,"Four branches, choose the wrong statement","Four inverse functions, each with a domain and principal branch",The one not correctly defined,straight,2026-6551-Q03
 MA-02-006,Single inverse of a negative value,cot^-1 or cos^-1 of one negative standard value,The principal value,straight,2025-6551-Q07 2025C-65S3-Q01
 MA-02-006,Sum or difference of standard inverses,"Two or three inverse functions of standard values, added or subtracted",The value,straight,2026-6541-Q03 2026C-6571-Q07 2026C-6573-Q07 2025-6561-Q05
 MA-02-006,Trig of angle plus an inverse,sin or cos of a known angle plus one standard inverse,The value,straight,2025-6523-Q05 2023-6551-Q02
